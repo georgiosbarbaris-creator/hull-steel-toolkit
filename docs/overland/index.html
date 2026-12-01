@@ -88,7 +88,7 @@ html.night header,html.night main,html.night nav{filter:grayscale(1) sepia(1) sa
 <button data-r="learn" onclick="go('learn')"><span>🎓</span>Ακαδημία</button>
 <button data-r="sos" onclick="go('sos')"><span>🆘</span>SOS</button></nav>
 <div id="ov" onclick="ovOff()"><div id="ovt"></div></div>
-<script src="../grade/data.js"></script>
+<script src="calc/grade/data.js"></script>
 <script src="data.js"></script>
 <script src="walk-guide.js"></script>
 <script>
@@ -128,7 +128,7 @@ function vehPage(){T('🚙 Το όχημά μου');const L=vehs(),a=veh();
  ${a&&a.id===v.id?'<span class="btn g">✓ Ενεργό</span>':`<button class="btn" onclick="LS.s('vact','${v.id}');vehPage()">Ενεργό</button>`}<button class="btn" onclick="go('veh/${v.id}')">✏️</button></div>`).join(''):'<div class="note">Πρόσθεσε το αυτοκίνητό σου. Όλα τα εργαλεία (κλισιόμετρο, νερό, ανάκτηση, πίεση, καύσιμο) παίρνουν τα στοιχεία από εδώ.</div>')+
  `<h3>➕ Πρόσθεσε όχημα</h3><label>Από τη βάση (${VDB.length} μοντέλα με γεωμετρία)</label><select id="vdb"><option value="">διάλεξε…</option>${VDB.map(v=>`<option value="${v.id}">${esc(v.name)}</option>`).join('')}</select>
  <div class="tools"><button class="btn p" onclick="vehAdd($('#vdb').value)">➕ Πρόσθεσε από βάση</button><button class="btn" onclick="vehAdd('')">✍️ Κενό, γράφω μόνος μου</button></div>
- <div class="muted">Η βάση είναι κοινή με την εφαρμογή <a href="../grade/" style="color:var(--yel)">Off-Road Gradeability</a>. Έλεγξε πάντα τα νούμερα με το εγχειρίδιο του αυτοκινήτου σου, οι βελτιώσεις (lift, ελαστικά) τα αλλάζουν.</div>`}
+ <div class="muted">Η βάση είναι κοινή με την εφαρμογή <a href="#t/c_grade" style="color:var(--yel)">Off-Road Gradeability</a>. Έλεγξε πάντα τα νούμερα με το εγχειρίδιο του αυτοκινήτου σου, οι βελτιώσεις (lift, ελαστικά) τα αλλάζουν.</div>`}
 function vehAdd(dbid,stay){const d=VDB.find(x=>x.id===dbid),g=d?d.geo:{},id='v'+Date.now();
  const v={id,name:d?'':'Το αυτοκίνητό μου',model:d?d.name:'',curb:d&&d.curb||'',gvw:d&&d.gvw||'',roof:'',clr:g.clr||'',app:g.app||'',dep:g.dep||'',brk:g.brk||'',wade:g.wade||'',side:g.side||'',track:g.track||'',h:g.h||'',wb:g.wb||'',tyre:'',pf:'',pr:'',tank:'',fuel:'diesel',cr:'',co:'',lock:'',winch:'',snork:'όχι',src:g.s||''};
  const L=vehs();L.push(v);LS.s('vehs',L);LS.s('vact',id);if(!stay)go('veh/'+id)}
@@ -165,13 +165,19 @@ function soon(id){const s=SOON.find(x=>x[0]===id);T(s[1]+' '+s[2]);const det={
 
 /* ===================== ΕΡΓΑΛΕΙΑ ===================== */
 const TOOLS=[
+ [L2('🧮 Υπολογιστές Pro','🧮 Pro calculators'),[['c_air','🛞','Air Down Calculator',L2('πίεση ελαστικών ανά έδαφος, φορτίο & «Κόλλησα»','tyre pressure by terrain, load & “I’m stuck”')],['c_crawl','⚙️','Crawl Calculator',L2('crawl ratio, σχέσεις, αντοχή μετάδοσης','crawl ratio, gearing, driveline strength')],['c_grade','⛰️','Off-Road Gradeability',L2('πόση ανηφόρα βγάζεις ανά έδαφος, ποια ταχύτητα','how steep you can climb per terrain, which gear')],['c_tilt','📐','Tilt & Roof Calculator',L2('πλευρική κλίση με φορτίο, βάση σχαρών','side slope with load, roof-rack database')],['c_winch','🪝','Winch Calculator',L2('δύναμη, τροχαλίες, γωνία, κιτ, μπαταρία','pull, snatch blocks, angle, kit, battery')]]],
  ['Στο πεδίο',[['incl','📐','Κλισιόμετρο','πλευρική κλίση & ανηφόρα με όρια του οχήματος'],['roof','🏗️',L2('Βάρος στην οροφή & πλευρική κλίση','Roof load & side slope'),L2('πόσες μοίρες χάνει το όχημα με φορτίο ψηλά','how many degrees the vehicle loses with weight up high')],['compass','🧭','Πυξίδα, GPS & σημεία','θέση, σημεία, διαδρομή, βέλος επιστροφής, GPX'],['pass','🚧','Θα περάσω;','σκαλί, ράμπα, νερό, κλίση, σε σχέση με το όχημα'],['wade','🌊','Πέρασμα νερού','βάθος, ρεύμα, πάτος, περνάω ή όχι;']]],
  ['Ελαστικά & ανάκτηση',[['tyre','🛞','Πίεση ελαστικών ανά έδαφος','πόσο ξεφουσκώνω και πόσο γρήγορα πάω'],['tsize','📏','Σύγκριση μεγέθους ελαστικών','κοντέρ, ύψος, σχέσεις'],['winch','🪝','Ανάκτηση & εργάτης','πόση δύναμη, τροχαλία, shackle, ιμάντας']]],
  ['Σχεδιασμός',[['payload','⚖️','Βάρος & φορτίο (GVM)','πόσο φορτωμένος είσαι, σχάρα'],['fuel','⛽','Καύσιμο & αυτονομία','πόσα km βγάζεις, πόσο θες'],['water','💧','Νερό για την εκδρομή','λίτρα ανά άτομο και μέρα'],['power','🔋','Μπαταρία, ψυγείο & solar','πόσες μέρες χωρίς να βάλεις μπρος'],['walk','🔎','Walk-round πριν φύγεις','έλεγχος οχήματος με OK / Defect'],['pnr','🔙','Point of No Return',L2('πόσο ακόμα πας και γυρνάς: καύσιμο, νερό, φως','how much further and back: fuel, water, light')]]],
  ['Ουρανός & επικοινωνία',[['sun','🌇','Ήλιος, ώρα για στρατόπεδο','πόσο φως μένει, ανατολή, δύση'],['wx','🌡️','Υψόμετρο & βαρόμετρο','υψόμετρο GPS, τάση πίεσης, πρόγνωση'],['radio','📻','Ασύρματοι & κομβόι','PMR446, κανόνες ασυρμάτου'],['morse','📡','Morse με φως & ήχο','SOS και λέξεις'],['ggrs','🗺️','WGS84 ↔ ΕΓΣΑ 87','μετατροπή συντεταγμένων για ελληνικούς χάρτες'],['knots','🪢','Κόμποι','13 κόμποι με σχέδια βήμα-βήμα'],['night','🌙','Κόκκινη οθόνη νύχτας',''],['awake','💡','Οθόνη πάντα ανοιχτή','']]]];
 function tools(){T('🧰 Εργαλεία');M.innerHTML=TOOLS.map(([g,L])=>`<h3>${g}</h3>`+L.map(t=>`<button class="row" onclick="go('t/${t[0]}')"><span class="e">${t[1]}</span><span><b>${t[2]}</b><small>${t[0]==='night'?(night?'🔴 ΑΝΟΙΧΤΗ':'κρατάει την όραση νύχτας'):t[0]==='awake'?(keepOn?'💡 ΑΝΟΙΧΤΗ':'να μη σβήνει η οθόνη'):t[3]}</small></span></button>`).join('')).join('')}
 let TS=[];function toolStop(){TS.forEach(f=>{try{f()}catch(e){}});TS=[]}
-function tool(id){const f={incl:tIncl,roof:tRoof,compass:tCompass,pass:tPass,wade:tWade,tyre:tTyre,tsize:tTsize,winch:tWinch,payload:tPayload,fuel:tFuel,water:tWater,power:tPower,walk:tWalk,pnr:tPnr,sun,wx,radio:tRadio,morse,ggrs:tGgrs,knots:tKnots,night:tNight,awake:tAwake}[id];f?f():tools()}
+const CALC={c_air:['airdown','air','Air Down Calculator'],c_crawl:['crawl','crawl','Crawl Calculator'],c_grade:['grade','','Off-Road Gradeability'],c_tilt:['tilt','tilt','Tilt & Roof Calculator'],c_winch:['winch','winch','Winch Calculator']};
+/* Οι Υπολογιστές Pro τρέχουν μέσα στην εφαρμογή (calc/…), ίδια γλώσσα με την Overland */
+function tCalc(id){const c=CALC[id];T('🧮 '+c[2]);if(c[1])try{localStorage.setItem(c[1]+'_lang',LANG)}catch(e){}
+ M.innerHTML=`<iframe id="calcf" src="calc/${c[0]}/index.html" title="${esc(c[2])}" style="display:block;width:100%;border:0;border-radius:12px;background:#1f1e1d;height:calc(100dvh - 150px);min-height:520px"></iframe>`}
+const CALC_LINK={tyre:'c_air',winch:'c_winch',roof:'c_tilt',incl:'c_tilt',pass:'c_grade'};
+function tool(id){if(CALC[id])return tCalc(id);const f={incl:tIncl,roof:tRoof,compass:tCompass,pass:tPass,wade:tWade,tyre:tTyre,tsize:tTsize,winch:tWinch,payload:tPayload,fuel:tFuel,water:tWater,power:tPower,walk:tWalk,pnr:tPnr,sun,wx,radio:tRadio,morse,ggrs:tGgrs,knots:tKnots,night:tNight,awake:tAwake}[id];f?f():tools();const cl=CALC_LINK[id];if(f&&cl)M.insertAdjacentHTML('beforeend',`<button class="big" style="margin-top:14px" onclick="go('t/${cl}')">🧮 ${L2('Πλήρης υπολογιστής','Full calculator')}: ${CALC[cl][2]}</button>`)}
 function inp(id,lbl,val,extra){return `<label>${lbl}</label><input id="${id}" type="number" inputmode="decimal" step="any" value="${esc(val)}" oninput="${extra||'calc()'}">`}
 function seg(name,opts,cur,fn){return `<div class="seg">${opts.map(([v,l])=>`<button class="${v==cur?'on':''}" onclick="${fn}('${v}')">${l}</button>`).join('')}</div>`}
 let calc=()=>{};
@@ -288,7 +294,7 @@ function tPass(){T('🚧 Θα περάσω;');const v=veh();if(!v){M.innerHTML=v
  const st=LS.g('ps',{step:25,ra:25,cr:15,w:40,sd:20});
  M.innerHTML=vehBar()+`<div class="kv box"><span>Από το έδαφος</span><b>${v.clr||'—'} mm</b><span>Προσέγγιση / απομάκρυνση</span><b>${v.app||'—'}° / ${v.dep||'—'}°</b><span>Ράμπα (breakover)</span><b>${v.brk||'—'}°</b><span>Νερό</span><b>${v.wade||'—'} mm</b><span>Πλευρική</span><b>${sideLimL(v)}°</b></div>
  ${inp('pss','Ύψος σκαλιού / πέτρας που θα πατήσει ο τροχός (cm)',st.step,'psC()')}${inp('psr','Γωνία ράμπας στην είσοδο/έξοδο (°)',st.ra,'psC()')}${inp('psc','Γωνία «κορυφής» που θα περάσει κάτω από το σασί (°)',st.cr,'psC()')}${inp('psw','Βάθος νερού (cm)',st.w,'psC()')}${inp('psd','Πλευρική κλίση (°)',st.sd,'psC()')}
- <div id="pso"></div><div class="tip">Γωνίες μετράς με το <a href="#t/incl" style="color:var(--yel)">κλισιόμετρο</a> ακουμπώντας το κινητό στο έδαφος. Για «έχει η μηχανή δύναμη να ανέβει;» δες την <a href="../grade/" style="color:var(--yel)">Off-Road Gradeability</a>.</div>`;psC()}
+ <div id="pso"></div><div class="tip">Γωνίες μετράς με το <a href="#t/incl" style="color:var(--yel)">κλισιόμετρο</a> ακουμπώντας το κινητό στο έδαφος. Για «έχει η μηχανή δύναμη να ανέβει;» δες την <a href="#t/c_grade" style="color:var(--yel)">Off-Road Gradeability</a>.</div>`;psC()}
 function psC(){const v=veh(),st={step:n($('#pss').value),ra:n($('#psr').value),cr:n($('#psc').value),w:n($('#psw').value),sd:n($('#psd').value)};LS.s('ps',st);
  const r=(lbl,val,lim,u)=>{if(!lim)return`<tr><td>${lbl}</td><td colspan="2" class="muted">δεν υπάρχει στοιχείο</td></tr>`;const p=val/lim;return`<tr><td>${lbl}</td><td>${val}${u} / ${lim}${u}</td><td class="${p<=.8?'ok':p<=1?'mid':'bad'}">${p<=.8?'✅':p<=1?'🟡 οριακά':'❌'}</td></tr>`};
  const stepLim=v.clr?Math.round(v.clr/10*0.9):0;
