@@ -1,0 +1,45 @@
+name: iOS → TestFlight (Overland’s Habit)
+# Χτίζει, υπογράφει και ανεβάζει την εφαρμογή iOS στο TestFlight.
+# Χρειάζεται τα GitHub secrets: APPLE_TEAM_ID, ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8 (βλ. native/README.md).
+on:
+  workflow_dispatch:
+jobs:
+  testflight:
+    runs-on: macos-latest
+    env:
+      TEAM: ${{ secrets.APPLE_TEAM_ID }}
+      KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ISSUER: ${{ secrets.ASC_ISSUER_ID }}
+      P8: ${{ secrets.ASC_KEY_P8 }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Έλεγχος κλειδιών
+        run: |
+          for v in TEAM KEY_ID ISSUER P8; do [ -n "${!v}" ] || { echo "Λείπει το secret για $v – δες native/README.md"; exit 1; }; done
+      - run: brew install xcodegen
+      - name: Project + API key
+        run: |
+          cd native/ios-overland && xcodegen generate
+          mkdir -p "$RUNNER_TEMP/keys"
+          printf '%s' "$P8" > "$RUNNER_TEMP/keys/AuthKey_$KEY_ID.p8"
+          sed -i '' "s/__TEAM_ID__/$TEAM/" ExportOptions.plist
+      - name: Archive (χωρίς υπογραφή – υπογράφεται στο ανέβασμα)
+        run: |
+          set -o pipefail
+          cd native/ios-overland
+          xcodebuild -project Overland.xcodeproj -scheme Overland -configuration Release \
+            -destination 'generic/platform=iOS' -archivePath "$RUNNER_TEMP/Overland.xcarchive" \
+            DEVELOPMENT_TEAM="$TEAM" CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO \
+            CURRENT_PROJECT_VERSION=${{ github.run_number }} \
+            archive | tail -30
+      - name: Υπογραφή App Store (από την Apple) + ανέβασμα στο TestFlight
+        run: |
+          set -o pipefail
+          cd native/ios-overland
+          xcodebuild -exportArchive -archivePath "$RUNNER_TEMP/Overland.xcarchive" \
+            -exportOptionsPlist ExportOptions.plist -exportPath "$RUNNER_TEMP/export" \
+            -allowProvisioningUpdates \
+            -authenticationKeyPath "$RUNNER_TEMP/keys/AuthKey_$KEY_ID.p8" \
+            -authenticationKeyID "$KEY_ID" -authenticationKeyIssuerID "$ISSUER" 2>&1 | tail -40
+      - if: always()
+        run: rm -rf "$RUNNER_TEMP/keys"

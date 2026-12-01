@@ -452,7 +452,7 @@ function sosPage(){T('🆘 SOS');startGeo();
  <div class="box"><b>📍 Η θέση μου</b><div id="gps" class="coord" style="margin-top:6px">Αναζήτηση δορυφόρων…</div><div class="tools" style="justify-content:center"><button class="btn r" onclick="sendPos()">✉️ SMS με τη θέση μου</button><button class="btn" onclick="copyPos()">📋 Αντιγραφή</button></div></div>
  <div class="tools"><button class="btn" onclick="go('t/morse')">📡 Morse / SOS με φως</button><button class="btn" onclick="go('t/compass')">🧭 Πυξίδα & γύρνα πίσω</button><button class="btn" onclick="go('t/radio')">📻 Ασύρματος</button></div>
  <h3>🩹 Πρώτες βοήθειες, τα βασικά</h3>${AID.map((a,i)=>`<button class="row" onclick="let d=this.nextElementSibling;d.style.display=d.style.display?'':'none'"><span class="e">${a[0]}</span><span><b>${a[1]}</b></span></button><div class="box" style="display:none;margin-top:-4px">${a[2].map(x=>`<div class="li">${x}</div>`).join('')}</div>`).join('')}
- <a class="row" href="../survival/"><span class="e">🎒</span><span><b>Επιβίωση 72+, πλήρης οδηγός</b><small>ΚΑΡΠΑ με μετρονόμο, σεισμός, πυρκαγιά, πλημμύρα, χρονόμετρα ζωής</small></span></a>
+ <a class="row" href="https://georgiosbarbaris-creator.github.io/hull-steel-toolkit/survival/" target="_blank" rel="noopener"><span class="e">🎒</span><span><b>Επιβίωση 72+, πλήρης οδηγός</b><small>ΚΑΡΠΑ με μετρονόμο, σεισμός, πυρκαγιά, πλημμύρα, χρονόμετρα ζωής</small></span></a>
  <div class="muted">Οι οδηγίες δεν αντικαθιστούν εκπαίδευση πρώτων βοηθειών. Κάνε ένα σεμινάριο, αξίζει περισσότερο από κάθε εξοπλισμό.</div>`;upd()}
 /* upd() of the compass writes #gps when it exists */
 
@@ -484,6 +484,7 @@ window.addEventListener('hashchange',()=>{stopAll();render(location.hash.slice(1
 <script src="equip.js"></script>
 <script src="articles.js"></script>
 <script src="legal.js"></script>
+<script src="gps.js"></script>
 <script>if(typeof EQD!=="undefined"&&EQD.wiz)EQW=EQD.wiz</script>
 <script>
 render(location.hash.slice(1)||'home');if(keepOn)wake(1);

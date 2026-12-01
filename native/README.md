@@ -46,3 +46,12 @@ GitHub → Settings → Secrets and variables → Actions → New repository sec
 - Android `gr.barbaris.survival72` · iOS `gr.barbaris.survival72`
 - Όνομα: «Επιβίωση 72+» (ελληνικά) / «Survival 72+» (αγγλικά)
 - © 2026 Γεώργιος Μπαρμπαρής – Created by George Barbaris
+
+---
+# Overland’s Habit – εφαρμογή iOS (επί πληρωμή)
+- Φάκελος `native/ios-overland/` (XcodeGen: `project.yml`), Bundle ID **`gr.barbaris.overland`**, App Store Connect app id **6841409145**.
+- **Διαφορά από την 72+:** όλο το `docs/overland` είναι ΜΕΣΑ στην εφαρμογή και ΔΕΝ φορτώνει από το site (`AppScheme.useSite = false`), γιατί το web θα κλείσει. Αλλαγή στο `docs/overland` → χρειάζεται **νέο build** για να φτάσει στο iPhone.
+- Ίδια γέφυρα `shared/shim.js` → δέκτης GPS (GPS Ακριβείας, `docs/overland/gps.js`), βαρόμετρο, κοινοποίηση/αποθήκευση.
+- Νέο build: Actions → «iOS → TestFlight (Overland’s Habit)» → Run workflow (ίδια secrets Apple με την 72+). Από Claude:
+  `gh api -X POST repos/georgiosbarbaris-creator/hull-steel-toolkit/actions/workflows/ios-testflight-overland.yml/dispatches -f ref=main`
+- Νέα έκδοση: `MARKETING_VERSION` στο `ios-overland/project.yml`.

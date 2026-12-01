@@ -1,0 +1,7 @@
+"CFBundleDisplayName" = "Overland’s Habit";
+"NSLocationWhenInUseUsageDescription" = "Για το GPS Ακριβείας, τον χάρτη, την πυξίδα, την καταγραφή διαδρομής, το κομβόι και το SOS. Η θέση μένει στο κινητό σου.";
+"NSCameraUsageDescription" = "Για φωτογραφίες στο ημερολόγιο ταξιδιού, στο γκαράζ και στα σημεία σου.";
+"NSMicrophoneUsageDescription" = "Για φωνητικές σημειώσεις στο ημερολόγιο ταξιδιού.";
+"NSPhotoLibraryUsageDescription" = "Για να διαλέξεις φωτογραφίες για το ημερολόγιο και το γκαράζ.";
+"NSPhotoLibraryAddUsageDescription" = "Για να αποθηκεύσεις εικόνες και κάρτες της εφαρμογής.";
+"NSMotionUsageDescription" = "Για το κλισιόμετρο, την πυξίδα και το βαρόμετρο (υψόμετρο, καιρός).";
