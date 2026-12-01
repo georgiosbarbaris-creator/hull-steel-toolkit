@@ -1,0 +1,29 @@
+Overland's Habit is a complete toolbox for anyone who travels and camps with a 4x4 or SUV, from a first weekend on a gravel road to a multi-week expedition. Everything is inside the app and works without internet. One price, no subscription, no ads, no account.
+
+PRECISION GPS
+Position straight from the phone's GPS receiver with a Kalman filter, accuracy in metres, barometric + GPS altitude, climb and descent, speed and course, averaged waypoint marking, "go to" with bearing and ETA. Coordinates in degrees-minutes, decimal, DMS, UTM, MGRS and the Greek grid (GGRS87).
+
+PRO CALCULATORS
+- Air Down: tyre pressure by terrain and load, with an "I'm stuck" guide
+- Winch: pulling force, snatch blocks, side angle, kit and battery
+- Crawl ratio and driveline strength
+- Off-Road Gradeability: how steep you can climb on each surface and in which gear
+- Tilt & Roof: side-slope limit with weight on the roof
+
+IN THE FIELD
+Inclinometer with your vehicle's limits, "Will I make it?" for steps, ramps and water, water crossing check, compass and track back, sun and light left for camp, barometer, convoy radio rules, Morse with light and sound, knots, red night screen.
+
+PLANNING
+My vehicle (90+ models with geometry), payload and GVM, fuel range, water, battery, fridge and solar, pre-trip walk-round, Point of No Return, trip plan to leave with someone at home, garage and maintenance, trip diary.
+
+MAP AND CONVOY
+Map with your position, waypoints, GPX routes and off-route warning, about 250 huts and camper stops in Greece, live convoy with end-to-end encrypted positions and messages.
+
+ACADEMY
+178 illustrated lessons from beginner to expert: driving on sand, mud, snow and rock, recovery, wild camping, cooking, safety, gear lists and long articles. In English and Greek.
+
+Your data stays only on your phone.
+
+Off-road driving, recovery and camping are dangerous. The app gives general information and indicative numbers; always check your vehicle's manual and drive within your ability.
+
+Created by George Barbaris - Adventure is a Habit.
