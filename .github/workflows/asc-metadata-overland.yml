@@ -3,6 +3,10 @@ name: App Store κείμενα + screenshots (Overland’s Habit)
 # ΔΕΝ ανεβάζει build και ΔΕΝ κάνει υποβολή (Submit = ο Καπετάνιος).
 on:
   workflow_dispatch:
+    inputs:
+      only_screenshots:
+        description: 'Μόνο screenshots (true/false)'
+        default: 'false'
 jobs:
   deliver:
     runs-on: ubuntu-latest
@@ -28,6 +32,7 @@ jobs:
             --metadata_path fastlane/metadata --screenshots_path fastlane/screenshots \
             --skip_binary_upload true --overwrite_screenshots true --force true \
             --submit_for_review false --automatic_release true --run_precheck_before_submit false \
-            --ignore_language_directory_validation true
+            --ignore_language_directory_validation true \
+            --skip_metadata ${{ inputs.only_screenshots }}
       - if: always()
         run: rm -rf "$RUNNER_TEMP/keys"
