@@ -61,7 +61,7 @@ el:[
 <h4>Σήματα χεριών (ένας δίνει, όλοι ξέρουν)</h4>
 <ul><li>✊ σφιγμένη γροθιά = <b>ΣΤΟΠ</b> · 🔄 κυκλική κίνηση = μάζευε · 👐 παλάμες κάτω που κουνιούνται = αργά · ✋ σταυρωμένα χέρια = τέλος, σβήσε.</li></ul>`],
 ['rope','🪢','Σύρμα ή συνθετικό; Τι κοιτάμε στο καθένα',`
-<table class="cmp"><tr><th></th><th>🔩 ${'Σύρμα (steel)'}</th><th>🧵 ${'Συνθετικό (Dyneema)'}</th></tr>
+<table class="cmp"><tr><th></th><th>🔩 ${'Σύρμα (steel)'}</th><th>🧵 ${'Συνθετικό (UHMWPE)'}</th></tr>
 <tr><td>Βάρος</td><td>Βαρύ (~10 kg+ στα 30 m)</td><td>Περίπου 80% ελαφρύτερο, επιπλέει</td></tr>
 <tr><td>Αν σπάσει</td><td>Αποθηκεύει πολλή ενέργεια, «μαστιγώνει»: θανάσιμο</td><td>Πέφτει πολύ πιο κοντά, πολύ λιγότερη ενέργεια (όχι ακίνδυνο!)</td></tr>
 <tr><td>Χέρια</td><td>«Αγκάθια» από σπασμένα σύρματα: πάντα γάντια</td><td>Φιλικό, αλλά πάντα γάντια</td></tr>
@@ -107,7 +107,7 @@ CHK:year
 <li>Ποτέ το σχοινί σε κοφτερή ακμή χωρίς προστατευτικό.</li>
 <li>Ποτέ βιασύνη. Η πιο συχνή αιτία ατυχήματος είναι η βιασύνη.</li></ol>`],
 ['src','📚','Πηγές',`
-<p class="note">Warn Industries: <i>Basic Guide to Winching Techniques</i>, «How to Choose the Right Winch» (μέγεθος = μικτό βάρος × 1,5), «Pulling Capacity by Layer» (π.χ. 8.000 → 6.777 → 5.878 → 5.189 lb). Πίνακες αντίστασης εδάφους από οδηγούς ανάκτησης 4×4 (ground condition 25 / 7 / 6 / 5 / 4 / 3 / 2) και εγχειρίδια του US Army για ανάκτηση οχημάτων (κλίση ≈ βάρος × μοίρες ÷ 60, βύθιση ως τις ρόδες/φτερά). Γωνίες τροχαλίας: φορτίο = 2 × έλξη × cos(γωνία/2) (Crosby/Certex, πίνακες rigging). Shackles: Green Pin G-4163 (3/4″ = 4,75 t WLL). Αγκυρώσεις: 4X4 Australia, Leisure Wheels, FM 5-125 (pickets). Έλεγχος σύρματος: DIN/ISO 4309 κριτήρια, OSHA 1926 (6 σπασμένα σύρματα σε ένα βήμα). Συνθετικό: Samson, Cordage Institute CI2001. Τεχνικά στοιχεία εργάτη 9.500 lb (ρεύμα, duty cycle).</p>`]
+<p class="note">Κατασκευαστής εργατών: οδηγοί τεχνικής ρυμούλκησης, μεγέθους (μέγεθος = μικτό βάρος × 1,5) και «Pulling Capacity by Layer» (π.χ. 8.000 → 6.777 → 5.878 → 5.189 lb). Πίνακες αντίστασης εδάφους από οδηγούς ανάκτησης 4×4 (ground condition 25 / 7 / 6 / 5 / 4 / 3 / 2) και εγχειρίδια του US Army για ανάκτηση οχημάτων (κλίση ≈ βάρος × μοίρες ÷ 60, βύθιση ως τις ρόδες/φτερά). Γωνίες τροχαλίας: φορτίο = 2 × έλξη × cos(γωνία/2) (Crosby/Certex, πίνακες rigging). Κλειδιά (shackles): ναυτιλιακού τύπου bow shackle 3/4″ = 4,75 t WLL. Αγκυρώσεις: 4X4 Australia, Leisure Wheels, FM 5-125 (pickets). Έλεγχος σύρματος: DIN/ISO 4309 κριτήρια, OSHA 1926 (6 σπασμένα σύρματα σε ένα βήμα). Συνθετικό: Samson, Cordage Institute CI2001. Τεχνικά στοιχεία εργάτη 9.500 lb (ρεύμα, duty cycle).</p>`]
 ],
 en:[
 ['anch','⚓','Anchoring: where to attach the winch',`
@@ -169,7 +169,7 @@ en:[
 <h4>Hand signals (one person gives them, everyone knows them)</h4>
 <ul><li>✊ closed fist = <b>STOP</b> · 🔄 circling = winch in · 👐 palms down, waving = slowly · ✋ crossed arms = finished, switch off.</li></ul>`],
 ['rope','🪢','Steel or synthetic? What to check on each',`
-<table class="cmp"><tr><th></th><th>🔩 Steel cable</th><th>🧵 Synthetic (Dyneema)</th></tr>
+<table class="cmp"><tr><th></th><th>🔩 Steel cable</th><th>🧵 Synthetic (UHMWPE)</th></tr>
 <tr><td>Weight</td><td>Heavy (~10 kg+ for 30 m)</td><td>About 80% lighter, floats</td></tr>
 <tr><td>If it breaks</td><td>Stores a lot of energy, whips: lethal</td><td>Drops much closer, far less energy (not harmless!)</td></tr>
 <tr><td>Hands</td><td>“Jaggers” from broken wires: always gloves</td><td>Friendly, but always gloves</td></tr>
@@ -215,7 +215,7 @@ CHK:year
 <li>Never run the rope over a sharp edge without protection.</li>
 <li>Never rush. Haste is the most common cause of accidents.</li></ol>`],
 ['src','📚','Sources',`
-<p class="note">Warn Industries: <i>Basic Guide to Winching Techniques</i>, “How to Choose the Right Winch” (size = GVW × 1.5), “Pulling Capacity by Layer” (e.g. 8,000 → 6,777 → 5,878 → 5,189 lb). Ground resistance tables from 4×4 recovery guides (ground condition 25 / 7 / 6 / 5 / 4 / 3 / 2) and US Army vehicle recovery manuals (grade ≈ weight × degrees ÷ 60, mire to wheels/fenders). Snatch block angles: load = 2 × tension × cos(angle/2) (Crosby/Certex rigging tables). Shackles: Green Pin G-4163 (3/4″ = 4.75 t WLL). Anchoring: 4X4 Australia, Leisure Wheels, FM 5-125 (pickets). Steel cable inspection: DIN/ISO 4309 discard criteria, OSHA 1926 (6 broken wires in one lay). Synthetic: Samson, Cordage Institute CI2001. 9,500 lb winch spec sheet (current draw, duty cycle).</p>`]
+<p class="note">Winch maker: guides on winching technique, sizing (size = GVW × 1.5) and “Pulling Capacity by Layer” (e.g. 8,000 → 6,777 → 5,878 → 5,189 lb). Ground resistance tables from 4×4 recovery guides (ground condition 25 / 7 / 6 / 5 / 4 / 3 / 2) and US Army vehicle recovery manuals (grade ≈ weight × degrees ÷ 60, mire to wheels/fenders). Snatch block angles: load = 2 × tension × cos(angle/2) (Crosby/Certex rigging tables). Shackles: marine-grade bow shackle 3/4″ = 4.75 t WLL. Anchoring: 4X4 Australia, Leisure Wheels, FM 5-125 (pickets). Steel cable inspection: DIN/ISO 4309 discard criteria, OSHA 1926 (6 broken wires in one lay). Synthetic: Samson, Cordage Institute CI2001. 9,500 lb winch spec sheet (current draw, duty cycle).</p>`]
 ]};
 /* Λίστες ελέγχου: [ελληνικά, english] */
 const CHK={

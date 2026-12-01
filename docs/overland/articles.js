@@ -205,7 +205,7 @@ body:`## Πρόλογος: Το σπίτι που κουβαλάς μαζί σο
 
 Υπάρχουν compact κατασκευές για δύο άτομα, expedition shelters και μεγάλοι χώροι διαβίωσης.
 
-Εταιρείες όπως η HEIMPLANET έχουν αναπτύξει γεωμετρικά airframes με πολλαπλούς θαλάμους, ενώ η Outwell χρησιμοποιεί φουσκωτά συστήματα σε οικογενειακές σκηνές.
+Κάποιοι κατασκευαστές έχουν αναπτύξει γεωμετρικά airframes με πολλαπλούς θαλάμους, ενώ άλλοι χρησιμοποιούν φουσκωτά συστήματα σε οικογενειακές σκηνές.
 
 ### Το μεγάλο πλεονέκτημα
 
@@ -661,7 +661,7 @@ The technology is not limited to huge family tents.
 
 There are compact two person designs, expedition shelters and large living spaces.
 
-Companies such as HEIMPLANET have developed geometric airframes with multiple chambers, while Outwell uses inflatable systems in family tents.
+Some makers have developed geometric airframes with multiple chambers, while others use inflatable systems in family tents.
 
 ### The big advantage
 

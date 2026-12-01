@@ -59,7 +59,7 @@ const GUIDE={el:[
 <li>Νέο ΚΒ = (M·h + m·h_οροφής) ÷ (M + m).</li>
 <li>Yakima: στατικό ≈ 3 × δυναμικό, εκτός δρόμου −33% (συνήθως).</li>
 <li>TentBox (5×), Off Road Tents (3–5×): άλλοι κανόνες· η εφαρμογή κρατάει το πιο συντηρητικό.</li>
-<li>Ford (Ranger 2022+: 85/350 kg), Dacia (Duster 80 kg με σχάρα), Mercedes (G: 150 kg), Offroad Animal, Rhino-Rack, club4x4.com.au, Overland Journal, Land Rover handbook, LVVTA.</li>
+<li>Ford (Ranger 2022+: 85/350 kg), Dacia (Duster 80 kg με σχάρα), Mercedes (G: 150 kg), πίνακες κατασκευαστών σχαρών, club4x4.com.au, Overland Journal, Land Rover handbook, LVVTA.</li>
 <li>Τα όρια με ✅ έχουν πηγή. Με ⚠️ είναι εκτίμηση: γράψε το δικό σου από το εγχειρίδιο.</li></ul>`]],
 en:[
 ['sd','⚖️','Dynamic and static load: what do they mean?',`<div class="s10"><b>Like you are 10:</b> <b>Dynamic</b> = what the roof carries <b>while the car is moving</b>. Every bump makes things “jump” and hit 2–3 times heavier. <b>Static</b> = what the roof holds <b>when standing still</b>, e.g. when you sleep in the tent. It is much more, because there are no hits.</div>
@@ -98,5 +98,5 @@ en:[
 <li>New CG = (M·h + m·h_roof) ÷ (M + m).</li>
 <li>Yakima: static ≈ 3 × dynamic, off-road −33% (typical).</li>
 <li>TentBox (5×), Off Road Tents (3–5×): other rules; the app keeps the most conservative.</li>
-<li>Ford (Ranger 2022+: 85/350 kg), Dacia (Duster 80 kg incl. rack), Mercedes (G: 150 kg), Offroad Animal, Rhino-Rack, club4x4.com.au, Overland Journal, Land Rover handbook, LVVTA.</li>
+<li>Ford (Ranger 2022+: 85/350 kg), Dacia (Duster 80 kg incl. rack), Mercedes (G: 150 kg), roof-rack makers’ charts, club4x4.com.au, Overland Journal, Land Rover handbook, LVVTA.</li>
 <li>Limits marked ✅ have a source. ⚠️ means estimate: enter your own from the manual.</li></ul>`]]};

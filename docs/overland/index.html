@@ -407,7 +407,7 @@ function tNight(){night=!night;LS.s('night',night);document.documentElement.clas
 function tAwake(){keepOn=!keepOn;LS.s('keepon',keepOn);wake(keepOn?1:0);tools()}
 
 /* ---------- Πυξίδα + GPX ---------- */
-function tCompass(){compass();const b=document.createElement('div');b.className='box';b.innerHTML=`<b>📤 Διαδρομή & σημεία σε GPX</b><div class="muted">Για OsmAnd, Locus, Google Earth, Garmin.</div><div class="tools"><button class="btn p" onclick="gpxOut()">📤 Export GPX</button></div>`;M.appendChild(b)}
+function tCompass(){compass();const b=document.createElement('div');b.className='box';b.innerHTML=`<b>📤 Διαδρομή & σημεία σε GPX</b><div class="muted">Για εφαρμογές χαρτών και συσκευές GPS.</div><div class="tools"><button class="btn p" onclick="gpxOut()">📤 Export GPX</button></div>`;M.appendChild(b)}
 function gpxOut(){const w=LS.g('wps',[]),t=new Date().toISOString();let g=`<?xml version="1.0" encoding="UTF-8"?>\n<gpx version="1.1" creator="Overland’s Habit" xmlns="http://www.topografix.com/GPX/1/1">\n`;
  w.forEach(p=>g+=`<wpt lat="${p.lat}" lon="${p.lon}"><name>${esc(p.n)}</name></wpt>\n`);if(trk.length)g+=`<trk><name>Overland’s Habit ${t.slice(0,10)}</name><trkseg>\n${trk.map(p=>`<trkpt lat="${p.lat}" lon="${p.lon}"/>`).join('\n')}\n</trkseg></trk>\n`;g+='</gpx>';
  const f=new File([g],'overland-'+t.slice(0,10)+'.gpx',{type:'application/gpx+xml'});if(navigator.canShare&&navigator.canShare({files:[f]}))navigator.share({files:[f]}).catch(()=>{});else{const a=document.createElement('a');a.href=URL.createObjectURL(f);a.download=f.name;a.click()}}
