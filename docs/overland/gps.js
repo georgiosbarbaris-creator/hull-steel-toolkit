@@ -249,5 +249,5 @@ document.addEventListener('nativegnss',e=>{const d=e.detail||{};if(d.ttff!=null)
 document.addEventListener('nativegps',e=>{const d=e.detail||{};if(d.err){GF.err=d.err;gfUI()}});
 {const _r=render;render=function(r){const [a]=r.split('/');if(a==='gps')return gpsPage();return _r(r)}}
 {const _c=typeof compass==='function'?compass:null;if(_c)compass=function(){_c();const b=$('#cbtns');if(b)b.insertAdjacentHTML('afterend',`<button class="btn p notr" style="width:100%;margin:6px 0" onclick="go('gps')">🛰️ ${L2('GPS Ακριβείας – ακρίβεια, υψόμετρο, UTM/MGRS/ΕΓΣΑ87','Precision GPS – accuracy, altitude, UTM/MGRS/GGRS87')}</button>`)}}
-TOOLS[0][1].unshift(['gps','🛰️',L2('GPS Ακριβείας','Precision GPS'),L2('ακρίβεια ±m, βαρομετρικό υψόμετρο, σημείο με μέσο όρο, UTM/MGRS/ΕΓΣΑ87','accuracy ±m, barometric altitude, averaged point, UTM/MGRS/GGRS87')]);
+(TOOLS.find(g=>g[1].some(t=>t[0]==='incl'))||TOOLS[0])[1].unshift(['gps','🛰️',L2('GPS Ακριβείας','Precision GPS'),L2('ακρίβεια ±m, βαρομετρικό υψόμετρο, σημείο με μέσο όρο, UTM/MGRS/ΕΓΣΑ87','accuracy ±m, barometric altitude, averaged point, UTM/MGRS/GGRS87')]);
 {const _t=tool;tool=function(id){if(id==='gps')return go('gps');_t(id)}}

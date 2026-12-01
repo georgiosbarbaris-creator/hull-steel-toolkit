@@ -48,7 +48,7 @@ async function mapPage(sub,arg){if(sub==='huts'||sub==='list'||sub==='dl'||sub==
  <button id="mpos" onclick="mMe()">📡 ${L2('Περιμένω GPS…','Waiting for GPS…')}</button>
  <div id="mld" style="display:none;position:absolute;left:50%;transform:translateX(-50%);bottom:84px;z-index:480;background:#1f1e1dcc;border-radius:10px;padding:3px 10px;font-size:.75em;pointer-events:none">⏳ ${L2('φορτώνει ο χάρτης…','loading map…')}</div>
  <div style="position:absolute;right:8px;top:8px;z-index:500;display:flex;flex-direction:column;gap:6px">
-  <button class="hb" onclick="offPanel()" title="${L2('Offline περιοχές','Offline areas')}">⬇️</button><button class="hb" id="mfol" onclick="mFollow()" title="${L2('Η θέση μου','My location')}">📍</button><button class="hb" onclick="MP.map.zoomIn()" style="font-size:1.3em">+</button><button class="hb" onclick="MP.map.zoomOut()" style="font-size:1.3em">−</button></div>
+  ${window.NATIVE_APP?'':`<button class="hb" onclick="offPanel()" title="${L2('Offline περιοχές','Offline areas')}">⬇️</button>`}<button class="hb" id="mfol" onclick="mFollow()" title="${L2('Η θέση μου','My location')}">📍</button><button class="hb" onclick="MP.map.zoomIn()" style="font-size:1.3em">+</button><button class="hb" onclick="MP.map.zoomOut()" style="font-size:1.3em">−</button></div>
  <div id="mrb" style="position:absolute;left:8px;top:62px;right:60px;z-index:490;pointer-events:none"></div>
  <div id="mbar" style="position:absolute;left:8px;right:8px;bottom:10px;z-index:500"></div></div>
  <div class="muted" id="minfo" style="margin-top:6px"></div>`;
