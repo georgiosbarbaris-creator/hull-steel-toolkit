@@ -73,6 +73,8 @@ h3.part{font-size:14px;color:var(--muted);text-transform:uppercase;letter-spacin
 <script src="dikaio1.js"></script>
 <script src="dikaio2.js"></script>
 <script src="dikaio3.js"></script>
+<script src="naftC.js"></script>
+<script src="nzit.js"></script>
 <script>
 const $=s=>document.querySelector(s);
 const app=$("#app");
@@ -85,10 +87,12 @@ QX.forEach((q,i)=>q.id="x"+q.c+"_"+i);
 const ALLQ=Q.concat(QX);
 const SUBJ={
  naft:{name:"Ναυτιλία",icon:"⚓",calc:true,parts:[
-   {title:"Βιβλίο Ναυτιλίας, κεφάλαια 1–9",ch:CHAPTERS.map(c=>({k:String(c.n),n:"Κεφ. "+c.n,num:c.n,t:c.t}))}]},
+   {title:"Βιβλίο Ναυτιλίας, κεφάλαια 1–9",ch:CHAPTERS.map(c=>({k:String(c.n),n:"Κεφ. "+c.n,num:c.n,t:c.t}))},
+   {title:"Βιβλίο Ναυτιλίας 2 – κεφάλαια 10–12",ch:CH_N2.map(c=>({k:String(c.n),n:"Κεφ. "+c.n,num:c.n,t:c.t}))}]},
  dik:{name:"Ναυτικό Δίκαιο",icon:"⚖️",calc:false,parts:[
    {title:"Αρχείο 1 – Ζητήματα 1–34 (77 σελίδες)",ch:CH_D.map(c=>({k:c.k,n:"Ζήτημα "+c.n,num:c.n,t:c.t}))},
-   {title:"Αρχείο 2 (μικρό) – Ζητήματα 8–16 (σελ. 23–53)",ch:CH_B.map(c=>({k:c.k,n:"Αρχείο 2 · Ζήτημα "+c.n.slice(1),num:"Β"+c.n.slice(1),t:c.t}))}]}
+   {title:"Αρχείο 2 (μικρό) – Ζητήματα 8–16 (σελ. 23–53)",ch:CH_B.map(c=>({k:c.k,n:"Αρχείο 2 · Ζήτημα "+c.n.slice(1),num:"Β"+c.n.slice(1),t:c.t}))},
+   {title:"Αρχείο 3 – Ναυτιλιακά Ζητήματα 1–15 (μισθοί, άδειες, κρατήσεις)",ch:CH_Y.map(c=>({k:c.k,n:"Αρχείο 3 · Ζήτημα "+c.n,num:"Γ"+c.n,t:c.t}))}]}
 };
 const CH={}; for(const s in SUBJ) SUBJ[s].parts.forEach(p=>p.ch.forEach(c=>{c.s=s;CH[c.k]=c}));
 const chList=s=>SUBJ[s].parts.flatMap(p=>p.ch);
@@ -131,7 +135,7 @@ function makeGen(chs,k){const out=[];const pool=[];chs.forEach(c=>(GEN_BY_CH[c]|
 function startCh(k){const c=CH[k];const g=makeGen([k],GEN_BY_CH[k]?4:0);run(shuffle(qOf(k).concat(g)),`✍️ ${c.n}`,c.t)}
 function startMix(){const sj=SUBJ[SUB];const st=shuffle(qSubj(SUB)).slice(0,sj.calc?15:20);run(shuffle(st.concat(sj.calc?makeGen(["2","4","5","6","7","8"],5):[])),"🎯 Τεστ εξετάσεων – "+sj.name,"20 ερωτήσεις από όλο το μάθημα")}
 function startWrong(){const ids=new Set(wrongIds(SUB));run(shuffle(ALLQ.filter(q=>ids.has(q.id))),"🔁 Τα λάθη μου – "+SUBJ[SUB].name,"Ξανά οι ερωτήσεις που έκανες λάθος")}
-function startCalc(){run(makeGen(["2","5","6","7","8"],10),"🧮 Ασκήσεις πράξεων","Δφ, Δλ, πορείες, διοπτεύσεις, Πρ/Τρ/Απ")}
+function startCalc(){run(makeGen(["2","5","6","7","8","10","11"],10),"🧮 Ασκήσεις πράξεων","Δφ, Δλ, πορείες, διοπτεύσεις, Πρ/Τρ/Απ, ταχύτητα, °C/°F")}
 function run(list,title,sub){
  if(!list.length){home();return}
  S={list:list.map(q=>({q,opts:shuffle(q.o.map((o,i)=>({t:o[0],w:o[1],ok:i===0})))})),i:0,ok:0,title,sub,wrong:[]};
