@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
 jobs:
   deliver:
-    runs-on: macos-latest
+    runs-on: ubuntu-latest
     env:
       KEY_ID: ${{ secrets.ASC_KEY_ID }}
       ISSUER: ${{ secrets.ASC_ISSUER_ID }}
@@ -21,7 +21,7 @@ jobs:
           PY
       - name: fastlane deliver
         run: |
-          gem install fastlane --no-document >/dev/null
+          sudo gem install fastlane --no-document >/dev/null
           cd native/ios-overland
           fastlane deliver --api_key_path "$RUNNER_TEMP/keys/asc.json" \
             --app_identifier gr.barbaris.overland --platform ios --app_version 1.0 \
