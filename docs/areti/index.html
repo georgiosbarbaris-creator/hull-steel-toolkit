@@ -244,7 +244,7 @@ function rCal(){setTimeout(bindQh,0);const y=calM.getFullYear(),m=calM.getMonth(
   const dots=ev.slice(0,4).map(e=>`<i style="background:${cOf(e.cat)[1]}"></i>`).join("");
   g+=`<div class="d ${d.getMonth()!==m?"o":""} ${s===t?"t":""} ${s===sel?"s":""} ${isHol(s)?"hd":""}" data-s="${s}"><div class="n">${d.getDate()}</div><div class="ds">${dots}</div><div class="em">${bd.length?"🎂":""}${sp.some(x=>x.k==="hol")?"🇬🇷":""}</div></div>`;}
  let o=`<div class="card"><div class="mhead"><button id="cP">‹</button><h2>${MON[m]} ${y}</h2><button id="cN">›</button></div><div class="cal">${g}</div>
- <div class="row" style="margin-top:8px"><button class="btn sm ghost" id="cT">Σήμερα</button><div class="grow"></div><span class="muted" id="cLeg" style="cursor:pointer">${Object.entries(D.ecats).map(([k,v])=>`<span style="color:${v[1]}">●</span>${esc(v[0].replace(/^\S+\s/,""))}`).join(" ")} ✏️</span></div></div>`;
+ <div class="row" style="margin-top:8px"><button class="btn sm ghost" id="cT">Σήμερα</button><div class="grow"></div><span class="muted" id="cLeg" style="cursor:pointer;background:var(--soft);border-radius:12px;padding:6px 10px;display:inline-block">🎨 <b>Τα χρώματά μου:</b> ${Object.entries(D.ecats).map(([k,v])=>`<span style="color:${v[1]}">●</span>${esc(v[0].replace(/^\S+\s/,""))}`).join(" ")} ✏️</span></div></div>`;
  const sp=spOf(sel),bd=bdOn(sel),ev=evOn(sel);
  o+=`<div class="card"><h2>${qh("cal")}${fdl(sel)}</h2>
  ${sp.map(x=>`<div class="${x.k==="hol"?"hol":"muted"}">${x.k==="name"?"🎉 Γιορτάζουν: ":x.k==="hol"?"🇬🇷 ":"📌 "}${esc(x.t)}</div>`).join("")}
@@ -299,7 +299,7 @@ function editEv(id,day,draft){const e0=id?D.ev.find(x=>x.id===id):null;
 const SW=["#e8577a","#ff4d6d","#d62828","#f77f00","#f59e0b","#fcbf49","#84cc16","#16a34a","#0d9488","#06b6d4","#3b82f6","#1e40af","#8b5cf6","#c026d3","#a16207","#64748b","#111827","#f9a8d4"];
 const EMO=["📌","💊","🩺","🦷","💆","🧘","💇","💅","👶","🐶","🏋️","🎓","💼","🏠","🛒","🚗","✈️","🎉","❤️","🌸","⭐","📞","🍽️","⚖️"];
 function catSheet(key,cb){const ex=key?D.ecats[key]:null;const parts=ex?ex[0].match(/^(\p{Extended_Pictographic}️?)\s*(.*)$/u):null;
- let emo=parts?parts[1]:"📌",name=parts?parts[2]:(ex?ex[0]:""),col=ex?ex[1]:"#e8577a";
+ let emo=parts?parts[1]:"📌",name=parts?parts[2]:(ex?ex[0]:""),col=ex?ex[1]:(()=>{const used=Object.values(D.ecats).map(v=>v[1].toLowerCase());const f=SW.filter(c=>!used.includes(c));return (f.length?f:SW)[Math.floor(Math.random()*(f.length||SW.length))];})();
  const dr=()=>{openSheet(`<h3>${ex?"🎨 Αλλαγή κατηγορίας":"＋ Νέα κατηγορία ραντεβού"}</h3>
  <label>Όνομα</label><input id="kN" value="${esc(name)}" placeholder="π.χ. Γυμναστήριο, Παιδίατρος, Κομμωτήριο">
  <label>Εικονίδιο</label><div class="chips" id="kE">${EMO.map(x=>`<button class="chip ${x===emo?"on":""}" style="font-size:24px;padding:6px 10px">${x}</button>`).join("")}</div>
@@ -588,7 +588,7 @@ function settings(){openSheet(`<h3>⚙️ Ρυθμίσεις</h3>
  <button class="btn ghost full" style="margin-top:8px" id="sImp">📥 Εισαγωγή αρχείου (.ics) ή αντιγράφου</button></div>
  <div class="card"><h2>🛟 Αντίγραφο ασφαλείας</h2><div class="muted">Όλα μένουν μόνο στο κινητό σου. Κράτα πού και πού ένα αντίγραφο (π.χ. στο iCloud Drive ή στείλ' το στον εαυτό σου).</div>
  <button class="btn ghost full" style="margin-top:8px" id="sBak">⬇ Αντίγραφο όλων</button></div>
- <div class="card" style="text-align:center"><div style="font-size:34px">💛</div><b>Αρετή μου, σε αγαπώ πολύ!</b><div class="muted">Ένα δώρο από τον αδερφό σου.</div><button class="btn sm ghost" style="margin-top:8px" id="sW">Δες ξανά το μήνυμα</button><div class="muted" style="margin-top:10px">Created by George Barbaris · v3</div></div>
+ <div class="card" style="text-align:center"><div style="font-size:34px">💛</div><b>Αρετή μου, σε αγαπώ πολύ!</b><div class="muted">Ένα δώρο από τον αδερφό σου.</div><button class="btn sm ghost" style="margin-top:8px" id="sW">Δες ξανά το μήνυμα</button><div class="muted" style="margin-top:10px">Created by George Barbaris · v3.1</div></div>
  <button class="btn ghost full" onclick="closeSheet()">Κλείσιμο</button>`);
  $("#sSave").onclick=()=>{D.set.partner=$("#sP").value.trim()||"Γιάννης";D.set.budget=num($("#sB").value);D.set.names=$("#sN").checked;for(const k in yc)delete yc[k];save();closeSheet();render();toast("Αποθηκεύτηκε ✔");};
  $("#sHelp").onclick=()=>help();$("#sCat").onclick=catList;$("#sImp").onclick=()=>$("#fileIn").click();$("#sW").onclick=()=>{closeSheet();welcome();};
