@@ -141,12 +141,22 @@ function fix(x){x=x||{};x.ev=x.ev||[];x.todo=x.todo||[];x.bd=x.bd||[];x.tx=x.tx|
  x.cats=x.cats||{};x.cats.out=x.cats.out||[...DEF_OUT];x.cats.in=x.cats.in||[...DEF_IN];
  x.tcats=x.tcats||[...TCAT];if(!x.tcats.includes("⭐ Άλλο"))x.tcats.push("⭐ Άλλο");
  x.ecats=x.ecats||JSON.parse(JSON.stringify(DEF_ECAT));if(!x.ecats.allo)x.ecats.allo=["⭐ Άλλο","#64748b"];
- x.set=Object.assign({partner:"Γιάννης",budget:0,names:true,welcomed:false},x.set||{});return x;}
+ const hadP=(x.set||{}).partner;x.set=Object.assign({partner:"Γιάννης",budget:0,names:true,welcomed:false},x.set||{});
+ if(x.set.me===undefined)x.set.me=x.set.welcomed?"Αρετή":"";
+ if(!x.set.people)x.set.people=hadP?[hadP]:(x.set.welcomed?["Γιάννης"]:[]);
+ x.ev.forEach(e=>{if(e.shared&&!e.with&&!e.who)e.with=x.set.people.slice(0,1);});return x;}
 let D;try{D=fix(JSON.parse(localStorage.getItem(K)));}catch(e){D=fix();}
 function save(){try{localStorage.setItem(K,JSON.stringify(D));}catch(e){toast("⚠️ Δεν αποθηκεύτηκε – γέμισε ο χώρος");}}
 if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(()=>{});
-const P=()=>D.set.partner||"Γιάννης";
+const ME=()=>D.set.me||"";
+const isGift=()=>/^αρετ/.test((D.set.me||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,""));
+const PPL=()=>D.set.people;
+const P=()=>PPL()[0]||"";
+const acc=n=>{n=String(n||"").trim();if(!n)return "";if(/ς$/.test(n))return "τον "+n.slice(0,-1);if(/[αάηήωώ]$/i.test(n))return "την "+n;return "τον "+n;};
+const sto=n=>"σ"+acc(n);
 const Pa=()=>P().replace(/ς$/,"");
+const wOf=e=>Array.isArray(e.with)?e.with:(e.shared&&P()?[P()]:[]);
+const voc=n=>String(n||"").trim().replace(/ος$/,"ο").replace(/ς$/,"");
 
 /* ---------- γιορτές & αργίες ---------- */
 function easter(y){const a=y%4,b=y%7,c=y%19,d=(19*c+15)%30,e=(2*a+4*b-d+34)%7,m=Math.floor((d+e+114)/31),dd=(d+e+114)%31+1;const r=new Date(y,m-1,dd);r.setDate(r.getDate()+13);return ymd(r);}
@@ -195,22 +205,23 @@ function render(){({home:rHome,cal:rCal,todo:rTodo,bd:rBd,fin:rFin})[tab]();bind
 $("#bSet").onclick=settings;
 
 function evLine(e,s){const c=cOf(e.cat);
- return `<div class="item" data-ev="${e.id}" data-d="${s}"><span class="dot" style="background:${c[1]}"></span><div class="grow"><b>${e.time?esc(e.time)+(e.end?"–"+esc(e.end):"")+" · ":""}${esc(e.title)}</b>${e.shared?`<span class="tag sh">👫 ${esc(P())}</span>`:""}${e.who?`<span class="tag sh">από ${esc(e.who)}</span>`:""}${e.rep&&e.rep!=="none"?`<span class="tag">🔁</span>`:""}${+e.rem?`<span class="tag">🔔</span>`:""}
+ return `<div class="item" data-ev="${e.id}" data-d="${s}"><span class="dot" style="background:${c[1]}"></span><div class="grow"><b>${e.time?esc(e.time)+(e.end?"–"+esc(e.end):"")+" · ":""}${esc(e.title)}</b>${!e.who&&wOf(e).length?`<span class="tag sh">👫 ${esc(wOf(e).join(", "))}</span>`:""}${e.who?`<span class="tag sh">από ${esc(e.who)}</span>`:""}${e.rep&&e.rep!=="none"?`<span class="tag">🔁</span>`:""}${+e.rem?`<span class="tag">🔔</span>`:""}
  <div class="muted">${c[0]}${e.place?" · 📍 "+esc(e.place):""}${e.notes?" · "+esc(e.notes):""}</div></div></div>`;}
 function bindEv(root){root.querySelectorAll("[data-ev]").forEach(x=>x.onclick=()=>editEv(x.dataset.ev,x.dataset.d));}
 
 /* ---------- ΣΗΜΕΡΑ ---------- */
 const QUOTES=["Κάθε μέρα είναι μια καινούργια αρχή. Πάρε μια ανάσα και ξεκίνα.", "Είσαι πιο δυνατή απ' όσο νομίζεις.", "Ένα μικρό βήμα κάθε μέρα κάνει μεγάλη διαδρομή.", "Δεν χρειάζεται να τα κάνεις όλα σήμερα. Φτάνει να κάνεις κάτι.", "Να είσαι ευγενική με τον εαυτό σου. Κάνεις ό,τι καλύτερο μπορείς.", "Χαμογέλα. Η μέρα σε περιμένει.", "Ό,τι σε δυσκολεύει σήμερα, αύριο θα σε έχει κάνει πιο δυνατή.", "Η ηρεμία είναι κι αυτή δύναμη.", "Μην ξεχνάς να χαίρεσαι τα μικρά: έναν καφέ, ένα τραγούδι, μια αγκαλιά.", "Δεν είσαι μόνη. Έχεις ανθρώπους που σε αγαπούν.", "Ό,τι αξίζει, θέλει τον χρόνο του.", "Σήμερα κάνε κάτι μόνο για σένα.", "Τα δύσκολα περνάνε. Εσύ μένεις.", "Η καλύτερη εκδοχή σου χτίζεται λίγο λίγο, κάθε μέρα.", "Πίστεψε στον εαυτό σου όσο σε πιστεύουν εκείνοι που σε αγαπούν.", "Μια οργανωμένη μέρα είναι μια ήρεμη μέρα.", "Κάθε τι που τελειώνεις σού δίνει δύναμη για το επόμενο.", "Μην συγκρίνεσαι με κανέναν. Ο δρόμος σου είναι δικός σου.", "Άφησε ό,τι δεν μπορείς να αλλάξεις και φρόντισε ό,τι μπορείς.", "Είσαι ήλιος σε πολλές ζωές. Μην το ξεχνάς.", "Η υγεία σου είναι ο μεγαλύτερος πλούτος σου. Φρόντισέ την.", "Κάθε θεραπεία είναι ένα βήμα προς το καλύτερο.", "Η υπομονή φέρνει πάντα καρπούς.", "Λίγη τάξη στα πράγματα φέρνει πολλή ηρεμία στο μυαλό.", "Ένα ευχαριστώ την ημέρα αλλάζει όλη την ημέρα.", "Να γελάς συχνά. Είναι το καλύτερο φάρμακο.", "Μπορεί να μην είναι όλα τέλεια, αλλά υπάρχει κάτι καλό σε κάθε μέρα.", "Σήμερα είναι μια καλή μέρα για να είσαι περήφανη για σένα.", "Οι μικρές νίκες μετράνε. Γιόρτασέ τες.", "Όταν κουράζεσαι, ξεκουράσου. Μην τα παρατάς.", "Αξίζεις όλη την αγάπη που δίνεις στους άλλους.", "Το αύριο ξεκινάει με ό,τι κάνεις σήμερα.", "Κράτα το βλέμμα στο φως. Οι σκιές μένουν πίσω σου.", "Είσαι ικανή για περισσότερα απ' όσα φαντάζεσαι.", "Κάνε σήμερα κάτι που θα ευχαριστήσει την Αρετή του αύριο.", "Ένα χαμόγελο ανοίγει πόρτες που δεν ανοίγει κανένα κλειδί.", "Η καρδιά σου είναι το πιο όμορφο κομμάτι σου.", "Κάθε πρωί είναι ένα δώρο. Άνοιξέ το με χαρά.", "Ό,τι σπέρνεις με αγάπη, θερίζεις με χαρά.", "Δεν χρειάζεται να είσαι τέλεια για να είσαι υπέροχη.", "Στάσου λίγο. Ανάπνευσε. Όλα θα γίνουν.", "Μία δουλειά τη φορά. Έτσι γίνονται όλα.", "Το «δεν μπορώ» συχνά σημαίνει «δεν προσπάθησα ακόμα».", "Να λες ναι σε ό,τι σε κάνει να λάμπεις.", "Η δύναμή σου φαίνεται στο πώς σηκώνεσαι.", "Δώσε στον εαυτό σου την ίδια φροντίδα που δίνεις σε όλους.", "Κάθε μέρα μαθαίνεις κάτι. Κάθε μέρα μεγαλώνεις.", "Οι αγαπημένοι σου άνθρωποι είναι ο πραγματικός σου θησαυρός.", "Το μυστικό της ευτυχίας είναι να χαίρεσαι αυτό που έχεις.", "Βάλε μουσική, άνοιξε το παράθυρο και κάνε τη μέρα σου όμορφη.", "Τα πάντα ρει. — Ηράκλειτος", "Γνώθι σαυτόν. — Δελφικό παράγγελμα", "Μέτρον άριστον. — Κλεόβουλος", "Αρχή ήμισυ παντός. — αρχαίο ρητό", "Συν Αθηνά και χείρα κίνει. — αρχαίο ρητό", "Χαλεπά τα καλά. — αρχαίο ρητό", "Ένα ξέρω, ότι τίποτα δεν ξέρω. — Σωκράτης", "Δεν μας ταράζουν τα πράγματα, αλλά οι ιδέες που έχουμε γι' αυτά. — Επίκτητος", "Όσο ζεις, μάθαινε πώς να ζεις. — Σενέκας", "Το ταξίδι των χιλίων μιλίων αρχίζει με ένα βήμα. — Λάο Τσε", "Η ζωή μας είναι αυτό που κάνουν οι σκέψεις μας. — Μάρκος Αυρήλιος", "Ό,τι δεν εξαρτάται από σένα, άφησέ το να φύγει. — κατά τον Επίκτητο", "Η ευτυχία εξαρτάται από εμάς τους ίδιους. — Αριστοτέλης", "Ουδέν κακόν αμιγές καλού. — λαϊκή σοφία", "Σιγά σιγά γίνεται η αγουρίδα μέλι. — παροιμία", "Η καλή μέρα από το πρωί φαίνεται. — παροιμία", "Όποιος έχει υπομονή, όλα τα κερδίζει. — παροιμία", "Κάλλιο αργά παρά ποτέ. — παροιμία", "Η αγάπη όλα τα νικά. — λαϊκή σοφία", "Κάθε εμπόδιο για καλό. — παροιμία", "Αρετή μου, είμαι περήφανος για σένα. — ο αδερφός σου 💛", "Ό,τι κι αν γίνει, είμαι εδώ για σένα. — ο αδερφός σου 💛", "Είσαι η καλύτερη αδερφή του κόσμου. — ο αδερφός σου 💛", "Μην ξεχνάς πόσο σε αγαπάμε. — ο αδερφός σου 💛", "Κάθε φορά που κοιτάς αυτή την εφαρμογή, να θυμάσαι ότι σε σκέφτομαι. — ο αδερφός σου 💛", "Η τάξη στα οικονομικά φέρνει ελευθερία στη ζωή.", "Ένα ευρώ που προσέχεις σήμερα είναι ένα χαμόγελο αύριο.", "Ξόδεψε για ό,τι σε κάνει πραγματικά χαρούμενη.", "Το καλύτερο σχέδιο είναι αυτό που ξεκινάς.", "Κάθε τέλος είναι και μια καινούργια αρχή.", "Εσύ αποφασίζεις πώς θα κυλήσει η μέρα σου.", "Μην αφήνεις το χθες να σου κλέβει το σήμερα.", "Η χαρά είναι απόφαση. Πάρ' την και σήμερα.", "Όταν ο κόσμος βαραίνει, θυμήσου ότι το έχεις.", "Εσύ είσαι το σπίτι σου. Φρόντισέ το με αγάπη.", "Μια καλή κουβέντα μπορεί να φτιάξει τη μέρα κάποιου. Και τη δική σου.", "Πες σήμερα σε κάποιον ότι τον αγαπάς.", "Περπάτα λίγο, πιες νερό, χαμογέλα. Η συνταγή της καλής μέρας.", "Τα όνειρα θέλουν και πρόγραμμα. Γράψε το πρώτο βήμα.", "Η αλλαγή αρχίζει με μια μικρή απόφαση.", "Όσο πιο ήρεμη είσαι, τόσο πιο καθαρά βλέπεις.", "Δεν πειράζει να ζητάς βοήθεια. Είναι κι αυτό δύναμη.", "Είσαι αρκετή, ακριβώς όπως είσαι.", "Ο ήλιος βγαίνει πάντα, ακόμα και μετά από τη μεγαλύτερη μπόρα.", "Η Αρετή δεν είναι μόνο όνομα. Είναι και ο χαρακτήρας σου. ✨"];
-function qIdx(){const d=new Date(),y0=new Date(d.getFullYear(),0,0);return (Math.floor((d-y0)/864e5)*7+d.getFullYear())%QUOTES.length;}
+const QL=()=>isGift()?QUOTES:QUOTES.filter(q=>!/αδερφός σου|Αρετή/.test(q));
+function qIdx(){const d=new Date(),y0=new Date(d.getFullYear(),0,0);return (Math.floor((d-y0)/864e5)*7+d.getFullYear())%QL().length;}
 let qOff=0;
 
 function rHome(){const t=today(),h=new Date().getHours(),tm=addD(t,1);
  const gr=h<12?"Καλημέρα":h<18?"Καλό απόγευμα":"Καλησπέρα";
  const sp=spOf(t),hol=sp.filter(x=>x.k!=="name"),nm=sp.filter(x=>x.k==="name");
- let o=`<div class="card"><div class="big"><b>${gr} Αρετή! ${h<18?"☀️":"🌙"}</b></div><div class="muted">${fdl(t)} ${pd(t).getFullYear()}</div>
+ let o=`<div class="card"><div class="big"><b>${gr}${ME()?" "+esc(voc(ME())):""}! ${h<18?"☀️":"🌙"}</b></div><div class="muted">${fdl(t)} ${pd(t).getFullYear()}</div>
  ${hol.map(x=>`<div class="${x.k==="hol"?"hol":""}" style="margin-top:4px">${x.k==="hol"?"🇬🇷 ":"📌 "}${esc(x.t)}</div>`).join("")}
  ${nm.length?`<div style="margin-top:4px">🎉 Γιορτάζουν: ${esc(nm.map(x=>x.t).join(", "))}</div>`:""}</div>`;
- {const qq=QUOTES[(qIdx()+qOff)%QUOTES.length].split(" — ");o+=`<div class="card qt"><h2>✨ Η σκέψη της ημέρας</h2><q>${esc(qq[0])}</q>${qq[1]?`<div class="muted" style="text-align:right;margin-top:6px">— ${esc(qq[1])}</div>`:""}<div class="row" style="margin-top:10px"><button class="btn sm ghost grow" id="qN">🔄 Άλλη μία</button><button class="btn sm ghost grow" id="qS">💬 Στείλε την</button></div></div>`;}
+ {const qq=QL()[(qIdx()+qOff)%QL().length].split(" — ");o+=`<div class="card qt"><h2>✨ Η σκέψη της ημέρας</h2><q>${esc(qq[0])}</q>${qq[1]?`<div class="muted" style="text-align:right;margin-top:6px">— ${esc(qq[1])}</div>`:""}<div class="row" style="margin-top:10px"><button class="btn sm ghost grow" id="qN">🔄 Άλλη μία</button><button class="btn sm ghost grow" id="qS">💬 Στείλε την</button></div></div>`;}
  o+=`<div class="row" style="margin-bottom:12px"><button class="btn grow hb" id="hEv"><span>📅</span>Ραντεβού</button><button class="btn acc grow hb" id="hTx"><span>💶</span>Έξοδο</button><button class="btn ghost grow hb" id="hTd"><span>✅</span>Δουλειά</button></div>`;
  // γενέθλια
  const bds=D.bd.map(b=>({b,s:nextBd(b,t)})).filter(x=>diffD(t,x.s)<=7).sort((a,b)=>a.s.localeCompare(b.s));
@@ -230,9 +241,9 @@ function rHome(){const t=today(),h=new Date().getHours(),tm=addD(t,1);
  const mk=t.slice(0,7),mt=D.tx.filter(x=>x.date.startsWith(mk)),out=mt.filter(x=>x.type==="out").reduce((a,x)=>a+x.amt,0),inn=mt.filter(x=>x.type==="in").reduce((a,x)=>a+x.amt,0);
  o+=`<div class="card" id="hFin"><h2>💶 ${MON[pd(t).getMonth()]} μέχρι τώρα</h2><div class="row"><div class="grow">Έξοδα: <b class="neg">${eur(out)}</b></div><div class="grow">Έσοδα: <b class="pos">${eur(inn)}</b></div></div>
  ${D.set.budget?`<div class="bar"><i style="width:${Math.min(100,out/D.set.budget*100)}%;${out>D.set.budget?"background:var(--bad)":""}"></i></div><div class="muted">${out>D.set.budget?"⚠️ Ξεπέρασες το όριο κατά "+eur(out-D.set.budget):"Μένουν "+eur(D.set.budget-out)+" από το όριο του μήνα"}</div>`:""}</div>`;
- o+=`<div class="love">💛 Με αγάπη, από τον αδερφό σου</div>`;
+ if(isGift())o+=`<div class="love">💛 Με αγάπη, από τον αδερφό σου</div>`;
  $("#main").innerHTML=o;bindEv($("#main"));bindTodo($("#main"));
- $("#hEv").onclick=()=>editEv(null,t);$("#qN").onclick=()=>{qOff++;rHome();};$("#qS").onclick=()=>shareText("✨ "+QUOTES[(qIdx()+qOff)%QUOTES.length]);$("#hTx").onclick=()=>editTx(null,"out");$("#hTd").onclick=()=>editTodo(null);
+ $("#hEv").onclick=()=>editEv(null,t);$("#qN").onclick=()=>{qOff++;rHome();};$("#qS").onclick=()=>shareText("✨ "+QL()[(qIdx()+qOff)%QL().length]);$("#hTx").onclick=()=>editTx(null,"out");$("#hTd").onclick=()=>editTodo(null);
  $("#hFin").onclick=()=>go("fin");$$("[data-wish]").forEach(b=>b.onclick=()=>wish(b.dataset.wish));}
 
 /* ---------- ΗΜΕΡΟΛΟΓΙΟ ---------- */
@@ -252,7 +263,7 @@ function rCal(){setTimeout(bindQh,0);const y=calM.getFullYear(),m=calM.getMonth(
  ${bd.map(x=>`<div>🎂 <b>${esc(x.name)}</b> <span class="muted">${BDK[x.k||"b"]}</span></div>`).join("")}
  ${ev.length?ev.map(e=>evLine(e,sel)).join(""):`<div class="muted" style="margin-top:6px">Κανένα ραντεβού.</div>`}
  <button class="btn full" style="margin-top:10px" id="cAdd">+ Νέο ραντεβού ${fds(sel)}</button></div>`;
- o+=`<div class="row wrap"><button class="btn ghost grow" id="cShare">📤 Στείλε τα κοινά στον ${esc(Pa())}</button><button class="btn ghost grow" id="cIcs">🔔 Όλα στο κινητό</button></div>`;
+ o+=`<div class="row wrap"><button class="btn ghost grow" id="cShare">📤 Στείλε τα κοινά</button><button class="btn ghost grow" id="cIcs">🔔 Όλα στο κινητό</button></div>`;
  $("#main").innerHTML=o;bindEv($("#main"));
  $$(".cal .d").forEach(x=>x.onclick=()=>{sel=x.dataset.s;const d=pd(sel);if(d.getMonth()!==m){calM=new Date(d.getFullYear(),d.getMonth(),1);}rCal();});
  $("#cP").onclick=()=>{calM=new Date(y,m-1,1);rCal();};$("#cN").onclick=()=>{calM=new Date(y,m+1,1);rCal();};
@@ -274,23 +285,25 @@ function editEv(id,day,draft){const e0=id?D.ev.find(x=>x.id===id):null;
  <div class="grow" id="eUw"><label>Μέχρι (ημ/νία)</label><input type="date" id="eU" value="${e.until||""}"></div></div>
  <label>🔔 Ειδοποίηση</label><select id="eM">${Object.entries(REM).map(([k,v])=>`<option value="${k}" ${+k===+e.rem?"selected":""}>${v}</option>`).join("")}</select>
  <label>Σημειώσεις</label><textarea id="eN" placeholder="π.χ. να πάρω τις εξετάσεις">${esc(e.notes)}</textarea>
- <label class="sw"><input type="checkbox" id="eS" ${e.shared?"checked":""}><span>👫 <b>Κοινό με τον ${esc(Pa())}</b><br><span class="muted">Μόνο ό,τι τσεκάρεις εδώ φεύγει στον ${esc(Pa())}. Τα υπόλοιπα μένουν μόνο δικά σου.</span></span></label>
+ <label>👫 Κοινό με…</label><div class="chips" id="eW">${PPL().map(n=>`<button class="chip ${wOf(e).includes(n)?"on":""}" data-w="${esc(n)}">👤 ${esc(n)}</button>`).join("")}<button class="chip" id="eWn" style="border-style:dashed">＋ Άτομο</button></div><div class="muted" style="margin-top:4px">Μόνο σε όσους διαλέξεις φεύγει το ραντεβού. Αν δεν διαλέξεις κανέναν, μένει μόνο δικό σου 🔒</div>
  <button class="btn full" style="margin-top:14px" id="eSave">💾 Αποθήκευση</button>
- <div class="row" style="margin-top:6px"><button class="btn sm ghost grow" id="eH1">❓ Πώς με ειδοποιεί;</button><button class="btn sm ghost grow" id="eH2">❓ Πώς στέλνω στον ${esc(Pa())};</button></div>
- <div class="row wrap" style="margin-top:8px"><button class="btn ghost grow" id="ePh">🔔 Στο ημερολόγιο του κινητού</button>${`<button class="btn ghost grow" id="eSh">📤 Στείλε στον ${esc(Pa())}</button>`}</div>
+ <div class="row" style="margin-top:6px"><button class="btn sm ghost grow" id="eH1">❓ Πώς με ειδοποιεί;</button><button class="btn sm ghost grow" id="eH2">❓ Πώς το μοιράζομαι;</button></div>
+ <div class="row wrap" style="margin-top:8px"><button class="btn ghost grow" id="ePh">🔔 Στο ημερολόγιο του κινητού</button><button class="btn ghost grow" id="eSh">📤 Στείλε το</button></div>
  ${e0?`<div class="row wrap" style="margin-top:8px">${isRep?`<button class="btn bad grow" id="eDel1">🗑 Μόνο ${fds(day)}</button>`:""}<button class="btn bad grow" id="eDel">🗑 Διαγραφή${isRep?" όλων":""}</button></div>`:""}
  <button class="btn ghost full" style="margin-top:8px" onclick="closeSheet()">Κλείσιμο</button>`);
  let cat=e.cat;$$("#eC .chip[data-k]").forEach(c=>c.onclick=()=>{cat=c.dataset.k;$$("#eC .chip").forEach(x=>x.classList.toggle("on",x===c));});
  $("#eCnew").onclick=()=>{read();catSheet(null,k=>editEv(id,day,{...e,cat:k||e.cat}));};
  $("#eCed").onclick=()=>{read();catSheet(cat,k=>editEv(id,day,{...e,cat:k||"allo"}));};
  const uw=()=>$("#eUw").classList.toggle("hide",$("#eR").value==="none");uw();$("#eR").onchange=uw;
- const read=()=>{e.title=$("#eT").value.trim();e.cat=cat;e.date=$("#eD").value||today();e.time=$("#eH").value;e.end=e.time?$("#eE").value:"";e.place=$("#eP").value.trim();e.rep=$("#eR").value;e.until=e.rep==="none"?"":$("#eU").value;e.rem=+$("#eM").value;e.notes=$("#eN").value.trim();e.shared=$("#eS").checked;return e;};
+ const read=()=>{e.title=$("#eT").value.trim();e.cat=cat;e.date=$("#eD").value||today();e.time=$("#eH").value;e.end=e.time?$("#eE").value:"";e.place=$("#eP").value.trim();e.rep=$("#eR").value;e.until=e.rep==="none"?"":$("#eU").value;e.rem=+$("#eM").value;e.notes=$("#eN").value.trim();e.with=$$("#eW .chip.on[data-w]").map(b=>b.dataset.w);e.shared=e.with.length>0;return e;};
+ $$("#eW .chip[data-w]").forEach(b=>b.onclick=()=>b.classList.toggle("on"));
+ $("#eWn").onclick=()=>{read();const n=(prompt("Όνομα (π.χ. Γιάννης, Νίκος, Σωτηρία):")||"").trim();if(!n)return;if(!PPL().includes(n))PPL().push(n);save();editEv(id,day,{...e,with:[...new Set([...(e.with||[]),n])],shared:true});};
  const commit=()=>{read();if(!e.title){toast("Γράψε τι είναι 🙂");$("#eT").focus();return false;}
   const i=D.ev.findIndex(x=>x.id===e.id);if(i>=0)D.ev[i]=e;else D.ev.push(e);save();return true;};
  $("#eH1").onclick=()=>help("notif");$("#eH2").onclick=()=>help("share");
  $("#eSave").onclick=()=>{if(!commit())return;closeSheet();sel=e.date;render();toast(+e.rem?"Αποθηκεύτηκε ✔ — για ειδοποίηση πάτα «🔔 Στο κινητό»":"Αποθηκεύτηκε ✔",3200);};
  $("#ePh").onclick=()=>{if(!commit())return;shareFile(ics([e],[]),"Areti_"+slug(e.title)+".ics");render();};
- $("#eSh").onclick=()=>{read();if(!e.title){toast("Γράψε τι είναι 🙂");return;}e.shared=true;$("#eS").checked=true;commit();sendToPartner([e]);render();};
+ $("#eSh").onclick=()=>{read();if(!e.title){toast("Γράψε τι είναι 🙂");return;}commit();sendToPartner([e]);render();};
  if(e0){$("#eDel").onclick=()=>{if(!confirm("Διαγραφή;"))return;D.ev=D.ev.filter(x=>x.id!==e.id);save();closeSheet();render();toast("Διαγράφηκε");};
   if(isRep)$("#eDel1").onclick=()=>{e0.skip=[...(e0.skip||[]),day];save();closeSheet();render();toast("Διαγράφηκε μόνο αυτή η φορά");};}
  if(!e0)setTimeout(()=>{const z=$("#eT");if(z)z.focus();},250);}
@@ -334,19 +347,19 @@ function rTodo(){setTimeout(bindQh,0);const open=D.todo.filter(x=>!x.done),done=
  o+=`<div style="overflow:hidden;margin-bottom:8px">${qh("todo")}</div><button class="btn full" id="tAdd" style="margin-bottom:12px">+ Νέα δουλειά</button>`;
  if(todoF==="open"){const groups={};open.sort(srt).forEach(x=>(groups[x.cat||"⭐ Άλλο"]=groups[x.cat||"⭐ Άλλο"]||[]).push(x));
   o+=Object.keys(groups).length?Object.entries(groups).map(([k,v])=>`<div class="card"><h2>${esc(k)}</h2>${v.map(todoLine).join("")}</div>`).join(""):`<div class="card muted">Όλα έτοιμα! 🎉 Πρόσθεσε δουλειές, ψώνια, χαρτιά…</div>`;
-  if(open.some(x=>x.shared))o+=`<button class="btn ghost full" id="tSh">📤 Στείλε τις κοινές δουλειές στον ${esc(Pa())}</button>`;}
+  if(open.some(x=>x.shared))o+=`<button class="btn ghost full" id="tSh">📤 Στείλε τις κοινές δουλειές</button>`;}
  else{o+=`<div class="card">${done.length?done.sort((a,b)=>(b.doneAt||"").localeCompare(a.doneAt||"")).map(todoLine).join(""):`<div class="muted">Τίποτα ακόμα.</div>`}</div>`;
   if(done.length)o+=`<button class="btn bad full" id="tClr">🧹 Καθάρισε όσα έγιναν</button>`;}
  $("#main").innerHTML=o;bindTodo($("#main"));
  $$("[data-f]").forEach(b=>b.onclick=()=>{todoF=b.dataset.f;rTodo();});$("#tAdd").onclick=()=>editTodo(null);
- if($("#tSh"))$("#tSh").onclick=()=>{const l=D.todo.filter(x=>!x.done&&x.shared);shareText(`✅ Δουλειές (από την Αρετή):\n`+l.map(x=>`• ${x.text}${x.due?" — "+fds(x.due):""}`).join("\n"));};
+ if($("#tSh"))$("#tSh").onclick=()=>{const l=D.todo.filter(x=>!x.done&&x.shared);shareText(`✅ Δουλειές${ME()?" (από "+ME()+")":""}:\n`+l.map(x=>`• ${x.text}${x.due?" — "+fds(x.due):""}`).join("\n"));};
  if($("#tClr"))$("#tClr").onclick=()=>{if(confirm("Να σβηστούν όσα έγιναν;")){D.todo=D.todo.filter(x=>!x.done);save();rTodo();}};}
 function editTodo(id,draft){const x0=id?D.todo.find(x=>x.id===id):null;const x=draft?draft:x0?{...x0}:{id:uid(),text:"",cat:"🏠 Σπίτι",due:"",note:"",shared:false,done:false};
  openSheet(`<h3>${x0?"✏️ Δουλειά":"➕ Νέα δουλειά"}</h3><label>Τι πρέπει να γίνει;</label><input id="tT" value="${esc(x.text)}" placeholder="π.χ. Πληρωμή ΔΕΗ, γάλα, συνταγή…">
  <label>Κατηγορία</label><div class="chips" id="tC">${D.tcats.map(c=>`<button class="chip ${c===x.cat?"on":""}" data-tc="${esc(c)}">${esc(c)}</button>`).join("")}<button class="chip" id="tCnew" style="border-style:dashed">＋ Νέα</button><button class="chip" id="tCed">✏️ Αλλαγή</button></div>
  <label>Μέχρι πότε (προαιρετικό)</label><div class="row"><input type="date" id="tD" value="${x.due}" class="grow"><button class="btn sm ghost" data-q="0">Σήμερα</button><button class="btn sm ghost" data-q="1">Αύριο</button><button class="btn sm ghost" data-q="7">+7</button></div>
  <label>Σημείωση</label><input id="tN" value="${esc(x.note)}">
- <label class="sw"><input type="checkbox" id="tS" ${x.shared?"checked":""}><span>👫 Κοινή με τον ${esc(Pa())}</span></label>
+ <label class="sw"><input type="checkbox" id="tS" ${x.shared?"checked":""}><span>👫 Κοινή (για να τη στείλω)</span></label>
  <button class="btn full" style="margin-top:14px" id="tSave">💾 Αποθήκευση</button>
  ${x0?`<button class="btn bad full" style="margin-top:8px" id="tDel">🗑 Διαγραφή</button>`:""}<button class="btn ghost full" style="margin-top:8px" onclick="closeSheet()">Κλείσιμο</button>`);
  let cat=x.cat;const rd=()=>{x.text=$("#tT").value;x.cat=cat;x.due=$("#tD").value;x.note=$("#tN").value;x.shared=$("#tS").checked;};
@@ -472,7 +485,7 @@ function icsEsc(s){return String(s||"").replace(/\\/g,"\\\\").replace(/;/g,"\\;"
 const icd=(s,t)=>s.replace(/-/g,"")+(t?"T"+t.replace(":","")+"00":"");
 function plus1h(t){const[h,m]=t.split(":").map(Number);return pad(Math.min(23,h+1))+":"+pad(m);}
 function ics(evs,bds){const st=new Date().toISOString().replace(/[-:]/g,"").slice(0,15)+"Z";
- let t="BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Areti Calendar//EL\r\nCALSCALE:GREGORIAN\r\n";
+ let t="BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Areti Calendar//EL\r\nCALSCALE:GREGORIAN\r\n"+(ME()?"X-ARETI-FROM:"+icsEsc(ME())+"\r\n":"");
  evs.forEach(e=>{const L=["BEGIN:VEVENT","UID:"+e.id+"@areti-calendar","DTSTAMP:"+st];
   if(e.time){L.push("DTSTART:"+icd(e.date,e.time),"DTEND:"+icd(e.date,e.end&&e.end>e.time?e.end:plus1h(e.time)));}
   else L.push("DTSTART;VALUE=DATE:"+icd(e.date),"DTEND;VALUE=DATE:"+icd(addD(e.date,1)));
@@ -493,31 +506,38 @@ async function shareFile(blob,name,text){const file=new File([blob],name,{type:b
  const a=document.createElement("a");a.href=URL.createObjectURL(file);a.download=name;a.target="_blank";document.body.appendChild(a);a.click();a.remove();}
 async function shareText(t,title){try{if(navigator.share){await navigator.share({title:title||"Αρετή",text:t});return;}await navigator.clipboard.writeText(t);toast("Αντιγράφηκε ✔");}catch(e){}}
 function evText(e,s){return `📅 ${fdl(s||e.date)}${e.time?" · "+e.time+(e.end?"–"+e.end:""):""}\n${e.title}${e.place?"\n📍 "+e.place:""}${e.rep&&e.rep!=="none"?"\n🔁 "+REP[e.rep]+(e.until?" μέχρι "+fds(e.until):""):""}${e.notes?"\n📝 "+e.notes:""}`;}
-function sendToPartner(list){
- openSheet(`<h3>📤 Στον ${esc(Pa())}</h3><div class="muted">${list.length===1?esc(list[0].title):list.length+" κοινά ραντεβού"}</div>
- <button class="btn full" style="margin-top:12px" id="pWa">💬 Μήνυμα WhatsApp</button><div class="muted" style="margin:4px 2px 0">Του στέλνει το ραντεβού γραμμένο.</div>
- <button class="btn acc full" style="margin-top:12px" id="pIcs">📅 Αρχείο για το ημερολόγιό του</button><div class="muted" style="margin:4px 2px 0">Στο Viber/WhatsApp/Mail διάλεξε τον ${esc(Pa())}. Μόλις το ανοίξει → «Προσθήκη» και μπαίνει στο ημερολόγιο του κινητού του με ειδοποίηση. Αν έχει κι αυτός την εφαρμογή: ⚙️ → «Εισαγωγή αρχείου».</div>
+function pickPerson(names,cb,title){if(names.length===1)return cb(names[0]);
+ openSheet(`<h3>${title||"📤 Σε ποιον;"}</h3>${names.map(n=>`<button class="btn full" style="margin-top:10px" data-pp="${esc(n)}">👤 ${esc(n)}</button>`).join("")}
+ <button class="btn ghost full" style="margin-top:10px" data-pp="">📤 Σε κάποιον άλλον</button><button class="btn ghost full" style="margin-top:8px" onclick="closeSheet()">Κλείσιμο</button>`);
+ $$("[data-pp]").forEach(b=>b.onclick=()=>cb(b.dataset.pp));}
+function sendToPartner(list,who){
+ if(who===undefined){const ns=[...new Set(list.flatMap(wOf))];if(ns.length>1)return pickPerson(ns,n=>sendToPartner(n?list.filter(e=>wOf(e).includes(n)):list,n));who=ns[0]||"";}
+ const T=who?sto(who):"";
+ openSheet(`<h3>📤 ${who?"Σ"+acc(who).slice(0):"Αποστολή"}</h3><div class="muted">${list.length===1?esc(list[0].title):list.length+" κοινά ραντεβού"}</div>
+ <button class="btn full" style="margin-top:12px" id="pWa">💬 Μήνυμα WhatsApp</button><div class="muted" style="margin:4px 2px 0">Στέλνει το ραντεβού γραμμένο.</div>
+ <button class="btn acc full" style="margin-top:12px" id="pIcs">📅 Αρχείο για το ημερολόγιό ${who?(acc(who).startsWith("την")?"της":"του"):"του"}</button><div class="muted" style="margin:4px 2px 0">Στο Viber/WhatsApp/Mail διάλεξε ${who?esc(acc(who)):"το άτομο"}. Μόλις το ανοίξει → «Προσθήκη» και μπαίνει στο ημερολόγιο του κινητού με ειδοποίηση. Αν έχει κι εκείνος/εκείνη την εφαρμογή: ⚙️ → «Εισαγωγή αρχείου».</div>
  <button class="btn ghost full" style="margin-top:14px" onclick="closeSheet()">Κλείσιμο</button>`);
- $("#pWa").onclick=()=>{location.href="https://wa.me/?text="+encodeURIComponent((list.length>1?"👫 Το κοινό μας πρόγραμμα:\n\n":"")+list.map(e=>evText(e)).join("\n\n")+"\n\n💛 Αρετή");};
- $("#pIcs").onclick=()=>shareFile(ics(list,[]),list.length===1?"Areti_"+slug(list[0].title)+".ics":"Areti_koina.ics");}
-function shareAllShared(){const t=today();const l=D.ev.filter(e=>e.shared&&!e.who&&(occ(e,t,addD(t,400)).length));
- if(!l.length){toast(`Δεν έχεις κοινά ραντεβού. Άνοιξε ένα ραντεβού και τσέκαρε «👫 Κοινό με τον ${Pa()}»`,4000);return;}sendToPartner(l);}
+ $("#pWa").onclick=()=>{location.href="https://wa.me/?text="+encodeURIComponent((list.length>1?"👫 Το κοινό μας πρόγραμμα:\n\n":"")+list.map(e=>evText(e)).join("\n\n")+(ME()?"\n\n💛 "+ME():""));};
+ $("#pIcs").onclick=()=>shareFile(ics(list,[]),list.length===1?"Calendar_"+slug(list[0].title)+".ics":"Calendar_koina"+(who?"_"+slug(who):"")+".ics");}
+function shareAllShared(){const t=today();const l=D.ev.filter(e=>!e.who&&wOf(e).length&&(occ(e,t,addD(t,400)).length));
+ if(!l.length){toast("Δεν έχεις κοινά ραντεβού. Άνοιξε ένα ραντεβού και διάλεξε «👫 Κοινό με…»",4000);return;}
+ const ns=[...new Set(l.flatMap(wOf))];pickPerson(ns,n=>sendToPartner(n?l.filter(e=>wOf(e).includes(n)):l,n),"📤 Τα κοινά ραντεβού με…");}
 function allToPhone(){const t=today();const l=D.ev.filter(e=>occ(e,t,addD(t,400)).length);
  if(!l.length&&!D.bd.length){toast("Δεν υπάρχουν μελλοντικά ραντεβού");return;}
  shareFile(ics(l,D.bd),"Areti_Calendar.ics");toast(`${l.length} ραντεβού + ${D.bd.length} γενέθλια → «Προσθήκη όλων»`,3500);}
 
 /* ---------- εισαγωγή .ics (από τον Γιάννη) ---------- */
-function parseICS(txt){txt=txt.replace(/\r?\n[ \t]/g,"");const out=[];const un=s=>(s||"").replace(/\\n/gi,"\n").replace(/\\([,;\\])/g,"$1");
+function parseICS(txt){txt=txt.replace(/\r?\n[ \t]/g,"");const out=[];const FROM=((txt.match(/^X-ARETI-FROM:(.*)$/m)||[])[1]||"").trim().replace(/\\([,;\\])/g,"$1");const un=s=>(s||"").replace(/\\n/gi,"\n").replace(/\\([,;\\])/g,"$1");
  txt.split("BEGIN:VEVENT").slice(1).forEach(b=>{b=b.split("END:VEVENT")[0];const g=k=>{const m=b.match(new RegExp("^"+k+"(;[^:]*)?:(.*)$","m"));return m?m[2].trim():"";};
   const ds=g("DTSTART");if(!ds)return;const de=g("DTEND");const date=ds.slice(0,4)+"-"+ds.slice(4,6)+"-"+ds.slice(6,8);const time=ds.length>=13?ds.slice(9,11)+":"+ds.slice(11,13):"";
   const end=de.length>=13&&time?de.slice(9,11)+":"+de.slice(11,13):"";const rr=g("RRULE");let rep="none",until="";
   if(rr){const f=(rr.match(/FREQ=(\w+)/)||[])[1],iv=(rr.match(/INTERVAL=(\d+)/)||[])[1];rep={DAILY:"d",WEEKLY:iv==="2"?"2w":"w",MONTHLY:"m",YEARLY:"y"}[f]||"none";const u=(rr.match(/UNTIL=(\d{8})/)||[])[1];if(u)until=u.slice(0,4)+"-"+u.slice(4,6)+"-"+u.slice(6,8);}
   const al=(b.match(/TRIGGER:-PT(\d+)([MH])/)||[]);const rem=al[1]?(al[2]==="H"?+al[1]*60:+al[1]):0;
   const desc=un(g("DESCRIPTION")).replace(/\n?— Αρετή Calendar/,"");
-  out.push({id:(g("UID")||uid()).replace(/@.*/,""),title:un(g("SUMMARY"))||"(χωρίς τίτλο)",date,time,end,place:un(g("LOCATION")),notes:desc.replace(/^[^\n]*\n?/,m=>/^(📌|💊|💼|🏠|🌸|⭐)/.test(m)?"":m).trim(),cat:"allo",rep,until,rem:[0,15,30,60,120,1440].includes(rem)?rem:60,shared:true,who:P()});});
+  out.push({id:(g("UID")||uid()).replace(/@.*/,""),title:un(g("SUMMARY"))||"(χωρίς τίτλο)",date,time,end,place:un(g("LOCATION")),notes:desc.replace(/^[^\n]*\n?/,m=>/^(📌|💊|💼|🏠|🌸|⭐)/.test(m)?"":m).trim(),cat:"allo",rep,until,rem:[0,15,30,60,120,1440].includes(rem)?rem:60,shared:true,with:[],who:FROM||"κοινό"});});
  return out;}
 $("#fileIn").onchange=async ev=>{const f=ev.target.files[0];ev.target.value="";if(!f)return;const txt=await f.text();
- if(/BEGIN:VCALENDAR/.test(txt)){const l=parseICS(txt);let n=0;l.forEach(e=>{const i=D.ev.findIndex(x=>x.id===e.id);if(i>=0){if(D.ev[i].who){D.ev[i]=e;n++;}}else{D.ev.push(e);n++;}});save();closeSheet();render();toast(`📥 ${n} ραντεβού από τον ${Pa()} ✔`);return;}
+ if(/BEGIN:VCALENDAR/.test(txt)){const l=parseICS(txt);let n=0;l.forEach(e=>{const i=D.ev.findIndex(x=>x.id===e.id);if(i>=0){if(D.ev[i].who){D.ev[i]=e;n++;}}else{D.ev.push(e);n++;}});save();closeSheet();render();const fr=l[0]&&l[0].who;if(fr&&fr!=="κοινό"&&!PPL().includes(fr)){PPL().push(fr);save();}toast(`📥 ${n} ραντεβού${fr&&fr!=="κοινό"?" από "+fr:""} ✔`);return;}
  try{const j=JSON.parse(txt);if(!j.ev)throw 0;if(!confirm("Επαναφορά αντιγράφου; Θα αντικατασταθούν τα τωρινά δεδομένα."))return;D=fix(j);D.set.welcomed=true;save();closeSheet();render();toast("Έγινε επαναφορά ✔");}catch(e){toast("Άγνωστο αρχείο");}};
 
 
@@ -552,12 +572,14 @@ const HELP=[
 <li>Έτοιμο! Το κινητό θα σε ειδοποιήσει την ώρα που διάλεξες ✔</li></ol>
 <ul><li>Για πολλά μαζί: 📅 Ημερολόγιο → κάτω <b>«🔔 Όλα στο κινητό»</b>.</li>
 <li>⚠️ Κάθε ραντεβού πέρασέ το <b>μία φορά</b>, αλλιώς θα εμφανιστεί διπλό στο κινητό. Αν αλλάξεις ώρα, σβήσε το παλιό από το Ημερολόγιο του κινητού.</li></ul>`],
-["share","👫 Κοινά με τον Γιάννη",`<div class="tip">Ο Γιάννης βλέπει <b>ΜΟΝΟ</b> όσα του στέλνεις εσύ. Όλα τα άλλα μένουν κρυφά, μόνο δικά σου 🔒</div><ol>
-<li>Στο ραντεβού τσέκαρε <b>«👫 Κοινό με τον Γιάννη»</b>.</li>
-<li>Πάτα <b>«📤 Στείλε στον Γιάννη»</b>.</li>
+["share","👫 Κοινά ραντεβού με άλλους",`<div class="tip">Οι άλλοι βλέπουν <b>ΜΟΝΟ</b> όσα τους στέλνεις εσύ. Όλα τα άλλα μένουν κρυφά, μόνο δικά σου 🔒</div><ol>
+<li>Στο ραντεβού, στο <b>«👫 Κοινό με…»</b>, πάτα το όνομα (π.χ. <b>Γιάννης</b>). Μπορείς να διαλέξεις και πολλούς.</li>
+<li>Πάτα <b>«📤 Στείλε το»</b> (αν είναι πολλοί, διαλέγεις σε ποιον).</li>
 <li>Διάλεξε:<br><b>💬 Μήνυμα WhatsApp</b>: του στέλνει το ραντεβού γραμμένο.<br><b>📅 Αρχείο για το ημερολόγιό του</b>: διάλεξε τον Γιάννη στο Viber/WhatsApp. Εκείνος το ανοίγει, πατάει <b>«Προσθήκη»</b> και μπαίνει στο ημερολόγιο του κινητού του, με ειδοποίηση.</li></ol>
-<ul><li>Όλα τα κοινά μαζί: 📅 Ημερολόγιο → <b>«📤 Στείλε τα κοινά στον Γιάννη»</b>.</li>
+<ul><li>Όλα τα κοινά μαζί: 📅 Ημερολόγιο → <b>«📤 Στείλε τα κοινά»</b> → διάλεξε άτομο.</li>
 <li>Αν έχει κι εκείνος την εφαρμογή και σου στείλει αρχείο: ⚙️ → <b>«📥 Εισαγωγή αρχείου»</b>.</li>
+<li><b>Πολλά άτομα:</b> μπορείς να έχεις κοινά με όσους θες (π.χ. Γιάννης, μαμά, Σωτηρία). Στο ραντεβού πατάς <b>«＋ Άτομο»</b> ή τα προσθέτεις στο ⚙️. Κάθε ραντεβού το μοιράζεσαι με έναν, με πολλούς ή με κανέναν.</li>
+<li><b>Αν την κατεβάσει κάποιος άλλος</b> (π.χ. μια φίλη σου): ανοίγει το ίδιο link, γράφει <b>το δικό του όνομα</b> και τα δικά του άτομα, και έχει τη δική του ξεχωριστή ατζέντα. Τα δεδομένα του καθενός μένουν μόνο στο δικό του κινητό. Δεν βλέπει κανείς τα δικά σου.</li>
 <li>Κάθε φορά που αλλάζει κάτι, στείλ' του το ξανά. Δεν ενημερώνεται μόνο του.</li></ul>`],
 ["todo","✅ Οργάνωση (δουλειές)",`<ol>
 <li>Πάτα <b>«+ Νέα δουλειά»</b>, γράψε τι πρέπει να γίνει (π.χ. Πληρωμή ΔΕΗ, γάλα, συνταγή).</li>
@@ -565,7 +587,7 @@ const HELP=[
 <li>Θες δική σου κατηγορία (π.χ. 🧹 Καθαριότητα, 🐶 Σκύλος); Πάτα <b>«＋ Νέα»</b>, γράψε όνομα, διάλεξε εικονίδιο → Αποθήκευση. Για αλλαγή ή διαγραφή: διάλεξέ την και πάτα <b>«✏️ Αλλαγή»</b>.</li>
 <li>Όταν το κάνεις, πάτα τον <b>κύκλο ◯</b> → γίνεται ✓ πράσινο.</li></ol>
 <ul><li>Όσες έχουν ημερομηνία βγαίνουν και στην 🏠 Σήμερα. Οι καθυστερημένες βγαίνουν με ⚠️.</li>
-<li>Κοινή λίστα (π.χ. ψώνια): τσέκαρε «Κοινή» → <b>«📤 Στείλε τις κοινές δουλειές»</b>.</li></ul>`],
+<li>Κοινή λίστα (π.χ. ψώνια): τσέκαρε «Κοινή» → <b>«📤 Στείλε τις κοινές δουλειές»</b> και διάλεξε σε ποιον στο WhatsApp/Viber.</li></ul>`],
 ["bd","🎂 Γενέθλια & γιορτές",`<ol>
 <li>Πάτα <b>«+ Γενέθλια / γιορτή / επέτειος»</b>.</li>
 <li>Διάλεξε είδος (🎂 / 🎉 / 💍), γράψε <b>όνομα</b>, μέρα και μήνα. Το <b>έτος</b> είναι προαιρετικό. Αν το βάλεις, σου λέει πόσα κλείνει.</li>
@@ -591,8 +613,8 @@ const HELP=[
 <ul><li>⚠️ Μη σβήσεις το εικονίδιο της εφαρμογής χωρίς αντίγραφο.</li>
 <li>Για να πάρεις τις νέες βελτιώσεις: άνοιξέ την με internet, κλείσ' την τελείως και ξανάνοιξέ την.</li></ul>`]];
 function help(open){openSheet(`<h3>❓ Οδηγίες</h3><div class="muted" style="margin-bottom:6px">Πάτα ένα θέμα για να ανοίξει.</div>
- ${HELP.map(([k,t,h])=>`<details class="hp" data-h="${k}" ${k===open?"open":""}><summary>${t}</summary>${h.replace(/τον Γιάννη/g,"τον "+esc(Pa())).replace(/Ο Γιάννης/g,"Ο "+esc(P())).replace(/Γιάννης/g,esc(P()))}</details>`).join("")}
- <div class="love" style="margin-top:14px">💛 Ό,τι δεν καταλαβαίνεις, πάρε τηλέφωνο τον αδερφό σου!</div>
+ ${HELP.map(([k,t,h])=>`<details class="hp" data-h="${k}" ${k===open?"open":""}><summary>${t}</summary>${h.replace(/τον Γιάννη/g,esc(acc(P()||"Γιάννης"))).replace(/Ο Γιάννης/g,(acc(P()||"Γιάννης").startsWith("την")?"Η ":"Ο ")+esc(P()||"Γιάννης")).replace(/Γιάννης/g,esc(P()||"Γιάννης"))}</details>`).join("")}
+ <div class="love" style="margin-top:14px">${isGift()?"💛 Ό,τι δεν καταλαβαίνεις, πάρε τηλέφωνο τον αδερφό σου!":"💛 Καλή οργάνωση!"}</div>
  <button class="btn full" onclick="closeSheet()">Κατάλαβα 👍</button>`);
  if(open)setTimeout(()=>{const d=document.querySelector(`[data-h="${open}"]`);if(d)d.scrollIntoView({block:"start"});},60);}
 $("#bHelp").onclick=()=>help({home:"home",cal:"cal",todo:"todo",bd:"bd",fin:"fin"}[tab]);
@@ -601,31 +623,44 @@ function bindQh(){$$("[data-qh]").forEach(b=>b.onclick=ev=>{ev.stopPropagation()
 
 /* ---------- ρυθμίσεις ---------- */
 function settings(){openSheet(`<h3>⚙️ Ρυθμίσεις</h3>
- <label>Όνομα του συντρόφου (για τα κοινά)</label><input id="sP" value="${esc(P())}">
+ <label>👤 Το όνομά μου</label><input id="sMe" value="${esc(ME())}" placeholder="π.χ. Αρετή">
+ <label>👫 Άτομα για κοινά ραντεβού</label><div class="chips" id="sPpl">${PPL().map((n,i)=>`<button class="chip" data-rm="${i}">👤 ${esc(n)} ✕</button>`).join("")}<button class="chip on" id="sAddP">＋ Άτομο</button></div><div class="muted" style="margin-top:4px">Π.χ. Γιάννης, Νίκος, Σωτηρία. Πάτα ✕ για να βγάλεις κάποιον.</div>
  <label>🎯 Όριο εξόδων μήνα (€, 0 = χωρίς)</label><input id="sB" inputmode="decimal" value="${D.set.budget||""}" placeholder="π.χ. 1200">
  <label class="sw"><input type="checkbox" id="sN" ${D.set.names?"checked":""}><span>🎉 Δείχνε ονομαστικές εορτές</span></label>
  <button class="btn full" style="margin-top:12px" id="sSave">💾 Αποθήκευση</button>
  <button class="btn ghost full" style="margin-top:8px" id="sCat">🎨 Κατηγορίες ραντεβού (όνομα & χρώμα)</button>
  <button class="btn ghost full" style="margin-top:8px" id="sHelp">❓ Όλες οι οδηγίες</button>
  <div class="card" style="margin-top:14px"><h2>🔔 Πώς έρχονται οι ειδοποιήσεις</h2><div class="muted">Στο iPhone μια εφαρμογή σαν αυτή δεν μπορεί να χτυπήσει μόνη της. Γι' αυτό: σε κάθε ραντεβού πάτα <b>«🔔 Στο ημερολόγιο του κινητού»</b> → «Προσθήκη». Από εκεί το κινητό σού χτυπάει κανονικά, την ώρα που διάλεξες. Τα γενέθλια μπαίνουν όλα μαζί από την καρτέλα 🎂 και σε ειδοποιούν κάθε χρόνο, την προηγούμενη και την ίδια μέρα.</div></div>
- <div class="card"><h2>👫 Κοινό πρόγραμμα με τον ${esc(Pa())}</h2><div class="muted">Ό,τι τσεκάρεις «Κοινό» το στέλνεις με «📤». Εκείνος το βάζει στο ημερολόγιό του με ένα πάτημα. Αν σου στείλει κι αυτός αρχείο (.ics), το φέρνεις εδώ:</div>
+ <div class="card"><h2>👫 Κοινό πρόγραμμα</h2><div class="muted">Ό,τι μοιράζεσαι με κάποιον το στέλνεις με «📤» και το βάζει στο ημερολόγιό του με ένα πάτημα. Αν σου στείλει κι εκείνος αρχείο (.ics), το φέρνεις εδώ:</div>
  <button class="btn ghost full" style="margin-top:8px" id="sImp">📥 Εισαγωγή αρχείου (.ics) ή αντιγράφου</button></div>
  <div class="card"><h2>🛟 Αντίγραφο ασφαλείας</h2><div class="muted">Όλα μένουν μόνο στο κινητό σου. Κράτα πού και πού ένα αντίγραφο (π.χ. στο iCloud Drive ή στείλ' το στον εαυτό σου).</div>
  <button class="btn ghost full" style="margin-top:8px" id="sBak">⬇ Αντίγραφο όλων</button></div>
- <div class="card" style="text-align:center"><div style="font-size:34px">💛</div><b>Αρετή μου, σε αγαπώ πολύ!</b><div class="muted">Ένα δώρο από τον αδερφό σου.</div><button class="btn sm ghost" style="margin-top:8px" id="sW">Δες ξανά το μήνυμα</button><div class="muted" style="margin-top:10px">Created by George Barbaris · v3.2</div></div>
+ <div class="card" style="text-align:center"><div style="font-size:34px">💛</div>${isGift()?`<b>Αρετή μου, σε αγαπώ πολύ!</b><div class="muted">Ένα δώρο από τον αδερφό σου.</div>`:`<b>Αρετή Calendar</b>`}<button class="btn sm ghost" style="margin-top:8px;display:${isGift()?"inline-block":"none"}" id="sW">Δες ξανά το μήνυμα</button><div class="muted" style="margin-top:10px">Created by George Barbaris · v4</div></div>
  <button class="btn ghost full" onclick="closeSheet()">Κλείσιμο</button>`);
- $("#sSave").onclick=()=>{D.set.partner=$("#sP").value.trim()||"Γιάννης";D.set.budget=num($("#sB").value);D.set.names=$("#sN").checked;for(const k in yc)delete yc[k];save();closeSheet();render();toast("Αποθηκεύτηκε ✔");};
+ $$("[data-rm]").forEach(b=>b.onclick=()=>{const n=PPL()[+b.dataset.rm];if(confirm("Να βγει "+n+" από τη λίστα; (τα ραντεβού μένουν)")){PPL().splice(+b.dataset.rm,1);save();D.set.me=$("#sMe").value.trim();settings();}});
+ $("#sAddP").onclick=()=>{const n=(prompt("Όνομα (π.χ. Γιάννης, Νίκος, Σωτηρία):")||"").trim();if(n&&!PPL().includes(n)){PPL().push(n);save();}D.set.me=$("#sMe").value.trim();settings();};
+ $("#sSave").onclick=()=>{D.set.me=$("#sMe").value.trim();D.set.partner=P();D.set.budget=num($("#sB").value);D.set.names=$("#sN").checked;for(const k in yc)delete yc[k];save();closeSheet();render();toast("Αποθηκεύτηκε ✔");};
  $("#sHelp").onclick=()=>help();$("#sCat").onclick=catList;$("#sImp").onclick=()=>$("#fileIn").click();$("#sW").onclick=()=>{closeSheet();welcome();};
  $("#sBak").onclick=()=>shareFile(new Blob([JSON.stringify(D)],{type:"application/json"}),"Areti_Calendar_backup_"+today()+".json");}
 
 function welcome(){const w=document.createElement("div");w.className="welcome";
  const ios=/iphone|ipad/i.test(navigator.userAgent),st=matchMedia("(display-mode: standalone)").matches||navigator.standalone;
- w.innerHTML=`<div><div style="font-size:64px">💛</div><h2>Αρετή μου,</h2><p>αυτή η εφαρμογή είναι φτιαγμένη μόνο για σένα — για τα ραντεβού σου, το κοινό πρόγραμμα με τον ${esc(Pa())}, τα γενέθλια που δεν πρέπει να ξεχνάς και για να βάλεις τάξη στα οικονομικά σου.</p><p style="font-size:21px"><b>Σε αγαπώ πολύ!</b></p><p>— ο αδερφός σου 🤍</p>
- ${ios&&!st?`<p style="font-size:14px;opacity:.9">📲 Για να την έχεις σαν κανονική εφαρμογή: πάτα <b>Κοινοποίηση ⬆️</b> στο Safari → <b>«Προσθήκη στην οθόνη Αφετηρίας»</b>.</p>`:""}
- <button id="wGo">Ξεκινάμε ✨</button><br><button id="wHelp" style="background:rgba(255,255,255,.2);color:#fff">❓ Δείξε μου πώς δουλεύει</button></div>`;document.body.appendChild(w);
- w.querySelector("#wGo").onclick=()=>{w.remove();D.set.welcomed=true;save();};
- w.querySelector("#wHelp").onclick=()=>{w.remove();D.set.welcomed=true;save();help("start");};}
-
+ const inst=ios&&!st?`<p style="font-size:14px;opacity:.9">📲 Για να την έχεις σαν κανονική εφαρμογή: πάτα <b>Κοινοποίηση ⬆️</b> στο Safari → <b>«Προσθήκη στην οθόνη Αφετηρίας»</b>.</p>`:"";
+ const done=h=>{w.remove();D.set.welcomed=true;save();render();if(h)help("start");};
+ const gift=()=>{w.innerHTML=`<div><div style="font-size:64px">💛</div><h2>Αρετή μου,</h2><p>αυτή η εφαρμογή είναι φτιαγμένη μόνο για σένα — για τα ραντεβού σου, το κοινό πρόγραμμα με όποιον θέλεις, τα γενέθλια που δεν πρέπει να ξεχνάς και για να βάλεις τάξη στα οικονομικά σου.</p><p style="font-size:21px"><b>Σε αγαπώ πολύ!</b></p><p>— ο αδερφός σου 🤍</p>${inst}
+ <button id="wGo">Ξεκινάμε ✨</button><br><button id="wHelp" style="background:rgba(255,255,255,.2);color:#fff">❓ Δείξε μου πώς δουλεύει</button></div>`;
+  w.querySelector("#wGo").onclick=()=>done(false);w.querySelector("#wHelp").onclick=()=>done(true);};
+ if(D.set.me){isGift()?gift():(w.innerHTML=`<div><div style="font-size:64px">📅</div><h2>Καλώς ήρθες, ${esc(voc(ME()))}!</h2><button id="wGo">Ξεκινάμε ✨</button></div>`,w.querySelector("#wGo").onclick=()=>done(false));document.body.appendChild(w);return;}
+ w.innerHTML=`<div><div style="font-size:64px">📅</div><h2>Καλώς ήρθες!</h2><p>Η ατζέντα σου για ραντεβού, δουλειές, γενέθλια και οικονομικά — και κοινό πρόγραμμα με όποιον θέλεις.</p>
+ <p style="margin-bottom:6px"><b>Πώς σε λένε;</b></p><input id="wMe" placeholder="το όνομά σου" style="font-size:20px;text-align:center;max-width:280px">
+ <p style="margin:14px 0 6px"><b>Με ποιον θα μοιράζεσαι ραντεβού;</b> <span style="opacity:.8">(προαιρετικό)</span></p><input id="wP" placeholder="π.χ. Γιάννης" style="font-size:20px;text-align:center;max-width:280px">
+ ${inst}<button id="wNext">Συνέχεια ➜</button></div>`;
+ w.querySelector("#wNext").onclick=()=>{const me=w.querySelector("#wMe").value.trim(),pp=w.querySelector("#wP").value.trim();if(!me){w.querySelector("#wMe").focus();return;}
+  D.set.me=me;if(pp&&!PPL().includes(pp))PPL().push(pp);save();
+  if(isGift())return gift();
+  w.innerHTML=`<div><div style="font-size:64px">✨</div><h2>Καλώς ήρθες, ${esc(voc(me))}!</h2><p>Όλα όσα γράφεις μένουν μόνο στο δικό σου κινητό 🔒</p><button id="wGo">Ξεκινάμε ✨</button><br><button id="wHelp" style="background:rgba(255,255,255,.2);color:#fff">❓ Δείξε μου πώς δουλεύει</button></div>`;
+  w.querySelector("#wGo").onclick=()=>done(false);w.querySelector("#wHelp").onclick=()=>done(true);};
+ document.body.appendChild(w);}
 render();if(!D.set.welcomed)welcome();
 if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
 </script>
