@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>EFT — Ελευθερία Συναισθημάτων</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="EFT">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#0f4c5c">
+<style>
+:root{--bg:#eef4f4;--card:#fff;--ink:#14262b;--muted:#5c7075;--line:#d3e0e1;--pri:#0f4c5c;--acc:#e36414;--ok:#2a8c55;--warn:#b5651d;--soft:#e3f0ef;--hl:#ffb703}
+@media (prefers-color-scheme:dark){:root{--bg:#0c1a1d;--card:#13262a;--ink:#e3eeee;--muted:#93a9ac;--line:#24393d;--pri:#7cc6cf;--acc:#f28c45;--ok:#5cc98a;--warn:#e0a060;--soft:#183236;--hl:#ffc93c}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font:16px/1.5 -apple-system,system-ui,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);padding-bottom:calc(78px + env(safe-area-inset-bottom))}
+header{background:linear-gradient(135deg,#0f4c5c,#1b7080);color:#fff;padding:calc(12px + env(safe-area-inset-top)) 16px 12px;position:sticky;top:0;z-index:5}
+header h1{margin:0;font-size:19px}header p{margin:2px 0 0;font-size:12.5px;opacity:.85}
+main{padding:14px;max-width:720px;margin:0 auto}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px}
+h2{font-size:18px;margin:0 0 8px}h3{font-size:16px;margin:12px 0 6px}
+textarea,input[type=text],select{width:100%;font:inherit;padding:11px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+textarea{min-height:70px;resize:vertical}
+label{display:block;font-weight:600;margin:10px 0 4px;font-size:14.5px}
+button{font:inherit;border:0;border-radius:10px;padding:11px 14px;background:var(--pri);color:var(--card);font-weight:600;cursor:pointer}
+button.ghost{background:transparent;color:var(--pri);border:1px solid var(--line)}
+button.acc{background:var(--acc);color:#fff}button.ok{background:var(--ok);color:#fff}
+button.big{width:100%;padding:15px;font-size:17px;margin-top:8px}
+button:disabled{opacity:.45}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.row>button{flex:1}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.chip{background:var(--soft);border:1px solid var(--line);color:var(--ink);font-weight:500;padding:6px 11px;border-radius:999px;font-size:14px}
+.chip.on{background:var(--pri);color:var(--card)}
+.muted{color:var(--muted);font-size:13.5px}
+.tip{background:var(--soft);border-left:4px solid var(--pri);padding:10px 12px;border-radius:8px;font-size:14.5px;margin:10px 0}
+.warn{background:#fff4e5;border-left:4px solid var(--warn);color:#4a3410;padding:10px 12px;border-radius:8px;font-size:14px;margin:10px 0}
+@media (prefers-color-scheme:dark){.warn{background:#2d2214;color:#f3dcbc}}
+.phrase{background:linear-gradient(135deg,#0f4c5c,#1b7080);color:#fff;border-radius:12px;padding:14px;font-size:17px;font-weight:600;margin:8px 0}
+.sud{display:flex;gap:4px;flex-wrap:wrap;margin-top:6px}
+.sud button{flex:1 0 8%;min-width:38px;padding:10px 0;background:var(--soft);color:var(--ink);border:1px solid var(--line)}
+.sud button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+.tlist .t{display:flex;gap:12px;align-items:flex-start;padding:12px 4px;border-bottom:1px solid var(--line);cursor:pointer}
+.tlist .t:last-child{border:0}.tlist .ic{font-size:26px;width:34px;text-align:center}
+.tlist b{display:block}.tlist small{color:var(--muted)}
+.tag{display:inline-block;font-size:11px;font-weight:700;padding:2px 7px;border-radius:6px;background:var(--soft);color:var(--pri);margin-left:4px;vertical-align:middle}
+ol.steps{padding-left:22px;margin:6px 0}ol.steps li{margin:6px 0}
+nav{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);display:flex;padding-bottom:env(safe-area-inset-bottom);z-index:6}
+nav button{flex:1;background:transparent;color:var(--muted);border-radius:0;padding:9px 2px;font-size:11.5px;font-weight:600}
+nav button span{display:block;font-size:21px;line-height:1.2}
+nav button.on{color:var(--acc)}
+/* guided runner */
+.runner{text-align:center}
+.runner .fig{max-width:300px;margin:0 auto}
+.runner .ptname{font-size:24px;font-weight:800;margin:4px 0 0;color:var(--pri)}
+.runner .ptloc{color:var(--muted);font-size:14px;margin:2px 0 6px}
+.runner .say{font-size:19px;font-weight:700;margin:10px 0;min-height:30px}
+.bar{height:8px;background:var(--line);border-radius:6px;overflow:hidden;margin:8px 0}
+.bar i{display:block;height:100%;background:var(--acc);width:0;transition:width .2s linear}
+.beat{width:22px;height:22px;border-radius:50%;background:var(--line);margin:6px auto;transition:transform .08s}
+.beat.on{background:var(--acc);transform:scale(1.35)}
+svg .pt{fill:#9bb;opacity:.55}svg .pt.act{fill:var(--hl);opacity:1;animation:pulse .8s infinite}
+@keyframes pulse{0%,100%{r:7}50%{r:11}}
+svg .skin{fill:#f5d7bd;stroke:#9c7a62;stroke-width:1.5}
+@media (prefers-color-scheme:dark){svg .skin{fill:#c9a487;stroke:#e8cdb8}}
+svg .ln{stroke:#7a5a45;stroke-width:1.8;fill:none;stroke-linecap:round}
+.pgrid{display:grid;grid-template-columns:1fr;gap:8px}
+.pitem{display:flex;gap:10px;align-items:flex-start;padding:10px;border:1px solid var(--line);border-radius:10px;cursor:pointer}
+.pitem .code{font-weight:800;color:var(--acc);min-width:40px}
+.jitem{border-bottom:1px solid var(--line);padding:10px 0}.jitem:last-child{border:0}
+.delta{font-weight:800}.delta.good{color:var(--ok)}
+.hidden{display:none}
+.center{text-align:center}
+.big-num{font-size:44px;font-weight:800;color:var(--acc)}
+a{color:var(--pri)}
+</style>
+</head>
+<body>
+<header><h1>🌊 EFT — Ελευθερία Συναισθημάτων</h1><p>Οι τεχνικές του Gary Craig, βήμα-βήμα, με οδηγό</p><p style="font-size:11.5px;opacity:.65;margin-top:3px">Created by George Barbaris</p></header>
+<main id="app"></main>
+<nav id="nav">
+ <button data-v="home" class="on"><span>🏠</span>Αρχή</button>
+ <button data-v="session"><span>👆</span>Συνεδρία</button>
+ <button data-v="tech"><span>🧰</span>Τεχνικές</button>
+ <button data-v="points"><span>📍</span>Σημεία</button>
+ <button data-v="journal"><span>📓</span>Ημερολόγιο</button>
+</nav>
+<script>
+"use strict";
+const $=s=>document.querySelector(s), app=$("#app");
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const LS={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let SET=Object.assign({dur:6,voice:true,sound:true,top:true,accept:"αποδέχομαι βαθιά και ολοκληρωτικά τον εαυτό μου"},LS.get("eft_set",{}));
+const saveSet=()=>LS.set("eft_set",SET);
+
+/* ============ ΣΗΜΕΙΑ ============ */
+const P={
+ KC:{n:"Karate Chop",g:"Πλευρά της παλάμης",loc:"Το σαρκώδες μέρος στην εξωτερική πλευρά της παλάμης, ανάμεσα στον καρπό και τη βάση του μικρού δαχτύλου — εκεί που χτυπάς στο καράτε. Χτύπα με τις άκρες 2–4 δαχτύλων του άλλου χεριού.",f:"hand",x:166,y:150},
+ SS:{n:"Sore Spot",g:"Ευαίσθητο σημείο (τρίβεται)",loc:"Στο πάνω μέρος του στήθους, αριστερά ή δεξιά: από την εσοχή στη βάση του λαιμού κατέβα ~7 εκ. και πήγαινε ~7 εκ. στο πλάι. Πίεσε — θα βρεις ένα σημείο ελαφρώς «πονεμένο». Εδώ ΔΕΝ χτυπάς· το τρίβεις κυκλικά, σταθερά.",f:"body",x:126,y:180},
+ TOH:{n:"Top of Head",g:"Κορυφή κεφαλής",loc:"Στο κέντρο της κορυφής του κεφαλιού. Χτύπα με τα δάχτυλα ενωμένα.",f:"body",x:100,y:20},
+ EB:{n:"Eyebrow",g:"Αρχή του φρυδιού",loc:"Εκεί που ξεκινά το φρύδι, ακριβώς πάνω και δίπλα στη ράχη της μύτης.",f:"body",x:90,y:56},
+ SE:{n:"Side of Eye",g:"Άκρη του ματιού",loc:"Πάνω στο κόκκαλο, στην εξωτερική γωνία του ματιού (όχι στον κρόταφο).",f:"body",x:134,y:67},
+ UE:{n:"Under Eye",g:"Κάτω από το μάτι",loc:"Πάνω στο κόκκαλο κάτω από το μάτι, περίπου 2 εκ. κάτω από την κόρη.",f:"body",x:118,y:82},
+ UN:{n:"Under Nose",g:"Κάτω από τη μύτη",loc:"Στο μικρό σημείο ανάμεσα στη βάση της μύτης και στο πάνω χείλος.",f:"body",x:100,y:97},
+ CH:{n:"Chin",g:"Πηγούνι",loc:"Στη μέση της πτυχής ανάμεσα στο κάτω χείλος και στην άκρη του πηγουνιού.",f:"body",x:100,y:114},
+ CB:{n:"Collarbone",g:"Κλείδα",loc:"Βρες την εσοχή (U) στη βάση του λαιμού. Κατέβα ~2,5 εκ. και πήγαινε ~2,5 εκ. στο πλάι — εκεί που αρχίζει η κλείδα. Μπορείς να χτυπάς και τις δύο πλευρές μαζί.",f:"body",x:86,y:160},
+ UA:{n:"Under Arm",g:"Κάτω από τη μασχάλη",loc:"Στο πλάι του σώματος, περίπου 10 εκ. κάτω από τη μασχάλη (στο ύψος του λουριού του σουτιέν / της θηλής στους άνδρες).",f:"body",x:42,y:205},
+ BN:{n:"Below Nipple",g:"Κάτω από τη θηλή",loc:"Περίπου 2,5 εκ. κάτω από τη θηλή στους άνδρες· στις γυναίκες εκεί που το στήθος συναντά τον θώρακα. (Στην αρχική Βασική Συνταγή — συχνά παραλείπεται.)",f:"body",x:132,y:215},
+ TB:{n:"Thumb",g:"Αντίχειρας",loc:"Στην εξωτερική πλευρά του αντίχειρα, στο ύψος της βάσης του νυχιού.",f:"hand",x:30,y:112},
+ IF:{n:"Index Finger",g:"Δείκτης",loc:"Στην πλευρά του δείκτη που κοιτά τον αντίχειρα, στο ύψος της βάσης του νυχιού.",f:"hand",x:59,y:44},
+ MF:{n:"Middle Finger",g:"Μέσος",loc:"Στην πλευρά του μέσου που κοιτά τον αντίχειρα, στο ύψος της βάσης του νυχιού.",f:"hand",x:91,y:30},
+ BF:{n:"Baby Finger",g:"Μικρό δάχτυλο",loc:"Στην πλευρά του μικρού δαχτύλου που κοιτά τον αντίχειρα, στο ύψος της βάσης του νυχιού. (Τον παράμεσο τον παραλείπουμε.)",f:"hand",x:148,y:76},
+ GS:{n:"Gamut Point",g:"Σημείο Gamut",loc:"Στη ράχη της παλάμης, ~1–2 εκ. πίσω από τις αρθρώσεις, στο αυλάκι ανάμεσα στον παράμεσο και στο μικρό δάχτυλο.",f:"hand",x:146,y:108}
+};
+const BODY_SVG=`<svg viewBox="0 0 200 250" xmlns="http://www.w3.org/2000/svg">
+<path class="skin" d="M18 250 Q20 182 70 168 L82 150 L118 150 L130 168 Q180 182 182 250 Z"/>
+<rect class="skin" x="82" y="118" width="36" height="40" rx="8"/>
+<ellipse class="skin" cx="100" cy="70" rx="47" ry="57"/>
+<path class="ln" d="M76 55 Q85 50 94 54 M106 54 Q115 50 124 55"/>
+<ellipse cx="84" cy="68" rx="8" ry="4.5" fill="#fff" stroke="#7a5a45"/><circle cx="84" cy="68" r="2.6" fill="#3a2a20"/>
+<ellipse cx="116" cy="68" rx="8" ry="4.5" fill="#fff" stroke="#7a5a45"/><circle cx="116" cy="68" r="2.6" fill="#3a2a20"/>
+<path class="ln" d="M100 70 L96 88 Q100 91 104 88"/><path class="ln" d="M88 105 Q100 110 112 105"/>
+<path class="ln" d="M60 175 Q85 168 97 162 M103 162 Q115 168 140 175"/>
+<g id="bpts"></g></svg>`;
+const HAND_SVG=`<svg viewBox="0 0 200 230" xmlns="http://www.w3.org/2000/svg">
+<path class="skin" d="M45 120 Q22 100 20 118 Q20 140 50 168 L60 200 L150 200 Q165 170 165 120 L165 70 Q165 58 156 58 Q146 58 146 70 L146 100 L143 40 Q142 28 132 28 Q122 28 122 40 L120 98 L114 22 Q113 10 102 10 Q90 10 90 22 L92 96 L80 32 Q78 20 67 22 Q57 24 58 36 L66 104 Z"/>
+<path class="ln" d="M75 98 Q100 92 140 96" opacity=".4"/>
+<rect class="skin" x="58" y="198" width="94" height="30" rx="6"/>
+<text x="100" y="222" text-anchor="middle" font-size="11" fill="#7a5a45">ράχη παλάμης</text>
+<g id="hpts"></g></svg>`;
+function figSVG(ptId){
+ const f=P[ptId]?P[ptId].f:"body";const svg=f==="hand"?HAND_SVG:BODY_SVG;
+ const pts=Object.entries(P).filter(([k,v])=>v.f===f&&k!=="SS"||(k==="SS"&&ptId==="SS"));
+ const dots=pts.map(([k,v])=>`<circle class="pt${k===ptId?" act":""}" cx="${v.x}" cy="${v.y}" r="7"/>`).join("");
+ return svg.replace(/<g id="[bh]pts"><\/g>/,`<g>${dots}</g>`);
+}
+
+/* ============ ΗΧΟΣ / ΦΩΝΗ ============ */
+let actx=null;
+function tick(){if(!SET.sound)return;try{actx=actx||new (window.AudioContext||window.webkitAudioContext)();const o=actx.createOscillator(),g=actx.createGain();o.frequency.value=660;g.gain.setValueAtTime(.08,actx.currentTime);g.gain.exponentialRampToValueAtTime(.0001,actx.currentTime+.07);o.connect(g).connect(actx.destination);o.start();o.stop(actx.currentTime+.08)}catch(e){}if(navigator.vibrate)navigator.vibrate(12)}
+let elVoice=null;
+function pickVoice(){if(!("speechSynthesis"in window))return;const v=speechSynthesis.getVoices();elVoice=v.find(x=>/^el/i.test(x.lang))||null}
+if("speechSynthesis"in window){pickVoice();speechSynthesis.onvoiceschanged=pickVoice}
+function say(t){if(!SET.voice||!("speechSynthesis"in window)||!t)return;try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang="el-GR";if(elVoice)u.voice=elVoice;u.rate=.95;speechSynthesis.speak(u)}catch(e){}}
+function hush(){try{speechSynthesis.cancel()}catch(e){}}
+
+/* ============ ΚΑΘΟΔΗΓΟΥΜΕΝΟΣ ΟΔΗΓΟΣ ============ */
+let RUN=null;
+function runSteps(steps,title,onDone){
+ stopRun();let i=0,t0=0,paused=false,elapsed=0;
+ RUN={stop:false};
+ const draw=()=>{const s=steps[i];const p=P[s.pt]||{};
+  app.innerHTML=`<div class="card runner">
+  <div class="muted">${esc(title)} · ${i+1}/${steps.length}</div>
+  <div class="fig">${s.pt?figSVG(s.pt):""}</div>
+  ${s.pt?`<div class="ptname">${esc(p.g)}</div><div class="ptloc">${esc(p.n)} — ${s.act||(s.pt==="SS"?"τρίψε κυκλικά":"χτύπα ελαφρά ~7 φορές")}</div>`:""}
+  ${s.head?`<div class="ptname">${esc(s.head)}</div>`:""}
+  <div class="say">${esc(s.text||"")}</div>
+  ${s.pt&&s.pt!=="SS"?`<div class="beat" id="beat"></div>`:""}
+  <div class="bar"><i id="pbar"></i></div>
+  <div class="bar" style="height:4px"><i style="width:${(i/steps.length*100).toFixed(1)}%;background:var(--pri)"></i></div>
+  <div class="row" style="margin-top:10px"><button class="ghost" id="rPrev">⏮</button><button id="rPause">⏸ Παύση</button><button class="ghost" id="rNext">⏭</button></div>
+  <button class="ghost big" id="rStop">⏹ Διακοπή</button></div>`;
+  $("#rPrev").onclick=()=>{if(i>0){i--;start()}};
+  $("#rNext").onclick=()=>next();
+  $("#rPause").onclick=()=>{paused=!paused;$("#rPause").textContent=paused?"▶ Συνέχεια":"⏸ Παύση";if(paused){elapsed+=Date.now()-t0;hush()}else t0=Date.now()};
+  $("#rStop").onclick=()=>{stopRun();onDone&&onDone(false)};
+ };
+ const start=()=>{elapsed=0;t0=Date.now();paused=false;draw();const s=steps[i];say(s.speak!==undefined?s.speak:((P[s.pt]?P[s.pt].g+". ":"")+(s.text||"")));};
+ const next=()=>{i++;if(i>=steps.length){stopRun();onDone&&onDone(true)}else start()};
+ let lastBeat=-1;
+ RUN.iv=setInterval(()=>{if(paused||!steps[i])return;const s=steps[i];const d=(s.dur||SET.dur)*1000;const el=elapsed+(Date.now()-t0);
+  const b=$("#pbar");if(b)b.style.width=Math.min(100,el/d*100)+"%";
+  if(s.pt&&s.pt!=="SS"&&!s.noBeat){const n=Math.floor(el/(d/7));if(n!==lastBeat&&n<7){lastBeat=n;tick();const bt=$("#beat");if(bt){bt.classList.add("on");setTimeout(()=>bt&&bt.classList.remove("on"),110)}}}
+  if(el>=d){lastBeat=-1;next()}},60);
+ start();
+}
+function stopRun(){if(RUN&&RUN.iv)clearInterval(RUN.iv);RUN=null;hush()}
+
+/* ============ ΣΥΝΤΑΓΕΣ ============ */
+const SEQ_SHORT=()=>(SET.top?["TOH"]:[]).concat(["EB","SE","UE","UN","CH","CB","UA"]);
+const SEQ_FULL=["EB","SE","UE","UN","CH","CB","UA","BN","TB","IF","MF","BF","KC"];
+const GAMUT=[["Κλείσε τα μάτια","Κλείσε τα μάτια"],["Άνοιξε τα μάτια","Άνοιξε τα μάτια"],["Κοίτα έντονα κάτω δεξιά — το κεφάλι ακίνητο","Κάτω δεξιά"],["Κοίτα έντονα κάτω αριστερά — το κεφάλι ακίνητο","Κάτω αριστερά"],["Γύρνα τα μάτια σε μεγάλο κύκλο, σαν να ακολουθείς τους αριθμούς ενός ρολογιού","Κύκλος με τα μάτια"],["Τώρα τον κύκλο ανάποδα","Κύκλος ανάποδα"],["Σιγοτραγούδησε μια μελωδία για 2 δευτερόλεπτα (π.χ. «Να ζήσεις…»)","Σιγοτραγούδησε"],["Μέτρα γρήγορα δυνατά: 1, 2, 3, 4, 5","Μέτρα ένα έως πέντε"],["Σιγοτραγούδησε ξανά για 2 δευτερόλεπτα","Σιγοτραγούδησε ξανά"]];
+function gamutSteps(){return GAMUT.map(g=>({pt:"GS",act:"χτύπα συνεχώς",text:g[0],speak:g[1],dur:4,noBeat:false}))}
+function setupSteps(phrase,useSS){return [1,2,3].map(n=>({pt:useSS?"SS":"KC",text:phrase,speak:n===1?phrase:"Ξανά. "+phrase,dur:Math.max(7,Math.round(phrase.length/11)),head:null,act:useSS?"τρίψε κυκλικά · "+n+"/3":"χτύπα συνεχώς · "+n+"/3"}))}
+function seqSteps(list,rem){return list.map(p=>({pt:p,text:rem}))}
+
+/* ============ ΣΥΝΕΔΡΙΑ ============ */
+const EMO=["θυμό","φόβο","άγχος","θλίψη","ντροπή","ενοχή","απογοήτευση","πίκρα","ζήλια","μοναξιά","πόνο","λαχτάρα"];
+let S=null;
+const TECH_SESS={
+ basic:{name:"Βασική Συνταγή",hint:"Διάλεξε κάτι συγκεκριμένο: ένα γεγονός, ένα συναίσθημα ή έναν πόνο τώρα.",sudQ:"Πόσο έντονο είναι ΤΩΡΑ όταν το σκέφτεσαι;"},
+ movie:{name:"Τεχνική της Ταινίας",hint:"Δώσε στο γεγονός έναν τίτλο ταινίας (π.χ. «Η μέρα στο λιμάνι»). Η ταινία πρέπει να είναι σύντομη — λίγα λεπτά — με αρχή, κορύφωση και τέλος. Πρώτα θα χτυπήσουμε στον ΤΙΤΛΟ, μετά θα «παίξουμε» την ταινία στο μυαλό και θα σταματάμε σε κάθε σημείο με ένταση.",sudQ:"Πόση ένταση νιώθεις μόνο με τον ΤΙΤΛΟ;"},
+ story:{name:"Πες την Ιστορία",hint:"Θα διηγηθείς το γεγονός (δυνατά ή στο μυαλό), ξεκινώντας λίγο ΠΡΙΝ συμβεί κάτι δυσάρεστο. Μόλις νιώσεις έστω και λίγη ένταση, ΣΤΑΜΑΤΑΣ και χτυπάς σε εκείνο ακριβώς το κομμάτι.",sudQ:"Πόσο έντονο νιώθεις όταν σκέφτεσαι να το διηγηθείς;"},
+ tearless:{name:"Χωρίς Δάκρυα (Tearless Trauma)",hint:"ΜΗΝ φέρεις το γεγονός ζωντανά στο μυαλό. Απλώς ονόμασέ το (π.χ. «το ατύχημα»).",sudQ:"ΜΑΝΤΕΨΕ (χωρίς να το φανταστείς): αν το έφερνες ζωντανά στο μυαλό, πόσο έντονο θα ήταν;"},
+ pain:{name:"Κυνηγώντας τον Πόνο",hint:"Περιέγραψε τον πόνο με ακρίβεια: πού ακριβώς, τι είδους (κάψιμο, σφίξιμο, μαχαιριά), πόσο μεγάλος. Αν ο πόνος μετακινηθεί ή αλλάξει, κυνήγα τον στη νέα του θέση.",sudQ:"Πόσο έντονος είναι ο πόνος τώρα;"},
+ sneak:{name:"Πλησιάζοντας Σιγά-Σιγά",hint:"Για θέματα που είναι πολύ βαριά για να τα κοιτάξεις κατάματα. Δεν χρειάζεται καν να τα ονομάσεις — θα χτυπήσουμε στο ότι δεν θέλεις να τα σκεφτείς.",sudQ:"Πόσο άβολα νιώθεις μόνο στη σκέψη ότι υπάρχει αυτό το θέμα;"},
+ breath:{name:"Σφιγμένη Αναπνοή",hint:"Πάρε 3 βαθιές αναπνοές, όσο πιο βαθιές μπορείς, χωρίς να ζορίζεσαι.",sudQ:"Πόσο γεμάτες ήταν οι αναπνοές; 10 = απόλυτα γεμάτες, 0 = καθόλου. (Εδώ στόχος είναι να ΑΝΕΒΕΙ ο αριθμός.)"},
+ tail:{name:"Tail-enders («Ναι, αλλά…»)",hint:"Γράψε τον στόχο ή την επιβεβαίωσή σου, πες τη δυνατά και άκου την εσωτερική φωνή που αντιλέγει («ναι, αλλά…»). Αυτή η αντίρρηση είναι το θέμα μας.",sudQ:"Πόσο πιστευτή σου φαίνεται αυτή η αντίρρηση;"},
+ ppp:{name:"Διαδικασία Προσωπικής Γαλήνης",hint:"Ένα γεγονός από τη λίστα σου. Δούλεψέ το σαν ταινία μέχρι το 0.",sudQ:"Πόσο έντονο είναι τώρα;"}
+};
+function newSession(tech="basic",topic=""){S={tech,topic,emo:"",body:"",sud0:null,sud:null,round:0,useSS:false,mode:"short",history:[],aspects:[],start:Date.now(),pppId:null};}
+function goSession(tech,topic,pppId){stopRun();newSession(tech,topic);S.pppId=pppId||null;setNav("session");stTopic()}
+
+function sudPicker(id,val){return `<div class="sud" id="${id}">${[...Array(11)].map((_,n)=>`<button data-n="${n}" class="${val===n?"on":""}">${n}</button>`).join("")}</div>`}
+function bindSud(id,cb){document.querySelectorAll(`#${id} button`).forEach(b=>b.onclick=()=>{document.querySelectorAll(`#${id} button`).forEach(x=>x.classList.remove("on"));b.classList.add("on");cb(+b.dataset.n)})}
+
+function stTopic(){
+ const T=TECH_SESS[S.tech];
+ app.innerHTML=`<div class="card"><h2>👆 ${esc(T.name)}</h2>
+ <div class="tip">${esc(T.hint)}</div>
+ ${S.tech==="sneak"?`<label>Πώς θα το λες (μπορεί και αόριστα)</label><input type="text" id="topic" value="${esc(S.topic||"αυτό το θέμα")}">`:
+ S.tech==="breath"?`<input type="hidden" id="topic" value="αυτή η σφιγμένη αναπνοή">`:
+ `<label>${S.tech==="movie"||S.tech==="ppp"?"Τίτλος ταινίας / γεγονός":S.tech==="tail"?"Η αντίρρηση («ναι, αλλά…»)":S.tech==="pain"?"Ο πόνος — πού και πώς":"Τι σε ενοχλεί; (όσο πιο συγκεκριμένο)"}</label>
+ <textarea id="topic" placeholder="${S.tech==="pain"?"π.χ. καυτός πόνος στον δεξί ώμο, μέγεθος πορτοκαλιού":"π.χ. όταν ο πατέρας μου μού φώναξε στο τραπέζι το 1995"}">${esc(S.topic)}</textarea>`}
+ ${S.tech==="basic"||S.tech==="movie"||S.tech==="story"||S.tech==="ppp"?`<label>Τι νιώθεις; (προαιρετικό)</label><div class="chips" id="emo">${EMO.map(e=>`<button class="chip${S.emo===e?" on":""}" data-e="${e}">${e}</button>`).join("")}</div>
+ <label>Πού το νιώθεις στο σώμα; (προαιρετικό)</label><input type="text" id="body" value="${esc(S.body)}" placeholder="π.χ. σφίξιμο στο στομάχι">`:""}
+ <div class="tip" style="font-size:13.5px">💡 <b>Γίνε συγκεκριμένος.</b> Το «έχω χαμηλή αυτοεκτίμηση» είναι η επιφάνεια ενός τραπεζιού· τα πόδια του είναι συγκεκριμένα γεγονότα. Όταν πέφτουν αρκετά πόδια, πέφτει και το τραπέζι (generalization effect).</div>
+ <button class="big acc" id="go">Συνέχεια →</button></div>`;
+ document.querySelectorAll("#emo .chip").forEach(c=>c.onclick=()=>{S.emo=S.emo===c.dataset.e?"":c.dataset.e;document.querySelectorAll("#emo .chip").forEach(x=>x.classList.toggle("on",x.dataset.e===S.emo))});
+ $("#go").onclick=()=>{S.topic=$("#topic").value.trim();if(!S.topic){$("#topic").placeholder="✍️ Γράψε πρώτα το θέμα εδώ";$("#topic").focus();return}S.body=$("#body")?$("#body").value.trim():"";stSud(true)};
+}
+function stSud(first){
+ const T=TECH_SESS[S.tech];let v=null;
+ app.innerHTML=`<div class="card"><h2>${first?"📏 Μέτρησε την ένταση (SUD)":"📏 Μέτρησε ξανά"}</h2>
+ <p>${esc(T.sudQ)}</p><p class="muted">0 = καθόλου · 10 = το χειρότερο που μπορείς να φανταστείς. Αν δεν ξέρεις, μάντεψε — η πρώτη εκτίμηση είναι συνήθως σωστή.</p>
+ <div class="phrase" style="font-size:15px">${esc(S.topic)}</div>
+ ${sudPicker("sud0",null)}
+ <div id="hi" class="hidden warn">⚠️ Πολύ υψηλή ένταση. Πήγαινε αργά. Αν πρόκειται για τραυματικό γεγονός, προτίμησε την τεχνική <b>Χωρίς Δάκρυα</b> και σκέψου να δουλέψεις με ειδικό. Μπορείς να σταματήσεις όποτε θέλεις.<br><button class="ghost" id="toTear" style="margin-top:8px">Πήγαινε στην «Χωρίς Δάκρυα»</button></div>
+ <button class="big acc" id="go" disabled>Συνέχεια →</button></div>`;
+ bindSud("sud0",n=>{v=n;$("#go").disabled=false;$("#hi").classList.toggle("hidden",!(first&&n>=8&&S.tech!=="tearless"&&S.tech!=="breath"&&S.tech!=="pain"))});
+ const tt=$("#toTear");if(tt)tt.onclick=()=>{S.tech="tearless";stSud(true)};
+ $("#go").onclick=()=>{if(first){S.sud0=v;S.sud=v;stSetup()}else afterRate(v)};
+}
+const NOM={"θυμό":"αυτός ο θυμός","φόβο":"αυτός ο φόβος","άγχος":"αυτό το άγχος","θλίψη":"αυτή η θλίψη","ντροπή":"αυτή η ντροπή","ενοχή":"αυτή η ενοχή","απογοήτευση":"αυτή η απογοήτευση","πίκρα":"αυτή η πίκρα","ζήλια":"αυτή η ζήλια","μοναξιά":"αυτή η μοναξιά","πόνο":"αυτός ο πόνος","λαχτάρα":"αυτή η λαχτάρα"};
+function reminder(){
+ const t=S.topic;
+ if(S.tech==="breath")return "αυτή η σφιγμένη αναπνοή";
+ if(S.round>0)return "ό,τι απέμεινε — "+(S.emo?NOM[S.emo]+" — ":"")+t;
+ return (S.emo?NOM[S.emo]+" — ":"")+t;
+}
+function setupPhrase(){
+ const acc=SET.accept;const t=S.topic;const b=S.body?` (${S.body})`:"";
+ if(S.tech==="sneak")return S.round===0?`Παρόλο που δεν θέλω καν να σκεφτώ ${t}, ${acc}.`:`Παρόλο που είναι ακόμα δύσκολο να κοιτάξω ${t}, ${acc}.`;
+ if(S.tech==="tearless")return `Παρόλο που έχω ${S.round?"ακόμα λίγο ":""}φόρτιση από ${t}, ${acc}.`;
+ if(S.tech==="breath")return `Παρόλο που έχω ${S.round?"ακόμα λίγο ":""}αυτή τη σφιγμένη αναπνοή, ${acc}.`;
+ if(S.tech==="tail")return `Παρόλο που μια φωνή μέσα μου λέει «${t}», ${acc}.`;
+ if(S.useSS&&S.round>0&&S.pr)return `Παρόλο που ίσως ένα κομμάτι μου δεν θέλει να ξεπεράσει αυτό — ${t} — ${acc}.`;
+ if(S.round>0)return `Παρόλο που νιώθω ακόμα ${S.emo||"λίγη φόρτιση"} για ${t}${b}, ${acc}.`;
+ return `Παρόλο που ${S.emo?`νιώθω ${S.emo} για ${t}`:`με ενοχλεί αυτό: ${t}`}${b}, ${acc}.`;
+}
+function stSetup(){
+ S.phrase=S.phrase&&S.keepPhrase?S.phrase:setupPhrase();S.keepPhrase=false;
+ S.rem=reminder();
+ app.innerHTML=`<div class="card"><h2>🗣 Η φράση προετοιμασίας (Setup) — Γύρος ${S.round+1}</h2>
+ <p class="muted">Θα την πεις 3 φορές, δυνατά και με έμφαση, χτυπώντας το Karate Chop (ή τρίβοντας το Sore Spot). Δεν χρειάζεται να την πιστεύεις — απλώς πες τη.</p>
+ <label>Φράση (μπορείς να την αλλάξεις)</label><textarea id="ph">${esc(S.phrase)}</textarea>
+ <label>Φράση υπενθύμισης (λέγεται σε κάθε σημείο)</label><input type="text" id="rm" value="${esc(S.rem)}">
+ <label>Σημείο για το Setup</label>
+ <div class="row"><button class="${S.useSS?"ghost":""}" id="kc">✋ Karate Chop</button><button class="${S.useSS?"":"ghost"}" id="ss">💗 Sore Spot</button></div>
+ <label>Συνταγή</label>
+ <div class="row"><button class="${S.mode==="short"?"":"ghost"}" id="msh">⚡ Σύντομη (${SEQ_SHORT().length} σημεία)</button><button class="${S.mode==="full"?"":"ghost"}" id="mfu">🥪 Πλήρης «σάντουιτς»</button></div>
+ <p class="muted" style="margin-top:6px">${S.mode==="full"?"Πλήρης Βασική Συνταγή: Setup → 13 σημεία (πρόσωπο, σώμα, δάχτυλα) → 9 Gamut → ξανά τα 13 σημεία. Χρήσιμη όταν η σύντομη «κολλάει».":"Σύντομη εκδοχή: Setup → τα βασικά σημεία από το φρύδι ως τη μασχάλη. Ο Craig τη χρησιμοποιούσε τις περισσότερες φορές· αν δεν προχωράς, πρόσθεσε ξανά τα δάχτυλα και το Gamut (Πλήρης)."}</p>
+ <button class="big acc" id="go">▶ Ξεκίνα τον γύρο</button></div>`;
+ $("#kc").onclick=()=>{S.useSS=false;S.phrase=$("#ph").value;S.keepPhrase=true;stSetup()};
+ $("#ss").onclick=()=>{S.useSS=true;S.phrase=$("#ph").value;S.keepPhrase=true;stSetup()};
+ $("#msh").onclick=()=>{S.mode="short";S.phrase=$("#ph").value;S.keepPhrase=true;stSetup()};
+ $("#mfu").onclick=()=>{S.mode="full";S.phrase=$("#ph").value;S.keepPhrase=true;stSetup()};
+ $("#go").onclick=()=>{S.phrase=$("#ph").value.trim();S.rem=$("#rm").value.trim();runRound()};
+}
+function runRound(){
+ let steps=setupSteps(S.phrase,S.useSS);
+ if(S.mode==="full")steps=steps.concat(seqSteps(SEQ_FULL,S.rem),gamutSteps(),seqSteps(SEQ_FULL,S.rem));
+ else steps=steps.concat(seqSteps(SEQ_SHORT(),S.rem));
+ steps.push({head:"Πάρε μια βαθιά ανάσα",text:"Εισπνοή… και εκπνοή. Πιες μια γουλιά νερό αν θέλεις.",dur:5});
+ runSteps(steps,TECH_SESS[S.tech].name+" · Γύρος "+(S.round+1),ok=>{if(ok)stSud(false);else stStopped()});
+}
+function stStopped(){
+ app.innerHTML=`<div class="card"><h2>⏹ Διακόπηκε</h2><p>Θέλεις να συνεχίσεις ή να το κρατήσεις στο ημερολόγιο;</p>
+ <div class="row"><button id="cont">▶ Συνέχεια από τη μέτρηση</button><button class="ghost" id="save">💾 Αποθήκευση & τέλος</button></div></div>`;
+ $("#cont").onclick=()=>stSud(false);$("#save").onclick=()=>finish(false);
+}
+function afterRate(v){
+ const prev=S.sud;S.history.push({r:S.round+1,before:prev,after:v});S.sud=v;S.round++;
+ const isBreath=S.tech==="breath";
+ const done=isBreath?v>=10:v===0;const better=isBreath?v>prev:v<prev;const same=v===prev;
+ let h=`<div class="card"><h2>📊 Μετά τον γύρο ${S.round}</h2>
+ <div class="center"><span class="muted">πριν</span> <span class="big-num" style="color:var(--muted)">${prev}</span> → <span class="big-num">${v}</span></div>`;
+ if(done){
+  h+=`<div class="tip">🎉 ${isBreath?"Πλήρης αναπνοή!":"Έφτασες στο 0!"} Τώρα <b>δοκίμασέ το</b> (ο Craig έλεγε: δοκίμασε να το ξαναπροκαλέσεις). Φέρε το γεγονός ζωντανά στο μυαλό, με ήχους, εικόνες, μυρωδιές· μεγάλωσέ το. Αν είναι ασφαλές, σκέψου να το αντιμετωπίσεις και στην πραγματικότητα. Νιώθεις κάτι ακόμα;</div>
+  <button class="big ok" id="fin">✅ Τίποτα — Ολοκλήρωση</button>
+  <button class="big ghost" id="asp">🔍 Κάτι εμφανίστηκε (νέα όψη)</button>`;
+ }else if(better){
+  h+=`<div class="tip">👍 Πρόοδος! Συνέχισε με τον επόμενο γύρο: η φράση γίνεται «Παρόλο που έχω <b>ακόμα λίγο</b>…».</div>
+  <button class="big acc" id="nx">▶ Επόμενος γύρος</button>
+  <button class="big ghost" id="asp">🔍 Άλλαξε το συναίσθημα / εμφανίστηκε νέα όψη</button>
+  <button class="big ghost" id="fin">💾 Τέλος για τώρα</button>`;
+ }else{
+  h+=`<div class="warn">${same?"Δεν άλλαξε κάτι ακόμα.":isBreath?"Η αναπνοή δεν βελτιώθηκε ακόμα.":"Η ένταση ανέβηκε — συχνά σημαίνει ότι ήρθε στην επιφάνεια μια νέα όψη ή ότι τώρα «μπήκες» πιο βαθιά στο θέμα. Αυτό είναι καλό: συνέχισε."}</div>
+  <h3>Τι να δοκιμάσεις (Craig)</h3>
+  <ol class="steps"><li><b>Γίνε πιο συγκεκριμένος.</b> Ποια στιγμή, ποια λέξη, ποια εικόνα σε πειράζει πιο πολύ;</li>
+  <li><b>Ψυχολογική Αντιστροφή.</b> Κάνε το Setup τρίβοντας το Sore Spot, με έμφαση. Π.χ. «Παρόλο που ίσως δεν θέλω να το ξεπεράσω…».</li>
+  <li><b>Πλήρης συνταγή</b> με δάχτυλα και 9 Gamut.</li>
+  <li><b>Collarbone Breathing</b> (2 λεπτά) και μετά ξανά.</li>
+  <li>Πιες νερό. Πρόσεξε αν κάτι γύρω σου (άρωμα, τροφή) σε επιβαρύνει.</li></ol>
+  <button class="big acc" id="nx">▶ Ξανά (ίδια φράση)</button>
+  <button class="big" id="pr">💗 Ξανά με Sore Spot + Αντιστροφή</button>
+  <button class="big ghost" id="spec">🎯 Γίνομαι πιο συγκεκριμένος</button>
+  <button class="big ghost" id="cbb">🫁 Collarbone Breathing</button>
+  <button class="big ghost" id="fin">💾 Τέλος για τώρα</button>`;
+ }
+ h+=`</div>`;app.innerHTML=h;
+ const on=(id,f)=>{const e=$("#"+id);if(e)e.onclick=f};
+ on("fin",()=>finish(done));
+ on("nx",()=>{S.pr=false;stSetup()});
+ on("pr",()=>{S.useSS=true;S.pr=true;S.mode="full";stSetup()});
+ on("spec",()=>{S.aspects.push({topic:S.topic,sud:v});S.round=0;stTopic()});
+ on("cbb",()=>runCollarbone(()=>stSud(false)));
+ on("asp",()=>{S.aspects.push({topic:S.topic,sud:v});
+  app.innerHTML=`<div class="card"><h2>🔍 Νέα όψη (Aspect)</h2><p>Κάθε γεγονός έχει πολλά «κομμάτια»: μια εικόνα, έναν ήχο, μια φράση, μια μυρωδιά, ένα συναίσθημα. Όταν ένα πέσει στο 0, ίσως εμφανιστεί κάποιο άλλο. Χτυπάμε το καθένα χωριστά.</p>
+  <label>Τι σε πειράζει τώρα;</label><textarea id="na" placeholder="π.χ. το βλέμμα του όταν έκλεισε την πόρτα"></textarea>
+  <button class="big acc" id="go">Συνέχεια →</button></div>`;
+  $("#go").onclick=()=>{const t=$("#na").value.trim();if(!t)return;S.topic=t;S.round=0;S.emo="";stSud(true)}});
+}
+function finish(complete){
+ const J=LS.get("eft_journal",[]);
+ J.unshift({d:Date.now(),tech:TECH_SESS[S.tech].name,topic:S.aspects.length?S.aspects[0].topic:S.topic,last:S.topic,sud0:S.aspects.length?S.aspects[0].sud??S.sud0:S.sud0,sud:S.sud,rounds:S.history.length,aspects:S.aspects.length,complete});
+ LS.set("eft_journal",J.slice(0,500));
+ if(S.pppId){const L=LS.get("eft_ppp",[]);const it=L.find(x=>x.id===S.pppId);if(it){it.sud=S.sud;if(S.sud===0)it.done=Date.now();LS.set("eft_ppp",L)}}
+ app.innerHTML=`<div class="card center"><h2>${complete?"🌿 Μπράβο":"💾 Αποθηκεύτηκε"}</h2>
+ <p>${esc(S.topic)}</p><p class="big-num">${S.sud0??"–"} → ${S.sud??"–"}</p>
+ <p class="muted">${S.history.length} γύροι${S.aspects.length?` · ${S.aspects.length} όψεις`:""}</p>
+ <div class="tip" style="text-align:left">Η συνεχής δουλειά φέρνει το βαθύ αποτέλεσμα. Ο Craig πρότεινε τη <b>Διαδικασία Προσωπικής Γαλήνης</b>: λίγα συγκεκριμένα γεγονότα κάθε μέρα, για μήνες. Ξανατέσταρε αυτό το θέμα σε μερικές μέρες.</div>
+ <div class="row"><button id="again">👆 Νέα συνεδρία</button><button class="ghost" id="jr">📓 Ημερολόγιο</button></div></div>`;
+ $("#again").onclick=()=>goSession("basic");$("#jr").onclick=()=>show("journal");
+ S=null;
+}
+
+/* ============ ΕΙΔΙΚΟΙ ΟΔΗΓΟΙ ============ */
+function runCollarbone(onDone){
+ const br=[["Ανάπνεε κανονικά","Κανονική αναπνοή"],["Πάρε μισή αναπνοή και κράτα","Μισή εισπνοή, κράτα"],["Γέμισε πλήρως και κράτα","Πλήρης εισπνοή, κράτα"],["Βγάλε τη μισή και κράτα","Μισή εκπνοή, κράτα"],["Άδειασε πλήρως και κράτα","Πλήρης εκπνοή, κράτα"]];
+ const pos=[["Δάχτυλα δεξιού χεριού","στο ΔΕΞΙ σημείο κλείδας"],["Δάχτυλα δεξιού χεριού","στο ΑΡΙΣΤΕΡΟ σημείο κλείδας"],["Αρθρώσεις (κόμπους) δεξιού χεριού","στο ΔΕΞΙ σημείο κλείδας"],["Αρθρώσεις δεξιού χεριού","στο ΑΡΙΣΤΕΡΟ σημείο κλείδας"],["Δάχτυλα αριστερού χεριού","στο ΔΕΞΙ σημείο κλείδας"],["Δάχτυλα αριστερού χεριού","στο ΑΡΙΣΤΕΡΟ σημείο κλείδας"],["Αρθρώσεις αριστερού χεριού","στο ΔΕΞΙ σημείο κλείδας"],["Αρθρώσεις αριστερού χεριού","στο ΑΡΙΣΤΕΡΟ σημείο κλείδας"]];
+ const st=[];pos.forEach((p,pi)=>{st.push({pt:"CB",head:`Θέση ${pi+1}/8`,act:"άγγιξε, μη χτυπάς",text:`${p[0]} ${p[1]}. Με το άλλο χέρι χτύπα συνεχώς το Gamut του χεριού που αγγίζει.`,speak:`Θέση ${pi+1}. ${p[0]} ${p[1]}`,dur:6,noBeat:true});
+  br.forEach(b=>st.push({pt:"GS",act:"χτύπα συνεχώς ~7 φορές",text:`${b[0]} — (${p[0].toLowerCase()} ${p[1]})`,speak:b[1],dur:5}))});
+ runSteps(st,"Collarbone Breathing",ok=>onDone?onDone(ok):techPage("cbb"));
+}
+function runGamutOnly(){runSteps(gamutSteps(),"9 Gamut",()=>techPage("gamut"))}
+function runEyeRoll(){
+ app.innerHTML=`<div class="card"><h2>⬆️ Floor-to-Ceiling Eye Roll</h2><label>Φράση υπενθύμισης (το θέμα σου)</label><input type="text" id="erm" value="αυτό το υπόλοιπο"><button class="big acc" id="go">▶ Ξεκίνα</button></div>`;
+ $("#go").onclick=()=>runEyeRoll2($("#erm").value.trim()||"αυτό");
+}
+function runEyeRoll2(rem){
+ runSteps([{pt:"GS",act:"χτύπα συνεχώς",text:"Κεφάλι ακίνητο. Κοίτα το πάτωμα…",speak:"Κεφάλι ακίνητο. Κοίτα το πάτωμα, και σιγά σιγά ανέβασε τα μάτια μέχρι το ταβάνι, λέγοντας: "+rem,dur:3},
+ {pt:"GS",act:"χτύπα συνεχώς",text:"…και ανέβαινε αργά με τα μάτια μέχρι το ταβάνι, λέγοντας «"+rem+"»",speak:"",dur:8},{head:"Μέτρησε ξανά",text:"Πόσο είναι τώρα;",dur:4}],"Floor-to-Ceiling Eye Roll",()=>techPage("eyeroll"));
+}
+function runQuiet(){
+ const st=[{head:"Ησύχασε",text:"Κάθισε άνετα. Φέρε το θέμα σου απαλά στο μυαλό.",dur:15},{head:"Με αγάπη",text:"Μην πολεμάς το συναίσθημα. Κοίταξέ το με καλοσύνη, σαν να το αφήνεις να φύγει.",dur:30},{head:"Πρόσκληση",text:"Κατά τον Craig: κάλεσε σιωπηλά την εσωτερική σοφία («Αθέατο Θεραπευτή») να το θεραπεύσει. Εσύ απλώς παρατηρείς.",dur:45},{head:"Παρατήρησε",text:"Τι αλλάζει; Στο σώμα, στις σκέψεις, στις εικόνες;",dur:30},{head:"Μέτρησε",text:"Βαθμολόγησε ξανά από 0 έως 10.",dur:5}];
+ runSteps(st,"Ήσυχη πρόσκληση (Optimal EFT)",()=>techPage("optimal"));
+}
+
+/* ============ ΒΙΒΛΙΟΘΗΚΗ ΤΕΧΝΙΚΩΝ ============ */
+const TECH=[
+ {id:"recipe",ic:"🥪",n:"Βασική Συνταγή (Basic Recipe)",tag:"βάση",s:"Η καρδιά του EFT: Setup → Σειρά → 9 Gamut → Σειρά",start:()=>goSession("basic"),
+  b:`<p>Ο Craig την έλεγε «σάντουιτς»: δύο φέτες ψωμί (η Σειρά σημείων) με γέμιση στη μέση (το 9 Gamut).</p>
+  <ol class="steps"><li><b>Διάλεξε θέμα</b> — συγκεκριμένο.</li><li><b>Μέτρησε (SUD 0–10)</b>.</li>
+  <li><b>Setup:</b> πες 3 φορές «Παρόλο που [πρόβλημα], αποδέχομαι βαθιά και ολοκληρωτικά τον εαυτό μου», χτυπώντας το Karate Chop ή τρίβοντας το Sore Spot.</li>
+  <li><b>Σειρά:</b> ~7 χτυπήματα σε κάθε σημείο, λέγοντας τη φράση υπενθύμισης: φρύδι, άκρη ματιού, κάτω από μάτι, κάτω από μύτη, πηγούνι, κλείδα, μασχάλη, κάτω από θηλή, αντίχειρας, δείκτης, μέσος, μικρό δάχτυλο, Karate Chop.</li>
+  <li><b>9 Gamut</b> (βλ. ξεχωριστά).</li><li><b>Σειρά</b> ξανά.</li><li><b>Μέτρησε ξανά.</b> Επόμενοι γύροι: «Παρόλο που έχω ακόμα λίγο…», υπενθύμιση «το υπόλοιπο…».</li></ol>
+  <div class="tip">Αν το Setup σε δυσκολεύει (π.χ. παιδιά), μπορείς να πεις «…είμαι εντάξει» ή «…είμαι καλό παιδί». Η αποδοχή μετράει, όχι οι ακριβείς λέξεις.</div>`},
+ {id:"short",ic:"⚡",n:"Σύντομη Συνταγή (Shortcut)",tag:"βάση",s:"Setup + σημεία από φρύδι ως μασχάλη — η πιο συχνή εκδοχή",start:()=>{goSession("basic")},
+  b:`<p>Με την εμπειρία ο Craig είδε ότι τις περισσότερες φορές αρκούν τα σημεία του προσώπου και του σώματος, χωρίς δάχτυλα και 9 Gamut. Αργότερα πρόσθεσε και την κορυφή του κεφαλιού.</p><ol class="steps"><li>Setup ×3 στο Karate Chop.</li><li>Κορυφή κεφαλής (προαιρετικά) → Φρύδι → Άκρη ματιού → Κάτω από μάτι → Κάτω από μύτη → Πηγούνι → Κλείδα → Μασχάλη.</li><li>Μέτρησε. Αν δεν προχωράς, γύρνα στην Πλήρη Συνταγή.</li></ol>`},
+ {id:"specific",ic:"🎯",n:"Να είσαι Συγκεκριμένος",tag:"αρχή",s:"Τραπέζι και πόδια — το μυστικό της επιτυχίας",
+  b:`<p>Το πιο συχνό λάθος είναι να χτυπάμε σε γενικά θέματα («έχω άγχος», «δεν αξίζω»). Ο Craig τα παρομοίαζε με την <b>επιφάνεια ενός τραπεζιού</b>. Τα <b>πόδια</b> που το κρατούν είναι συγκεκριμένα γεγονότα: «όταν η δασκάλα με γελοιοποίησε μπροστά στην τάξη, στη Β΄ Δημοτικού».</p>
+  <ol class="steps"><li>Ρώτα: «Πότε ένιωσα έτσι; Ποιο συγκεκριμένο γεγονός μου έρχεται;»</li><li>Κάθε γεγονός πρέπει να μπορεί να γίνει μια σύντομη «ταινία» με αρχή και τέλος.</li><li>Χτύπα στο καθένα μέχρι το 0.</li></ol>
+  <div class="tip"><b>Generalization effect:</b> όταν πέσουν αρκετά πόδια (συχνά 5–10 παρόμοια γεγονότα), το τραπέζι καταρρέει και τα υπόλοιπα γεγονότα χάνουν τη φόρτισή τους από μόνα τους.</div>`},
+ {id:"aspects",ic:"🧩",n:"Όψεις (Aspects)",tag:"αρχή",s:"Γιατί κάποια θέματα «επιστρέφουν»",
+  b:`<p>Ένα γεγονός έχει πολλά κομμάτια: την εικόνα, τον θόρυβο, τη μυρωδιά, μια φράση, το συναίσθημα πριν, κατά και μετά, την πεποίθηση που γεννήθηκε. Κάθε κομμάτι είναι μια <b>όψη</b> και θέλει τη δική του δουλειά.</p>
+  <ol class="steps"><li>Όταν η ένταση «αλλάζει χαρακτήρα» (από θυμό σε λύπη, από εικόνα σε ήχο), είναι νέα όψη.</li><li>Γράψε την και χτύπα σε αυτή χωριστά.</li><li>Στο τέλος δοκίμασε όλο το γεγονός ξανά.</li></ol><p>Στη Συνεδρία υπάρχει κουμπί «🔍 Νέα όψη».</p>`},
+ {id:"movie",ic:"🎬",n:"Τεχνική της Ταινίας (Movie)",tag:"γεγονότα",s:"Το γεγονός ως σύντομη ταινία — σταματάς σε κάθε «κορύφωση»",start:()=>goSession("movie"),
+  b:`<ol class="steps"><li>Διάλεξε ένα συγκεκριμένο γεγονός και φτιάξε μια νοερή ταινία λίγων λεπτών.</li><li>Δώσε της <b>τίτλο</b> και μέτρησε την ένταση μόνο από τον τίτλο.</li><li>Χτύπα στον τίτλο μέχρι να πέσει χαμηλά (π.χ. 0–3).</li><li>«Παίξε» την ταινία στο μυαλό από ένα σημείο ΠΡΙΝ συμβεί κάτι δυσάρεστο.</li><li>Μόλις νιώσεις ένταση, <b>σταμάτα</b> και χτύπα σε εκείνο το κομμάτι μέχρι το 0.</li><li>Συνέχισε από εκεί που σταμάτησες. Επανέλαβε μέχρι να δεις όλη την ταινία χωρίς ένταση.</li><li><b>Δοκίμασέ το:</b> ξαναπαίξε την πιο ζωντανά, με ήχους και χρώματα, μεγαλώνοντάς τη. Όποια ένταση βρεις → ξανά χτύπημα.</li></ol>`},
+ {id:"story",ic:"🗣",n:"Πες την Ιστορία (Tell the Story)",tag:"γεγονότα",s:"Η εκδοχή της Ταινίας με διήγηση — για πληρότητα",start:()=>goSession("story"),
+  b:`<p>Όμοια με την Ταινία, αλλά διηγείσαι το γεγονός δυνατά (ή σε κάποιον που σε βοηθά). Ο Craig τη θεωρούσε εργαλείο για <b>πληρότητα</b>: δεν σε αφήνει να προσπεράσεις κομμάτια.</p>
+  <ol class="steps"><li>Μέτρησε την ένταση στη σκέψη να το διηγηθείς. Αν είναι υψηλή, χτύπα πρώτα σε αυτό.</li><li>Ξεκίνα τη διήγηση από ένα ουδέτερο σημείο.</li><li>Στην πρώτη ένδειξη έντασης (φωνή που τρέμει, σφίξιμο) <b>σταμάτα</b> και χτύπα σε εκείνο το κομμάτι.</li><li>Συνέχισε μέχρι να διηγηθείς όλη την ιστορία ήρεμα.</li><li>Διηγήσου την ξανά με περισσότερες λεπτομέρειες για τεστ.</li></ol>`},
+ {id:"tearless",ic:"🕊",n:"Χωρίς Δάκρυα (Tearless Trauma)",tag:"τραύμα",s:"Ήπια προσέγγιση για βαριά γεγονότα — μαντεύεις αντί να ξαναζείς",start:()=>goSession("tearless"),
+  b:`<p>Για γεγονότα που είναι πολύ φορτισμένα για να τα φέρεις ζωντανά στο μυαλό.</p>
+  <ol class="steps"><li>Ονόμασε το γεγονός, <b>χωρίς</b> να το φανταστείς.</li><li><b>Μάντεψε</b> πόση θα ήταν η ένταση αν το φανταζόσουν.</li><li>Χτύπα γύρους («Παρόλο που έχω αυτή τη φόρτιση από [γεγονός]…»), πάντα χωρίς να το φέρνεις στο μυαλό, και ξαναμάντευε μετά από κάθε γύρο.</li><li>Όταν η εκτίμηση πέσει πολύ χαμηλά (μετά από αρκετούς γύρους), φέρε το απαλά στο μυαλό και μέτρησε κανονικά.</li><li>Τελείωσε με την Ταινία για όσα κομμάτια έχουν απομείνει.</li></ol>
+  <div class="warn">Για σοβαρό τραύμα (κακοποίηση, πόλεμο, βία) δούλεψε κατά προτίμηση με εκπαιδευμένο θεραπευτή.</div>`},
+ {id:"sneak",ic:"🐾",n:"Πλησιάζοντας Σιγά-Σιγά",tag:"τραύμα",s:"Χτυπάς στο «δεν θέλω καν να το σκεφτώ»",start:()=>goSession("sneak"),
+  b:`<p>Όταν ένα θέμα είναι τόσο βαρύ που ούτε να το ονομάσεις δεν θέλεις, χτυπάμε πρώτα στην απόσταση: «Παρόλο που δεν θέλω καν να σκεφτώ αυτό το θέμα…», «Παρόλο που φοβάμαι ότι αν το κοιτάξω θα με κατακλύσει…». Λίγοι γύροι έτσι συχνά επιτρέπουν να πλησιάσεις μετά με Χωρίς Δάκρυα ή Ταινία.</p>`},
+ {id:"pain",ic:"🎯",n:"Κυνηγώντας τον Πόνο",tag:"σώμα",s:"Ο σωματικός πόνος μετακινείται — τον ακολουθείς",start:()=>goSession("pain"),
+  b:`<ol class="steps"><li>Περιέγραψε τον πόνο με ακρίβεια: πού, τι είδους, πόσο μεγάλος, τι χρώμα θα είχε.</li><li>Χτύπα γύρους πάνω σε αυτή την περιγραφή.</li><li>Συχνά ο πόνος <b>μετακινείται</b> ή αλλάζει (από κάψιμο σε μούδιασμα). Κυνήγα τον: νέα περιγραφή, νέοι γύροι.</li><li>Ρώτα: «Αν υπήρχε συναισθηματική αιτία σε αυτό, ποια θα ήταν;» και «Πότε ξεκίνησε; Τι γινόταν στη ζωή μου τότε;» Χτύπα στα γεγονότα που έρχονται.</li></ol>
+  <div class="warn">Το EFT δεν αντικαθιστά τον γιατρό. Ο πόνος είναι σήμα — φρόντισε να έχει γίνει ιατρική εκτίμηση.</div>`},
+ {id:"detective",ic:"🕵️",n:"Ερωτήσεις Ντετέκτιβ",tag:"εύρεση",s:"Για να βρεις τα βαθύτερα γεγονότα",
+  b:`<p>Ο Craig θεωρούσε τις καλές ερωτήσεις το «μυστικό όπλο» των καλύτερων. Δοκίμασε:</p>
+  <ol class="steps"><li>Τι σου θυμίζει αυτό; Πότε ξανανιώσες έτσι;</li><li>Ποια είναι η πρώτη φορά που θυμάσαι να ένιωσες έτσι;</li><li>Αν υπήρχε συναισθηματική αιτία σε αυτό το πρόβλημα, ποια θα ήταν; (Μάντεψε.)</li><li>Αν μπορούσες να ξαναζήσεις τη ζωή σου, ποιο πρόσωπο ή γεγονός θα ήθελες να παραλείψεις;</li><li>Ποιο κέρδος μπορεί να έχει το να κρατάς αυτό το πρόβλημα;</li><li>Τι θα άλλαζε αν το πρόβλημα έφευγε αύριο;</li></ol>
+  <p>Κάθε απάντηση → συγκεκριμένο γεγονός → Συνεδρία. Πρόσθεσέ τα στη λίστα Προσωπικής Γαλήνης.</p>`},
+ {id:"ppp",ic:"🌿",n:"Διαδικασία Προσωπικής Γαλήνης",tag:"κεντρική",s:"Η «ραχοκοκαλιά» του Craig: όλα τα γεγονότα, ένα-ένα",start:()=>{show("journal");setTimeout(()=>{const e=$("#pppNew");e&&e.focus()},50)},
+  b:`<p>Ο Craig την έβλεπε ως το κεντρικό εργαλείο για βαθιά, μόνιμη αλλαγή.</p>
+  <ol class="steps"><li>Γράψε μια λίστα με <b>κάθε</b> ενοχλητικό συγκεκριμένο γεγονός που θυμάσαι. Πολλοί βρίσκουν πάνω από 100. Αν κάτι δεν σε πειράζει πια, ίσως να μη χρειάζεται να είναι στη λίστα· γράψ' το όμως αν δεν είσαι σίγουρος.</li><li>Δώσε σε καθένα τίτλο ταινίας και μέτρησε.</li><li>Ξεκίνα από τα πιο μεγάλα «δέντρα».</li><li>Δούλεψε <b>τουλάχιστον ένα γεγονός κάθε μέρα</b> (ο Craig πρότεινε τρία) μέχρι το 0, για περίπου τρεις μήνες.</li><li>Δες πώς αλλάζουν η διάθεση, οι σχέσεις, ακόμα και το σώμα.</li></ol>
+  <p>Στο 📓 <b>Ημερολόγιο</b> θα βρεις τη λίστα σου με κουμπί «👆 Χτύπα» για κάθε γεγονός.</p>`},
+ {id:"pr",ic:"🔄",n:"Ψυχολογική Αντιστροφή & Sore Spot",tag:"εμπόδια",s:"Όταν «δεν δουλεύει»: οι μπαταρίες είναι ανάποδα",
+  b:`<p>Ο Craig χρησιμοποιούσε την εικόνα των <b>μπαταριών που μπήκαν ανάποδα</b>: όσο καλή κι αν είναι η συσκευή, δεν λειτουργεί. Η Ψυχολογική Αντιστροφή είναι ένα εσωτερικό «μπλοκάρισμα» που εμποδίζει την πρόοδο — συχνά επειδή κάποιο κομμάτι μας «ωφελείται» από το πρόβλημα ή φοβάται την αλλαγή.</p>
+  <ol class="steps"><li>Το Setup υπάρχει γι' αυτό τον λόγο: το λες σε κάθε θέμα, για σιγουριά.</li><li>Αν δεν προχωράς: τρίψε το <b>Sore Spot</b> αντί να χτυπάς το Karate Chop, με περισσότερη ένταση στη φωνή.</li><li>Δοκίμασε φράσεις όπως: «Παρόλο που ίσως δεν θέλω να το ξεπεράσω…», «Παρόλο που δεν αξίζω να το ξεπεράσω…», «Παρόλο που δεν είναι ασφαλές να το αφήσω…».</li><li>Αν ένα θέμα κολλάει ενώ άλλα όχι, ίσως υπάρχει κάτι γύρω σου που σε επιβαρύνει (ο Craig το έλεγε «ενεργειακές τοξίνες»: π.χ. άρωμα, κάποια τροφή). Πιες νερό, άλλαξε χώρο, ξαναδοκίμασε.</li></ol>`},
+ {id:"gamut",ic:"👁",n:"Διαδικασία 9 Gamut",tag:"εργαλείο",s:"Μάτια, τραγούδι, μέτρημα — ενώ χτυπάς το Gamut",start:runGamutOnly,
+  b:`<p>Η «γέμιση» του σάντουιτς. Χτυπάς συνεχώς το Gamut Point (ράχη παλάμης, ανάμεσα σε παράμεσο και μικρό) και κάνεις 9 κινήσεις:</p>
+  <ol class="steps">${GAMUT.map(g=>`<li>${esc(g[0])}</li>`).join("")}</ol><p>Η ιδέα: κινείς τα μάτια, τραγουδάς (δεξί ημισφαίριο) και μετράς (αριστερό), ώστε να εμπλακούν διάφορα μέρη του εγκεφάλου.</p>`},
+ {id:"eyeroll",ic:"⬆️",n:"Floor-to-Ceiling Eye Roll",tag:"εργαλείο",s:"Για να κατεβάσεις ένα χαμηλό υπόλοιπο (1–2) στο 0",start:runEyeRoll,
+  b:`<ol class="steps"><li>Χρησιμοποίησέ το όταν η ένταση είναι ήδη χαμηλή (1–2).</li><li>Χτύπα συνεχώς το Gamut Point.</li><li>Κεφάλι ακίνητο, κοίτα το πάτωμα.</li><li>Σε ~6–7 δευτερόλεπτα ανέβασε αργά τα μάτια ως το ταβάνι, λέγοντας τη φράση υπενθύμισης.</li><li>Μέτρησε ξανά.</li></ol>`},
+ {id:"cbb",ic:"🫁",n:"Άσκηση Collarbone Breathing",tag:"εμπόδια",s:"40 συνδυασμοί αφής-αναπνοής, όταν τίποτα δεν προχωράει",start:()=>runCollarbone(),
+  b:`<p>Ο Craig την περιέγραφε ως διόρθωση για μια ειδική ενεργειακή «ανισορροπία» (κάτι σαν μπερδεμένη πολικότητα) που σπάνια εμποδίζει την πρόοδο. Διαρκεί περίπου 2–3 λεπτά.</p>
+  <ol class="steps"><li>Άγγιξε με τα <b>δάχτυλα</b> του δεξιού χεριού το δεξί σημείο της κλείδας.</li><li>Με το αριστερό χέρι χτύπα συνεχώς το Gamut του δεξιού, ενώ κάνεις 5 αναπνοές: κανονική → μισή εισπνοή, κράτα → πλήρης εισπνοή, κράτα → μισή εκπνοή, κράτα → πλήρης εκπνοή, κράτα (~7 χτυπήματα η καθεμία).</li><li>Επανάλαβε με τα δάχτυλα στο αριστερό σημείο κλείδας.</li><li>Ξανά με τις <b>αρθρώσεις</b> (κόμπους) αντί για δάχτυλα, δεξί και αριστερό.</li><li>Άλλαξε χέρια και επανάλαβε όλα τα παραπάνω. Σύνολο 8 θέσεις × 5 αναπνοές.</li></ol>`},
+ {id:"breath",ic:"🌬",n:"Τεχνική της Σφιγμένης Αναπνοής",tag:"σώμα",s:"Μετράς πόσο βαθιά αναπνέεις και χτυπάς μέχρι να ανοίξει",start:()=>goSession("breath"),
+  b:`<ol class="steps"><li>Πάρε 3 βαθιές αναπνοές χωρίς ζόρισμα. Βαθμολόγησε πόσο γεμάτη ήταν η τελευταία (0–10).</li><li>Χτύπα γύρους: «Παρόλο που έχω αυτή τη σφιγμένη αναπνοή…».</li><li>Μετά από κάθε γύρο, 3 ανάσες και νέα βαθμολογία. Συνήθως ανεβαίνει.</li><li>Ρώτα: «Τι με σφίγγει στη ζωή μου;» — συχνά αναδύονται συναισθηματικά θέματα που μπορείς να δουλέψεις μετά.</li></ol>
+  <div class="warn">Δεν είναι για κρίσεις άσθματος ή δύσπνοια. Σε πραγματική δυσκολία αναπνοής καλείς <b>112</b>.</div>`},
+ {id:"borrow",ic:"🤝",n:"Δανεικά Οφέλη (Borrowing Benefits)",tag:"ομάδα",s:"Χτυπάς μαζί με κάποιον άλλον — και ωφελείσαι στο δικό σου",
+  b:`<p>Ο Craig παρατήρησε ότι όποιος παρακολουθεί και χτυπά μαζί με άλλον που κάνει EFT, βλέπει συχνά τη δική του ένταση να πέφτει.</p>
+  <ol class="steps"><li>Διάλεξε ένα δικό σου συγκεκριμένο γεγονός και μέτρησέ το. Μετά άφησέ το στην άκρη.</li><li>Παρακολούθησε μια συνεδρία EFT (βίντεο, ομάδα, φίλο) και χτύπα μαζί, λέγοντας τις δικές τους φράσεις.</li><li>Στο τέλος ξαναμέτρησε το δικό σου γεγονός.</li></ol>
+  <p>Ιδανικό για ζευγάρια ή φίλους: ο ένας δουλεύει το θέμα του, ο άλλος χτυπά μαζί.</p>`},
+ {id:"tail",ic:"🗯",n:"Tail-enders («Ναι, αλλά…»)",tag:"πεποιθήσεις",s:"Οι αντιρρήσεις στους στόχους σου δείχνουν τι να χτυπήσεις",start:()=>goSession("tail"),
+  b:`<p>Από το «Palace of Possibilities» του Craig. Τα tail-enders είναι η φωνή που ακούς στο τέλος μιας επιβεβαίωσης.</p>
+  <ol class="steps"><li>Γράψε έναν στόχο ως επιβεβαίωση: «Αξίζω να κερδίζω καλά χρήματα».</li><li>Πες τον δυνατά και άκου: «Ναι, αλλά στην οικογένειά μας κανείς δεν τα κατάφερε…»</li><li>Γράψε κάθε αντίρρηση. Αυτοί είναι οι τοίχοι σου.</li><li>Χτύπα σε καθεμία, και ψάξε τα γεγονότα που τη «χάραξαν» (Ντετέκτιβ).</li></ol>`},
+ {id:"walls",ic:"🧱",n:"Τα Γραμμένα στους Τοίχους",tag:"πεποιθήσεις",s:"Περιοριστικές πεποιθήσεις — πώς γράφτηκαν, πώς σβήνουν",
+  b:`<p>Ο Craig έλεγε ότι ζούμε μέσα σε ένα παλάτι δυνατοτήτων, αλλά βλέπουμε μόνο τα δωμάτια που μας έδειξαν. Στους τοίχους έχουν γραφτεί πεποιθήσεις («δεν είμαι καλός στα μαθηματικά», «τα λεφτά είναι βρόμικα») από γονείς, δασκάλους και εμπειρίες.</p>
+  <ol class="steps"><li>Γράψε 5–10 φράσεις που λες για τον εαυτό σου.</li><li>Για καθεμία: ποιος/πότε την «έγραψε»; Βρες συγκεκριμένα γεγονότα.</li><li>Χτύπα στα γεγονότα (Ταινία). Όταν αδειάσουν, η πεποίθηση συνήθως χαλαρώνει μόνη της.</li><li>Έλεγξε με την ερώτηση: «Πόσο αληθινό μου φαίνεται τώρα (0–10);»</li></ol>`},
+ {id:"test",ic:"✅",n:"Τέσταρε τα Αποτελέσματα",tag:"αρχή",s:"Μην πιστεύεις το 0 μέχρι να προσπαθήσεις να το χαλάσεις",
+  b:`<ol class="steps"><li>Φέρε το γεγονός ζωντανά στο μυαλό, με όλες τις αισθήσεις.</li><li>Προσπάθησε <b>επίτηδες</b> να ξαναθυμώσεις, να ξαναφοβηθείς.</li><li>Αν είναι ασφαλές, δοκίμασε στην πράξη (π.χ. φοβία ύψους: κοίτα από ένα μπαλκόνι).</li><li>Ό,τι εμφανιστεί είναι νέα όψη → χτύπα.</li><li>Ξανατέσταρε σε μέρες ή εβδομάδες.</li></ol>`},
+ {id:"everything",ic:"🌍",n:"Δοκίμασέ το σε Όλα",tag:"αρχή",s:"Το μότο του Craig: «Try it on everything»",
+  b:`<p>Ο Craig ενθάρρυνε να δοκιμάζεις το EFT σε κάθε τι: φόβους, θυμούς, λαχτάρες (τσιγάρο, γλυκό), αϋπνία, άγχος παράστασης, αθλητική απόδοση, σωματικές ενοχλήσεις — <b>πάντα μαζί με</b> την κατάλληλη ιατρική φροντίδα.</p><p>Κάποια θέματα λύνονται σε ένα λεπτό («θαύματα του ενός λεπτού»)· άλλα είναι σαν κρεμμύδι με πολλές στρώσεις και θέλουν υπομονή.</p>`},
+ {id:"kids",ic:"🧒",n:"EFT για Παιδιά",tag:"οικογένεια",s:"Απλές λέξεις, παιχνίδι, ο γονιός μπορεί να χτυπά",
+  b:`<ol class="steps"><li>Εξήγησέ το σαν παιχνίδι: «Θα χτυπήσουμε τα μαγικά κουμπάκια».</li><li>Setup απλό: «Παρόλο που φοβάμαι το σκοτάδι, είμαι ένα υπέροχο παιδί».</li><li>Για ένταση ζήτα να δείξει με τα χέρια «πόσο μεγάλο».</li><li>Ο γονιός μπορεί να χτυπά τα σημεία στο παιδί, απαλά.</li><li>Χτύπα κι εσύ για τον εαυτό σου («Παρόλο που ανησυχώ για το παιδί μου…») — τα παιδιά νιώθουν την ηρεμία μας.</li></ol>`},
+ {id:"self",ic:"🔬",n:"EFT σε Βάθος στον Εαυτό σου",tag:"κεντρική",s:"Πρόγραμμα αυτοθεραπείας",
+  b:`<ol class="steps"><li>Κάθε πρωί: 2 λεπτά Σύντομη Συνταγή σε ό,τι σε απασχολεί σήμερα.</li><li>Κάθε μέρα: 1–3 γεγονότα από τη λίστα Προσωπικής Γαλήνης.</li><li>Όταν κάτι σε «ενεργοποιεί» μέσα στη μέρα: σημείωσέ το και χτύπα όσο πιο γρήγορα μπορείς.</li><li>Κάθε βράδυ: ένας γύρος στο πιο έντονο της μέρας.</li><li>Κάθε εβδομάδα: κοίτα το Ημερολόγιο — τι έπεσε στο 0; Τι επανέρχεται; (→ Ντετέκτιβ.)</li></ol>`},
+ {id:"optimal",ic:"✨",n:"Optimal EFT (Αθέατος Θεραπευτής)",tag:"εξέλιξη",s:"Η μεταγενέστερη, χωρίς χτύπημα, πνευματική εξέλιξη του Craig",start:runQuiet,
+  b:`<p>Αργότερα ο Craig παρουσίασε το <b>Optimal EFT</b>, που δεν χρησιμοποιεί χτύπημα. Στη δική του διατύπωση, ο θεραπευτής ηρεμεί, φέρνει το θέμα στο μυαλό με αγάπη και «προσκαλεί» μια εσωτερική θεραπευτική σοφία (τον «Αθέατο Θεραπευτή») να το επιλύσει, ενώ ο ίδιος απλώς παρατηρεί. Μιλούσε επίσης για τον «Φύλακα της Πύλης», το κομμάτι μας που καθορίζει πόση αλλαγή είμαστε έτοιμοι να δεχτούμε.</p>
+  <p>Συνεχίζει να χρησιμοποιεί τη Διαδικασία Προσωπικής Γαλήνης.</p>
+  <p class="muted">Η εφαρμογή προσφέρει έναν απλό οδηγό ήσυχης πρόσκλησης περίπου 2 λεπτών. Για την πλήρη προσέγγιση δες το δωρεάν υλικό του Craig (emofree.com).</p>`}
+];
+function techList(){
+ app.innerHTML=`<div class="card"><h2>🧰 Όλες οι τεχνικές</h2><p class="muted">Πάτα μια τεχνική για οδηγίες. Όπου υπάρχει ▶ μπορεί να σε καθοδηγήσει βήμα-βήμα.</p>
+ <div class="tlist">${TECH.map(t=>`<div class="t" data-id="${t.id}"><div class="ic">${t.ic}</div><div><b>${esc(t.n)}<span class="tag">${t.tag}</span>${t.start?" ▶":""}</b><small>${esc(t.s)}</small></div></div>`).join("")}</div></div>`;
+ document.querySelectorAll(".tlist .t").forEach(e=>e.onclick=()=>techPage(e.dataset.id));
+}
+function techPage(id){
+ stopRun();setNav("tech");const t=TECH.find(x=>x.id===id);
+ app.innerHTML=`<div class="card"><button class="ghost" id="bk">← Τεχνικές</button><h2 style="margin-top:10px">${t.ic} ${esc(t.n)}</h2>${t.b}
+ ${t.start?`<button class="big acc" id="st">▶ Ξεκίνα με οδηγό</button>`:""}</div>`;
+ $("#bk").onclick=techList;if(t.start)$("#st").onclick=t.start;window.scrollTo(0,0);
+}
+
+/* ============ ΣΗΜΕΙΑ ============ */
+function pointsPage(sel){
+ const order=["KC","SS","TOH","EB","SE","UE","UN","CH","CB","UA","BN","TB","IF","MF","BF","GS"];sel=sel||"EB";
+ app.innerHTML=`<div class="card center"><div style="max-width:280px;margin:0 auto">${figSVG(sel)}</div>
+ <div class="ptname" style="font-size:20px;font-weight:800;color:var(--pri)">${esc(P[sel].g)} <span class="muted">(${esc(P[sel].n)})</span></div>
+ <p style="text-align:left">${esc(P[sel].loc)}</p></div>
+ <div class="card"><h2>📍 Τα σημεία</h2><p class="muted">Χτύπα με τις άκρες 2 δαχτύλων, σταθερά αλλά απαλά, περίπου 7 φορές. Μπορείς να χρησιμοποιείς όποια πλευρά του σώματος θέλεις.</p>
+ <div class="pgrid">${order.map(k=>`<div class="pitem" data-k="${k}"><span class="code">${k}</span><div><b>${esc(P[k].g)}</b><br><small class="muted">${esc(P[k].n)}</small></div></div>`).join("")}</div></div>`;
+ document.querySelectorAll(".pitem").forEach(e=>e.onclick=()=>{pointsPage(e.dataset.k);window.scrollTo(0,0)});
+}
+
+/* ============ ΗΜΕΡΟΛΟΓΙΟ & PPP ============ */
+function journalPage(){
+ const J=LS.get("eft_journal",[]),L=LS.get("eft_ppp",[]);
+ const open=L.filter(x=>!x.done).sort((a,b)=>(b.sud??0)-(a.sud??0)),done=L.filter(x=>x.done);
+ const today=new Date().toDateString();const todayN=J.filter(j=>new Date(j.d).toDateString()===today).length;
+ app.innerHTML=`<div class="card"><h2>🌿 Λίστα Προσωπικής Γαλήνης</h2>
+ <p class="muted">Γράψε κάθε ενοχλητικό συγκεκριμένο γεγονός ως τίτλο ταινίας. Δούλεψε τα μεγαλύτερα πρώτα, τουλάχιστον ένα την ημέρα. Σήμερα: <b>${todayN}</b> συνεδρίες.</p>
+ <div class="row"><input type="text" id="pppNew" placeholder="π.χ. «Το χαστούκι στην αυλή, 1988»" style="flex:3"><button id="pppAdd" style="flex:1">＋</button></div>
+ <div id="pppSud" class="hidden"><label>Ένταση τώρα (0–10)</label>${sudPicker("ps",null)}</div>
+ <div style="margin-top:10px">${open.map(x=>`<div class="jitem"><b>${esc(x.t)}</b> <span class="tag">SUD ${x.sud??"?"}</span>
+  <div class="row" style="margin-top:6px"><button data-tap="${x.id}">👆 Χτύπα</button><button class="ghost" data-done="${x.id}">✓ Είναι 0</button><button class="ghost" data-del="${x.id}">🗑</button></div></div>`).join("")||`<p class="muted">Η λίστα είναι άδεια.</p>`}</div>
+ ${done.length?`<h3>✅ Ολοκληρωμένα (${done.length})</h3>${done.map(x=>`<div class="muted">• ${esc(x.t)}</div>`).join("")}`:""}</div>
+ <div class="card"><h2>📓 Συνεδρίες</h2>
+ ${J.length?J.slice(0,60).map(j=>{const d=new Date(j.d);const good=j.tech.includes("Αναπνοή")?j.sud>j.sud0:j.sud<j.sud0;return `<div class="jitem"><b>${esc(j.topic)}</b>${j.last&&j.last!==j.topic?`<br><small class="muted">τελευταία όψη: ${esc(j.last)}</small>`:""}<br>
+ <small class="muted">${d.toLocaleDateString("el-GR")} ${d.toLocaleTimeString("el-GR",{hour:"2-digit",minute:"2-digit"})} · ${esc(j.tech)} · ${j.rounds} γύροι</small><br>
+ <span class="delta ${good?"good":""}">${j.sud0??"–"} → ${j.sud??"–"}</span> ${j.complete?"✅":""}</div>`}).join(""):`<p class="muted">Δεν υπάρχουν ακόμα συνεδρίες.</p>`}
+ <div class="row" style="margin-top:10px"><button class="ghost" id="exp">📋 Αντιγραφή όλων</button><button class="ghost" id="clr">🧹 Καθαρισμός</button></div><textarea id="expBox" class="hidden" style="margin-top:8px;min-height:140px" readonly></textarea></div>`;
+ let newSud=null;
+ $("#pppNew").oninput=()=>$("#pppSud").classList.toggle("hidden",!$("#pppNew").value.trim());
+ bindSud("ps",n=>newSud=n);
+ $("#pppAdd").onclick=()=>{const t=$("#pppNew").value.trim();if(!t)return;const L2=LS.get("eft_ppp",[]);L2.push({id:Date.now().toString(36),t,sud:newSud,added:Date.now()});LS.set("eft_ppp",L2);journalPage()};
+ document.querySelectorAll("[data-tap]").forEach(b=>b.onclick=()=>{const it=LS.get("eft_ppp",[]).find(x=>x.id===b.dataset.tap);goSession("ppp",it.t,it.id)});
+ document.querySelectorAll("[data-done]").forEach(b=>b.onclick=()=>{const L2=LS.get("eft_ppp",[]);const it=L2.find(x=>x.id===b.dataset.done);it.done=Date.now();it.sud=0;LS.set("eft_ppp",L2);journalPage()});
+ document.querySelectorAll("[data-del]").forEach(b=>b.onclick=()=>{if(b.dataset.c!=="1"){b.dataset.c="1";b.textContent="Σίγουρα;";return}LS.set("eft_ppp",LS.get("eft_ppp",[]).filter(x=>x.id!==b.dataset.del));journalPage()});
+ $("#exp").onclick=()=>{const txt=J.map(j=>`${new Date(j.d).toLocaleString("el-GR")} | ${j.tech} | ${j.topic} | ${j.sud0}→${j.sud}`).join("\n")+"\n\nΛΙΣΤΑ:\n"+LS.get("eft_ppp",[]).map(x=>`${x.done?"✓":"•"} ${x.t} (${x.sud??"?"})`).join("\n");
+  const box=$("#expBox");box.classList.remove("hidden");box.value=txt;box.select();
+  try{navigator.clipboard.writeText(txt).then(()=>{$("#exp").textContent="✅ Αντιγράφηκε"},()=>{})}catch(e){}};
+ $("#clr").onclick=e=>{const b=e.target;if(b.dataset.c!=="1"){b.dataset.c="1";b.textContent="⚠️ Πάτα ξανά για διαγραφή όλων";return}LS.set("eft_journal",[]);journalPage()};
+}
+
+/* ============ ΑΡΧΗ ============ */
+function homePage(){
+ const J=LS.get("eft_journal",[]),L=LS.get("eft_ppp",[]);
+ app.innerHTML=`<div class="card"><h2>Καλώς ήρθες 🌊</h2>
+ <p>Το <b>EFT (Emotional Freedom Techniques)</b> δημιουργήθηκε από τον Gary Craig τη δεκαετία του 1990. Συνδυάζει απαλό χτύπημα σε σημεία του προσώπου και του σώματος με την εστίαση σε κάτι που σε ενοχλεί. Ο Craig το συνόψιζε έτσι: τα αρνητικά συναισθήματα συνδέονται με μια διαταραχή στο ενεργειακό σύστημα του σώματος, και το χτύπημα βοηθά να αποκατασταθεί η ισορροπία.</p>
+ <button class="big acc" id="h1">👆 Ξεκίνα συνεδρία (με οδηγό)</button>
+ <button class="big" id="h2">⚡ Γρήγορη ηρεμία — 1 γύρος</button>
+ <button class="big ghost" id="h3">🤔 Δεν ξέρω από πού να ξεκινήσω</button></div>
+ <div class="card"><h2>Πώς δουλεύει — σε 4 βήματα</h2>
+ <ol class="steps"><li><b>Διάλεξε</b> κάτι συγκεκριμένο.</li><li><b>Μέτρησε</b> από 0 έως 10.</li><li><b>Χτύπα</b> τα σημεία λέγοντας τη φράση (η εφαρμογή σε καθοδηγεί με εικόνα, φωνή και ρυθμό).</li><li><b>Ξαναμέτρησε</b> και συνέχισε μέχρι το 0.</li></ol>
+ <div class="row"><div class="center" style="flex:1"><div class="big-num">${J.length}</div><small class="muted">συνεδρίες</small></div><div class="center" style="flex:1"><div class="big-num">${L.filter(x=>x.done).length}/${L.length}</div><small class="muted">λίστα γαλήνης</small></div></div></div>
+ <div class="card"><h2>⚙️ Ρυθμίσεις</h2>
+ <label>Χρόνος ανά σημείο: <b id="dv">${SET.dur}</b> δευτ.</label><input type="range" id="dur" min="3" max="12" value="${SET.dur}" style="width:100%">
+ <div class="row" style="margin-top:8px"><button class="${SET.voice?"":"ghost"}" id="vo">🔈 Φωνή ${SET.voice?"ON":"OFF"}</button><button class="${SET.sound?"":"ghost"}" id="so">🎵 Ρυθμός ${SET.sound?"ON":"OFF"}</button><button class="${SET.top?"":"ghost"}" id="tp">🙆 Κορυφή ${SET.top?"ON":"OFF"}</button></div>
+ <label>Φράση αποδοχής</label><select id="acc">${["αποδέχομαι βαθιά και ολοκληρωτικά τον εαυτό μου","αγαπώ και αποδέχομαι τον εαυτό μου","είμαι εντάξει","είμαι ένα υπέροχο παιδί","επιλέγω να με αποδεχτώ όπως είμαι"].map(a=>`<option${a===SET.accept?" selected":""}>${a}</option>`).join("")}</select>
+ ${"speechSynthesis"in window&&!elVoice?`<p class="muted">Αν η φωνή δεν μιλά ελληνικά, εγκατάστησε ελληνική φωνή στις ρυθμίσεις της συσκευής (iPhone: Ρυθμίσεις → Προσβασιμότητα → Εκφώνηση περιεχομένου → Φωνές → Ελληνικά).</p>`:""}</div>
+ <div class="card"><h2>⚠️ Σημαντικό</h2>
+ <p style="font-size:14.5px">Το EFT είναι εργαλείο αυτοβοήθειας και <b>δεν αντικαθιστά</b> γιατρό, ψυχίατρο ή ψυχοθεραπευτή. Η επιστημονική τεκμηρίωση ως προς τον μηχανισμό του είναι αμφιλεγόμενη, αν και πολλοί αναφέρουν ανακούφιση. Για σοβαρό τραύμα, κατάθλιψη ή σωματικά συμπτώματα, ζήτα επαγγελματική βοήθεια. Αν η ένταση γίνει υπερβολική, σταμάτα, ανάπνευσε και χτύπα απλώς τα σημεία χωρίς λόγια.</p>
+ <p style="font-size:14.5px">Σε κρίση: <b>112</b> · Γραμμή Παρέμβασης για την Αυτοκτονία: <b>1018</b>.</p>
+ <p class="muted">Η εφαρμογή βασίζεται στις δημοσιευμένες τεχνικές του Gary Craig (emofree.com). Δεν είναι επίσημο προϊόν του, ούτε έχει εγκριθεί από τον ίδιο.</p></div>`;
+ $("#h1").onclick=()=>goSession("basic");
+ $("#h2").onclick=()=>{newSession("basic","αυτό που νιώθω τώρα");S.sud0=S.sud=null;setNav("session");
+  app.innerHTML=`<div class="card"><h2>⚡ Γρήγορη ηρεμία</h2><label>Με μια λέξη, τι νιώθεις;</label><input type="text" id="q" placeholder="π.χ. άγχος για αύριο"><label>Πόσο έντονο (0–10);</label>${sudPicker("qs",null)}<button class="big acc" id="go">▶ Πάμε</button></div>`;
+  let v=5;bindSud("qs",n=>v=n);$("#go").onclick=()=>{S.topic=$("#q").value.trim()||"αυτό που νιώθω τώρα";S.sud0=S.sud=v;S.phrase=setupPhrase();S.rem=reminder();runRound()}};
+ $("#h3").onclick=()=>techPage("detective");
+ $("#dur").oninput=e=>{SET.dur=+e.target.value;$("#dv").textContent=SET.dur;saveSet()};
+ $("#vo").onclick=()=>{SET.voice=!SET.voice;saveSet();homePage()};
+ $("#so").onclick=()=>{SET.sound=!SET.sound;saveSet();homePage()};
+ $("#tp").onclick=()=>{SET.top=!SET.top;saveSet();homePage()};
+ $("#acc").onchange=e=>{SET.accept=e.target.value;saveSet()};
+}
+
+/* ============ ΠΛΟΗΓΗΣΗ ============ */
+function setNav(v){document.querySelectorAll("#nav button").forEach(b=>b.classList.toggle("on",b.dataset.v===v))}
+function show(v){stopRun();setNav(v);window.scrollTo(0,0);
+ if(v==="home")homePage();else if(v==="session"){if(S&&S.topic)stTopic();else goSession("basic")}else if(v==="tech")techList();else if(v==="points")pointsPage();else if(v==="journal")journalPage()}
+document.querySelectorAll("#nav button").forEach(b=>b.onclick=()=>show(b.dataset.v));
+homePage();
+if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
+</script>
+</body>
+</html>
