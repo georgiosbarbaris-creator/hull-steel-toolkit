@@ -97,8 +97,8 @@ input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:
   <div class="row" style="margin:0 0 8px"><button class="btn" id="xZip" style="flex:1">🗂 Φωτογραφίες + φωνητικά (ZIP)</button></div>
   <button class="btn big mic" id="vVoice" style="margin-bottom:8px">🎙 Γρήγορο εύρημα — μίλα τώρα, γράψε μετά</button>
   <div class="lists" id="lsts"></div>
-  <div class="selbar hide" id="selbar"><b id="selN" style="flex:1">0 επιλεγμένα</b><button id="selMv">➡ Μεταφορά</button><button id="selCp">⧉ Αντιγραφή</button><button id="selX">✕</button></div>
-  <div class="row" style="margin:0 0 6px"><button class="btn sm p" id="mvTop" style="flex:1">➡ Μετακίνηση σε άλλη λίστα</button><button class="btn sm" id="cpTop">⧉ Αντιγραφή</button></div>
+  <div class="selbar hide" id="selbar"><b id="selN" style="flex:1">0 επιλεγμένα</b><button id="selMv">➡ Μεταφορά</button><button id="selCp">⧉ Αντιγραφή</button><button id="selEd">✎ Αλλαγή</button><button id="selX">✕</button></div>
+  <div class="row" style="margin:0 0 6px"><button class="btn sm p" id="mvTop" style="flex:1">➡ Μετακίνηση σε άλλη λίστα</button><button class="btn sm" id="edTop">✎ Αλλαγή όλων</button><button class="btn sm" id="cpTop">⧉ Αντιγραφή</button></div>
   <div class="chips" id="flt"></div>
   <input id="q" placeholder="🔍 αναζήτηση" style="margin-bottom:4px">
   <div id="iList"></div>
@@ -159,6 +159,9 @@ input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:
 </section>
 </main>
 <button class="fab hide" id="fab">+</button>
+<div class="mdl hide" id="bed"><div class="card"><h2 id="bedT" style="margin-top:0">✎ Αλλαγή όλων</h2><p class="note" id="bedN"></p>
+  <label>Responsible<select id="bedR"></select></label><label>Area<select id="bedA"></select></label><label>Phase<select id="bedP"></select></label>
+  <div class="row" style="margin-top:12px"><button class="btn p" id="bedGo" style="flex:1">✔ Εφαρμογή</button><button class="btn" id="bedX">Άκυρο</button></div></div></div>
 <div class="mdl hide" id="mdl"><div class="card"><h2 id="mTtl">Μεταφορά</h2>
   <label>Πλοίο<select id="mV"></select></label>
   <label style="margin-top:8px">Λίστα / Task<select id="mL"></select></label>
@@ -462,6 +465,20 @@ async function exportZip(btn,vids,lid,label){const t=btn.textContent;btn.disable
   catch(x){toast("Σφάλμα: "+(x.message||x));}finally{btn.disabled=false;btn.textContent=t;}}
 $("#xZip").onclick=e=>exportZip(e.currentTarget,[cv],cl,(V()||{}).name+(cl==="all"?"":"_"+lName(cv,cl)));
 $("#zipAll").onclick=e=>exportZip(e.currentTarget,S.v.map(v=>v.id),null,"ALL");
+
+/* ---------- bulk edit (responsible / area / phase) ---------- */
+let BED=null;const KEEP='<option value="">— χωρίς αλλαγή —</option>';
+function openBulk(){const ids=sel&&sel.size?[...sel]:vItems().map(i=>i.id);if(!ids.length){toast("Δεν υπάρχουν δουλειές");return;}BED=ids;
+  $("#bedN").textContent=sel&&sel.size?`${ids.length} επιλεγμένες δουλειές`:`Όλες οι δουλειές της λίστας «${cl==="all"?"Όλες":lName(cv,cl)}» (${ids.length})`;
+  $("#bedR").innerHTML=KEEP+["Crew","Yard","Maker / Service","Office"].map(x=>`<option>${x}</option>`).join("");
+  $("#bedA").innerHTML=KEEP+AREAS.map(a=>`<option value="${a[0]}">${a[1]}</option>`).join("");
+  $("#bedP").innerHTML=KEEP+PHASES.map(x=>`<option>${x}</option>`).join("");$("#bed").classList.remove("hide");}
+$("#edTop").onclick=openBulk;$("#selEd").onclick=openBulk;$("#bedX").onclick=()=>{$("#bed").classList.add("hide");BED=null;};
+$("#bedGo").onclick=()=>{const r=$("#bedR").value,a=$("#bedA").value,p=$("#bedP").value;if(!r&&!a&&!p){toast("Διάλεξε τι αλλάζει");return;}let n=0;
+  for(const id of BED||[]){const i=S.it.find(x=>x.id===id);if(!i)continue;const ch=[];
+    if(r&&i.resp!==r){ch.push(`Resp ${i.resp}→${r}`);i.resp=r;}if(a&&i.area!==a){ch.push(`Area ${(AN[i.area]||"").replace(/^\S+\s/,"")}→${AN[a].replace(/^\S+\s/,"")}`);i.area=a;}
+    if(p&&i.phase!==p){ch.push(`Phase ${i.phase}→${p}`);i.phase=p;}if(ch.length){(i.log=i.log||[]).push({t:today(),x:ch.join(", ")});n++;}}
+  save();$("#bed").classList.add("hide");BED=null;sel=null;rVes();toast(`✔ Άλλαξαν ${n} δουλειές`,3000);};
 
 /* ---------- lists / tasks: move & copy ---------- */
 let MV=null;
