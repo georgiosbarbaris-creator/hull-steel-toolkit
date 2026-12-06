@@ -386,16 +386,25 @@ $("#xPdf").onclick=async e=>{const b=e.currentTarget,tx=b.textContent;b.disabled
         [i.no,(i.prio!=="Normal"?`[${i.prio}] `:"")+(i.en||i.title||"[voice note — to be written]"),AN[i.area].replace(/^\S+\s/,""),i.resp,fd(i.given),fd(i.due)+(s==="ov"?" ⚠":""),i.st==="In progress"?"In prog.":i.st].forEach((t,ci)=>{
           g.fillStyle=ci===5&&s==="ov"?"#c0392b":ci===6&&i.st==="Done"?"#1d7a46":"#14231f";g.fillText(fit(t,cols[ci][1]-10),x,y);x+=cols[ci][1];});y+=34;});y+=20;}
     ep();
-    // detail pages with photos (open items first, then done) – 2 per page
-    let slot=0;for(const i of [...op,...dn].filter(i=>i.photos.length||i.after.length)){if(slot===0)np();const top=130+slot*800;g.strokeStyle="#d4ddda";g.lineWidth=2;g.strokeRect(M,top,W-2*M,770);
-      g.fillStyle="#123b3a";g.font=`bold 26px ${Fn}`;g.fillText(fit(`#${i.no}  ${i.title}`,W-2*M-40),M+20,top+42);g.font=`17px ${Fn}`;g.fillStyle="#555";
-      g.fillText(fit(`${AN[i.area].replace(/^\S+\s/,"")} · ${i.phase} · ${i.resp} · ${i.prio} · Given ${fd(i.given)} · Due ${fd(i.due)} · ${i.st}${i.closed?" "+fd(i.closed):""}`,W-2*M-40),M+20,top+72);
-      g.fillStyle="#14231f";g.font=`17px ${Fn}`;g.fillText(fit(i.en||i.desc,W-2*M-40),M+20,top+100);
-      const sets=[["BEFORE",i.photos.slice(0,2)],["AFTER",i.after.slice(0,2)]].filter(s=>s[1].length);const bw=(W-2*M-40-20*(sets.length-1))/sets.length;let x=M+20;
-      for(const [lab,ks] of sets){g.fillStyle=lab==="AFTER"?"#1d7a46":"#c0392b";g.font=`bold 18px ${Fn}`;g.fillText(lab,x,top+140);const ih=(600-10*(ks.length-1))/ks.length;let yy=top+152;
-        for(const k of ks){const d=await IDB.get(k);if(d){const im=await loadImg(d),s=Math.min(bw/im.width,ih/im.height);g.drawImage(im,x,yy,im.width*s,im.height*s);}yy+=ih+10;}x+=bw+20;}
-      slot++;if(slot===2){ep(.6);slot=0;}}
-    if(slot)ep(.6);await shareFile(new Blob([makePdf(pages)],{type:"application/pdf"}),`${v.name}${lTitle()}_Job_Order_List_${today()}.pdf`.replace(/\s+/g,"_"));}
+    // detail pages: ALL photos of every item, numbered, 2 per row, flowing over pages
+    const CW=(W-2*M-60)/2,CH=430,TOP=130,BOT=H-60;let open=false;
+    const nb=()=>{if(open)ep(.6);np();open=true;y=TOP;};
+    const ihead=(i,cont)=>{g.fillStyle="#123b3a";g.font=`bold 26px ${Fn}`;g.fillText(fit(`#${i.no}  ${i.en||i.title||""}${cont?"  (cont.)":""}`,W-2*M-40),M+20,y+32);
+      if(!cont){g.font=`17px ${Fn}`;g.fillStyle="#555";g.fillText(fit(`${AN[i.area].replace(/^\S+\s/,"")} · ${i.phase} · ${i.resp} · ${i.prio} · Given ${fd(i.given)} · Due ${fd(i.due)} · ${i.st}${i.closed?" "+fd(i.closed):""} · Photos: before ${i.photos.length}${i.after.length?" / after "+i.after.length:""}`,W-2*M-40),M+20,y+60);
+        g.fillStyle="#14231f";g.fillText(fit(i.en||i.desc||"",W-2*M-40),M+20,y+86);y+=104;}else y+=48;};
+    for(const i of [...op,...dn].filter(i=>i.photos.length||i.after.length)){
+      const ph=[...i.photos.map((k,n)=>["BEFORE",n+1,i.photos.length,k]),...i.after.map((k,n)=>["AFTER",n+1,i.after.length,k])];
+      if(!open||y+104+CH>BOT)nb();else{g.strokeStyle="#c9d6d2";g.lineWidth=2;g.beginPath();g.moveTo(M,y);g.lineTo(W-M,y);g.stroke();y+=14;}
+      ihead(i,false);
+      for(let r=0;r<ph.length;r+=2){if(y+CH>BOT){nb();ihead(i,true);}
+        for(let cI=0;cI<2&&r+cI<ph.length;cI++){const [lab,n,tot,k]=ph[r+cI],x=M+20+cI*(CW+20);
+          g.strokeStyle="#d4ddda";g.lineWidth=1;g.strokeRect(x,y,CW,CH-40);
+          const d=await IDB.get(k).catch(()=>null);if(d){const im=await loadImg(d),sc=Math.min((CW-8)/im.width,(CH-48)/im.height),iw=im.width*sc,ih=im.height*sc;g.drawImage(im,x+(CW-iw)/2,y+4+(CH-48-ih)/2,iw,ih);}
+          g.fillStyle=lab==="AFTER"?"#1d7a46":"#c0392b";g.fillRect(x,y,150,30);g.fillStyle="#fff";g.font=`bold 18px ${Fn}`;g.fillText(`${lab} ${n}/${tot}`,x+8,y+22);
+          g.fillStyle="#555";g.font=`15px ${Fn}`;g.fillText(`#${i.no} · ${lab.toLowerCase()} ${n}`,x+4,y+CH-18);}
+        y+=CH;}
+      y+=10;}
+    if(open)ep(.6);await shareFile(new Blob([makePdf(pages)],{type:"application/pdf"}),`${v.name}${lTitle()}_Job_Order_List_${today()}.pdf`.replace(/\s+/g,"_"));}
   catch(x){toast("Σφάλμα PDF");}b.disabled=false;b.textContent=tx;};
 
 /* ---------- voice + Claude EN (shared key with RISQ app) ---------- */
