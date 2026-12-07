@@ -537,18 +537,20 @@ if(SET.sessMode===undefined)SET.sessMode="ask";
 function chooser(topic){
  stopRun();setNav("session");CUR="session";window.scrollTo(0,0);
  app.innerHTML=`<div class="card"><h2>🧭 ${L("Πώς θέλεις να δουλέψεις σήμερα;","How would you like to work today?")}</h2>
- <p class="muted">${L("Και οι δύο είναι επίσημες μορφές του EFT του Gary Craig. Μετράς 0-10 πριν και μετά, και στις δύο.","Both are official forms of Gary Craig's EFT. You rate 0-10 before and after in both.")}</p>
- <button class="big acc" id="cTap">👆 ${L("Κλασικό EFT με χτύπημα","Classic EFT with tapping")}<small style="display:block;font-weight:500;opacity:.85;font-size:13px">${L("Gold Standard: φράσεις, σημεία, ρυθμός. Πρακτικό, σωματικό, χωρίς πνευματικό πλαίσιο.","Gold Standard: statements, points, rhythm. Practical, physical, no spiritual framing.")}</small></button>
- <button class="big" id="cOpt" style="background:linear-gradient(135deg,#5b3f8c,#8a63b8);color:#fff">✨ Optimal EFT<small style="display:block;font-weight:500;opacity:.85;font-size:13px">${L("Χωρίς χτύπημα: ησυχία, αγάπη και πρόσκληση στον «Αθέατο Θεραπευτή». Πνευματικό πλαίσιο.","No tapping: stillness, love and an invitation to the \"Unseen Therapist\". Spiritual framing.")}</small></button>
+ <p class="muted">${L("Δύο μορφές του EFT του Gary Craig, με διαφορετικό χαρακτήρα. Και στις δύο μετράς την ένταση 0-10 πριν και μετά.","Two forms of Gary Craig's EFT, with different characters. In both you rate intensity 0-10 before and after.")}</p>
+ <button class="big acc" id="cTap">👆 ${L("Κλασικό EFT (κλινικό)","Classic EFT (clinical)")}<small style="display:block;font-weight:500;opacity:.9;font-size:13px">${L("Δομημένο πρωτόκολλο: συγκεκριμένο θέμα, φράση αποδοχής, χτύπημα σημείων, μέτρηση, τεστ. Η μορφή με ερευνητική τεκμηρίωση.","Structured protocol: specific issue, acceptance statement, tapping, rating, testing. The form with research evidence.")}</small></button>
+ <button class="big" id="cOpt" style="background:linear-gradient(135deg,#5b3f8c,#8a63b8);color:#fff">✨ Optimal EFT (${L("πνευματικό","spiritual")})<small style="display:block;font-weight:500;opacity:.9;font-size:13px">${L("Η μεταγενέστερη, πνευματική μορφή του Craig, χωρίς χτύπημα: ησυχία, αγάπη και πρόσκληση στον «Αθέατο Θεραπευτή».","Craig's later, spiritual form, without tapping: stillness, love and an invitation to the \"Unseen Therapist\".")}</small></button>
  <details class="more"><summary>🤔 ${L("Ποιο να διαλέξω;","Which should I choose?")}</summary>
- <ul class="steps"><li>${L("<b>Χτύπημα</b>, αν σε ενοχλεί κάθε τι πνευματικό (αυτό προτείνει κι ο ίδιος ο Craig), αν είσαι νέος/α στο EFT, αν θέλεις κάτι να κάνουν τα χέρια σου, ή αν η ένταση είναι πολύ ψηλή.","<b>Tapping</b> if anything spiritual puts you off (Craig himself suggests this), if you're new to EFT, if you want your hands busy, or if intensity is very high.")}</li>
- <li>${L("<b>Optimal</b>, αν σου ταιριάζει η ιδέα της εσωτερικής σοφίας, αν είσαι κάπου που δεν μπορείς να χτυπάς, αν δουλεύεις για άλλον ή από απόσταση.","<b>Optimal</b> if the idea of inner wisdom suits you, if you're somewhere you can't tap, or if you're working for someone else or at a distance.")}</li>
+ <ul class="steps"><li>${L("<b>Κλασικό</b>: η προτεινόμενη πρώτη επιλογή. Για όσους ξεκινούν, για υψηλή ένταση, για συγκεκριμένα γεγονότα, φοβίες, άγχος, πόνο, και όταν θέλεις μια μέθοδο με κλινικές μελέτες πίσω της.","<b>Classic</b>: the recommended first choice. For beginners, high intensity, specific events, phobias, anxiety, pain, and whenever you want a method with clinical studies behind it.")}</li>
+ <li>${L("<b>Optimal</b>: για όσους τους εκφράζει μια πνευματική προσέγγιση, όταν δεν μπορείς να χτυπάς, ή για να δουλέψεις για άλλους. Δεν έχει ελεγχόμενες κλινικές μελέτες.","<b>Optimal</b>: for those drawn to a spiritual approach, when you can't tap, or to work for others. It has no controlled clinical studies.")}</li>
  <li>${L("Αν το ένα κολλήσει, δοκίμασε το άλλο στο ίδιο θέμα. Μπορείς να αλλάξεις και στη μέση.","If one gets stuck, try the other on the same issue. You can switch midway too.")}</li></ul></details>
+ <button class="ghost big" id="cEv">🔬 ${L("Τεκμηρίωση & κλινικό πλαίσιο","Evidence & clinical framework")}</button>
  <label class="chk"><input type="checkbox" id="cRem"> ${L("Θυμήσου την επιλογή μου (αλλάζει από τις Ρυθμίσεις Optimal)","Remember my choice (change it in Optimal settings)")}</label></div>`;
- guide(L("Δύο δρόμοι, ίδιος προορισμός. Διάλεξε αυτόν που σου μοιάζει σήμερα.","Two roads, one destination. Pick the one that feels like you today."));
+ guide(L("Διάλεξε τη μορφή που ταιριάζει στο σημερινό θέμα.","Pick the form that fits today's issue."));
  const rem=m=>{if($("#cRem").checked){SET.sessMode=m;saveSet()}};
  $("#cTap").onclick=()=>{rem("tap");_gs("basic",topic||"")};
  $("#cOpt").onclick=()=>{rem("opt");formula(topic?{kind:"event",topic}:{})};
+ $("#cEv").onclick=()=>techPage("evidence");
 }
 const _gs=goSession;
 goSession=function(tech,topic,pppId){
@@ -567,11 +569,27 @@ const OPT={id:"optimal",ic:"✨",n:{el:"Optimal EFT σε βάθος",en:"Optimal
   en:`<p>Gary Craig's later, non-tapping development of EFT. You get quiet, bring something specific to mind with love and "invite" the Unseen Therapist to take care of it while you simply observe.</p><ul class="steps"><li>✨ Basic Formula with repeats and aspects</li><li>🌬 Getting quiet (breath, heartbeat, counting, tapping)</li><li>🧪 7 ways to test</li><li>🌿 Personal Peace, 💛 Radiating Love</li><li>🛡 The Guard at the Gate, 🕊 True Forgiveness</li><li>🤝 For someone else or a couple</li></ul>`}};
 if(ix>=0)TECH.splice(ix,1);
 TECH.splice(1,0,OPT);
+const EVID={id:"evidence",ic:"🔬",n:{el:"Τεκμηρίωση & κλινικό πλαίσιο",en:"Evidence & clinical framework"},tag:{el:"κλασικό EFT",en:"classic EFT"},s:{el:"Τι λέει η έρευνα, πώς δομείται μια συνεδρία, πότε σε ειδικό",en:"What research says, how a session is structured, when to refer"},
+ b:{el:`<h3>Τι λέει η έρευνα</h3><p>Για το κλασικό EFT με χτύπημα υπάρχουν δεκάδες τυχαιοποιημένες κλινικές μελέτες και μετα-αναλύσεις, κυρίως για άγχος, κατάθλιψη, φοβίες και μετατραυματικό στρες (PTSD), καθώς και για πόνο και αϋπνία. Η τυποποιημένη μορφή του (Clinical EFT) έχει αξιολογηθεί με τα κριτήρια τεκμηριωμένων θεραπειών της Αμερικανικής Ψυχολογικής Εταιρείας (APA, Division 12).</p>
+ <div class="tip"><b>Με κριτική ματιά:</b> πολλές μελέτες έγιναν από ερευνητές που υποστηρίζουν τη μέθοδο. Οι επικριτές θεωρούν ότι το όφελος οφείλεται κυρίως στην έκθεση και στα γνωσιακά στοιχεία. Ο αρχικός μηχανισμός («ενεργειακό σύστημα») δεν έχει αποδειχθεί.</div>
+ <h3>Τα τρία ενεργά συστατικά</h3><ol class="steps"><li><b>Έκθεση</b>: φέρνεις το συγκεκριμένο γεγονός στο μυαλό με ελεγχόμενο τρόπο.</li><li><b>Γνωσιακή αναπλαισίωση</b>: η φράση «Παρόλο που…, αποδέχομαι τον εαυτό μου».</li><li><b>Πίεση σημείων</b>: το ρυθμικό χτύπημα, που συνδέεται με μείωση της σωματικής διέγερσης.</li></ol>
+ <h3>Δομή επαγγελματικής συνεδρίας</h3><ol class="steps"><li>Στόχος: ένα <b>συγκεκριμένο</b> γεγονός (πόδι του τραπεζιού), όχι γενικό θέμα.</li><li>Αρχική μέτρηση έντασης 0-10 (SUD).</li><li>Φράση αποδοχής 3 φορές + γύροι χτυπήματος με φράση υπενθύμισης.</li><li>Επαναμέτρηση μετά από κάθε γύρο· παρακολούθηση των <b>όψεων</b> (λέξεις, εικόνες, ήχοι, σωματικές αισθήσεις).</li><li><b>Τεστάρισμα</b> στο τέλος: ζωντανή εικόνα, αφήγηση, πραγματική κατάσταση.</li><li>Καταγραφή στο ημερολόγιο και επανέλεγχος σε 1-2 μέρες.</li><li>Συστηματική δουλειά με τη Λίστα Προσωπικής Γαλήνης, σαν πλάνο θεραπείας.</li></ol>
+ <h3>Πότε σε επαγγελματία υγείας</h3><ul class="steps"><li>Σοβαρό τραύμα, κακοποίηση, μετατραυματικό στρες.</li><li>Σοβαρή κατάθλιψη, σκέψεις αυτοτραυματισμού ή αυτοκτονίας.</li><li>Ψυχωσικά συμπτώματα, διασχιστικά επεισόδια.</li><li>Σωματικά συμπτώματα χωρίς διάγνωση ή που επιμένουν.</li><li>Όταν η ένταση μένει πάνω από 7 μετά από πολλούς γύρους.</li></ul>
+ <p class="muted">Πηγές: Church, Stapleton κ.ά., «Clinical EFT as an evidence-based practice», Frontiers in Psychology 2022· μετα-αναλύσεις για PTSD (2023, 2025) και κατάθλιψη (2016, 2024)· Gary Craig, EFT Manual (emofree.com).</p>`,
+ en:`<h3>What research says</h3><p>For classic EFT with tapping there are dozens of randomised clinical trials and meta-analyses, mainly on anxiety, depression, phobias and post-traumatic stress (PTSD), as well as pain and insomnia. Its manualised form (Clinical EFT) has been assessed against the American Psychological Association's criteria for evidence-based treatments (APA, Division 12).</p>
+ <div class="tip"><b>With a critical eye:</b> many studies were done by researchers who support the method. Critics argue the benefit comes mainly from exposure and cognitive elements. The original mechanism (an "energy system") has not been proven.</div>
+ <h3>The three active ingredients</h3><ol class="steps"><li><b>Exposure</b>: bringing the specific event to mind in a controlled way.</li><li><b>Cognitive reframing</b>: the statement "Even though…, I accept myself".</li><li><b>Acupoint stimulation</b>: the rhythmic tapping, associated with reduced physical arousal.</li></ol>
+ <h3>Structure of a professional session</h3><ol class="steps"><li>Target: one <b>specific</b> event (a table leg), not a global issue.</li><li>Baseline intensity rating 0-10 (SUD).</li><li>Setup statement 3 times + tapping rounds with a reminder phrase.</li><li>Re-rate after each round; track <b>aspects</b> (words, images, sounds, body sensations).</li><li><b>Test</b> at the end: vivid imagining, telling the story, the real situation.</li><li>Log it in the journal and re-check in 1-2 days.</li><li>Work systematically through the Personal Peace list, like a treatment plan.</li></ol>
+ <h3>When to see a health professional</h3><ul class="steps"><li>Serious trauma, abuse, post-traumatic stress.</li><li>Severe depression, thoughts of self-harm or suicide.</li><li>Psychotic symptoms, dissociative episodes.</li><li>Undiagnosed or persistent physical symptoms.</li><li>When intensity stays above 7 after many rounds.</li></ul>
+ <p class="muted">Sources: Church, Stapleton et al., "Clinical EFT as an evidence-based practice", Frontiers in Psychology 2022; meta-analyses on PTSD (2023, 2025) and depression (2016, 2024); Gary Craig, EFT Manual (emofree.com).</p>`}};
+TECH.splice(1,0,EVID);
+
 const _tp=techPage;
 techPage=function(id){if(id==="optimal"){hub();return}_tp(id)};
 const _home=homePage;
 homePage=function(){_home();const main=app.querySelector(".homeMain")||app.querySelector(".card");if(!main)return;
  const b=document.createElement("button");b.className="big ghost";b.id="hOpt";b.innerHTML="✨ "+L("Optimal EFT: χωρίς χτύπημα","Optimal EFT: no tapping");b.onclick=hub;
- const more=main.querySelector("details.more:last-of-type");if(more)more.before(b);else main.appendChild(b)};
+ const more=main.querySelector("details.more:last-of-type");if(more)more.before(b);else main.appendChild(b);
+ const e=document.createElement("button");e.className="big ghost";e.id="hEv";e.innerHTML="🔬 "+L("Τεκμηρίωση & κλινικό πλαίσιο","Evidence & clinical framework");e.onclick=()=>techPage("evidence");b.after(e)};
 show(CUR);
 })();
