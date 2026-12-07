@@ -41,6 +41,7 @@ details.more summary{cursor:pointer;font-weight:600}
 .mirbox video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scaleX(-1)}
 .mirbox svg{position:absolute;inset:0;width:100%;height:100%}
 .mirbox .pt{fill:#fff;opacity:.35}
+.mirrow{display:flex;gap:8px;align-items:center;max-width:340px;margin:0 auto}.mirrow .mirbox{flex:1.25;margin:0}.mirrow .mirhand{flex:1}.mirrow .mirhand svg{width:100%;height:auto}
 body{padding-bottom:calc(130px + env(safe-area-inset-bottom))!important}
 #sosBtn{position:fixed;right:12px;bottom:calc(74px + env(safe-area-inset-bottom));z-index:7;background:#c0392b;color:#fff;border-radius:999px;padding:10px 14px;font-size:14px;box-shadow:0 3px 10px #0004}
 #sosBtn.hidden{display:none}
@@ -163,6 +164,7 @@ function bindBodyMap(id){
 /* ---------- 5. MIRROR ---------- */
 const MIR={on:false,stream:null,vid:null};
 async function mirrorOn(){
+ if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){MIR.on=false;return false}
  try{const s=await navigator.mediaDevices.getUserMedia({video:{facingMode:"user"},audio:false});
   const v=document.createElement("video");v.setAttribute("playsinline","");v.muted=true;v.autoplay=true;v.srcObject=s;MIR.stream=s;MIR.vid=v;MIR.on=true;try{await v.play()}catch(e){}return true}
  catch(e){MIR.on=false;return false}
@@ -171,12 +173,16 @@ function mirrorOff(){if(MIR.stream)MIR.stream.getTracks().forEach(x=>x.stop());M
 const _fig=figSVG;
 figSVG=function(pt,o){
  const out=_fig(pt,o);
- if(!(MIR.on&&o&&o.bt&&P[pt]&&P[pt].f==="body"))return out;
+ if(!(MIR.on&&o&&o.bt&&P[pt]))return out;
+ if(P[pt].f==="hand")return `<div class="mirrow"><div class="mirbox"></div><div class="mirhand">${out}</div></div>`;
  const i=out.indexOf('<g><circle class="pt');const tail=i>0?out.slice(i,out.lastIndexOf("</svg>")):"";
  return `<div class="mirbox"><svg viewBox="0 0 200 250" style="--bt:${(o.bt).toFixed(3)}s"><ellipse cx="100" cy="70" rx="47" ry="57" fill="none" stroke="#fff" stroke-width="1.5" stroke-dasharray="5 4" opacity=".75"/>${tail}</svg></div>`;
 };
 new MutationObserver(()=>{if(!MIR.on||!MIR.vid)return;const mb=document.querySelector(".mirbox");if(mb&&!mb.contains(MIR.vid)){mb.prepend(MIR.vid);MIR.vid.play().catch(()=>{})}}).observe(app,{childList:true,subtree:true});
-function mirrorMsg(){return L("Δεν δόθηκε πρόσβαση στην κάμερα. Επίτρεψέ την στις ρυθμίσεις του browser (η εικόνα δεν αποθηκεύεται ποτέ).","Camera access wasn't granted. Allow it in your browser settings (the image is never stored).")}
+function mirrorMsg(){return L("Δεν δόθηκε πρόσβαση στην κάμερα. Στο iPhone: Ρυθμίσεις → Safari → Κάμερα → «Να ερωτάται» ή «Να επιτρέπεται», μετά κλείσε και ξανάνοιξε την εφαρμογή. Η εικόνα δεν αποθηκεύεται ποτέ.","Camera access wasn't granted. On iPhone: Settings → Safari → Camera → \"Ask\" or \"Allow\", then close and reopen the app. The image is never stored.")}
+const MIR_INFO=()=>L("<b>Τι κάνει ο καθρέφτης:</b> ανοίγει την μπροστινή κάμερα σαν καθρέφτη. Στους γύρους βλέπεις το πρόσωπό σου με το σημείο που χτυπάς να αναβοσβήνει πάνω του, ώστε να χτυπάς ακριβώς στο σωστό σημείο. Βοηθά και στη φράση αποδοχής: τη λες κοιτώντας τον εαυτό σου στα μάτια. Η εικόνα <b>δεν</b> καταγράφεται ούτε αποθηκεύεται.","<b>What the mirror does:</b> it opens the front camera like a mirror. During the rounds you see your face with the point you're tapping flashing on it, so you tap exactly the right spot. It also helps with the acceptance statement: you say it looking yourself in the eye. The image is <b>never</b> recorded or stored.");
+function mirPreview(){const dots=Object.entries(P).filter(([k,v])=>v.f==="body"&&k!=="SS").map(([k,v])=>`<circle class="pt" cx="${v.x}" cy="${v.y}" r="6"/>`).join("");
+ return `<div class="mirbox" style="max-width:230px;margin:8px auto"><svg viewBox="0 0 200 250"><ellipse cx="100" cy="70" rx="47" ry="57" fill="none" stroke="#fff" stroke-width="1.5" stroke-dasharray="5 4" opacity=".8"/>${dots}</svg></div>`}
 
 /* ---------- 6. SOS ---------- */
 const sb=document.createElement("button");sb.id="sosBtn";sb.textContent="🆘 "+L("Πολύ έντονο","Too intense");document.body.appendChild(sb);sb.onclick=()=>sos();
@@ -423,7 +429,9 @@ stSetup=function(){
  const go=$("#go");
  go.insertAdjacentHTML("beforebegin",`<button class="ghost big" id="mir">🪞 ${L("Καθρέφτης","Mirror")}: ${MIR.on?"ON":"OFF"}</button><div id="mirMsg"></div>`);
  $("#mir").onclick=async()=>{if(MIR.on){mirrorOff();$("#mir").textContent="🪞 "+L("Καθρέφτης","Mirror")+": OFF";return}
-  const ok=await mirrorOn();$("#mir").textContent="🪞 "+L("Καθρέφτης","Mirror")+": "+(ok?"ON":"OFF");$("#mirMsg").innerHTML=ok?`<p class="muted">${L("Βάλε το πρόσωπό σου μέσα στο διακεκομμένο οβάλ. Η εικόνα δεν αποθηκεύεται.","Fit your face inside the dashed oval. The image is never stored.")}</p>`:`<div class="warn">${mirrorMsg()}</div>`};
+  const ok=await mirrorOn();$("#mir").textContent="🪞 "+L("Καθρέφτης","Mirror")+": "+(ok?"ON":"OFF");$("#mirMsg").innerHTML=ok?mirPreview()+`<p class="muted center">${L("Βάλε το πρόσωπό σου μέσα στο διακεκομμένο οβάλ. Θα σε συνοδεύει σε όλους τους γύρους.","Fit your face inside the dashed oval. It will stay with you through all the rounds.")}</p>`:`<div class="warn">${mirrorMsg()}</div>`};
+ $("#mir").insertAdjacentHTML("afterend",`<details class="more"><summary>🪞 ${L("Τι κάνει ο καθρέφτης;","What does the mirror do?")}</summary><p>${MIR_INFO()}</p></details>`);
+ if(MIR.on)$("#mirMsg").innerHTML=mirPreview();
  if(aiReady()){go.insertAdjacentHTML("beforebegin",`<button class="ghost big" id="aiB">✨ ${L("Πρότεινε μου φράσεις (AI)","Suggest statements (AI)")}</button><div id="aiBox"></div>`);$("#aiB").onclick=()=>aiSetups($("#aiBox"))}
 };
 const _afterRate=afterRate;
