@@ -2091,7 +2091,7 @@ function setLang(l){try{localStorage.setItem('sv_lang',JSON.stringify(l))}catch(
 const encURI=s=>encodeURIComponent(trS(String(s)));
 const $=s=>document.querySelector(s),M=$('#m');
 const esc=s=>UX(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const APP_V='54',APP_D='07/12/2026';
+const APP_V='55',APP_D='07/12/2026';
 const LS={g(k,d){try{const v=localStorage.getItem('sv_'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},s(k,v){try{localStorage.setItem('sv_'+k,JSON.stringify(v))}catch(e){}}};
 let fs=LS.g('fs',19);document.documentElement.style.setProperty('--fs',fs+'px');
 function fz(d){fs=Math.max(15,Math.min(28,fs+d*2));LS.s('fs',fs);document.documentElement.style.setProperty('--fs',fs+'px')}
@@ -5182,7 +5182,8 @@ function warmPage(b){
  if(b==='bag'){M.innerHTML=`<div class="notr">${wmMenu()}<h2>🛌 ${L2('Υπνόσακος & στρώμα','Sleeping bag & mat')}</h2>
  <div class="box"><b>🧮 ${L2('Τι χρειάζομαι;','What do I need?')}</b><br>
  <label>${L2('Η πιο κρύα νύχτα που περιμένω (°C)','The coldest night I expect (°C)')}</label>
- <input id="wmT" type="number" inputmode="numeric" value="${LS.g('wmT',0)}" step="1">
+ <div style="display:flex;gap:8px;align-items:center"><button class="btn" id="wmPM" type="button" style="min-width:64px;font-size:1.3em;margin:4px 0 10px" aria-label="${L2('Αλλαγή πρόσημου (μείον/συν)','Change sign (minus/plus)')}">−/+</button><input id="wmT" type="text" inputmode="text" autocomplete="off" value="${LS.g('wmT',0)}" style="flex:1;font-size:1.3em;text-align:center"></div>
+ <div class="tools">${[-20,-15,-10,-5,0,5,10,15].map(v=>`<button class="btn" type="button" onclick="(function(){const i=$('#wmT');i.value='${v}';i.dispatchEvent(new Event('input'))})()">${v>0?'+'+v:v}°</button>`).join('')}</div>
  <div class="tools"><label style="display:flex;gap:8px;align-items:center;font-weight:700;color:var(--tx)"><input id="wmC" type="checkbox" style="width:auto;margin:0" ${LS.g('wmC',0)?'checked':''}> ${L2('Κρυώνω εύκολα / παιδί / πολλές νύχτες','I feel the cold / child / many nights')}</label></div>
  <div id="wmR"></div></div>
  <h3>🏷️ ${L2('Η ετικέτα του υπνόσακου','The sleeping-bag label')}</h3>
@@ -5216,7 +5217,7 @@ function warmPage(b){
  ${wmLi([['Κάθε πρωί αέρισε τον υπνόσακο (στον ήλιο ή στη ζέστη του αυτοκινήτου).','Every morning air the bag (in the sun or the car\'s heat).'],
  ['Στο σπίτι φύλαξέ τον <b>χαλαρό</b>, όχι στη θήκη συμπίεσης.','At home store it <b>loose</b>, not in the compression sack.']])}
  ${nm}</div>`;
- const up=()=>{const t=parseFloat($('#wmT').value),c=$('#wmC').checked;LS.s('wmT',isFinite(t)?t:0);LS.s('wmC',c?1:0);if(!isFinite(t)){$('#wmR').innerHTML='';return}
+ const up=()=>{const t=parseFloat(String($('#wmT').value).replace(/[−–—]/g,'-').replace(',','.').replace(/\s/g,'')),c=$('#wmC').checked;LS.s('wmT',isFinite(t)?t:0);LS.s('wmC',c?1:0);if(!isFinite(t)){$('#wmR').innerHTML='';return}
   const cf=Math.round(t-(c?5:0)),r=t>=10?'≥ 2':t>=5?'≥ 3':t>=0?'≥ 4':t>=-10?'5 – 6':'≥ 7';
   const two=t<0?L2('<div class="li">Βάλε <b>δύο στρώματα</b>: αφρώδες από κάτω + φουσκωτό μονωμένο από πάνω.</div>','<div class="li">Use <b>two mats</b>: foam underneath + insulated inflatable on top.</div>'):'';
   $('#wmR').innerHTML=`<div class="tip"><div class="li">${L2('Υπνόσακος με <b>Comfort ≤ '+cf+' °C</b>','Sleeping bag with <b>Comfort ≤ '+cf+' °C</b>')}${c?L2(' (με 5 °C περιθώριο)',' (with 5 °C margin)'):''}</div>
@@ -5224,7 +5225,7 @@ function warmPage(b){
   ${t<=0?L2('<div class="li">Σκούφος, στεγνό μάλλινο σετ, ζεστό μπουκάλι νερό.</div>','<div class="li">Hat, dry wool set, hot water bottle.</div>'):''}</div>
   ${t<=-15?`<div class="warn">${L2('Κάτω από −15 °C: αυτό είναι για έμπειρους. Αν μπορείς, κοιμήσου σε προστατευμένο χώρο.','Below −15 °C: this is for experienced people. If you can, sleep in a sheltered building.')}</div>`:''}
   <div class="muted">${L2('Το 5 °C περιθώριο είναι δική μας συμβουλή, όχι πρότυπο. Τα R από πίνακες κατασκευαστών, στη συντηρητική πλευρά.','The 5 °C margin is our advice, not a standard. R-values from makers\' tables, on the cautious side.')}</div>`};
- $('#wmT').addEventListener('input',up);$('#wmC').addEventListener('change',up);up();return}
+ $('#wmT').addEventListener('input',up);$('#wmPM').addEventListener('click',()=>{const i=$('#wmT');let v=String(i.value).replace(/[−–—]/g,'-').trim();v=v.startsWith('-')?v.slice(1):'-'+(v||'0');i.value=v;up()});$('#wmC').addEventListener('change',up);up();return}
  if(b==='night'){M.innerHTML=`<div class="notr">${wmMenu()}<h2>🌙 ${L2('Ζεστός ύπνος στο κρύο','Sleeping warm in the cold')}</h2>
  <div class="warn" style="font-size:1.05em">☠️ ${L2('<b>ΠΟΤΕ φωτιά ή καύση εκεί που κοιμάσαι</b>: γκάζι, σόμπα, μαγκάλι, κάρβουνα, κερί, φανάρι γκαζιού, ψυγείο γκαζιού, γεννήτρια ή μηχανή αναμμένη – μέσα σε σκηνή, αυτοκίνητο ή τροχόσπιτο. Ούτε θερμάστρες «για εσωτερικό χώρο». Το ανοιχτό παράθυρο <b>δεν αρκεί</b>. Το μονοξείδιο δεν μυρίζει και δεν σε ξυπνάει.','<b>NEVER burn anything where you sleep</b>: gas, stove, brazier, charcoal, candle, gas lantern, gas fridge, generator or a running engine – inside a tent, car or caravan. Not even "indoor-safe" heaters. An open window is <b>not enough</b>. Carbon monoxide has no smell and does not wake you.')}</div>
  ${wmLi([['Ανιχνευτής μονοξειδίου με μπαταρία: τελευταία γραμμή άμυνας, <b>όχι άδεια</b> για φλόγα μέσα.','Battery CO alarm: a last line of defence, <b>not permission</b> for a flame inside.'],
