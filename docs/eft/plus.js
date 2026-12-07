@@ -286,7 +286,7 @@ async function studio(recId,title,kind){
   $("#del").onclick=async e=>{const b=e.target;if(b.dataset.c!=="1"){b.dataset.c="1";b.textContent=L("Πάτα ξανά για διαγραφή","Tap again to delete");return}stopAudio();await dbDel(rec.id);show("journal")};
  }
 }
-window.EFT_studio=studio;
+window.EFT_studio=studio;window.EFT_CRISIS_RE=CRISIS_RE;window.EFT_sea=seaSVG;
 
 /* ---------- 7. PROGRESS CHART ---------- */
 function chartSVG(vals,breath){
