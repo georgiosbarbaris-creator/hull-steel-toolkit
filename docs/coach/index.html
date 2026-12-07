@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>OVERLANDER COACH · The HILL is You</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Overlander Coach">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#2f3a22">
+<style>
+:root{--bg:#f4f1ea;--card:#fff;--ink:#22231c;--muted:#6b6a5c;--line:#e0dccf;--pri:#2f3a22;--pri2:#5b6b3a;--acc:#d9a441;--rust:#b5532a;--ok:#3f8a4f;--warn:#b5651d;--soft:#efeadc;--bad:#c0392b}
+@media (prefers-color-scheme:dark){:root{--bg:#14160f;--card:#1d2016;--ink:#ecebe2;--muted:#a8a690;--line:#33372a;--pri:#c9d6a3;--pri2:#9fb36a;--acc:#e6b85a;--rust:#e07a4f;--ok:#6cc47e;--warn:#e0a060;--soft:#262a1d;--bad:#ff7b6b}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font:16px/1.5 -apple-system,system-ui,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);padding-bottom:calc(78px + env(safe-area-inset-bottom))}
+header{background:linear-gradient(135deg,#1f2616 0%,#3d4a2a 55%,#8a5a2b 100%);color:#fff;padding:calc(12px + env(safe-area-inset-top)) 16px 12px;position:sticky;top:0;z-index:5}
+header h1{margin:0;font-size:18px;letter-spacing:.5px}header p{margin:2px 0 0;font-size:12.5px;opacity:.88}
+.hbtn{float:right;background:rgba(255,255,255,.16);color:#fff;padding:6px 10px;font-size:13px;margin-left:6px;border-radius:8px}
+main{padding:14px;max-width:720px;margin:0 auto}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px}
+h2{font-size:18px;margin:0 0 8px}h3{font-size:16px;margin:12px 0 6px}
+textarea,input[type=text],input[type=password],input[type=date],input[type=number],select{width:100%;font:inherit;padding:11px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+textarea{min-height:84px;resize:vertical}
+label{display:block;font-weight:600;margin:10px 0 4px;font-size:14.5px}
+button{font:inherit;border:0;border-radius:10px;padding:11px 14px;background:var(--pri);color:var(--card);font-weight:600;cursor:pointer}
+button.ghost{background:transparent;color:var(--pri);border:1px solid var(--line)}
+button.acc{background:var(--acc);color:#22231c}button.ok{background:var(--ok);color:#fff}button.rust{background:var(--rust);color:#fff}
+button.big{width:100%;padding:15px;font-size:17px;margin-top:8px}
+button.sm{padding:6px 10px;font-size:13.5px}
+button:disabled{opacity:.45}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.row>button{flex:1}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.chip{background:var(--soft);border:1px solid var(--line);color:var(--ink);font-weight:500;padding:7px 12px;border-radius:999px;font-size:14px}
+.chip.on{background:var(--pri);color:var(--card)}
+.muted{color:var(--muted);font-size:13.5px}.hidden{display:none}.center{text-align:center}
+.tip{background:var(--soft);border-left:4px solid var(--pri2);padding:10px 12px;border-radius:8px;font-size:14.5px;margin:10px 0}
+.mirror{background:var(--soft);border-left:4px solid var(--acc);padding:8px 12px;border-radius:8px;font-size:14.5px;margin:8px 0;font-style:italic}
+.warn{background:#fff4e5;border-left:4px solid var(--warn);color:#4a3410;padding:10px 12px;border-radius:8px;font-size:14px;margin:10px 0}
+@media (prefers-color-scheme:dark){.warn{background:#2d2214;color:#f3dcbc}}
+.big-num{font-size:40px;font-weight:800;color:var(--pri2)}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.tile{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:11px;text-align:left;color:var(--ink);font-weight:600;font-size:14px;line-height:1.3}
+.tile span{display:block;font-size:24px;margin-bottom:3px}
+.tlist .t{display:flex;gap:12px;align-items:flex-start;padding:12px 4px;border-bottom:1px solid var(--line);cursor:pointer}
+.tlist .t:last-child{border:0}.tlist .ic{font-size:26px;width:34px;text-align:center}
+.tlist b{display:block}.tlist small{color:var(--muted)}
+.tag{display:inline-block;font-size:11px;font-weight:700;padding:2px 7px;border-radius:6px;background:var(--soft);color:var(--pri2);margin-left:4px;vertical-align:middle}
+ol.steps,ul.steps{padding-left:22px;margin:6px 0}ol.steps li,ul.steps li{margin:6px 0}
+nav{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);display:flex;padding-bottom:env(safe-area-inset-bottom);z-index:6}
+nav button{flex:1;background:transparent;color:var(--muted);border-radius:0;padding:9px 2px;font-size:11.5px;font-weight:600}
+nav button span{display:block;font-size:21px;line-height:1.2}
+nav button.on{color:var(--rust)}
+/* coach */
+.coach{text-align:center}
+.hill{width:150px;height:84px;margin:4px auto 2px;display:block}
+.hill .sun{transform-origin:75px 40px;animation:sun 9s ease-in-out infinite}
+.hill.talk .sun{animation:sun 9s ease-in-out infinite,pulse 1.1s ease-in-out infinite}
+.hill .car{animation:crawl 14s linear infinite}
+@keyframes sun{0%,100%{transform:translateY(4px)}50%{transform:translateY(-3px)}}
+@keyframes pulse{0%,100%{opacity:.75}50%{opacity:1}}
+@keyframes crawl{0%{transform:translate(0,0)}100%{transform:translate(118px,-40px)}}
+.say{font-size:18.5px;line-height:1.5;margin:10px 4px 12px;text-align:left;white-space:pre-line}
+.prog{height:6px;background:var(--line);border-radius:6px;overflow:hidden;margin:4px 0 8px}.prog i{display:block;height:100%;background:var(--acc)}
+.cd{font-size:34px;font-weight:800;color:var(--pri2);margin:4px 0}
+.sud{display:flex;gap:4px;flex-wrap:wrap;margin-top:6px}
+.sud button{flex:1 0 8%;min-width:36px;padding:10px 0;background:var(--soft);color:var(--ink);border:1px solid var(--line)}
+.sud button.on{background:var(--rust);color:#fff;border-color:var(--rust)}
+.tools{display:flex;gap:6px;justify-content:flex-end;margin-top:6px}
+.tools button{padding:6px 10px;font-size:13px;background:var(--soft);color:var(--ink);border:1px solid var(--line)}
+.tools button.rec{background:var(--rust);color:#fff}
+.slid{display:flex;align-items:center;gap:8px;margin:5px 0;text-align:left}.slid span{width:118px;font-size:14px}.slid input{flex:1}.slid b{width:24px;text-align:right}
+.bars .b{display:flex;align-items:center;gap:8px;margin:6px 0}.bars .b span{width:118px;font-size:14px}.bars .b div{flex:1;height:16px;background:var(--line);border-radius:8px;overflow:hidden}.bars .b i{display:block;height:100%;background:var(--pri2)}
+.legal h3{margin-top:16px}.legal p,.legal li{font-size:14.5px}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:500;margin:12px 0}.chk input{width:22px;height:22px;flex:none;margin-top:2px}
+details summary{cursor:pointer;font-weight:600;margin:6px 0}
+.jr{border-bottom:1px solid var(--line);padding:9px 0}.jr:last-child{border:0}
+.act{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line)}.act:last-child{border:0}.act input{width:24px;height:24px;flex:none;margin-top:2px}.act.done b{text-decoration:line-through;opacity:.6}
+.bubble{max-width:88%;padding:10px 12px;border-radius:14px;margin:6px 0;white-space:pre-line;font-size:15.5px;text-align:left}
+.bubble.me{margin-left:auto;background:var(--pri);color:var(--card);border-bottom-right-radius:4px}
+.bubble.co{background:var(--soft);border-bottom-left-radius:4px}
+.spin{display:inline-block;width:16px;height:16px;border:2px solid var(--line);border-top-color:var(--rust);border-radius:50%;animation:sp 1s linear infinite;vertical-align:middle}@keyframes sp{to{transform:rotate(360deg)}}
+.zone{display:flex;height:34px;border-radius:10px;overflow:hidden;margin:8px 0;font-size:12.5px;font-weight:700;color:#fff;text-align:center}
+.zone div{display:flex;align-items:center;justify-content:center}
+.eis{display:grid;grid-template-columns:1fr 1fr;gap:6px}.eis div{border-radius:10px;padding:8px;min-height:70px;font-size:13.5px}
+@media (prefers-reduced-motion:reduce){.hill .sun,.hill .car,.hill.talk .sun{animation:none}}
+</style>
+</head>
+<body>
+<header><button class="hbtn" id="legalBtn">⚖️</button><button class="hbtn" id="lng">EN</button><h1 id="hT"></h1><p id="hS"></p><p style="font-size:11.5px;opacity:.65;margin-top:3px">Created by George Barbaris</p></header>
+<main id="app"></main>
+<nav id="nav">
+ <button data-v="home" class="on"><span>🏕️</span><b data-t="nHome"></b></button>
+ <button data-v="ses"><span>🧭</span><b data-t="nSes"></b></button>
+ <button data-v="ai"><span>🗣️</span><b data-t="nAi"></b></button>
+ <button data-v="acts"><span>🎯</span><b data-t="nActs"></b></button>
+ <button data-v="journal"><span>📓</span><b data-t="nJour"></b></button>
+</nav>
+<script>
+"use strict";
+const $=s=>document.querySelector(s), app=$("#app");
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const LS={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const LEGAL_VER=1;
+let SET=Object.assign({voice:true,sound:true,rate:.95,lang:(navigator.language||"el").slice(0,2)==="el"?"el":"en",agreed:0,ai:false,aiOk:false,style:"warm"},LS.get("oc_set",{}));
+const saveSet=()=>LS.set("oc_set",SET);
+const EN=()=>SET.lang==="en";
+const t=(el,en)=>EN()?en:el;
+const tx=o=>o==null?"":typeof o==="string"?o:(EN()?o.en:o.el);
+const UI={title:["⛰️ OVERLANDER COACH","⛰️ OVERLANDER COACH"],sub:["«The HILL is You» · Life · Executive · Career · Overland coaching","“The HILL is You” · Life · Executive · Career · Overland coaching"],
+ nHome:["Κατασκήνωση","Camp"],nSes:["Διαδρομές","Routes"],nAi:["Coach","Coach"],nActs:["Δράσεις","Actions"],nJour:["Ημερολόγιο","Logbook"]};
+const ui=k=>t(UI[k][0],UI[k][1]);
+function chrome(){document.documentElement.lang=SET.lang;$("#hT").textContent=ui("title");$("#hS").textContent=ui("sub");$("#lng").textContent=EN()?"ΕΛ":"EN";
+ document.title="OVERLANDER COACH · The HILL is You";document.querySelectorAll("[data-t]").forEach(e=>e.textContent=ui(e.dataset.t))}
+
+/* ---------- voice & sound ---------- */
+let VOICES={el:null,en:null};
+function pickVoice(){if(!("speechSynthesis"in window))return;const v=speechSynthesis.getVoices();VOICES.el=v.find(x=>/^el/i.test(x.lang))||null;VOICES.en=v.find(x=>/^en/i.test(x.lang)&&/samantha|serena|karen|daniel|female/i.test(x.name))||v.find(x=>/^en/i.test(x.lang))||null}
+if("speechSynthesis"in window){pickVoice();speechSynthesis.onvoiceschanged=pickVoice}
+function say(s,onend,force){hush();if((!SET.voice&&!force)||!("speechSynthesis"in window)||!s){return}
+ try{const u=new SpeechSynthesisUtterance(String(s).replace(/[«»"*_]/g,"").replace(/\n+/g,". "));u.lang=EN()?"en-US":"el-GR";const vv=VOICES[SET.lang];if(vv)u.voice=vv;u.rate=SET.rate;
+  const o=$(".hill");if(o)o.classList.add("talk");u.onend=()=>{const o2=$(".hill");if(o2)o2.classList.remove("talk");if(onend)onend()};speechSynthesis.speak(u)}catch(e){}}
+function hush(){try{speechSynthesis.cancel()}catch(e){}const o=$(".hill");if(o)o.classList.remove("talk")}
+let actx=null;
+function tone(f,d,v){if(!SET.sound)return;try{actx=actx||new (window.AudioContext||window.webkitAudioContext)();const o=actx.createOscillator(),g=actx.createGain();o.type="sine";o.frequency.value=f;g.gain.setValueAtTime(v||.09,actx.currentTime);g.gain.exponentialRampToValueAtTime(.0001,actx.currentTime+(d||.6));o.connect(g).connect(actx.destination);o.start();o.stop(actx.currentTime+(d||.6))}catch(e){}}
+const chime=()=>{tone(659,.9,.08);setTimeout(()=>tone(988,1.1,.06),160);if(navigator.vibrate)navigator.vibrate(40)};
+
+/* ---------- dictation (speech to text) ---------- */
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+let REC=null;
+function dictate(target,btn){if(!SR){toast(t("Η υπαγόρευση δεν υποστηρίζεται εδώ. Στο iPhone χρησιμοποίησε το 🎤 του πληκτρολογίου.","Dictation isn't supported here. On iPhone use the keyboard's 🎤."));return}
+ if(REC){try{REC.stop()}catch(e){}return}
+ hush();REC=new SR();REC.lang=EN()?"en-US":"el-GR";REC.interimResults=false;REC.continuous=true;const base=target.value?target.value.trim()+" ":"";let got="";
+ REC.onresult=e=>{for(let i=e.resultIndex;i<e.results.length;i++)if(e.results[i].isFinal)got+=e.results[i][0].transcript+" ";target.value=base+got.trim();target.dispatchEvent(new Event("input"))};
+ REC.onend=()=>{REC=null;if(btn){btn.classList.remove("rec");btn.textContent="🎤"}};REC.onerror=()=>{};
+ try{REC.start();if(btn){btn.classList.add("rec");btn.textContent="⏹"}}catch(e){REC=null}}
+
+/* ---------- shared UI bits ---------- */
+const HILL_SVG=`<svg class="hill" viewBox="0 0 150 84" aria-hidden="true"><circle class="sun" cx="112" cy="26" r="12" fill="#e6b85a"/><path d="M0 84 L0 70 Q40 66 70 46 Q96 28 150 24 L150 84Z" fill="#5b6b3a"/><path d="M0 84 L0 78 Q50 76 90 62 Q120 52 150 50 L150 84Z" fill="#3d4a2a"/><g class="car"><rect x="6" y="61" width="16" height="7" rx="2" fill="#b5532a"/><rect x="9" y="57" width="9" height="5" rx="1.5" fill="#b5532a"/><circle cx="10" cy="69" r="2.6" fill="#22231c"/><circle cx="19" cy="69" r="2.6" fill="#22231c"/></g></svg>`;
+function sudPicker(id,val){let h=`<div class="sud" id="${id}">`;for(let i=0;i<=10;i++)h+=`<button data-n="${i}" class="${val===i?"on":""}">${i}</button>`;return h+`</div>`}
+function bindSud(id,cb){document.querySelectorAll(`#${id} button`).forEach(b=>b.onclick=()=>{document.querySelectorAll(`#${id} button`).forEach(x=>x.classList.remove("on"));b.classList.add("on");cb(+b.dataset.n)})}
+function setNav(v){document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("on",b.dataset.v===v))}
+const fold=s=>{let o="";for(const ch of String(s)){let c=ch.normalize("NFD")[0].toLowerCase();if(c==="ς")c="σ";o+=c}return o};
+const CRISIS_RX=/αυτοκτον|να πεθανω|να σκοτωθω|να με σκοτωσω|να τελειωσω τη ζωη|να κοψω τις φλεβ|αυτοτραυματ|δεν θελω να ζω|suicid|kill myself|end my life|want to die|hurt myself|self.?harm|don.?t want to live/;
+const isCrisis=s=>CRISIS_RX.test(fold(s||""));
+const CRISIS={el:`<ul class="steps"><li>Ελλάδα / ΕΕ, Έκτακτη ανάγκη: <b>112</b></li><li>Ελλάδα, Γραμμή Παρέμβασης για την Αυτοκτονία: <b>1018</b></li><li>Ελλάδα, Γραμμή Ψυχοκοινωνικής Υποστήριξης: <b>10306</b></li><li>Κύπρος, Έκτακτη ανάγκη: <b>112</b></li></ul>`,
+ en:`<ul class="steps"><li>Europe (EU), emergency: <b>112</b></li><li>USA, Suicide &amp; Crisis Lifeline: <b>988</b> · emergency <b>911</b></li><li>UK &amp; Ireland, Samaritans: <b>116 123</b> · emergency <b>999</b> / <b>112</b></li><li>Greece, suicide prevention line: <b>1018</b></li><li>Elsewhere: your local emergency number.</li></ul>`};
+function crisisCard(back){hush();app.innerHTML=`<div class="card"><h2>🤝 ${t("Δεν χρειάζεται να το περάσεις μόνος/η","You don't have to go through this alone")}</h2>
+ <p>${t("Αυτό που έγραψες ακούγεται πολύ βαρύ. Το coaching και μια εφαρμογή δεν είναι το σωστό εργαλείο για αυτό. Μίλησε τώρα με έναν άνθρωπο: κάποιον που εμπιστεύεσαι ή μια γραμμή βοήθειας. Είναι δωρεάν και εμπιστευτικές.","What you wrote sounds very heavy. Coaching and an app aren't the right tools for this. Please talk to a person now: someone you trust, or a helpline. They are free and confidential.")}</p>
+ ${EN()?CRISIS.en:CRISIS.el}<button class="big ghost" id="cb">← ${t("Πίσω","Back")}</button></div>`;$("#cb").onclick=back||(()=>show("home"))}
+function toast(m){const d=document.createElement("div");d.textContent=m;d.style.cssText="position:fixed;left:50%;top:80px;transform:translateX(-50%);background:#2f3a22;color:#fff;padding:9px 14px;border-radius:8px;font-size:14px;z-index:30;max-width:90%;text-align:center";document.body.appendChild(d);setTimeout(()=>d.remove(),2200)}
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+const today=()=>new Date().toISOString().slice(0,10);
+const addDays=n=>{const d=new Date();d.setDate(d.getDate()+n);return d.toISOString().slice(0,10)};
+const fmtD=d=>new Date(d).toLocaleDateString(EN()?"en-GB":"el-GR",{day:"numeric",month:"short"});
+</script>
+<script src="c1.js"></script>
+<script src="c2.js"></script>
+<script src="c3.js"></script>
+<script src="c4.js"></script>
+</body>
+</html>
