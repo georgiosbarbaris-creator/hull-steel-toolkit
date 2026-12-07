@@ -125,7 +125,7 @@ function crisisCard(onContinue){
  guide(L("Είμαι εδώ. Ας πάρουμε πρώτα μια αργή ανάσα μαζί.","I'm here. Let's first take one slow breath together."));
  $("#cSos").onclick=sos;$("#cGo").onclick=()=>onContinue&&onContinue();
 }
-window.EFT_crisis=crisisCard;
+window.EFT_crisis=crisisCard;window.EFT_guide=guide;
 
 /* ---------- 3. SEA VISUAL ---------- */
 function seaSVG(sud,breath){
