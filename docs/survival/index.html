@@ -2091,7 +2091,7 @@ function setLang(l){try{localStorage.setItem('sv_lang',JSON.stringify(l))}catch(
 const encURI=s=>encodeURIComponent(trS(String(s)));
 const $=s=>document.querySelector(s),M=$('#m');
 const esc=s=>UX(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const APP_V='53',APP_D='24/11/2026';
+const APP_V='54',APP_D='07/12/2026';
 const LS={g(k,d){try{const v=localStorage.getItem('sv_'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},s(k,v){try{localStorage.setItem('sv_'+k,JSON.stringify(v))}catch(e){}}};
 let fs=LS.g('fs',19);document.documentElement.style.setProperty('--fs',fs+'px');
 function fz(d){fs=Math.max(15,Math.min(28,fs+d*2));LS.s('fs',fs);document.documentElement.style.setProperty('--fs',fs+'px')}
@@ -5093,6 +5093,179 @@ if(msNat()){
  {const _t=tool;tool=function(id){if(id==='mesh')return go('mesh');_t(id)}}
  if(LS.g('mson',0))setTimeout(msStart,1200);
 }
+/* ===== v54: 🧥 Ζεστασιά – ρούχα σε στρώσεις, υπνόσακος, στρώμα, ζεστός ύπνος (έρευνα Καπετάνιου, Νοε–Δεκ 2026) – © 2026 Γεώργιος Μπαρμπαρής ===== */
+function wmLi(a){return a.map(x=>`<div class="li">${L2(x[0],x[1])}</div>`).join('')}
+function wmSt(a){return a.map((x,i)=>`<div class="step"><div class="n">${i+1}</div><div>${L2(x[0],x[1])}</div></div>`).join('')}
+function wmFig(){return `<figure class="fig"><svg viewBox="0 0 320 150" role="img" aria-label="${L2('Τρεις στρώσεις ρούχων','Three clothing layers')}">
+ <rect width="320" height="150" fill="${IC.bg}"/>
+ <ellipse cx="160" cy="80" rx="140" ry="62" fill="#3a86ff" opacity=".35"/><ellipse cx="160" cy="80" rx="105" ry="47" fill="#f77f00" opacity=".45"/>
+ <ellipse cx="160" cy="80" rx="70" ry="32" fill="#2a9d8f" opacity=".75"/><ellipse cx="160" cy="80" rx="38" ry="18" fill="#fcbf49"/>
+ <text x="160" y="86" text-anchor="middle" font-size="18" font-weight="800" fill="#0a1522">🙂</text>
+ <text x="96" y="84" text-anchor="middle" font-size="16" font-weight="800" fill="#fff">①</text><text x="62" y="84" text-anchor="middle" font-size="16" font-weight="800" fill="#fff">②</text><text x="30" y="84" text-anchor="middle" font-size="16" font-weight="800" fill="#fff">③</text>
+ <path d="M300 20 l-22 10 M304 40 l-24 6" stroke="#e8eef5" stroke-width="3" stroke-linecap="round"/><path d="M296 120 l-4 10 M284 124 l-4 10" stroke="#3a86ff" stroke-width="3" stroke-linecap="round"/></svg>
+ <figcaption>${L2('① βάση στο δέρμα: σε κρατάει στεγνό · ② μόνωση: κρατάει ζεστό αέρα · ③ κέλυφος: κόβει αέρα και βροχή','① base on the skin: keeps you dry · ② insulation: holds warm air · ③ shell: blocks wind and rain')}</figcaption></figure>`}
+function wmMenu(){return `<div class="tools notr">
+ <button class="btn ${''}" onclick="go('warm/clothes')">🧥 ${L2('Ρούχα','Clothes')}</button>
+ <button class="btn" onclick="go('warm/temps')">🌡️ ${L2('Τι φοράω','What to wear')}</button>
+ <button class="btn" onclick="go('warm/bag')">🛌 ${L2('Υπνόσακος & στρώμα','Sleeping bag & mat')}</button>
+ <button class="btn" onclick="go('warm/night')">🌙 ${L2('Ζεστός ύπνος','Warm night')}</button></div>`}
+function warmPage(b){
+ T('🧥 '+L2('Ζεστασιά: ρούχα & ύπνος','Staying warm: clothes & sleep'));
+ const nm=`<div class="muted notr" style="margin-top:14px">${L2('Οδηγός, όχι νόμος: κάθε σώμα είναι διαφορετικό. Δεν είναι ιατρική συμβουλή. Οι αριθμοί έχουν ελεγχθεί σε 2+ σοβαρές πηγές· όπου διαφωνούσαν, γράφουμε τον πιο συντηρητικό.','A guide, not a law: every body is different. Not medical advice. Numbers were checked in 2+ serious sources; where they disagreed we give the most cautious one.')}</div>`;
+ if(!b){M.innerHTML=`<div class="notr">
+ <div class="tip"><b>${L2('Κανένα ρούχο δεν ζεσταίνει.','No piece of clothing makes heat.')}</b> ${L2('Τη ζέστη τη φτιάχνεις εσύ, περίπου όσο μια παλιά λάμπα 100 W. Τα ρούχα και ο υπνόσακος απλώς την κρατάνε.','You make the heat, about as much as an old 100 W bulb. Clothes and the sleeping bag only hold it in.')}</div>
+ <div class="warn">${L2('Οι 3 εχθροί: ο <b>ιδρώτας</b> (το βρεγμένο ρούχο παγώνει), ο <b>αέρας</b> και το <b>κρύο έδαφος</b>.','The 3 enemies: <b>sweat</b> (wet clothes freeze you), <b>wind</b> and <b>cold ground</b>.')}</div>
+ <button class="row" onclick="go('warm/clothes')"><span class="e">🧥</span><span><b>${L2('Ντύσιμο σε 3 στρώσεις','Dressing in 3 layers')}</b><small>${L2('βάση, μόνωση, κέλυφος · 3 κανόνες','base, insulation, shell · 3 rules')}</small></span></button>
+ <button class="row" onclick="go('warm/temps')"><span class="e">🌡️</span><span><b>${L2('Τι φοράω από +35 έως −15 °C','What to wear from +35 to −15 °C')}</b><small>${L2('πίνακας ανά θερμοκρασία','table by temperature')}</small></span></button>
+ <button class="row" onclick="go('warm/bag')"><span class="e">🛌</span><span><b>${L2('Υπνόσακος & στρώμα','Sleeping bag & mat')}</b><small>${L2('ετικέτα, βαθμοί R, παιδιά – με υπολογιστή','label, R-value, children – with calculator')}</small></span></button>
+ <button class="row" onclick="go('warm/night')"><span class="e">🌙</span><span><b>${L2('Ζεστός ύπνος στο κρύο','Sleeping warm in the cold')}</b><small>${L2('ρουτίνα, μύθοι, μονοξείδιο, υποθερμία','routine, myths, carbon monoxide, hypothermia')}</small></span></button>
+ ${nm}</div>`;return}
+ if(b==='clothes'){M.innerHTML=`<div class="notr">${wmMenu()}
+ <h2>🧥 ${L2('Ντύσιμο σε 3 στρώσεις','Dressing in 3 layers')}</h2>${wmFig()}
+ <div class="tip">${L2('Το νερό τραβάει ζέστη από το σώμα περίπου <b>25 φορές πιο γρήγορα</b> από τον ακίνητο αέρα. Γι\'αυτό: στεγνός = ζεστός.','Water pulls heat from the body about <b>25 times faster</b> than still air. So: dry = warm.')}</div>
+ <h3>① ${L2('Βάση – δίπλα στο δέρμα','Base – next to the skin')}</h3>
+ ${wmLi([['Δουλειά της: να σε κρατάει <b>στεγνό</b>, να παίρνει τον ιδρώτα.','Its job: keep you <b>dry</b>, move sweat away.'],
+ ['<b>Λεπτό μαλλί (merino)</b>: παίρνει τον ιδρώτα ως ατμό, μυρίζει λιγότερο, δεν λιώνει στη φωτιά.','<b>Fine wool (merino)</b>: takes sweat as vapour, smells less, does not melt by the fire.'],
+ ['<b>Συνθετικό</b> (πολυεστέρας): στεγνώνει γρήγορα, φθηνό· μυρίζει πιο γρήγορα και λιώνει με σπίθα.','<b>Synthetic</b> (polyester): dries fast, cheap; smells sooner and melts with a spark.'],
+ ['<b>Ποτέ βαμβάκι</b> (ούτε τζιν) στο κρύο: ρουφάει τον ιδρώτα, κολλάει και βρεγμένο σχεδόν δεν μονώνει.','<b>Never cotton</b> (or jeans) in the cold: it soaks up sweat, clings, and wet it hardly insulates.'],
+ ['Πάχος μάλλινου (γραμμάρια/m²): 120–150 καλοκαίρι · 200 άνοιξη-φθινόπωρο · 250+ χειμώνα.','Wool weight (grams/m²): 120–150 summer · 200 spring-autumn · 250+ winter.'],
+ ['Να ακουμπάει στο σώμα χωρίς να σφίγγει.','It should touch the body without squeezing.']])}
+ <h3>② ${L2('Μόνωση – η κουβέρτα που φοράς','Insulation – the blanket you wear')}</h3>
+ ${wmLi([['Κρατάει <b>ακίνητο αέρα</b>. Αυτός μονώνει, όχι το ύφασμα.','Holds <b>still air</b>. The air insulates, not the fabric.'],
+ ['<b>Fleece</b>: ελαφρύ, στεγνώνει γρήγορα, ζεσταίνει και υγρό.','<b>Fleece</b>: light, dries fast, warm even when damp.'],
+ ['<b>Πουπουλένιο</b>: το πιο ζεστό για το βάρος του, αλλά βρεγμένο καθίζει. Πάντα με κέλυφος από πάνω.','<b>Down</b>: warmest for its weight, but goes flat when wet. Always with a shell on top.'],
+ ['<b>Συνθετικό γέμισμα</b>: λίγο βαρύτερο, δουλεύει και με υγρασία.','<b>Synthetic fill</b>: a bit heavier, works when damp.'],
+ ['<b>Δύο λεπτά είναι καλύτερα από ένα χοντρό</b>: έτσι ρυθμίζεις. Αυτή η στρώση βγαίνει και μπαίνει όλη μέρα.','<b>Two thin layers beat one thick</b>: that lets you adjust. This layer goes on and off all day.']])}
+ <h3>③ ${L2('Κέλυφος (shell) – η ομπρέλα που φοράς','Shell – the umbrella you wear')}</h3>
+ ${wmLi([['Κόβει <b>αέρα και βροχή</b> και αφήνει τον ιδρώτα να βγει. Δεν ζεσταίνει – φυλάει τη ζέστη.','Blocks <b>wind and rain</b> and lets sweat out. It does not warm you – it guards the heat.'],
+ ['Ετικέτα αδιάβροχου: ~10.000 mm για κανονική βροχή, 20.000+ για βουνό.','Waterproof label: ~10,000 mm for normal rain, 20,000+ for mountains.'],
+ ['Αναπνοή (RET): το <b>μικρό</b> νούμερο είναι καλό. Κάτω από ~13 καλό· πάνω από 20 θα ιδρώνεις.','Breathability (RET): the <b>small</b> number is good. Under ~13 is good; over 20 you will sweat.'],
+ ['Κολλημένες ραφές από μέσα, φερμουάρ στις μασχάλες, κουκούλα που σφίγγει.','Taped seams inside, armpit zips, a hood that cinches.'],
+ ['Hardshell: για βροχή, χιόνι, δυνατό αέρα. Softshell: για ξηρό κρύο και πολύ περπάτημα.','Hardshell: rain, snow, strong wind. Softshell: dry cold and lots of walking.'],
+ ['Το νερό σταμάτησε να κάνει σταγόνες; Δεν χάλασε. Πλύνε με ειδικό απορρυπαντικό, ποτέ μαλακτικό.','Water no longer beads? It is not broken. Wash with a technical wash, never fabric softener.']])}
+ <div class="muted">${L2('Τα mm και το RET είναι συνήθεις τιμές της αγοράς, όχι πρότυπο.','The mm and RET figures are common market practice, not a standard.')}</div>
+ <h3>📏 ${L2('Οι 3 χρυσοί κανόνες','The 3 golden rules')}</h3>
+ ${wmSt([['<b>Ξεκίνα λίγο κρύος.</b> Αν είσαι ζεστός από το αυτοκίνητο, σε 10 λεπτά ανηφόρα θα είσαι μούσκεμα.','<b>Start a little cold.</b> Warm from the car means soaked after 10 minutes uphill.'],
+ ['<b>Βγάλε στρώση ΠΡΙΝ ιδρώσεις</b>, όχι μετά.','<b>Take a layer off BEFORE you sweat</b>, not after.'],
+ ['<b>Φόρα το μπουφάν ΜΟΛΙΣ σταματήσεις</b>, όχι όταν κρυώσεις.','<b>Put the jacket on AS SOON as you stop</b>, not when you feel cold.'],
+ ['Φαρδιά, όχι σφιχτά. Τα σφιχτά πατάνε τον αέρα – και ο αέρας είναι η μόνωσή σου.','Loose, not tight. Tight clothes crush the air – and air is your insulation.']])}
+ <h3>🚗 ${L2('Με αυτοκίνητο','With a vehicle')}</h3>
+ ${wmLi([['Στην οδήγηση: μόνο η βάση και ίσως λεπτό fleece. Το μπουφάν στο διπλανό κάθισμα.','Driving: just the base and maybe a thin fleece. The jacket on the next seat.'],
+ ['Πριν ανοίξεις την πόρτα σε στάση: κέλυφος πάνω σου.','Before opening the door at a stop: shell on.'],
+ ['Σκάβεις ή δουλεύεις; Βγάλε τη μόνωση. Σταμάτησες; Ξανά πάνω σου.','Digging or working? Insulation off. Stopped? Back on.'],
+ ['Δίπλα στη φωτιά: μαλλί από έξω, όχι συνθετικό μπουφάν.','By the fire: wool outside, not a synthetic jacket.'],
+ ['Το βράδυ: ξεχωριστό <b>στεγνό</b> σετ (βάση, κάλτσες) μόνο για τον ύπνο.','At night: a separate <b>dry</b> set (base, socks) only for sleep.']])}
+ <div class="warn">${L2('Κοίτα τον <b>αέρα</b>, όχι μόνο το θερμόμετρο. Στη θάλασσα, στους −10 χωρίς αέρα ήμουν μια χαρά· στους +5 με δυνατό αέρα και βαμβάκι από μέσα, πάγωσα.','Watch the <b>wind</b>, not only the thermometer. At sea, at −10 with no wind I was fine; at +5 with strong wind and cotton underneath, I froze.')}</div>
+ <h3>🏠 ${L2('Δεν έχεις «τεχνικά» ρούχα;','No outdoor clothing?')}</h3>
+ ${wmLi([['Ό,τι μάλλινο ή συνθετικό έχεις στο σπίτι κάνει δουλειά. Όχι βαμβάκι κοντά στο δέρμα.','Any wool or synthetic you own will do. No cotton next to the skin.'],
+ ['Πολλά λεπτά το ένα πάνω στο άλλο, χαλαρά.','Several thin layers, loosely, one over the other.'],
+ ['Σκούφος, γάντια, κασκόλ, στεγνές κάλτσες. Αδιάβροχο ή αντιανεμικό από πάνω.','Hat, gloves, scarf, dry socks. A rain or wind jacket on top.']])}
+ <h3>❌ ${L2('Τα 6 λάθη','The 6 mistakes')}</h3>
+ ${wmLi([['Βαμβακερό από μέσα.','Cotton underneath.'],['Τζιν στο βουνό.','Jeans in the mountains.'],['Ένα χοντρό ρούχο αντί για σύστημα.','One thick garment instead of a system.'],
+ ['Σφιχτά ρούχα και δύο ζευγάρια κάλτσες σε στενό παπούτσι (κόβουν το αίμα).','Tight clothes and two pairs of socks in a tight shoe (they cut blood flow).'],
+ ['Συνθετικό μπουφάν δίπλα στη φωτιά.','A synthetic jacket next to the fire.'],['Ύπνος με τα ιδρωμένα ρούχα της μέρας.','Sleeping in the day\'s sweaty clothes.']])}
+ ${nm}</div>`;return}
+ if(b==='temps'){const R=[
+ ['+35','Λεπτό μάλλινο κοντομάνικο 120–150 ή φαρδύ ανοιχτόχρωμο λεπτό μακρυμάνικο για τον ήλιο. Καπέλο, γυαλιά, πολύ νερό.','Thin wool tee 120–150 or a loose light long-sleeve for sun. Hat, sunglasses, lots of water.'],
+ ['+25','Μάλλινο κοντομάνικο 150, σορτς.','Wool tee 150, shorts.'],
+ ['+15','Μάλλινο μακρυμάνικο 150–200, αντιανεμικό στην τσάντα.','Wool long-sleeve 150–200, windproof in the bag.'],
+ ['+10','Μάλλινο 200 + λεπτό fleece. Σκουφάκι το βράδυ.','Wool 200 + thin fleece. Beanie at night.'],
+ ['+5','Όλο το σύστημα: μάλλινο 200–250, fleece, κέλυφος. Σκουφάκι, λεπτά γάντια. Με αέρα, οι +5 θέλουν σεβασμό.','The full system: wool 200–250, fleece, shell. Beanie, thin gloves. With wind, +5 needs respect.'],
+ ['0','Μάλλινο 250, fleece, κέλυφος + μονωμένο μπουφάν για τη στάση. Κολάν μάλλινο. Σκούφος, κασκόλ, γάντια, χοντρές κάλτσες.','Wool 250, fleece, shell + insulated jacket for stops. Wool leggings. Hat, scarf, gloves, thick socks.'],
+ ['−5','Όπως στο 0, με χοντρότερο fleece και κολάν 250. Μπαλακλάβα. Μονωμένα μποτάκια.','As at 0, with thicker fleece and 250 leggings. Balaclava. Insulated boots.'],
+ ['−10','Δύο μάλλινα το ένα πάνω στο άλλο, fleece, χοντρό μονωμένο μπουφάν, κέλυφος. Γάντια μέσα σε γάντια-χούφτες.','Two wool layers, fleece, thick insulated jacket, shell. Gloves inside mittens.'],
+ ['−15','Όπως στους −10 + βαρύ μπουφάν (parka). Σταμάτησες; Αμέσως στο μπουφάν. Μπότες χιονιού, γυαλιά.','As at −10 + heavy parka. Stopped? Straight into the jacket. Snow boots, goggles.']];
+ M.innerHTML=`<div class="notr">${wmMenu()}<h2>🌡️ ${L2('Τι φοράω ανά θερμοκρασία','What to wear by temperature')}</h2>
+ <div class="tip">${L2('Για ήπια κίνηση. Αν κάθεσαι, κοιμάσαι, φυσάει ή βρέχει: <b>μία στρώση παραπάνω</b>.','For gentle movement. If you sit, sleep, or it is windy or wet: <b>one layer more</b>.')}</div>
+ ${R.map(r=>`<div class="step"><div class="n" style="width:2.6em;border-radius:10px">${r[0]}°</div><div>${L2(r[1],r[2])}</div></div>`).join('')}
+ <div class="muted">${L2('Οι αριθμοί (120, 200, 250) είναι το πάχος του μάλλινου σε γραμμάρια/m².','The numbers (120, 200, 250) are the wool fabric weight in grams/m².')}</div>${nm}</div>`;return}
+ if(b==='bag'){M.innerHTML=`<div class="notr">${wmMenu()}<h2>🛌 ${L2('Υπνόσακος & στρώμα','Sleeping bag & mat')}</h2>
+ <div class="box"><b>🧮 ${L2('Τι χρειάζομαι;','What do I need?')}</b><br>
+ <label>${L2('Η πιο κρύα νύχτα που περιμένω (°C)','The coldest night I expect (°C)')}</label>
+ <input id="wmT" type="number" inputmode="numeric" value="${LS.g('wmT',0)}" step="1">
+ <div class="tools"><label style="display:flex;gap:8px;align-items:center;font-weight:700;color:var(--tx)"><input id="wmC" type="checkbox" style="width:auto;margin:0" ${LS.g('wmC',0)?'checked':''}> ${L2('Κρυώνω εύκολα / παιδί / πολλές νύχτες','I feel the cold / child / many nights')}</label></div>
+ <div id="wmR"></div></div>
+ <h3>🏷️ ${L2('Η ετικέτα του υπνόσακου','The sleeping-bag label')}</h3>
+ ${wmLi([['<b>Comfort (άνεση)</b>: κοιμάται άνετα μια μέση γυναίκα. <b>Αυτόν τον αριθμό κοιτάς.</b>','<b>Comfort</b>: an average woman sleeps comfortably. <b>This is the number to read.</b>'],
+ ['<b>Limit (όριο)</b>: ένας μέσος άντρας κοιμάται 8 ώρες κουλουριασμένος χωρίς να ξυπνήσει από κρύο.','<b>Limit</b>: an average man sleeps 8 hours curled up without waking from cold.'],
+ ['<b>Extreme</b>: μόνο για επιβίωση, με κίνδυνο υποθερμίας. <b>Ποτέ για σχεδιασμό.</b>','<b>Extreme</b>: survival only, with risk of hypothermia. <b>Never plan with it.</b>'],
+ ['Διάλεξε <b>Comfort ίσο ή πιο χαμηλό</b> από την πιο κρύα νύχτα. Βάλε περιθώριο αν κρυώνεις εύκολα, είσαι κουρασμένος ή πεινασμένος, ή μένεις πολλές νύχτες.','Choose a <b>Comfort equal to or lower</b> than the coldest night. Add margin if you feel the cold, are tired or hungry, or stay several nights.'],
+ ['Οι γυναίκες κατά μέσο όρο κρυώνουν λίγο πιο εύκολα· το ίδιο και οι μικρόσωμοι και αδύνατοι.','On average women feel the cold a little more; so do small, lean people.']])}
+ <h3>🟫 ${L2('Το στρώμα είναι το μισό','The mat is half the story')}</h3>
+ ${wmLi([['Κάτω από το σώμα σου ο υπνόσακος <b>πατιέται και σχεδόν δεν μονώνει</b>. Μόνωση από κάτω δίνει μόνο το στρώμα.','Under your body the bag is <b>crushed and hardly insulates</b>. Only the mat insulates below.'],
+ ['Η ετικέτα του υπνόσακου μετριέται πάνω σε <b>χειμερινό στρώμα R ≈ 5</b>. Με λεπτό στρώμα θα νιώσεις έως <b>5–6 °C πιο κρύο</b>.','The bag label is measured on a <b>winter mat of R ≈ 5</b>. On a thin mat you will feel up to <b>5–6 °C colder</b>.'],
+ ['Οι βαθμοί R <b>προστίθενται</b>: αφρώδες R2 + φουσκωτό R3 = R5. Το αφρώδες μπαίνει <b>από κάτω</b> – σε σώζει και αν τρυπήσει το φουσκωτό.','R-values <b>add up</b>: foam R2 + inflatable R3 = R5. The foam goes <b>underneath</b> – it also saves you if the inflatable punctures.'],
+ ['Το φουσκωτό στρώμα της θάλασσας ή του σπιτιού <b>δεν ζεσταίνει</b> (≈R 0,7): ο αέρας μέσα κυκλοφορεί και πάει τη ζέστη στο έδαφος. Μετράει το R, όχι το πάχος.','A beach or household air bed <b>is not warm</b> (≈R 0.7): the air inside circulates and carries heat to the ground. R counts, not thickness.'],
+ ['Ράντζο: σε βγάζει από το παγωμένο έδαφος, αλλά από κάτω περνάει κρύος αέρας. Θέλει κι αυτό μονωτικό στρώμα.','Camp bed: gets you off frozen ground, but cold air flows underneath. It still needs an insulated mat.']])}
+ <h3>🪶 ${L2('Πούπουλο ή συνθετικό;','Down or synthetic?')}</h3>
+ ${wmLi([['<b>Πούπουλο</b>: το πιο ζεστό και ελαφρύ, αλλά με υγρασία χάνει τη μόνωση και στεγνώνει αργά.','<b>Down</b>: warmest and lightest, but loses insulation when damp and dries slowly.'],
+ ['<b>Συνθετικό</b>: πιο βαρύ και ογκώδες, αλλά δουλεύει και υγρό και στεγνώνει γρήγορα.','<b>Synthetic</b>: heavier and bulkier, but works when damp and dries fast.'],
+ ['Σε αυτοκίνητο ή σκηνή η ανάσα σου αφήνει <b>⅓ έως 1 λίτρο νερό</b> τη νύχτα. Εκεί το συνθετικό είναι ασφαλέστερο.','In a car or tent your breath leaves <b>⅓ to 1 litre of water</b> a night. There synthetic is the safer choice.']])}
+ <h3>➕ ${L2('Πρόσθετα','Add-ons')}</h3>
+ ${wmLi([['<b>Εσωτερικό σεντόνι (liner)</b>: +2 έως +5 °C το πολύ, όχι τα +8 ή +15 της συσκευασίας. Κρατάει καθαρό τον υπνόσακο. Δεν διορθώνει κακό στρώμα.','<b>Liner</b>: +2 to +5 °C at most, not the +8 or +15 on the box. Keeps the bag clean. It cannot fix a poor mat.'],
+ ['<b>Μάλλινη κουβέρτα από πάνω</b>: κόβει ρεύματα αέρα. Βάλ\' τη <b>χαλαρά</b> – αν πατήσει τον υπνόσακο, χάνεις ζέστη.','<b>Wool blanket on top</b>: blocks draughts. Lay it <b>loosely</b> – if it crushes the bag you lose warmth.'],
+ ['Δεύτερος υπνόσακος μέσα ή έξω από τον πρώτο: πολύ ζεστό, αλλά κανείς δεν δίνει επίσημο αριθμό για τον συνδυασμό.','A second bag inside or outside the first: very warm, but nobody gives an official number for the pair.']])}
+ <h3>🧒 ${L2('Παιδιά','Children')}</h3>
+ <div class="warn">${L2('Για παιδικούς υπνόσακους <b>δεν υπάρχουν επίσημοι βαθμοί</b>. Τα παιδιά χάνουν ζέστη πιο γρήγορα από τους μεγάλους.','There are <b>no official ratings</b> for children\'s bags. Children lose heat faster than adults.')}</div>
+ ${wmLi([['Υπνόσακος <b>στο μέγεθός του</b>. Σε μεγάλο υπνόσακο, γέμισε το κάτω μέρος με ρούχα – αλλιώς ζεσταίνει άδειο αέρα.','A bag <b>their size</b>. In an adult bag, fill the foot with clothes – otherwise they heat empty air.'],
+ ['Σκουφάκι, στεγνές πιτζάμες (όχι τα ρούχα της μέρας), έξτρα στρώμα από κάτω.','Beanie, dry pyjamas (not the day\'s clothes), an extra mat underneath.'],
+ ['<b>Έλεγξέ το μέσα στη νύχτα.</b> Για μωρά και νήπια ρώτα τον παιδίατρο.','<b>Check on them during the night.</b> For babies and toddlers ask the paediatrician.']])}
+ <h3>💑 ${L2('Ζευγάρια','Couples')}</h3>
+ ${wmLi([['Στο πραγματικό κρύο: <b>ο καθένας τον δικό του υπνόσακο</b>, στα μέτρα του. Ο διπλός είναι ζεστός σαν ιδέα, αλλά μπαίνει περισσότερος αέρας.','In real cold: <b>each person their own bag</b>, sized for them. A double bag sounds cosy but lets in more air.']])}
+ <h3>🧺 ${L2('Φύλαξη','Care')}</h3>
+ ${wmLi([['Κάθε πρωί αέρισε τον υπνόσακο (στον ήλιο ή στη ζέστη του αυτοκινήτου).','Every morning air the bag (in the sun or the car\'s heat).'],
+ ['Στο σπίτι φύλαξέ τον <b>χαλαρό</b>, όχι στη θήκη συμπίεσης.','At home store it <b>loose</b>, not in the compression sack.']])}
+ ${nm}</div>`;
+ const up=()=>{const t=parseFloat($('#wmT').value),c=$('#wmC').checked;LS.s('wmT',isFinite(t)?t:0);LS.s('wmC',c?1:0);if(!isFinite(t)){$('#wmR').innerHTML='';return}
+  const cf=Math.round(t-(c?5:0)),r=t>=10?'≥ 2':t>=5?'≥ 3':t>=0?'≥ 4':t>=-10?'5 – 6':'≥ 7';
+  const two=t<0?L2('<div class="li">Βάλε <b>δύο στρώματα</b>: αφρώδες από κάτω + φουσκωτό μονωμένο από πάνω.</div>','<div class="li">Use <b>two mats</b>: foam underneath + insulated inflatable on top.</div>'):'';
+  $('#wmR').innerHTML=`<div class="tip"><div class="li">${L2('Υπνόσακος με <b>Comfort ≤ '+cf+' °C</b>','Sleeping bag with <b>Comfort ≤ '+cf+' °C</b>')}${c?L2(' (με 5 °C περιθώριο)',' (with 5 °C margin)'):''}</div>
+  <div class="li">${L2('Στρώμα με <b>R '+r+'</b>','Mat with <b>R '+r+'</b>')}</div>${two}
+  ${t<=0?L2('<div class="li">Σκούφος, στεγνό μάλλινο σετ, ζεστό μπουκάλι νερό.</div>','<div class="li">Hat, dry wool set, hot water bottle.</div>'):''}</div>
+  ${t<=-15?`<div class="warn">${L2('Κάτω από −15 °C: αυτό είναι για έμπειρους. Αν μπορείς, κοιμήσου σε προστατευμένο χώρο.','Below −15 °C: this is for experienced people. If you can, sleep in a sheltered building.')}</div>`:''}
+  <div class="muted">${L2('Το 5 °C περιθώριο είναι δική μας συμβουλή, όχι πρότυπο. Τα R από πίνακες κατασκευαστών, στη συντηρητική πλευρά.','The 5 °C margin is our advice, not a standard. R-values from makers\' tables, on the cautious side.')}</div>`};
+ $('#wmT').addEventListener('input',up);$('#wmC').addEventListener('change',up);up();return}
+ if(b==='night'){M.innerHTML=`<div class="notr">${wmMenu()}<h2>🌙 ${L2('Ζεστός ύπνος στο κρύο','Sleeping warm in the cold')}</h2>
+ <div class="warn" style="font-size:1.05em">☠️ ${L2('<b>ΠΟΤΕ φωτιά ή καύση εκεί που κοιμάσαι</b>: γκάζι, σόμπα, μαγκάλι, κάρβουνα, κερί, φανάρι γκαζιού, ψυγείο γκαζιού, γεννήτρια ή μηχανή αναμμένη – μέσα σε σκηνή, αυτοκίνητο ή τροχόσπιτο. Ούτε θερμάστρες «για εσωτερικό χώρο». Το ανοιχτό παράθυρο <b>δεν αρκεί</b>. Το μονοξείδιο δεν μυρίζει και δεν σε ξυπνάει.','<b>NEVER burn anything where you sleep</b>: gas, stove, brazier, charcoal, candle, gas lantern, gas fridge, generator or a running engine – inside a tent, car or caravan. Not even "indoor-safe" heaters. An open window is <b>not enough</b>. Carbon monoxide has no smell and does not wake you.')}</div>
+ ${wmLi([['Ανιχνευτής μονοξειδίου με μπαταρία: τελευταία γραμμή άμυνας, <b>όχι άδεια</b> για φλόγα μέσα.','Battery CO alarm: a last line of defence, <b>not permission</b> for a flame inside.'],
+ ['Χιόνι γύρω από το αυτοκίνητο: <b>καθάρισε την εξάτμιση</b> πριν βάλεις μπρος, κάθε φορά.','Snow around the car: <b>clear the exhaust</b> before starting, every time.']])}
+ <h3>✅ ${L2('Η ρουτίνα πριν τον ύπνο','The bedtime routine')}</h3>
+ ${wmSt([['Φάε κανονικό φαγητό ή κάτι πριν κοιμηθείς. Το σώμα χρειάζεται «καύσιμα» για να βγάζει ζέστη.','Eat a proper meal or a snack before sleep. The body needs "fuel" to make heat.'],
+ ['Ζεστό ρόφημα – <b>όχι αλκοόλ</b>.','A warm drink – <b>no alcohol</b>.'],
+ ['Λίγη κίνηση για να ζεσταθείς, χωρίς να ιδρώσεις.','A little movement to warm up, without sweating.'],
+ ['Πήγαινε τουαλέτα πριν μπεις στον υπνόσακο.','Go to the toilet before getting into the bag.'],
+ ['Άλλαξε σε <b>στεγνή</b> βάση, στεγνές κάλτσες, σκούφο. Όχι πολλά ρούχα που σφίγγουν τον υπνόσακο.','Change into a <b>dry</b> base, dry socks, a hat. Not so many clothes that they squash the bag.'],
+ ['Ζεστό μπουκάλι νερό: σκληρό μπουκάλι, σφιχτά κλεισμένο, μέσα σε κάλτσα, στα πόδια ή στους μηρούς.','Hot water bottle: hard bottle, tightly closed, inside a sock, at the feet or thighs.'],
+ ['Το <b>πρόσωπο έξω</b> από τον υπνόσακο – μην αναπνέεις μέσα. Βάλε λαιμουδιά στο στόμα.','<b>Face out</b> of the bag – do not breathe inside it. Use a neck gaiter over the mouth.'],
+ ['Άνοιξε λίγο έναν αεραγωγό για την υγρασία. Το πρωί αέρισε τα πάντα.','Open a vent a little for moisture. In the morning air everything.']])}
+ <div class="tip">${L2('Μπουκάλι για ούρα τη νύχτα: γράψε πάνω του καθαρά και να έχει άλλο σχήμα από του νερού.','A pee bottle for the night: label it clearly and choose a different shape from the water bottle.')}</div>
+ <div class="warn">${L2('Ζεστό μπουκάλι: όχι λεπτό πλαστικό μιας χρήσης, όχι μαζί με ηλεκτρική κουβέρτα, ποτέ κατευθείαν στο δέρμα. Προσοχή σε παιδιά, ηλικιωμένους και διαβητικούς (καίγονται χωρίς να το νιώσουν).','Hot bottle: no thin single-use plastic, never with an electric blanket, never directly on skin. Take care with children, the elderly and diabetics (they can burn without feeling it).')}</div>
+ ${wmLi([['Στις <b>ρεματιές και τα χαμηλά σημεία</b> μαζεύεται ο κρύος αέρας: τις καθαρές, ήρεμες νύχτες κάνει περισσότερο κρύο.','<b>Valleys and low spots</b> collect cold air: on clear, calm nights it gets colder there.'],
+ ['Ηλεκτρική κουβέρτα από power station: όχι υγρή, όχι διπλωμένη, όχι μέσα στον υπνόσακο αν δεν το επιτρέπει ο κατασκευαστής.','Electric blanket from a power station: not damp, not folded, not inside the bag unless the maker allows it.']])}
+ <h3>🧊 ${L2('Μύθοι','Myths')}</h3>
+ ${wmLi([['«Γυμνός μέσα στον υπνόσακο είναι πιο ζεστά» – <b>Λάθος.</b> Με στεγνή βάση είναι πιο ζεστά.','"Naked in the bag is warmer" – <b>Wrong.</b> A dry base layer is warmer.'],
+ ['«Όσο περισσότερα ρούχα, τόσο καλύτερα» – <b>Λάθος.</b> Ιδρώνεις ή πατάς τη μόνωση.','"The more clothes the better" – <b>Wrong.</b> You sweat or crush the insulation.'],
+ ['«Ένα ποτό ζεσταίνει» – <b>Λάθος.</b> Νιώθεις ζέστη ενώ χάνεις ζέστη.','"A drink warms you" – <b>Wrong.</b> You feel warm while losing heat.'],
+ ['«Το κεράκι ζεσταίνει τη σκηνή» – <b>Λάθος και επικίνδυνο.</b> Δίνει ~30–40 W, εσύ ~80 W. Κάνει μονοξείδιο και φωτιά.','"A candle heats the tent" – <b>Wrong and dangerous.</b> It gives ~30–40 W, you give ~80 W. It makes CO and fire.'],
+ ['«Χοντρό φουσκωτό στρώμα = ζεστό» – <b>Λάθος.</b> Μετράει το R.','"Thick air bed = warm" – <b>Wrong.</b> The R-value counts.'],
+ ['«Η μηχανή αναμμένη όλη νύχτα είναι εντάξει» – <b>Λάθος και θανατηφόρο.</b>','"Running the engine all night is fine" – <b>Wrong and deadly.</b>'],
+ ['«Το μισό της ζέστης φεύγει από το κεφάλι» – <b>Υπερβολή.</b> Φόρα όμως σκούφο: κάθε γυμνό δέρμα χάνει ζέστη.','"Half your heat leaves through the head" – <b>Overstated.</b> But wear a hat: any bare skin loses heat.']])}
+ <h3>🆘 ${L2('Υποθερμία','Hypothermia')}</h3>
+ <div class="warn">${L2('Θερμοκρασία σώματος κάτω από 35 °C. Μπορεί να γίνει και <b>πάνω από +4 °C</b> αν είσαι βρεγμένος. Είναι επείγον: <b>112</b>.','Body temperature below 35 °C. It can happen even <b>above +4 °C</b> if you are wet. It is an emergency: <b>112</b>.')}</div>
+ ${wmLi([['<b>Σημάδια</b>: τρέμει, μπερδεύεται, σκοντάφτει, μιλάει μπερδεμένα, νυστάζει, χλωμό/μελανό δέρμα. Αν σταματήσει να τρέμει ενώ κρυώνει: κίνδυνος.','<b>Signs</b>: shivering, confusion, stumbling, slurred speech, drowsiness, pale/blue skin. If shivering stops while still cold: danger.']])}
+ ${wmSt([['Έξω από το κρύο και τον αέρα. <b>Μόνωση από το έδαφος.</b>','Out of the cold and wind. <b>Insulate from the ground.</b>'],
+ ['Βγάλε τα βρεγμένα. Στεγνά ρούχα, κουβέρτες, σκούφος.','Remove wet clothes. Dry clothes, blankets, a hat.'],
+ ['Ζέστανε πρώτα τον <b>κορμό</b> (στήθος, λαιμός, βουβώνας).','Warm the <b>core</b> first (chest, neck, groin).'],
+ ['Ζεστό γλυκό ρόφημα <b>μόνο αν είναι ξύπνιος και καταπίνει</b>.','A warm sweet drink <b>only if awake and able to swallow</b>.'],
+ ['Χειρίσου τον <b>απαλά</b>. Κάλεσε 112. Αν δεν αναπνέει: ΚΑΡΠΑ.','Handle <b>gently</b>. Call 112. If not breathing: CPR.']])}
+ <div class="warn">${L2('ΟΧΙ: ζεστό μπάνιο, τρίψιμο χεριών-ποδιών, αλκοόλ, καυτό μπουκάλι κατευθείαν στο δέρμα.','DO NOT: hot bath, rubbing arms and legs, alcohol, a hot bottle directly on the skin.')}</div>
+ ${nm}</div>`;return}
+ go('warm')}
+{const _r=render;render=function(r){const [a,b]=(r||'').split('/');if(a==='warm')return warmPage(b);return _r(r)}}
+{const _h=home;home=function(){_h();const g=M.querySelector(`.tile[onclick="go('cat/gear')"]`);if(g)g.insertAdjacentHTML('afterend',`<button class="tile notr" onclick="go('warm')"><span class="e">🧥</span>${L2('Ζεστασιά','Staying warm')}<small>${L2('ρούχα, υπνόσακος, στρώμα','clothes, sleeping bag, mat')}</small></button>`)}}
+TOOLS.unshift(['warm','🧥',L2('Ζεστασιά: ρούχα & ύπνος','Staying warm: clothes & sleep'),L2('στρώσεις, υπνόσακος, στρώμα R, υποθερμία','layers, sleeping bag, mat R, hypothermia')]);
+{const _t=tool;tool=function(id){if(id==='warm')return go('warm');_t(id)}}
+
 if(rec){startGeo();wake(1)}/* v32: η οθόνη μένει ανοιχτή και όταν ξανανοίγεις την εφαρμογή ενώ καταγράφει */
 setTimeout(grdBar,300);
 $('#lgb').textContent=LANG==='en'?'ΕΛ':'EN';if(LANG==='en'){document.title='Survival 72+';window.__trAll()}render(location.hash.slice(1)||'home');
