@@ -1,4 +1,4 @@
-/* EFT — phase 2: interactive layer
+/* EFT: phase 2: interactive layer
    Guide avatar, recording studio, sea SUD visual, body map, mirror, SOS,
    progress & garden, guided scripts, optional AI helper.
    Loaded after the main script; extends/overrides its global functions. */
@@ -97,8 +97,8 @@ function guide(line,speak){
  if(speak!==false)say(line.replace(/<[^>]+>/g,""));
 }
 const GL={
- topic:{basic:["Καλώς ήρθες. Είμαι εδώ μαζί σου. Πες μου — τι σε βαραίνει σήμερα; Όσο πιο συγκεκριμένα, τόσο καλύτερα.","Welcome. I'm here with you. Tell me — what's weighing on you today? The more specific, the better."],
-  movie:["Ας το δούμε σαν ταινία. Δώσε της έναν τίτλο — και αν θέλεις, ηχογράφησε την ιστορία με τη φωνή σου.","Let's look at it like a movie. Give it a title — and if you like, record the story in your own voice."],
+ topic:{basic:["Καλώς ήρθες. Είμαι εδώ μαζί σου. Πες μου, τι σε βαραίνει σήμερα; Όσο πιο συγκεκριμένα, τόσο καλύτερα.","Welcome. I'm here with you. Tell me, what's weighing on you today? The more specific, the better."],
+  movie:["Ας το δούμε σαν ταινία. Δώσε της έναν τίτλο, και αν θέλεις, ηχογράφησε την ιστορία με τη φωνή σου.","Let's look at it like a movie. Give it a title, and if you like, record the story in your own voice."],
   story:["Θα μου πεις την ιστορία. Μπορείς να την ηχογραφήσεις και μετά να την ακούσουμε μαζί.","You'll tell me the story. You can record it and then we'll listen to it together."],
   tearless:["Δεν χρειάζεται να το ξαναζήσεις. Απλώς δώσε του ένα όνομα. Θα πάμε πολύ απαλά.","You don't need to relive it. Just give it a name. We'll go very gently."],
   pain:["Ας εξερευνήσουμε τον πόνο. Δείξε μου πού ακριβώς είναι στο σώμα.","Let's explore the pain. Show me exactly where it is in your body."],
@@ -106,7 +106,7 @@ const GL={
   breath:["Ας ξεκινήσουμε με την αναπνοή σου. Πάρε τρεις βαθιές ανάσες, χωρίς ζόρισμα.","Let's start with your breathing. Take three deep breaths, without straining."],
   tail:["Πες δυνατά τον στόχο σου… και άκου ποια φωνή αντιλέγει.","Say your goal out loud… and listen for the voice that objects."],
   ppp:["Ένα ακόμα γεγονός από τη λίστα σου. Ένα-ένα, τα δέντρα πέφτουν.","Another event from your list. One by one, the trees fall."]},
- sud:["Από 0 έως 10 — πόσο έντονο είναι αυτή τη στιγμή; Η πρώτη σου αίσθηση είναι η σωστή.","From 0 to 10 — how intense is it right now? Your first sense is the right one."],
+ sud:["Από 0 έως 10, πόσο έντονο είναι αυτή τη στιγμή; Η πρώτη σου αίσθηση είναι η σωστή.","From 0 to 10, how intense is it right now? Your first sense is the right one."],
  sudTear:["Μην το φανταστείς. Μάντεψε μόνο: πόσο θα ήταν;","Don't imagine it. Just guess: how much would it be?"],
  setup:["Τώρα πες τη φράση τρεις φορές, με φωνή, χτυπώντας την πλευρά της παλάμης. Δεν χρειάζεται να την πιστεύεις.","Now say the statement three times, out loud, tapping the side of your hand. You don't have to believe it."],
  setup2:["Πάμε για ό,τι απέμεινε. Ίδιος ρυθμός, απαλά.","Let's go for what's left. Same rhythm, gently."]
@@ -121,7 +121,7 @@ function crisisCard(onContinue){
  <p>${L("Αυτό που έγραψες ακούγεται πολύ βαρύ, και αξίζεις στήριξη από έναν άνθρωπο τώρα. Δεν είσαι μόνος/η. Μίλησε με κάποιον:","What you wrote sounds very heavy, and you deserve support from a person right now. You are not alone. Please reach out:")}</p>
  ${EN()?CRISIS.en:CRISIS.el}
  <button class="big acc" id="cSos">🆘 ${L("Γείωση τώρα (2 λεπτά)","Grounding now (2 minutes)")}</button>
- <button class="big ghost" id="cGo">${L("Είμαι ασφαλής — θέλω να συνεχίσω","I'm safe — I want to continue")}</button></div>`;
+ <button class="big ghost" id="cGo">${L("Είμαι ασφαλής, θέλω να συνεχίσω","I'm safe, I want to continue")}</button></div>`;
  guide(L("Είμαι εδώ. Ας πάρουμε πρώτα μια αργή ανάσα μαζί.","I'm here. Let's first take one slow breath together."));
  $("#cSos").onclick=sos;$("#cGo").onclick=()=>onContinue&&onContinue();
 }
@@ -141,7 +141,7 @@ function seaSVG(sud,breath){
  <path class="w1" d="${wave(62,amp*0.6,0)}" fill="${sea1}" opacity=".85"/><path class="w2" d="${wave(70,amp*0.8,1)}" fill="${sea2}"/></svg></div>`;
 }
 function mix(a,b,k){const p=h=>[1,3,5].map(i=>parseInt(h.substr(i,2),16));const A=p(a),B=p(b);return "#"+A.map((x,i)=>Math.round(x+(B[i]-x)*k).toString(16).padStart(2,"0")).join("")}
-function seaLabel(v,breath){if(v==null)return "";const x=breath?10-v:v;return x>=8?L("Φουρτούνα","Storm"):x>=5?L("Κυματισμός","Choppy sea"):x>=2?L("Ήπια θάλασσα","Gentle sea"):x>0?L("Σχεδόν γαλήνη","Almost calm"):L("Λάδι — γαλήνη","Glassy calm")}
+function seaLabel(v,breath){if(v==null)return "";const x=breath?10-v:v;return x>=8?L("Φουρτούνα","Storm"):x>=5?L("Κυματισμός","Choppy sea"):x>=2?L("Ήπια θάλασσα","Gentle sea"):x>0?L("Σχεδόν γαλήνη","Almost calm"):L("Λάδι, γαλήνη","Glassy calm")}
 
 /* ---------- 4. BODY MAP ---------- */
 const QUAL=[["burn","κάψιμο","burning","#e63946"],["tight","σφίξιμο","tightness","#7b2cbf"],["heavy","βάρος","heaviness","#495057"],["sharp","μαχαιριά","stabbing","#f77f00"],["numb","μούδιασμα","numbness","#4cc9f0"],["ache","πόνος","ache","#e76f51"]];
@@ -190,7 +190,7 @@ function sos(){
   {head:"4",text:L("4 πράγματα που μπορείς να αγγίξεις.","4 things you can touch."),dur:11},
   {head:"3",text:L("3 ήχους που ακούς.","3 sounds you can hear."),dur:10},
   {head:"2",text:L("2 μυρωδιές.","2 things you can smell."),dur:8},
-  {head:"1",text:L("1 γεύση — ή κάτι καλό για τον εαυτό σου.","1 taste — or one kind thing about yourself."),dur:8},
+  {head:"1",text:L("1 γεύση, ή κάτι καλό για τον εαυτό σου.","1 taste, or one kind thing about yourself."),dur:8},
   ...["KC","CB","UA","TOH"].map(p=>({pt:p,text:L("Χωρίς λόγια. Μόνο απαλό χτύπημα και ανάσα.","No words. Just gentle tapping and breathing."),speak:"",dur:9}))
  ];
  runSteps(steps,L("🆘 Γείωση","🆘 Grounding"),()=>{
@@ -227,11 +227,11 @@ async function studio(recId,title,kind){
  function renderRec(){
   app.innerHTML=`<div class="card"><h2>🎙 ${L("Ηχογράφηση της ιστορίας","Record your story")}</h2>
   <label>${L("Τίτλος ταινίας","Movie title")}</label><input type="text" id="rt" value="${esc(rec.title)}" placeholder="${L("π.χ. Η μέρα στο λιμάνι","e.g. The day at the harbour")}">
-  <ol class="steps"><li>${L("Ξεκίνα λίγο <b>πριν</b> συμβεί κάτι δυσάρεστο.","Start a little <b>before</b> anything unpleasant happened.")}</li><li>${L("Πες την ιστορία με λεπτομέρειες: τι είδες, τι άκουσες, τι είπαν, τι ένιωσες.","Tell it in detail: what you saw, heard, what was said, what you felt.")}</li><li>${L("Αν η ένταση ανέβει πολύ, σταμάτα — δεν χρειάζεται να την τελειώσεις σήμερα.","If intensity rises too much, stop — you don't have to finish today.")}</li></ol>
+  <ol class="steps"><li>${L("Ξεκίνα λίγο <b>πριν</b> συμβεί κάτι δυσάρεστο.","Start a little <b>before</b> anything unpleasant happened.")}</li><li>${L("Πες την ιστορία με λεπτομέρειες: τι είδες, τι άκουσες, τι είπαν, τι ένιωσες.","Tell it in detail: what you saw, heard, what was said, what you felt.")}</li><li>${L("Αν η ένταση ανέβει πολύ, σταμάτα, δεν χρειάζεται να την τελειώσεις σήμερα.","If intensity rises too much, stop, you don't have to finish today.")}</li></ol>
   <div class="center" id="rs" style="font-size:22px;font-weight:800;margin:10px 0">${L("Έτοιμο","Ready")}</div>
   <button class="big acc bigtap" id="rb">⏺ ${L("Έναρξη ηχογράφησης","Start recording")}</button>
   <p class="muted">${L("Η ηχογράφηση μένει μόνο σε αυτή τη συσκευή.","The recording stays only on this device.")}</p></div>`;
-  guide(L("Πάρε τον χρόνο σου. Θα σε ακούσω — και μετά θα ακούσεις κι εσύ τον εαυτό σου, σαν να είσαι απέναντι.","Take your time. I'll listen — and then you'll hear yourself too, as if sitting across from yourself."));
+  guide(L("Πάρε τον χρόνο σου. Θα σε ακούσω, και μετά θα ακούσεις κι εσύ τον εαυτό σου, σαν να είσαι απέναντι.","Take your time. I'll listen, and then you'll hear yourself too, as if sitting across from yourself."));
   $("#rb").onclick=async()=>{
    if(REC){REC.mr.stop();return}
    rec.title=$("#rt").value.trim()||L("Η ιστορία μου","My story");
@@ -253,9 +253,9 @@ async function studio(recId,title,kind){
   <div class="ptrack" id="tr"><div class="fill" id="tf"></div>${rec.markers.map((m,i)=>`<div class="mkr${m.done?" done":""}" style="left:${(m.t/(rec.dur||1)*100).toFixed(2)}%"></div>`).join("")}</div>
   <div class="row"><b id="tc">0:00</b><span class="muted">/ ${mmss(rec.dur)}</span></div>
   <div class="row" style="margin-top:8px"><button id="pp">▶ ${L("Άκου","Play")}</button><button class="ghost" id="bk5">↺ 5″</button></div>
-  <button class="big acc bigtap" id="zap">⚡ ${L("Εδώ — ένταση","Here — intensity")}</button>
+  <button class="big acc bigtap" id="zap">⚡ ${L("Εδώ, ένταση","Here, intensity")}</button>
   <div id="tmsg"></div>
-  <h3>${L("Στιγμές με ένταση (όψεις)","Moments of intensity (aspects)")} — <span id="mh">${rec.markers.length}</span></h3>
+  <h3>${L("Στιγμές με ένταση (όψεις)","Moments of intensity (aspects)")}, <span id="mh">${rec.markers.length}</span></h3>
   <div id="ml">${rec.markers.length?"":`<p class="muted">${L("Ακόμα καμία. Πάτα ▶ και άκου.","None yet. Press ▶ and listen.")}</p>`}</div>
   <button class="big ok" id="tst">🧪 ${L("Τεστ: άκου όλη την ιστορία ξανά","Test: listen to the whole story again")}</button>
   <details class="more"><summary>${L("Περισσότερα","More")}</summary>
@@ -267,7 +267,7 @@ async function studio(recId,title,kind){
    document.querySelectorAll("#ml input").forEach(inp=>inp.onchange=async()=>{rec.markers[+inp.dataset.i].label=inp.value.trim();await dbPut(rec)});
    document.querySelectorAll("[data-pl]").forEach(b=>b.onclick=()=>{AUD.currentTime=Math.max(0,rec.markers[+b.dataset.pl].t-4);AUD.play()});
    document.querySelectorAll("[data-tp]").forEach(b=>b.onclick=async()=>{const i=+b.dataset.tp;const m=rec.markers[i];const inp=document.querySelector(`#ml input[data-i="${i}"]`);m.label=(inp&&inp.value.trim())||m.label||"";await dbPut(rec);stopAudio();
-    goSession(rec.kind==="story"?"story":"movie",`${rec.title} — ${m.label||L("η στιγμή στο ","the moment at ")+mmss(m.t)}`);S.recRef={id:rec.id,i}})};
+    goSession(rec.kind==="story"?"story":"movie",`${rec.title}, ${m.label||L("η στιγμή στο ","the moment at ")+mmss(m.t)}`);S.recRef={id:rec.id,i}})};
   if(rec.markers.length)ml();
   const upd=()=>{if(!AUD)return;const d=rec.dur||AUD.duration||1;$("#tf").style.width=Math.min(100,AUD.currentTime/d*100)+"%";$("#tc").textContent=mmss(AUD.currentTime)};
   AUD.ontimeupdate=upd;
@@ -312,7 +312,7 @@ const SCRIPTS=[
   r2:[["Αφήνω τη μέρα να τελειώσει","I let the day end"],["Οι σκέψεις μπορούν να περιμένουν ως αύριο","The thoughts can wait until tomorrow"],["Το σώμα μου βαραίνει","My body grows heavy"],["Τα βλέφαρα βαραίνουν","My eyelids grow heavy"],["Είναι ώρα για ξεκούραση","It's time to rest"],["Δεν χρειάζεται να κάνω τίποτα τώρα","I don't need to do anything now"],["Αφήνομαι","I let go"],["Ήσυχα… ήσυχα","Quiet… quiet"]]},
  {id:"crave",ic:"🍫",n:["Λαχτάρα","Craving"],setup:["Παρόλο που λαχταράω αυτό τώρα","Even though I'm craving this right now"],
   r1:[["Αυτή η λαχτάρα","This craving"],["Το θέλω τώρα","I want it now"],["Δεν μπορώ να σταματήσω να το σκέφτομαι","I can't stop thinking about it"],["Αυτή η ανάγκη","This urge"],["Το νιώθω στο στόμα, στο σώμα","I feel it in my mouth, my body"],["Μόνο λίγο…","Just a little…"],["Όλη αυτή η λαχτάρα","All this craving"],["Η λαχτάρα μου","My craving"]],
-  r2:[["Τι νιώθω πραγματικά από κάτω;","What do I really feel underneath?"],["Ίσως είναι κούραση ή άγχος","Maybe it's tiredness or stress"],["Η λαχτάρα είναι κύμα — περνάει","A craving is a wave — it passes"],["Τη βλέπω να ανεβαίνει και να πέφτει","I watch it rise and fall"],["Μπορώ να διαλέξω","I can choose"],["Επιλέγω αυτό που με φροντίζει","I choose what takes care of me"],["Η λαχτάρα μικραίνει","The craving is getting smaller"],["Ελευθερία","Freedom"]]},
+  r2:[["Τι νιώθω πραγματικά από κάτω;","What do I really feel underneath?"],["Ίσως είναι κούραση ή άγχος","Maybe it's tiredness or stress"],["Η λαχτάρα είναι κύμα, περνάει","A craving is a wave, it passes"],["Τη βλέπω να ανεβαίνει και να πέφτει","I watch it rise and fall"],["Μπορώ να διαλέξω","I can choose"],["Επιλέγω αυτό που με φροντίζει","I choose what takes care of me"],["Η λαχτάρα μικραίνει","The craving is getting smaller"],["Ελευθερία","Freedom"]]},
  {id:"anger",ic:"🔥",n:["Θυμός","Anger"],setup:["Παρόλο που είμαι θυμωμένος/η","Even though I'm angry"],
   r1:[["Αυτός ο θυμός","This anger"],["Είμαι τόσο θυμωμένος/η","I'm so angry"],["Δεν είναι δίκαιο","It's not fair"],["Δεν έπρεπε να γίνει έτσι","It shouldn't have happened like that"],["Αυτή η φωτιά μέσα μου","This fire inside me"],["Σφίγγω τα δόντια","I'm clenching my jaw"],["Όλος αυτός ο θυμός","All this anger"],["Ο θυμός μου","My anger"]],
   r2:[["Ο θυμός μου έχει λόγο","My anger has a reason"],["Δεν χρειάζεται να τον κουβαλάω όλη μέρα","I don't need to carry it all day"],["Αφήνω λίγη από τη φωτιά να φύγει","I let some of the fire go"],["Μπορώ να μιλήσω ήρεμα για ό,τι με πείραξε","I can calmly say what bothered me"],["Κρατάω το μάθημα, αφήνω το βάρος","I keep the lesson, release the weight"],["Το σώμα μου χαλαρώνει","My body relaxes"],["Ηρεμώ","I'm calming down"],["Είμαι εντάξει","I'm okay"]]},
@@ -326,8 +326,8 @@ function scriptsPage(){
  app.innerHTML=`<div class="card"><h2>🎧 ${L("Έτοιμες συνεδρίες με φωνή","Guided voice sessions")}</h2>
  <p class="muted">${L("Διάλεξε θέμα και χτύπα μαζί με τον οδηγό. Δύο γύροι: πρώτα αναγνωρίζουμε το συναίσθημα, μετά ανοίγουμε χώρο για αλλαγή.","Pick a theme and tap along with the guide. Two rounds: first we acknowledge the feeling, then we open space for change.")}</p>
  ${SCRIPTS.map(s=>`<div class="scard" data-s="${s.id}"><b>${s.ic} ${L(s.n[0],s.n[1])}</b><small class="muted">${esc(L(s.setup[0],s.setup[1]))}…</small></div>`).join("")}
- <div class="tip">🤝 <b>${L("Δανεικά Οφέλη:","Borrowing Benefits:")}</b> ${L("Πριν ξεκινήσεις μπορείς να σημειώσεις κι ένα δικό σου συγκεκριμένο γεγονός. Στο τέλος θα το ξαναμετρήσεις — συχνά πέφτει κι αυτό.","Before starting you can also note a specific event of your own. You'll re-rate it at the end — it often drops too.")}</div></div>`;
- guide(L("Διάλεξε ό,τι ταιριάζει σήμερα. Εγώ θα λέω τις φράσεις — εσύ επανάλαβέ τες και χτύπα μαζί μου.","Pick what fits today. I'll say the phrases — you repeat them and tap along with me."));
+ <div class="tip">🤝 <b>${L("Δανεικά Οφέλη:","Borrowing Benefits:")}</b> ${L("Πριν ξεκινήσεις μπορείς να σημειώσεις κι ένα δικό σου συγκεκριμένο γεγονός. Στο τέλος θα το ξαναμετρήσεις, συχνά πέφτει κι αυτό.","Before starting you can also note a specific event of your own. You'll re-rate it at the end, it often drops too.")}</div></div>`;
+ guide(L("Διάλεξε ό,τι ταιριάζει σήμερα. Εγώ θα λέω τις φράσεις, εσύ επανάλαβέ τες και χτύπα μαζί μου.","Pick what fits today. I'll say the phrases, you repeat them and tap along with me."));
  document.querySelectorAll(".scard").forEach(c=>c.onclick=()=>scriptStart(SCRIPTS.find(s=>s.id===c.dataset.s)));
 }
 function scriptStart(sc){
@@ -335,7 +335,7 @@ function scriptStart(sc){
  app.innerHTML=`<div class="card"><h2>${sc.ic} ${L(sc.n[0],sc.n[1])}</h2>
  <label>${L("Πόσο έντονο είναι τώρα;","How intense is it now?")}</label>${sudPicker("sv",null)}
  <div id="seaBox">${seaSVG(5)}</div>
- <details class="more"><summary>🤝 ${L("Δανεικά Οφέλη — ένα δικό μου γεγονός (προαιρετικό)","Borrowing Benefits — an event of my own (optional)")}</summary>
+ <details class="more"><summary>🤝 ${L("Δανεικά Οφέλη, ένα δικό μου γεγονός (προαιρετικό)","Borrowing Benefits, an event of my own (optional)")}</summary>
  <input type="text" id="own" placeholder="${L("π.χ. ο καβγάς με τον αδερφό μου","e.g. the fight with my brother")}"><label>${L("Ένταση","Intensity")}</label>${sudPicker("ov",null)}</details>
  <button class="big acc" id="go" disabled>▶ ${L("Ξεκίνα","Start")}</button></div>`;
  bindSud("sv",n=>{v=n;$("#go").disabled=false;$("#seaBox").innerHTML=seaSVG(n)});bindSud("ov",n=>own=n);
@@ -370,14 +370,14 @@ async function ai(system,user){
  const key=KEY();if(!key)throw new Error(L("Δεν υπάρχει κλειδί API.","No API key."));
  const r=await fetch("https://api.anthropic.com/v1/messages",{method:"POST",headers:{"content-type":"application/json","x-api-key":key,"anthropic-version":"2023-06-01","anthropic-dangerous-direct-browser-access":"true"},
   body:JSON.stringify({model:"claude-haiku-5-5",max_tokens:700,system,messages:[{role:"user",content:user}]})});
- if(!r.ok){const tx2=await r.text();throw new Error(r.status===401?L("Λάθος κλειδί API.","Invalid API key."):r.status===429?L("Πολλά αιτήματα — δοκίμασε σε λίγο.","Too many requests — try again shortly."):"HTTP "+r.status+" "+tx2.slice(0,120))}
+ if(!r.ok){const tx2=await r.text();throw new Error(r.status===401?L("Λάθος κλειδί API.","Invalid API key."):r.status===429?L("Πολλά αιτήματα, δοκίμασε σε λίγο.","Too many requests, try again shortly."):"HTTP "+r.status+" "+tx2.slice(0,120))}
  const j=await r.json();const s=(j.content||[]).map(c=>c.text||"").join("");const m=s.match(/\{[\s\S]*\}/);return m?JSON.parse(m[0]):{};
 }
 const AI_SYS=()=>`You help a person use EFT (Emotional Freedom Techniques, as taught by Gary Craig) as a self-help tool. Respond in ${EN()?"English":"Greek (Modern Greek)"}. You are not a therapist: never diagnose, never give medical advice, never interpret trauma. Keep the person's own words. Output ONLY a JSON object, no prose. If the text suggests risk of suicide, self-harm, harm to others, abuse happening now, or a medical emergency, output {"crisis":true} and nothing else.`;
 function aiReady(){return SET.ai&&SET.aiOk&&KEY()}
 async function aiSetups(box){
  box.innerHTML=`<span class="spin"></span> ${L("Σκέφτομαι…","Thinking…")}`;
- try{const r=await ai(AI_SYS()+` Return {"crisis":false,"setups":[3 short EFT setup statements in the form ${EN()?"'Even though …, I deeply and completely accept myself.'":"'Παρόλο που …, αποδέχομαι βαθιά και ολοκληρωτικά τον εαυτό μου.'"} — specific, sensory, in the person's words, ${S.round>0?"for a later round (remaining intensity)":"first round"}],"reminder":"a short reminder phrase (max 8 words)"}`,
+ try{const r=await ai(AI_SYS()+` Return {"crisis":false,"setups":[3 short EFT setup statements in the form ${EN()?"'Even though …, I deeply and completely accept myself.'":"'Παρόλο που …, αποδέχομαι βαθιά και ολοκληρωτικά τον εαυτό μου.'"}, specific, sensory, in the person's words, ${S.round>0?"for a later round (remaining intensity)":"first round"}],"reminder":"a short reminder phrase (max 8 words)"}`,
   `Issue: ${S.topic}\nEmotion: ${emoW(S.emo)||"-"}\nBody: ${S.body||"-"}\nTechnique: ${S.tech}\nSUD: ${S.sud}`);
   if(r.crisis){crisisCard(()=>stSetup());return}
   box.innerHTML=(r.setups||[]).map((x,i)=>`<div class="aiq"><div>${esc(x)}</div><button class="ghost" data-ai="${i}" style="margin-top:6px">${L("Χρησιμοποίησέ τη","Use it")}</button></div>`).join("")+(r.reminder?`<div class="muted">${L("Υπενθύμιση","Reminder")}: <b>${esc(r.reminder)}</b></div>`:"");
@@ -388,7 +388,7 @@ async function aiDetective(box,text){
  box.innerHTML=`<span class="spin"></span> ${L("Σκέφτομαι…","Thinking…")}`;
  try{const r=await ai(AI_SYS()+` Act like Gary Craig's "detective" questioning. Return {"crisis":false,"questions":[3 gentle, short questions that help the person find SPECIFIC past events (who, when, where) behind what they wrote]}`,text);
   if(r.crisis){crisisCard(()=>show("tech"));return}
-  box.innerHTML=(r.questions||[]).map((q,i)=>`<div class="aiq"><b>${esc(q)}</b><input type="text" data-q="${i}" placeholder="${L("Η απάντησή σου — ένα συγκεκριμένο γεγονός","Your answer — a specific event")}" style="margin-top:6px"><div class="row" style="margin-top:6px"><button data-go="${i}">👆 ${L("Χτύπα σε αυτό","Tap on this")}</button><button class="ghost" data-add="${i}">🌿 ${L("Στη λίστα","To list")}</button></div></div>`).join("");
+  box.innerHTML=(r.questions||[]).map((q,i)=>`<div class="aiq"><b>${esc(q)}</b><input type="text" data-q="${i}" placeholder="${L("Η απάντησή σου, ένα συγκεκριμένο γεγονός","Your answer, a specific event")}" style="margin-top:6px"><div class="row" style="margin-top:6px"><button data-go="${i}">👆 ${L("Χτύπα σε αυτό","Tap on this")}</button><button class="ghost" data-add="${i}">🌿 ${L("Στη λίστα","To list")}</button></div></div>`).join("");
   const val=i=>(box.querySelector(`[data-q="${i}"]`).value||"").trim();
   box.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>{const v=val(+b.dataset.go);if(v)goSession("movie",v)});
   box.querySelectorAll("[data-add]").forEach(b=>b.onclick=()=>{const v=val(+b.dataset.add);if(!v)return;const Lp=LS.get("eft_ppp",[]);Lp.push({id:Date.now().toString(36),t:v,sud:null,added:Date.now()});LS.set("eft_ppp",Lp);b.textContent="✅"});
@@ -433,14 +433,14 @@ afterRate=function(v){
  const done=br?a>=10:a===0,better=br?a>b:a<b;
  const line=done?L("Μηδέν. Νιώσε το για λίγο… Τώρα ας το δοκιμάσουμε: προσπάθησε να το ξαναφέρεις.","Zero. Feel that for a moment… Now let's test it: try to bring it back.")
   :better?L(`Από ${b} σε ${a}. Ωραία. Πάμε για ό,τι απέμεινε.`,`From ${b} to ${a}. Good. Let's go for what's left.`)
-  :a===b?L("Δεν κουνήθηκε ακόμα — συμβαίνει. Ας γίνουμε πιο συγκεκριμένοι: ποια στιγμή, ποια εικόνα σε πειράζει πιο πολύ;","It hasn't moved yet — that happens. Let's get more specific: which moment, which image bothers you most?")
+  :a===b?L("Δεν κουνήθηκε ακόμα, συμβαίνει. Ας γίνουμε πιο συγκεκριμένοι: ποια στιγμή, ποια εικόνα σε πειράζει πιο πολύ;","It hasn't moved yet, that happens. Let's get more specific: which moment, which image bothers you most?")
   :L("Ανέβηκε. Συχνά αυτό σημαίνει ότι βγήκε στην επιφάνεια κάτι καινούργιο. Τι είναι αυτό που νιώθεις τώρα;","It went up. Often that means something new surfaced. What are you feeling now?");
  guide(line);
  const nums=app.querySelector(".card .center");
  if(nums)nums.insertAdjacentHTML("afterend",seaSVG(a,br)+`<div class="sealab">${seaLabel(a,br)}</div>`+chartSVG([S.sud0].concat(S.history.map(x=>x.after)),br));
  if(S.tech==="pain"&&!done){
   const card=app.querySelector(".card");card.insertAdjacentHTML("beforeend",`<details class="more" open><summary>🫀 ${L("Μετακινήθηκε ο πόνος; Δείξε πού είναι τώρα","Did the pain move? Show where it is now")}</summary>${bodyMapHTML("bm2")}<button class="ghost big" id="bmn">${L("Νέα θέση → νέος γύρος","New location → new round")}</button></details>`);
-  bindBodyMap("bm2");$("#bmn").onclick=()=>{const m=S.bodyMap[S.bodyMap.length-1];if(m){S.topic=(EN()?QUAL[m.q][2]:QUAL[m.q][1])+" — "+L("νέα θέση","new location");S.body="";S.keepPhrase=false}stSetup()};
+  bindBodyMap("bm2");$("#bmn").onclick=()=>{const m=S.bodyMap[S.bodyMap.length-1];if(m){S.topic=(EN()?QUAL[m.q][2]:QUAL[m.q][1])+", "+L("νέα θέση","new location");S.body="";S.keepPhrase=false}stSetup()};
  }
  if(done&&S.recId){const card=app.querySelector(".card");card.insertAdjacentHTML("beforeend",`<button class="big" id="rtest">🧪 ${L("Τεστ με την ηχογράφηση","Test with the recording")}</button>`);$("#rtest").onclick=()=>studio(S.recId)}
 };
@@ -473,9 +473,9 @@ techPage=function(id){
 const _pointsPage=pointsPage;
 pointsPage=function(sel){
  _pointsPage(sel);const vid=$("#vid");
- vid.insertAdjacentHTML("afterend",`<button class="big ghost" id="mirV" style="margin:0 0 10px">🪞 ${L("Καθρέφτης — χτύπα βλέποντας τον εαυτό σου","Mirror — tap while watching yourself")}</button><div id="mirMsg"></div>`);
+ vid.insertAdjacentHTML("afterend",`<button class="big ghost" id="mirV" style="margin:0 0 10px">🪞 ${L("Καθρέφτης, χτύπα βλέποντας τον εαυτό σου","Mirror, tap while watching yourself")}</button><div id="mirMsg"></div>`);
  $("#mirV").onclick=async()=>{const ok=await mirrorOn();if(!ok){$("#mirMsg").innerHTML=`<div class="warn">${mirrorMsg()}</div>`;return}
-  runSteps([{pt:"EB",head:L("Βάλε το πρόσωπο στο οβάλ","Fit your face in the oval"),text:L("Κοίτα τα δάχτυλα στην οθόνη και κάνε το ίδιο.","Watch the fingers on screen and do the same."),dur:6}].concat(SEQ_SHORT().map(k=>({pt:k,text:L("Χτύπα μαζί — ένα, δύο… επτά","Tap along — one, two… seven")}))),"🪞 "+L("Καθρέφτης","Mirror"),()=>{mirrorOff();setNav("points");pointsPage("EB")})};
+  runSteps([{pt:"EB",head:L("Βάλε το πρόσωπο στο οβάλ","Fit your face in the oval"),text:L("Κοίτα τα δάχτυλα στην οθόνη και κάνε το ίδιο.","Watch the fingers on screen and do the same."),dur:6}].concat(SEQ_SHORT().map(k=>({pt:k,text:L("Χτύπα μαζί, ένα, δύο… επτά","Tap along, one, two… seven")}))),"🪞 "+L("Καθρέφτης","Mirror"),()=>{mirrorOff();setNav("points");pointsPage("EB")})};
 };
 const _journal=journalPage;
 journalPage=function(){
@@ -489,7 +489,7 @@ journalPage=function(){
  <div class="stat3"><div><b>${streak}</b><small>${L("μέρες στη σειρά","day streak")}</small></div><div><b>${J.length}</b><small>${L("συνεδρίες","sessions")}</small></div><div><b>${drop}</b><small>${L("μονάδες έντασης έπεσαν","intensity points dropped")}</small></div></div>
  <div class="bars">${bars.map(n=>`<i style="height:${(n/mx*100).toFixed(0)}%" title="${n}"></i>`).join("")}</div><div class="muted center">${L("Συνεδρίες, τελευταίες 14 μέρες","Sessions, last 14 days")}</div>
  <h3>🌳 ${L("Ο κήπος της γαλήνης","Your peace garden")}</h3>
- <div class="garden" id="gdn">${Lp.length?Lp.map(it=>`<span data-g="${it.id}" title="${esc(it.t)}">${plant(it)}</span>`).join(""):`<small class="muted">${L("Πρόσθεσε γεγονότα στη λίστα — κάθε ένα που φτάνει στο 0 ανθίζει.","Add events to your list — each one that reaches 0 blossoms.")}</small>`}</div><div class="muted" id="gdt"></div></div>`);
+ <div class="garden" id="gdn">${Lp.length?Lp.map(it=>`<span data-g="${it.id}" title="${esc(it.t)}">${plant(it)}</span>`).join(""):`<small class="muted">${L("Πρόσθεσε γεγονότα στη λίστα, κάθε ένα που φτάνει στο 0 ανθίζει.","Add events to your list, each one that reaches 0 blossoms.")}</small>`}</div><div class="muted" id="gdt"></div></div>`);
  document.querySelectorAll("[data-g]").forEach(s=>s.onclick=()=>{const it=Lp.find(x=>x.id===s.dataset.g);$("#gdt").textContent=it.t+(it.done?" ✅":` · SUD ${it.sud??"?"}`)});
  // per-session mini charts
  const items=app.querySelectorAll(".card:last-of-type .jitem");
@@ -524,12 +524,12 @@ homePage=function(){
  }
 };
 /* new library entries */
-TECH.splice(1,0,{id:"scripts",ic:"🎧",n:{el:"Έτοιμες συνεδρίες με φωνή",en:"Guided voice sessions"},tag:{el:"νέο",en:"new"},s:{el:"Άγχος, φόβος, ύπνος, λαχτάρα, θυμός, λύπη — χτύπα μαζί με τον οδηγό",en:"Anxiety, fear, sleep, craving, anger, sadness — tap along with the guide"},start:()=>scriptsPage(),
+TECH.splice(1,0,{id:"scripts",ic:"🎧",n:{el:"Έτοιμες συνεδρίες με φωνή",en:"Guided voice sessions"},tag:{el:"νέο",en:"new"},s:{el:"Άγχος, φόβος, ύπνος, λαχτάρα, θυμός, λύπη, χτύπα μαζί με τον οδηγό",en:"Anxiety, fear, sleep, craving, anger, sadness, tap along with the guide"},start:()=>scriptsPage(),
  b:{el:`<p>Έτοιμα σενάρια δύο γύρων: πρώτα αναγνωρίζουμε το συναίσθημα, μετά ανοίγουμε χώρο για αλλαγή. Ιδανικά και για Δανεικά Οφέλη.</p>`,en:`<p>Ready two-round scripts: first we acknowledge the feeling, then open space for change. Also ideal for Borrowing Benefits.</p>`}});
 TECH.splice(2,0,{id:"studio",ic:"🎙",n:{el:"Ηχογράφηση & Άκουσμα Ιστορίας",en:"Record & Listen to Your Story"},tag:{el:"νέο",en:"new"},s:{el:"Η Ταινία με τη φωνή σου: σημαδεύεις ⚡ τις στιγμές έντασης",en:"The Movie in your own voice: mark ⚡ the moments of intensity"},start:()=>studio(null,"","movie"),
  b:{el:`<ol class="steps"><li>Ηχογράφησε την ιστορία, ξεκινώντας πριν από το δυσάρεστο.</li><li>Άκουσέ την σαν να τη λέει άλλος. Πάτα <b>⚡</b> όπου νιώθεις ένταση.</li><li>Κάθε ⚡ γίνεται όψη: πάτα 👆 και χτύπα μέχρι το 0.</li><li><b>Τεστ:</b> άκου ολόκληρη την ηχογράφηση ξανά. Αν δεν πατήσεις κανένα ⚡, η ιστορία είναι «καθαρή».</li></ol><div class="muted">Η ηχογράφηση μένει μόνο στη συσκευή σου.</div>`,
   en:`<ol class="steps"><li>Record the story, starting before the unpleasant part.</li><li>Listen as if someone else were telling it. Press <b>⚡</b> wherever you feel intensity.</li><li>Each ⚡ becomes an aspect: press 👆 and tap until 0.</li><li><b>Test:</b> listen to the whole recording again. If you press no ⚡, the story is "clear".</li></ol><div class="muted">The recording stays only on your device.</div>`}});
-TECH.splice(3,0,{id:"sos",ic:"🆘",n:{el:"Γείωση — «Είναι πολύ έντονο»",en:"Grounding — \"It's too intense\""},tag:{el:"ασφάλεια",en:"safety"},s:{el:"Ανάσα, 5-4-3-2-1, απαλό χτύπημα χωρίς λόγια",en:"Breathing, 5-4-3-2-1, gentle tapping without words"},start:()=>sos(),
+TECH.splice(3,0,{id:"sos",ic:"🆘",n:{el:"Γείωση: «Είναι πολύ έντονο»",en:"Grounding: \"It's too intense\""},tag:{el:"ασφάλεια",en:"safety"},s:{el:"Ανάσα, 5-4-3-2-1, απαλό χτύπημα χωρίς λόγια",en:"Breathing, 5-4-3-2-1, gentle tapping without words"},start:()=>sos(),
  b:{el:`<p>Αν κάποια στιγμή η ένταση σε κατακλύσει, πάτα το κόκκινο κουμπί 🆘 που υπάρχει σε κάθε οθόνη. Η συνεδρία σταματά και σε οδηγούμε σε αργή αναπνοή, στην άσκηση 5-4-3-2-1 και σε απαλό χτύπημα χωρίς λόγια.</p>${CRISIS.el}`,
   en:`<p>If intensity ever overwhelms you, press the red 🆘 button on every screen. The session stops and you're guided through slow breathing, the 5-4-3-2-1 exercise and gentle tapping without words.</p>${CRISIS.en}`}});
 

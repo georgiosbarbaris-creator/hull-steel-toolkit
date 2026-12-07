@@ -1,4 +1,4 @@
-/* EFT — phase 3: "the Gary Craig review"
+/* EFT: phase 3: "the Gary Craig review"
    Built around Craig's core principles: simplicity, be specific (tabletop & legs),
    Personal Peace Procedure every day, testing, persistence.
    Loaded after plus.js. */
@@ -67,9 +67,9 @@ function tablesPage(){
  const A=TB();
  app.innerHTML=`<div class="card"><h2>🪑 ${L("Τραπέζι & Πόδια","Tabletop & Legs")}</h2>
  <p class="muted">${L("Γράψε ένα γενικό θέμα (το τραπέζι) και μετά τα συγκεκριμένα γεγονότα που το «κρατάνε» (τα πόδια). Χτύπα κάθε πόδι μέχρι το 0 και ξαναμέτρα το τραπέζι.","Write a global issue (the tabletop), then the specific events holding it up (the legs). Tap each leg to 0 and re-rate the table.")}</p>
- <label>${L("Νέο τραπέζι — γενικό θέμα","New table — global issue")}</label><div class="row"><input type="text" id="nt" placeholder="${L("π.χ. «Δεν είμαι αρκετά καλός»","e.g. \"I'm not good enough\"")}" style="flex:3"><button id="ntA" style="flex:1">＋</button></div>
+ <label>${L("Νέο τραπέζι, γενικό θέμα","New table, global issue")}</label><div class="row"><input type="text" id="nt" placeholder="${L("π.χ. «Δεν είμαι αρκετά καλός»","e.g. \"I'm not good enough\"")}" style="flex:3"><button id="ntA" style="flex:1">＋</button></div>
  ${A.map(tb=>`<div class="scard" data-tb="${tb.id}"><b>🪑 ${esc(tb.top)}</b><small class="muted">${tb.legs.filter(l=>l.done).length}/${tb.legs.length} ${L("πόδια έπεσαν","legs down")} · SUD ${tb.sud0??"?"} → ${tb.sud??"?"}</small></div>`).join("")}</div>`;
- guide(L("Τα γενικά θέματα δεν φεύγουν με ένα χτύπημα. Πέφτουν όταν πέσουν αρκετά πόδια τους — συχνά φτάνουν 5 με 10 γεγονότα.","Global issues don't clear with one round. They fall when enough of their legs fall — often 5 to 10 events are enough."),false);
+ guide(L("Τα γενικά θέματα δεν φεύγουν με ένα χτύπημα. Πέφτουν όταν πέσουν αρκετά πόδια τους, συχνά φτάνουν 5 με 10 γεγονότα.","Global issues don't clear with one round. They fall when enough of their legs fall, often 5 to 10 events are enough."),false);
  $("#ntA").onclick=()=>{const v=$("#nt").value.trim();if(!v)return;const A2=TB();const tb={id:Date.now().toString(36),top:v,sud0:null,sud:null,legs:[],created:Date.now()};A2.unshift(tb);saveTB(A2);tablePage(tb.id)};
  document.querySelectorAll("[data-tb]").forEach(c=>c.onclick=()=>tablePage(c.dataset.tb));
 }
@@ -81,8 +81,8 @@ function tablePage(id){
  <h2 style="margin-top:10px">🪑 ${esc(tb.top)}</h2>${tableSVG(tb)}
  <label>${L("Πόσο αληθινό / έντονο σου φαίνεται το τραπέζι (0–10);","How true / intense does the tabletop feel (0–10)?")}</label>${sudPicker("ts",tb.sud)}
  ${tb.sud0!=null?`<p class="muted">${L("Αρχικά","At first")}: <b>${tb.sud0}</b> → ${L("τώρα","now")}: <b>${tb.sud??"?"}</b></p>`:""}
- ${fallen>=3&&tb.legs.length?`<div class="tip">🔎 ${L(`Έπεσαν ${fallen} πόδια. Ξαναμέτρησε το τραπέζι — συχνά έχει ήδη πέσει κι αυτό, χωρίς να το χτυπήσουμε ποτέ απευθείας (generalization effect).`,`${fallen} legs are down. Re-rate the tabletop — it has often dropped already, without ever tapping on it directly (generalization effect).`)}</div>`:""}
- <h3>${L("Τα πόδια — συγκεκριμένα γεγονότα","The legs — specific events")}</h3>
+ ${fallen>=3&&tb.legs.length?`<div class="tip">🔎 ${L(`Έπεσαν ${fallen} πόδια. Ξαναμέτρησε το τραπέζι, συχνά έχει ήδη πέσει κι αυτό, χωρίς να το χτυπήσουμε ποτέ απευθείας (generalization effect).`,`${fallen} legs are down. Re-rate the tabletop, it has often dropped already, without ever tapping on it directly (generalization effect).`)}</div>`:""}
+ <h3>${L("Τα πόδια, συγκεκριμένα γεγονότα","The legs, specific events")}</h3>
  <p class="muted">${L("Ρώτα: «Πότε ένιωσα έτσι; Ποιος; Πού; Πόσο χρονών ήμουν;»","Ask: \"When did I feel this way? Who? Where? How old was I?\"")}</p>
  <div class="row"><input type="text" id="nl" placeholder="${L("π.χ. «Όταν ο δάσκαλος με κορόιδεψε στην Γ΄ τάξη»","e.g. \"When the teacher mocked me in 3rd grade\"")}" style="flex:3"><button id="nlA" style="flex:1">＋</button></div>
  <div class="leglist">${tb.legs.map((l,i)=>`<div class="jitem"><span>${l.done?"✅":"🦵"}</span><b>${esc(l.t)}</b>${l.done?"":`<button data-lg="${i}">👆</button><button class="ghost" data-pp="${i}">🌿</button>`}</div>`).join("")||`<p class="muted">${L("Ακόμα κανένα πόδι.","No legs yet.")}</p>`}</div>
@@ -101,7 +101,7 @@ window.EFT_tables=tablesPage;
 function coach(topic,cont){
  app.innerHTML=`<div class="card"><h2>🎯 ${L("Ας το κάνουμε συγκεκριμένο","Let's make it specific")}</h2>
  <div class="phrase" style="font-size:15px">${esc(topic)}</div>
- <p>${L("Αυτό μοιάζει με <b>επιφάνεια τραπεζιού</b> — ένα γενικό θέμα. Το EFT δουλεύει πολύ καλύτερα σε <b>ένα συγκεκριμένο γεγονός</b>: μια στιγμή με πρόσωπα, μέρος και χρόνο.","This looks like a <b>tabletop</b> — a global issue. EFT works far better on <b>one specific event</b>: a moment with people, a place and a time.")}</p>
+ <p>${L("Αυτό μοιάζει με <b>επιφάνεια τραπεζιού</b>, ένα γενικό θέμα. Το EFT δουλεύει πολύ καλύτερα σε <b>ένα συγκεκριμένο γεγονός</b>: μια στιγμή με πρόσωπα, μέρος και χρόνο.","This looks like a <b>tabletop</b>, a global issue. EFT works far better on <b>one specific event</b>: a moment with people, a place and a time.")}</p>
  <label>${L("Ποια στιγμή σου έρχεται πρώτη όταν το σκέφτεσαι;","Which moment comes to mind first when you think of it?")}</label>
  <textarea id="sp" placeholder="${L("π.χ. «Όταν στα 12 μου ο πατέρας μου είπε μπροστά σε όλους ότι δεν θα γίνω τίποτα»","e.g. \"When I was 12 and my father said in front of everyone I'd never amount to anything\"")}"></textarea>
  <button class="big acc" id="c1">👆 ${L("Δούλεψε αυτή τη στιγμή","Work on this moment")}</button>
@@ -142,7 +142,7 @@ afterRate=function(v){
   $("#pTear").onclick=()=>{const tp=S.topic;finish(false);goSession("tearless",tp)};
  }
  const mins=(Date.now()-(S.t0||Date.now()))/60000;
- if((mins>25||H.length>=8)&&!S.breakShown){S.breakShown=true;card.insertAdjacentHTML("beforeend",`<div class="tip">☕ ${L("Δουλεύεις αρκετή ώρα. Ένα σύντομο διάλειμμα, λίγο νερό και λίγη κίνηση βοηθούν. Μπορείς να συνεχίσεις μετά — ή αύριο.","You've been working a while. A short break, some water and a little movement help. You can continue afterwards — or tomorrow.")}</div>`)}
+ if((mins>25||H.length>=8)&&!S.breakShown){S.breakShown=true;card.insertAdjacentHTML("beforeend",`<div class="tip">☕ ${L("Δουλεύεις αρκετή ώρα. Ένα σύντομο διάλειμμα, λίγο νερό και λίγη κίνηση βοηθούν. Μπορείς να συνεχίσεις μετά, ή αύριο.","You've been working a while. A short break, some water and a little movement help. You can continue afterwards, or tomorrow.")}</div>`)}
 };
 const _finish=finish;
 finish=function(complete){
@@ -181,7 +181,7 @@ homePage=function(){
  const h1=$("#h1"),h2=$("#h2"),h3=$("#h3"),h4=$("#h4"),h5=$("#h5"),h6=$("#h6");
  const intro=main.querySelector("p");
  if(intro){const d=document.createElement("details");d.className="more";d.innerHTML=`<summary>${L("Τι είναι το EFT;","What is EFT?")}</summary>`;intro.replaceWith(d);d.appendChild(intro)}
- if(h2){h2.className="big acc";h2.innerHTML="⚡ "+L("Γρήγορη ηρεμία — 2 λεπτά","Quick calm — 2 minutes")}
+ if(h2){h2.className="big acc";h2.innerHTML="⚡ "+L("Γρήγορη ηρεμία, 2 λεπτά","Quick calm, 2 minutes")}
  if(h1){h1.className="big";h1.innerHTML="👆 "+L("Δούλεψε κάτι συγκεκριμένο","Work on something specific")}
  if(h2&&h1)h2.after(h1);
  const more=document.createElement("details");more.className="more";more.innerHTML=`<summary>🧰 ${L("Περισσότερα εργαλεία","More tools")}</summary>`;
@@ -203,7 +203,7 @@ homePage=function(){
   $("#bigT").onclick=()=>{SET.big=!SET.big;saveSet();document.body.classList.toggle("big",!!SET.big);homePage()};
   $("#remB").onclick=()=>{const tv=$("#remT").value||"21:00";SET.remT=tv;saveSet();const [hh,mm]=tv.split(":");const d=new Date();const pad=n=>String(n).padStart(2,"0");
    const dt=`${d.getFullYear()}${pad(d.getMonth()+1)}${pad(d.getDate())}T${hh}${mm}00`;const url=location.href.split("#")[0];
-   const ics=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//George Barbaris//EFT//EL","BEGIN:VEVENT","UID:eft-daily-"+Date.now()+"@eft","DTSTAMP:"+dt,"DTSTART:"+dt,"DURATION:PT10M","RRULE:FREQ=DAILY","SUMMARY:"+L("🌿 EFT — η σημερινή Γαλήνη","🌿 EFT — today's Personal Peace"),"DESCRIPTION:"+L("1–3 γεγονότα από τη λίστα σου. ","1–3 events from your list. ")+url,"URL:"+url,"BEGIN:VALARM","ACTION:DISPLAY","DESCRIPTION:EFT","TRIGGER:PT0M","END:VALARM","END:VEVENT","END:VCALENDAR"].join("\r\n");
+   const ics=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//George Barbaris//EFT//EL","BEGIN:VEVENT","UID:eft-daily-"+Date.now()+"@eft","DTSTAMP:"+dt,"DTSTART:"+dt,"DURATION:PT10M","RRULE:FREQ=DAILY","SUMMARY:"+L("🌿 EFT: η σημερινή Γαλήνη","🌿 EFT: today's Personal Peace"),"DESCRIPTION:"+L("1–3 γεγονότα από τη λίστα σου. ","1–3 events from your list. ")+url,"URL:"+url,"BEGIN:VALARM","ACTION:DISPLAY","DESCRIPTION:EFT","TRIGGER:PT0M","END:VALARM","END:VEVENT","END:VCALENDAR"].join("\r\n");
    dl(new Blob([ics],{type:"text/calendar"}),"EFT-reminder.ics");$("#bkM").textContent="";};
   $("#bkE").onclick=()=>{const s2=Object.assign({},SET);const data={app:"eft",v:1,at:Date.now(),set:s2,journal:LS.get("eft_journal",[]),ppp:LS.get("eft_ppp",[]),tables:TB()};
    dl(new Blob([JSON.stringify(data)],{type:"application/json"}),"EFT-backup-"+new Date().toISOString().slice(0,10)+".json");$("#bkM").textContent="✅ "+L("Το αρχείο δημιουργήθηκε.","Backup file created.")};
@@ -217,7 +217,7 @@ function dl(blob,name){const a=document.createElement("a");a.href=URL.createObje
 
 /* ---------- library + nav ---------- */
 TECH.splice(4,0,{id:"tables",ic:"🪑",n:{el:"Τραπέζι & Πόδια (εργαλείο)",en:"Tabletop & Legs (tool)"},tag:{el:"νέο",en:"new"},s:{el:"Για γενικά θέματα: βρες τα συγκεκριμένα γεγονότα και ρίξ' τα ένα-ένα",en:"For global issues: find the specific events and knock them out one by one"},start:()=>tablesPage(),
- b:{el:`<p>Η πιο βασική εικόνα του Craig. Το γενικό θέμα («δεν είμαι αρκετός») είναι το τραπέζι· τα συγκεκριμένα γεγονότα που το έγραψαν είναι τα πόδια. Δεν χτυπάμε το τραπέζι — ρίχνουμε τα πόδια. Όταν πέσουν αρκετά, το τραπέζι πέφτει μόνο του.</p>`,en:`<p>Craig's most fundamental image. The global issue ("I'm not enough") is the tabletop; the specific events that wrote it are the legs. We don't tap on the table — we knock out the legs. When enough fall, the table falls by itself.</p>`}});
+ b:{el:`<p>Η πιο βασική εικόνα του Craig. Το γενικό θέμα («δεν είμαι αρκετός») είναι το τραπέζι· τα συγκεκριμένα γεγονότα που το έγραψαν είναι τα πόδια. Δεν χτυπάμε το τραπέζι, ρίχνουμε τα πόδια. Όταν πέσουν αρκετά, το τραπέζι πέφτει μόνο του.</p>`,en:`<p>Craig's most fundamental image. The global issue ("I'm not enough") is the tabletop; the specific events that wrote it are the legs. We don't tap on the table, we knock out the legs. When enough fall, the table falls by itself.</p>`}});
 const _show=show;
 show=function(v){if(v==="home"&&SET.agreed>=LEGAL_VER&&!SET.introDone){intro(0);return}_show(v)};
 const _journal=journalPage;
