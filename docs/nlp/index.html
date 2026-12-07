@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NLP · Αλλάζω Τώρα</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="NLP">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#2b2d6e">
+<style>
+:root{--bg:#f1f1f8;--card:#fff;--ink:#1b1c33;--muted:#5f6180;--line:#dcdcec;--pri:#2b2d6e;--pri2:#4b3fa8;--acc:#e0a526;--ok:#2a8c55;--warn:#b5651d;--soft:#ebeaf8;--bad:#c0392b}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1020;--card:#181a33;--ink:#e8e8f6;--muted:#9fa1c2;--line:#2a2c4d;--pri:#a9a6ff;--pri2:#7d72e8;--acc:#f2c14e;--ok:#5cc98a;--warn:#e0a060;--soft:#20234a;--bad:#ff7b6b}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font:16px/1.5 -apple-system,system-ui,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);padding-bottom:calc(78px + env(safe-area-inset-bottom))}
+header{background:linear-gradient(135deg,#1e1f55,#4b3fa8);color:#fff;padding:calc(12px + env(safe-area-inset-top)) 16px 12px;position:sticky;top:0;z-index:5}
+header h1{margin:0;font-size:19px}header p{margin:2px 0 0;font-size:12.5px;opacity:.85}
+.hbtn{float:right;background:rgba(255,255,255,.16);color:#fff;padding:6px 10px;font-size:13px;margin-left:6px;border-radius:8px}
+main{padding:14px;max-width:720px;margin:0 auto}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px}
+h2{font-size:18px;margin:0 0 8px}h3{font-size:16px;margin:12px 0 6px}
+textarea,input[type=text],input[type=password],select{width:100%;font:inherit;padding:11px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+textarea{min-height:76px;resize:vertical}
+label{display:block;font-weight:600;margin:10px 0 4px;font-size:14.5px}
+button{font:inherit;border:0;border-radius:10px;padding:11px 14px;background:var(--pri);color:var(--card);font-weight:600;cursor:pointer}
+button.ghost{background:transparent;color:var(--pri);border:1px solid var(--line)}
+button.acc{background:var(--acc);color:#1b1c33}button.ok{background:var(--ok);color:#fff}
+button.big{width:100%;padding:15px;font-size:17px;margin-top:8px}
+button:disabled{opacity:.45}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.row>button{flex:1}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.chip{background:var(--soft);border:1px solid var(--line);color:var(--ink);font-weight:500;padding:7px 12px;border-radius:999px;font-size:14px}
+.chip.on{background:var(--pri);color:var(--card)}
+.muted{color:var(--muted);font-size:13.5px}.hidden{display:none}.center{text-align:center}
+.tip{background:var(--soft);border-left:4px solid var(--pri2);padding:10px 12px;border-radius:8px;font-size:14.5px;margin:10px 0}
+.warn{background:#fff4e5;border-left:4px solid var(--warn);color:#4a3410;padding:10px 12px;border-radius:8px;font-size:14px;margin:10px 0}
+@media (prefers-color-scheme:dark){.warn{background:#2d2214;color:#f3dcbc}}
+.big-num{font-size:40px;font-weight:800;color:var(--pri2)}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.tile{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:11px;text-align:left;color:var(--ink);font-weight:600;font-size:14px;line-height:1.3}
+.tile span{display:block;font-size:24px;margin-bottom:3px}
+.tlist .t{display:flex;gap:12px;align-items:flex-start;padding:12px 4px;border-bottom:1px solid var(--line);cursor:pointer}
+.tlist .t:last-child{border:0}.tlist .ic{font-size:26px;width:34px;text-align:center}
+.tlist b{display:block}.tlist small{color:var(--muted)}
+.tag{display:inline-block;font-size:11px;font-weight:700;padding:2px 7px;border-radius:6px;background:var(--soft);color:var(--pri2);margin-left:4px;vertical-align:middle}
+ol.steps,ul.steps{padding-left:22px;margin:6px 0}ol.steps li,ul.steps li{margin:6px 0}
+nav{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);display:flex;padding-bottom:env(safe-area-inset-bottom);z-index:6}
+nav button{flex:1;background:transparent;color:var(--muted);border-radius:0;padding:9px 2px;font-size:11.5px;font-weight:600}
+nav button span{display:block;font-size:21px;line-height:1.2}
+nav button.on{color:var(--pri2)}
+/* coach */
+.coach{text-align:center}
+.orb{width:120px;height:120px;border-radius:50%;margin:6px auto 4px;background:radial-gradient(circle at 35% 30%,#fff6d8,#e0a526 38%,#4b3fa8 75%,#1e1f55);box-shadow:0 0 30px rgba(224,165,38,.35);animation:breath 8s ease-in-out infinite}
+.orb.talk{animation:breath 8s ease-in-out infinite,glow 1.2s ease-in-out infinite}
+@keyframes breath{0%,100%{transform:scale(.86)}45%,55%{transform:scale(1.06)}}
+@keyframes glow{0%,100%{box-shadow:0 0 18px rgba(224,165,38,.3)}50%{box-shadow:0 0 44px rgba(224,165,38,.8)}}
+.say{font-size:18.5px;line-height:1.5;margin:10px 4px 12px;text-align:left;white-space:pre-line}
+.prog{height:6px;background:var(--line);border-radius:6px;overflow:hidden;margin:4px 0 8px}.prog i{display:block;height:100%;background:var(--acc)}
+.cd{font-size:34px;font-weight:800;color:var(--pri2);margin:4px 0}
+.eyes{font-size:13px;color:var(--muted)}
+.sud{display:flex;gap:4px;flex-wrap:wrap;margin-top:6px}
+.sud button{flex:1 0 8%;min-width:36px;padding:10px 0;background:var(--soft);color:var(--ink);border:1px solid var(--line)}
+.sud button.on{background:var(--pri2);color:#fff;border-color:var(--pri2)}
+.hold{width:170px;height:170px;border-radius:50%;margin:10px auto;display:flex;align-items:center;justify-content:center;flex-direction:column;background:var(--soft);border:3px solid var(--pri2);color:var(--ink);font-weight:700;user-select:none;-webkit-user-select:none;touch-action:none;transition:transform .1s}
+.hold.on{background:radial-gradient(circle,#fff3c4,#e0a526);transform:scale(1.07);color:#1b1c33}
+.meter{height:14px;background:var(--line);border-radius:8px;overflow:hidden}.meter i{display:block;height:100%;background:linear-gradient(90deg,#4b3fa8,#e0a526);width:0}
+.stage{position:relative;height:230px;border-radius:12px;overflow:hidden;background:#111;margin:8px 0}
+.pic{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center;text-align:center;padding:10px;border-radius:8px;font-weight:700;transition:all .35s}
+.hl{border-radius:4px;padding:0 2px;cursor:pointer}
+.mm{border-left:4px solid var(--pri2);background:var(--soft);border-radius:8px;padding:9px 11px;margin:8px 0}
+.mm b{display:block}.mm q{font-style:italic}
+.bars .b{display:flex;align-items:center;gap:8px;margin:6px 0}.bars .b span{width:96px;font-size:14px}.bars .b div{flex:1;height:16px;background:var(--line);border-radius:8px;overflow:hidden}.bars .b i{display:block;height:100%;background:var(--pri2)}
+.legal h3{margin-top:16px}.legal p,.legal li{font-size:14.5px}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:500;margin:12px 0}.chk input{width:22px;height:22px;flex:none;margin-top:2px}
+details summary{cursor:pointer;font-weight:600;margin:6px 0}
+.jr{border-bottom:1px solid var(--line);padding:9px 0}.jr:last-child{border:0}
+.spin{display:inline-block;width:16px;height:16px;border:2px solid var(--line);border-top-color:var(--pri2);border-radius:50%;animation:sp 1s linear infinite;vertical-align:middle}@keyframes sp{to{transform:rotate(360deg)}}
+.flash{animation:fl .5s}
+@media (prefers-reduced-motion:reduce){.orb,.orb.talk{animation:none}.pic{transition:none!important}}@keyframes fl{0%{background:var(--acc)}100%{background:transparent}}
+</style>
+</head>
+<body>
+<header><button class="hbtn" id="legalBtn">⚖️</button><button class="hbtn" id="lng">EN</button><h1 id="hT"></h1><p id="hS"></p><p style="font-size:11.5px;opacity:.65;margin-top:3px">Created by George Barbaris</p></header>
+<main id="app"></main>
+<nav id="nav">
+ <button data-v="home" class="on"><span>🏠</span><b data-t="nHome"></b></button>
+ <button data-v="tech"><span>🧭</span><b data-t="nTech"></b></button>
+ <button data-v="tools"><span>🛠️</span><b data-t="nTools"></b></button>
+ <button data-v="anchors"><span>⚓</span><b data-t="nAnch"></b></button>
+ <button data-v="journal"><span>📓</span><b data-t="nJour"></b></button>
+</nav>
+<script>
+"use strict";
+const $=s=>document.querySelector(s), app=$("#app");
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const LS={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const LEGAL_VER=1;
+let SET=Object.assign({voice:true,sound:true,rate:.92,lang:(navigator.language||"el").slice(0,2)==="el"?"el":"en",agreed:0,ai:false,aiOk:false},LS.get("nlp_set",{}));
+const saveSet=()=>LS.set("nlp_set",SET);
+const EN=()=>SET.lang==="en";
+const t=(el,en)=>EN()?en:el;
+const tx=o=>o==null?"":typeof o==="string"?o:(EN()?o.en:o.el);
+const UI={title:["🧠 NLP · Αλλάζω Τώρα","🧠 NLP · Change Now"],sub:["Οι κλασικές τεχνικές Νευρογλωσσικού Προγραμματισμού, με προσωπικό οδηγό","Classic Neuro-Linguistic Programming techniques, with a personal guide"],
+ nHome:["Αρχή","Home"],nTech:["Τεχνικές","Techniques"],nTools:["Εργαλεία","Tools"],nAnch:["Άγκυρες","Anchors"],nJour:["Ημερολόγιο","Journal"]};
+const ui=k=>t(UI[k][0],UI[k][1]);
+function chrome(){document.documentElement.lang=SET.lang;$("#hT").textContent=ui("title");$("#hS").textContent=ui("sub");$("#lng").textContent=EN()?"ΕΛ":"EN";
+ document.title=EN()?"NLP · Change Now":"NLP · Αλλάζω Τώρα";document.querySelectorAll("[data-t]").forEach(e=>e.textContent=ui(e.dataset.t))}
+
+/* ---------- voice & sound ---------- */
+let VOICES={el:null,en:null};
+function pickVoice(){if(!("speechSynthesis"in window))return;const v=speechSynthesis.getVoices();VOICES.el=v.find(x=>/^el/i.test(x.lang))||null;VOICES.en=v.find(x=>/^en/i.test(x.lang)&&/female|samantha|serena|karen|daniel/i.test(x.name))||v.find(x=>/^en/i.test(x.lang))||null}
+if("speechSynthesis"in window){pickVoice();speechSynthesis.onvoiceschanged=pickVoice}
+function say(s,onend){hush();if(!SET.voice||!("speechSynthesis"in window)||!s){return}
+ try{const u=new SpeechSynthesisUtterance(String(s).replace(/[«»"*_]/g,"").replace(/\n+/g,". "));u.lang=EN()?"en-US":"el-GR";const vv=VOICES[SET.lang];if(vv)u.voice=vv;u.rate=SET.rate;
+  const o=$(".orb");if(o)o.classList.add("talk");u.onend=()=>{const o2=$(".orb");if(o2)o2.classList.remove("talk");if(onend)onend()};speechSynthesis.speak(u)}catch(e){}}
+function hush(){try{speechSynthesis.cancel()}catch(e){}const o=$(".orb");if(o)o.classList.remove("talk")}
+let actx=null;
+function tone(f,d,v){if(!SET.sound)return;try{actx=actx||new (window.AudioContext||window.webkitAudioContext)();const o=actx.createOscillator(),g=actx.createGain();o.type="sine";o.frequency.value=f;g.gain.setValueAtTime(v||.09,actx.currentTime);g.gain.exponentialRampToValueAtTime(.0001,actx.currentTime+(d||.6));o.connect(g).connect(actx.destination);o.start();o.stop(actx.currentTime+(d||.6))}catch(e){}}
+const chime=()=>{tone(784,.9,.08);setTimeout(()=>tone(1175,1.1,.06),160);if(navigator.vibrate)navigator.vibrate(40)};
+function whoosh(){if(!SET.sound)return;try{actx=actx||new (window.AudioContext||window.webkitAudioContext)();const o=actx.createOscillator(),g=actx.createGain();o.type="triangle";o.frequency.setValueAtTime(220,actx.currentTime);o.frequency.exponentialRampToValueAtTime(1400,actx.currentTime+.45);g.gain.setValueAtTime(.12,actx.currentTime);g.gain.exponentialRampToValueAtTime(.0001,actx.currentTime+.5);o.connect(g).connect(actx.destination);o.start();o.stop(actx.currentTime+.5)}catch(e){}}
+
+/* ---------- shared UI bits ---------- */
+function sudPicker(id,val){let h=`<div class="sud" id="${id}">`;for(let i=0;i<=10;i++)h+=`<button data-n="${i}" class="${val===i?"on":""}">${i}</button>`;return h+`</div>`}
+function bindSud(id,cb){document.querySelectorAll(`#${id} button`).forEach(b=>b.onclick=()=>{document.querySelectorAll(`#${id} button`).forEach(x=>x.classList.remove("on"));b.classList.add("on");cb(+b.dataset.n)})}
+function setNav(v){document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("on",b.dataset.v===v))}
+const fold=s=>{let o="";for(const ch of String(s)){let c=ch.normalize("NFD")[0].toLowerCase();if(c==="ς")c="σ";o+=c}return o};
+const CRISIS_RX=/αυτοκτον|να πεθανω|να σκοτωθω|να με σκοτωσω|να τελειωσω τη ζωη|να κοψω τις φλεβ|αυτοτραυματ|suicid|kill myself|end my life|want to die|hurt myself|self.?harm/;
+const isCrisis=s=>CRISIS_RX.test(fold(s||""));
+const CRISIS={el:`<ul class="steps"><li>Ελλάδα / ΕΕ, Έκτακτη ανάγκη: <b>112</b></li><li>Ελλάδα, Γραμμή Παρέμβασης για την Αυτοκτονία: <b>1018</b></li><li>Ελλάδα, Χαμόγελο του Παιδιού (παιδιά & οικογένειες): <b>1056</b></li><li>Κύπρος, Έκτακτη ανάγκη: <b>112</b></li></ul>`,
+ en:`<ul class="steps"><li>Europe (EU), emergency: <b>112</b></li><li>USA, Suicide &amp; Crisis Lifeline: <b>988</b> · emergency <b>911</b></li><li>UK &amp; Ireland, Samaritans: <b>116 123</b> · emergency <b>999</b> / <b>112</b></li><li>Greece, suicide prevention line: <b>1018</b></li><li>Elsewhere: your local emergency number.</li></ul>`};
+function crisisCard(back){hush();app.innerHTML=`<div class="card"><h2>🤝 ${t("Δεν χρειάζεται να το περάσεις μόνος/η","You don't have to go through this alone")}</h2>
+ <p>${t("Αυτό που έγραψες ακούγεται πολύ βαρύ. Μια εφαρμογή δεν είναι το σωστό εργαλείο για αυτό. Μίλησε τώρα με έναν άνθρωπο: κάποιον που εμπιστεύεσαι ή μια γραμμή βοήθειας. Είναι δωρεάν και εμπιστευτικές.","What you wrote sounds very heavy. An app isn't the right tool for this. Please talk to a person now: someone you trust, or a helpline. They are free and confidential.")}</p>
+ ${EN()?CRISIS.en:CRISIS.el}<button class="big ghost" id="cb">← ${t("Πίσω","Back")}</button></div>`;$("#cb").onclick=back||(()=>show("home"))}
+function toast(m){const d=document.createElement("div");d.textContent=m;d.style.cssText="position:fixed;left:50%;top:80px;transform:translateX(-50%);background:#1e1f55;color:#fff;padding:9px 14px;border-radius:8px;font-size:14px;z-index:30";document.body.appendChild(d);setTimeout(()=>d.remove(),1800)}
+</script>
+<script src="nlp1.js"></script>
+<script src="nlp2.js"></script>
+<script src="nlp3.js"></script>
+</body>
+</html>
