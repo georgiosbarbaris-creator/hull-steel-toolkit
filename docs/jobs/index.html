@@ -69,7 +69,7 @@ input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:
 .tc button{border:0;border-radius:14px;padding:14px 16px;font:800 16px system-ui;background:rgba(255,255,255,.18);color:#fff;cursor:pointer}
 .tc .shut{width:76px;height:76px;border-radius:50%;background:#fff;color:#000;font-size:28px;padding:0;box-shadow:0 0 0 5px rgba(255,255,255,.35)}
 .tc #tcL.on{background:#ffd84d;color:#3a2f00}.tc .tn{position:absolute;top:calc(12px + env(safe-area-inset-top));left:12px;right:12px;background:rgba(0,0,0,.6);color:#fff;border-radius:10px;padding:8px 10px;font-size:14px;text-align:center}
-.tc .lst{position:absolute;bottom:calc(120px + env(safe-area-inset-bottom));left:14px;width:64px;height:64px;object-fit:cover;border-radius:10px;border:2px solid #fff}.tc .cnt{position:absolute;bottom:calc(120px + env(safe-area-inset-bottom));right:14px;background:var(--acc);color:#fff;border-radius:12px;padding:4px 10px;font-weight:800}
+.tc{touch-action:none;overscroll-behavior:none;overflow:hidden}.tc .bar{position:relative;z-index:3;background:#000}.tc .zm,.tc .lst,.tc .cnt,.tc .tn{z-index:2}.tc video{transform-origin:center center}.tc .zm{position:absolute;bottom:calc(200px + env(safe-area-inset-bottom));left:0;right:0;display:flex;justify-content:center;gap:10px}.tc .zm button{padding:8px 12px;border-radius:20px;font-size:15px;background:rgba(0,0,0,.45)}.tc .zm button.on{background:#ffd84d;color:#3a2f00}.tc .lst{position:absolute;bottom:calc(120px + env(safe-area-inset-bottom));left:14px;width:64px;height:64px;object-fit:cover;border-radius:10px;border:2px solid #fff}.tc .cnt{position:absolute;bottom:calc(120px + env(safe-area-inset-bottom));right:14px;background:var(--acc);color:#fff;border-radius:12px;padding:4px 10px;font-weight:800}
 .tag.v{background:#efeaff;color:#4b2fd1}
 #toast{position:fixed;left:50%;top:calc(64px + env(safe-area-inset-top));transform:translateX(-50%);background:#123b3a;color:#fff;padding:9px 14px;border-radius:10px;font-size:14px;opacity:0;transition:.2s;pointer-events:none;z-index:30;max-width:90vw;text-align:center}#toast.show{opacity:1}
 </style>
@@ -168,7 +168,7 @@ input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:
   <label style="margin-top:8px" id="mNewW">Όνομα νέας λίστας<input id="mNew" placeholder="π.χ. Pre-inspection Vancouver"></label>
   <div class="row" style="margin-top:12px"><button class="btn p" id="mGo" style="flex:1">OK</button><button class="btn" id="mX">Άκυρο</button></div></div></div>
 <div id="toast"></div>
-<div class="tc hide" id="tc"><video id="tcV" playsinline muted autoplay></video><div class="tn hide" id="tcN"></div><div class="cnt hide" id="tcC"></div><img class="lst hide" id="tcI" alt="">
+<div class="tc hide" id="tc"><video id="tcV" playsinline muted autoplay></video><div class="tn hide" id="tcN"></div><div class="cnt hide" id="tcC"></div><img class="lst hide" id="tcI" alt=""><div class="zm" id="tcZ"><button data-z="1">1×</button><button data-z="2">2×</button><button data-z="3">3×</button><button data-z="5">5×</button></div>
   <div class="bar"><button id="tcX">✔ Τέλος</button><button class="shut" id="tcS">📸</button><button id="tcL">🔦</button></div></div>
 <div class="lb hide" id="lb"><div class="bar"><b id="lbT" style="flex:1"></b><button id="lbX">✕</button></div><div class="im" id="lbIm"><img id="lbImg"></div>
   <div class="bot"><button id="lbP">‹</button><button id="lbZ">🔍 Zoom</button><button id="lbS">💾 Photos</button><button id="lbN">›</button></div></div>
@@ -603,7 +603,7 @@ async function torchSet(on){if(!TC)return false;const tr=TC.tr;try{await tr.appl
 async function torchOpen(w,torch=true){if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){toast("Δεν υποστηρίζεται — άνοιξε φακό από το Control Center",3500);return;}
   let st;try{st=await navigator.mediaDevices.getUserMedia({video:{facingMode:{ideal:"environment"},width:{ideal:1920},height:{ideal:1080}},audio:false});}
   catch(e){toast("Δώσε άδεια κάμερας (Ρυθμίσεις → Safari → Κάμερα)",4000);return;}
-  const tr=st.getVideoTracks()[0];TC={st,tr,w,n:0,on:false,p:[]};$("#tcI").classList.add("hide");$("#tcV").srcObject=st;$("#tc").classList.remove("hide");$("#tcC").classList.add("hide");
+  const tr=st.getVideoTracks()[0];TC={st,tr,w,n:0,on:false,p:[],z:1};$("#tcV").style.transform="";tcZoomUi();$("#tcI").classList.add("hide");$("#tcV").srcObject=st;$("#tc").classList.remove("hide");$("#tcC").classList.add("hide");
   try{await $("#tcV").play();}catch(e){}
   const n=$("#tcN");if(!torch){n.textContent="📸 Πάτα συνέχεια το κουμπί — βγάζεις όσες θέλεις. Στο τέλος ✔ Τέλος.";n.classList.remove("hide");setTimeout(()=>n.classList.add("hide"),2500);$("#tcL").textContent="🔦 OFF";$("#tcL").classList.remove("on");return;}
   await new Promise(r=>setTimeout(r,350));const ok=await torchSet(true);
@@ -612,9 +612,22 @@ async function torchClose(){if(!TC)return;const pend=TC.p;try{TC.tr.applyConstra
   const {w,n}=TC;TC=null;$("#tc").classList.add("hide");await Promise.all(pend).catch(()=>{});if(n){phs(w);toast(`📸 ${n} φωτό ${w==="A"?"after":"πριν"} μπήκαν`);}}
 $("#tcX").onclick=torchClose;$("#tcL").onclick=()=>torchSet(!(TC&&TC.on)).then(ok=>{if(TC&&!TC.on&&!ok)$("#tcN").classList.remove("hide");});
 $("#tcS").onclick=async()=>{if(!TC||!draft)return;const v=$("#tcV"),W=v.videoWidth,H=v.videoHeight;if(!W){toast("Περίμενε την εικόνα");return;}
-  const k=Math.min(1,1280/Math.max(W,H)),c=document.createElement("canvas");c.width=Math.round(W*k);c.height=Math.round(H*k);c.getContext("2d").drawImage(v,0,0,c.width,c.height);
+  const dz=TC.hw?1:TC.z,sw=W/dz,sh=H/dz,k=Math.min(1,1280/Math.max(sw,sh)),c=document.createElement("canvas");c.width=Math.round(sw*k);c.height=Math.round(sh*k);c.getContext("2d").drawImage(v,(W-sw)/2,(H-sh)/2,sw,sh,0,0,c.width,c.height);
   const key="p_"+uid(),du=c.toDataURL("image/jpeg",.72);(TC.w==="A"?draft.after:draft.photos).push(key);draft._tmp.push(key);TC.n++;TC.p.push(IDB.put(key,du).catch(()=>toast("⚠ Δεν σώθηκε μία φωτό")));const li=$("#tcI");li.src=du;li.classList.remove("hide");
   const cc=$("#tcC");cc.textContent="📸 "+TC.n;cc.classList.remove("hide");v.style.opacity=.3;setTimeout(()=>v.style.opacity=1,120);if(navigator.vibrate)navigator.vibrate(30);};
+
+/* camera zoom: pinch on the picture only (page does not zoom), 1×2×3×5× buttons; hardware zoom if the phone allows, else digital crop */
+function tcZoomUi(){const z=TC?TC.z:1;$$("#tcZ button").forEach(b=>b.classList.toggle("on",Math.abs(+b.dataset.z-z)<.05));}
+async function tcZoom(z){if(!TC)return;z=Math.max(1,Math.min(5,z));TC.z=z;let cap={};try{cap=TC.tr.getCapabilities?TC.tr.getCapabilities():{};}catch(e){}
+  if(cap.zoom&&cap.zoom.max>1){try{await TC.tr.applyConstraints({advanced:[{zoom:Math.min(cap.zoom.max,Math.max(cap.zoom.min||1,z))}]});TC.hw=true;$("#tcV").style.transform="";tcZoomUi();return;}catch(e){}}
+  TC.hw=false;$("#tcV").style.transform=z>1?`scale(${z})`:"";tcZoomUi();}
+$$("#tcZ button").forEach(b=>b.onclick=e=>{e.stopPropagation();tcZoom(+b.dataset.z);});
+(()=>{const tc=$("#tc");let d0=0,z0=1;const dist=t=>Math.hypot(t[0].clientX-t[1].clientX,t[0].clientY-t[1].clientY);
+  tc.addEventListener("touchstart",e=>{if(e.touches.length===2){d0=dist(e.touches);z0=TC?TC.z:1;e.preventDefault();}},{passive:false});
+  tc.addEventListener("touchmove",e=>{if(e.touches.length>=2){e.preventDefault();if(d0&&TC){const z=z0*dist(e.touches)/d0;TC.z=Math.max(1,Math.min(5,z));if(!TC.hw)$("#tcV").style.transform=TC.z>1?`scale(${TC.z})`:"";}}},{passive:false});
+  tc.addEventListener("touchend",e=>{if(d0&&e.touches.length<2){d0=0;if(TC)tcZoom(TC.z);}});
+  ["gesturestart","gesturechange","gestureend"].forEach(n=>document.addEventListener(n,e=>{if(TC)e.preventDefault();},{passive:false}));
+  let lt=0;tc.addEventListener("touchend",e=>{const t=Date.now();if(t-lt<300&&e.target.tagName!=="BUTTON")e.preventDefault();lt=t;},{passive:false});})();
 $$("[data-tq]").forEach(b=>b.onclick=()=>torchOpen(b.dataset.tq,true));$$("[data-burst]").forEach(b=>b.onclick=()=>torchOpen(b.dataset.burst,false));
 document.addEventListener("visibilitychange",()=>{if(document.hidden&&TC)torchClose();});
 
