@@ -212,7 +212,7 @@ function seqSteps(list,rem){return list.map(p=>({pt:p,text:rem}))}
 const EMO=[["θυμό","αυτός ο θυμός","anger"],["φόβο","αυτός ο φόβος","fear"],["άγχος","αυτό το άγχος","anxiety"],["θλίψη","αυτή η θλίψη","sadness"],["ντροπή","αυτή η ντροπή","shame"],["ενοχή","αυτή η ενοχή","guilt"],["απογοήτευση","αυτή η απογοήτευση","disappointment"],["πίκρα","αυτή η πίκρα","bitterness"],["ζήλια","αυτή η ζήλια","jealousy"],["μοναξιά","αυτή η μοναξιά","loneliness"],["πόνο","αυτός ο πόνος","pain"],["λαχτάρα","αυτή η λαχτάρα","craving"]];
 const emoW=i=>i<0?"":EN()?EMO[i][2]:EMO[i][0];
 const ACCEPT=[["αποδέχομαι τον εαυτό μου βαθιά και ολοκληρωτικά","I deeply and completely accept myself"],["φέρομαι στον εαυτό μου με καλοσύνη","I treat myself with kindness"],["είμαι εντάξει","I'm okay"],["είμαι ασφαλής τώρα, εδώ","I'm safe here, right now"],["μου επιτρέπω να ηρεμήσω","I allow myself to settle"]];
-const acc=()=>ACCEPT[SET.accept]?(EN()?ACCEPT[SET.accept][1]:ACCEPT[SET.accept][0]):ACCEPT[0][0];
+const acc=()=>{if(SET.accept===-1&&(SET.acceptMine||"").trim())return SET.acceptMine.trim();const a=ACCEPT[SET.accept]||ACCEPT[0];return EN()?a[1]:a[0]};
 let S=null;
 const TECH_SESS={
  basic:{name:{el:"Γύρος Ηρεμίας",en:"Calm Round"},hint:{el:"Διάλεξε κάτι συγκεκριμένο: μια στιγμή, ένα συναίσθημα ή μια αίσθηση στο σώμα τώρα.",en:"Choose something specific: a moment, a feeling, or a body sensation you have right now."},sudQ:{el:"Πόσο έντονο είναι ΤΩΡΑ όταν το σκέφτεσαι;",en:"How intense is it NOW when you think about it?"}},
@@ -585,7 +585,8 @@ function homePage(){
  <label>${t("Γλώσσα","Language")}</label><div class="row"><button class="${EN()?"ghost":""}" id="sEl">🇬🇷 Ελληνικά</button><button class="${EN()?"":"ghost"}" id="sEn">🇬🇧 English</button></div>
  <label>${t("Χρόνος ανά σημείο","Time per point")}: <b id="dv">${SET.dur}</b> ${t("δευτ.","sec")}</label><input type="range" id="dur" min="3" max="12" value="${SET.dur}" style="width:100%">
  <div class="row" style="margin-top:8px"><button class="${SET.voice?"":"ghost"}" id="vo">🔈 ${t("Φωνή","Voice")} ${SET.voice?"ON":"OFF"}</button><button class="${SET.sound?"":"ghost"}" id="so">🎵 ${t("Ρυθμός","Beat")} ${SET.sound?"ON":"OFF"}</button><button class="${SET.top?"":"ghost"}" id="tp">🙆 ${t("Κορυφή","Top of head")} ${SET.top?"ON":"OFF"}</button></div>
- <label>${t("Φράση αποδοχής","Acceptance phrase")}</label><select id="acc">${ACCEPT.map((a,i)=>`<option value="${i}"${i===SET.accept?" selected":""}>${EN()?a[1]:a[0]}</option>`).join("")}</select>
+ <label>${t("Φράση αποδοχής","Acceptance phrase")}</label><select id="acc">${ACCEPT.map((a,i)=>`<option value="${i}"${i===SET.accept?" selected":""}>${EN()?a[1]:a[0]}</option>`).join("")}<option value="-1"${SET.accept===-1?" selected":""}>✏️ ${t("Δική μου φράση…","My own phrase…")}</option></select>
+ <div id="accMineBox" style="display:${SET.accept===-1?"block":"none"}"><input type="text" id="accMine" maxlength="140" placeholder="${t("π.χ. με αγαπώ και με αποδέχομαι όπως είμαι","e.g. I love and accept myself as I am")}" value="${(SET.acceptMine||"").replace(/&/g,"&amp;").replace(/"/g,"&quot;").replace(/</g,"&lt;")}"><small class="muted">${t("Η φράση μπαίνει μετά το «Ακόμα κι αν [το θέμα], …». Αν το αφήσεις κενό, μπαίνει η πρώτη φράση.","It goes after \"Even though [the issue], …\". If left empty, the first phrase is used.")}</small></div>
  ${"speechSynthesis"in window&&!hasV?`<p class="muted">${t("Αν η φωνή δεν μιλά ελληνικά, εγκατάστησε ελληνική φωνή στη συσκευή (iPhone: Ρυθμίσεις → Προσβασιμότητα → Εκφώνηση περιεχομένου → Φωνές → Ελληνικά).","If the voice doesn't sound right, install an English voice on your device (iPhone: Settings → Accessibility → Spoken Content → Voices).")}</p>`:""}</div>
  <div class="card"><h2>⚠️ ${t("Σημαντικό","Important")}</h2>
  <p style="font-size:14.5px">${t("Το Sosiego είναι εργαλείο αυτοβοήθειας και <b>δεν αντικαθιστά</b> γιατρό, ψυχίατρο ή ψυχοθεραπευτή. Αν η ένταση γίνει υπερβολική, σταμάτα, ανάπνευσε και ζήτα στήριξη.","Sosiego is a self-help tool and <b>does not replace</b> a doctor, psychiatrist or therapist. If intensity becomes overwhelming, stop, breathe and reach out for support.")}</p>
@@ -605,7 +606,8 @@ function homePage(){
  $("#vo").onclick=()=>{SET.voice=!SET.voice;saveSet();homePage()};
  $("#so").onclick=()=>{SET.sound=!SET.sound;saveSet();homePage()};
  $("#tp").onclick=()=>{SET.top=!SET.top;saveSet();homePage()};
- $("#acc").onchange=e=>{SET.accept=+e.target.value;saveSet()};
+ $("#acc").onchange=e=>{SET.accept=+e.target.value;saveSet();$("#accMineBox").style.display=SET.accept===-1?"block":"none";if(SET.accept===-1)$("#accMine").focus()};
+ $("#accMine").oninput=e=>{SET.acceptMine=e.target.value;saveSet()};
 }
 
 /* ============ NAV ============ */
