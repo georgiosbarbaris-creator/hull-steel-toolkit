@@ -1,0 +1,31 @@
+# Galini: Tapping for Calm – iOS.  Created by Capt. George Barbaris
+# Το Xcode project φτιάχνεται με XcodeGen:  cd native/ios-galini && xcodegen generate
+name: Galini
+options:
+  bundleIdPrefix: gr.barbaris
+  deploymentTarget: { iOS: "15.0" }
+  developmentLanguage: en
+targets:
+  Galini:
+    type: application
+    platform: iOS
+    sources:
+      - path: Galini
+      # Η εφαρμογή = όλο το galini/ μέσα στο πακέτο (ΔΕΝ δημοσιεύεται στο site – είναι επί πληρωμή)
+      - path: ../../galini
+        type: folder
+        buildPhase: resources
+      - path: ../shared/shim.js
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: gr.barbaris.galini
+        PRODUCT_NAME: GaliniApp   # όχι «Galini»: συγκρούεται με τον φάκελο galini μέσα στο .app (case-insensitive)
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        TARGETED_DEVICE_FAMILY: "1"
+        INFOPLIST_FILE: Galini/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        SWIFT_VERSION: "5.0"
+        CODE_SIGN_STYLE: Automatic
