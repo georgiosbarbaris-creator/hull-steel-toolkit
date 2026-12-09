@@ -1,0 +1,32 @@
+name: ASC attach newest build (Sosiego)
+on:
+  workflow_dispatch:
+jobs:
+  attach:
+    runs-on: ubuntu-latest
+    env:
+      KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ISSUER: ${{ secrets.ASC_ISSUER_ID }}
+      P8: ${{ secrets.ASC_KEY_P8 }}
+    steps:
+      - run: pip install --quiet pyjwt cryptography
+      - shell: python
+        run: |
+          import jwt,time,os,json,urllib.request
+          tok=jwt.encode({"iss":os.environ["ISSUER"],"iat":int(time.time()),"exp":int(time.time())+1200,"aud":"appstoreconnect-v1"},os.environ["P8"],algorithm="ES256",headers={"kid":os.environ["KEY_ID"]})
+          H={"Authorization":"Bearer "+tok,"Content-Type":"application/json"}
+          def api(u,m="GET",b=None):
+              r=urllib.request.Request("https://api.appstoreconnect.apple.com"+u,data=json.dumps(b).encode() if b else None,headers=H,method=m)
+              with urllib.request.urlopen(r) as x:
+                  t=x.read(); return json.loads(t) if t else {}
+          APP="6845078313"; VER="819a813b-01ca-4ef3-9c84-53af79808534"
+          for i in range(40):
+              bs=api(f"/v1/builds?filter[app]={APP}&sort=-uploadedDate&limit=1")["data"][0]
+              st=bs["attributes"]["processingState"]; print(bs["attributes"]["version"],st)
+              if st=="VALID": break
+              time.sleep(30)
+          else: raise SystemExit("not processed")
+          if bs["attributes"].get("usesNonExemptEncryption") is None:
+              api(f"/v1/builds/{bs['id']}","PATCH",{"data":{"type":"builds","id":bs["id"],"attributes":{"usesNonExemptEncryption":False}}})
+          api(f"/v1/appStoreVersions/{VER}/relationships/build","PATCH",{"data":{"type":"builds","id":bs["id"]}})
+          print("attached build",bs["attributes"]["version"],"->",api(f"/v1/appStoreVersions/{VER}/build")["data"]["attributes"]["version"])
