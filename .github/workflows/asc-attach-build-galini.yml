@@ -28,6 +28,8 @@ jobs:
               except urllib.error.HTTPError as e:
                   print("HTTP",e.code,m,u,e.read().decode()[:600]); raise
           APP="6845078313"; VER="819a813b-01ca-4ef3-9c84-53af79808534"
+          v=api(f"/v1/appStoreVersions/{VER}?include=build")
+          print("VERSION STATE",v["data"]["attributes"].get("appStoreState"),v["data"]["attributes"].get("appVersionState"),[x["attributes"]["version"] for x in v.get("included",[])])
           for i in range(40):
               d=api(f"/v1/builds?filter[app]={APP}&filter[version]={os.environ['BN']}&limit=1")["data"]
               if not d: print("not yet visible"); time.sleep(30); continue
