@@ -1,4 +1,4 @@
-// Galini: Tapping for Calm – iOS.  Created by Capt. George Barbaris
+// Sosiego: Guided Tapping (internal folder: galini) – iOS.  Created by Capt. George Barbaris
 // Χωρίς τοποθεσία, χωρίς δίκτυο, χωρίς AI. Μικρόφωνο μόνο για ηχογράφηση και κάμερα μόνο για τον Καθρέφτη, όταν το ζητήσει ο χρήστης.
 import UIKit
 import WebKit
@@ -124,7 +124,7 @@ final class WebViewController: UIViewController, WKNavigationDelegate, WKUIDeleg
             let p = UIPrintInteractionController.shared
             let info = UIPrintInfo(dictionary: nil)
             info.outputType = .general
-            info.jobName = (a["title"] as? String) ?? "Galini"
+            info.jobName = (a["title"] as? String) ?? "Sosiego"
             p.printInfo = info
             p.printFormatter = web.viewPrintFormatter()
             p.present(animated: true)

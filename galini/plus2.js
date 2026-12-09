@@ -1,5 +1,5 @@
-/* Galini: simplicity layer – intro, Pier & Piles tool, specificity coach,
-   persistence hints, daily Galini List, reminder & backup.
+/* Sosiego: simplicity layer – intro, Pier & Piles tool, specificity coach,
+   persistence hints, daily Calm List, reminder & backup.
    Loaded after plus.js. */
 "use strict";
 (function(){
@@ -35,9 +35,9 @@ const dayKey=d=>new Date(d).toDateString();
 function intro(i){
  i=i||0;stopRun();setNav("");
  const P3=[
-  ["🌊",L("Τι είναι η Γαλήνη","What Galini is"),L("Χτυπάς απαλά μερικά σημεία στο πρόσωπο και στο σώμα, ενώ σκέφτεσαι κάτι που σε ενοχλεί. Μπορείς να το κάνεις μόνος σου, οπουδήποτε, σε λίγα λεπτά.","You gently tap a few points on your face and body while thinking about something that bothers you. You can do it on your own, anywhere, in a few minutes.")],
+  ["🌊",L("Τι είναι το Sosiego","What Sosiego is"),L("Χτυπάς απαλά μερικά σημεία στο πρόσωπο και στο σώμα, ενώ σκέφτεσαι κάτι που σε ενοχλεί. Μπορείς να το κάνεις μόνος σου, οπουδήποτε, σε λίγα λεπτά.","You gently tap a few points on your face and body while thinking about something that bothers you. You can do it on your own, anywhere, in a few minutes.")],
   ["🎯",L("Το πιο σημαντικό: να είσαι συγκεκριμένος","The most important thing: be specific"),L("Όχι «έχω άγχος», αλλά «όταν ο προϊστάμενος μου φώναξε στη σύσκεψη την Τρίτη». Ένα γενικό θέμα μοιάζει με μπερδεμένο σχοινί· το λύνεις έναν κόμπο τη φορά.","Not \"I'm anxious\", but \"when my boss shouted at me in Tuesday's meeting\". A general issue is like a tangled rope; you free it one knot at a time.")],
-  ["🌿",L("Λίγο, κάθε μέρα","A little, every day"),L("Η αλλαγή έρχεται με τη Λίστα Γαλήνης: μία-δυο στιγμές της ζωής σου κάθε μέρα, μέχρι να μη σε φορτίζουν πια. Η εφαρμογή θα σου θυμίζει ποια είναι τα σημερινά.","Change comes with the Galini List: one or two moments from your life every day, until they no longer charge you. The app will show you today's.")],
+  ["🌿",L("Λίγο, κάθε μέρα","A little, every day"),L("Η αλλαγή έρχεται με τη Λίστα Ηρεμίας: μία-δυο στιγμές της ζωής σου κάθε μέρα, μέχρι να μη σε φορτίζουν πια. Η εφαρμογή θα σου θυμίζει ποια είναι τα σημερινά.","Change comes with the Calm List: one or two moments from your life every day, until they no longer charge you. The app will show you today's.")],
   ["👆",L("Ας το δοκιμάσουμε","Let's try it"),L("Σκέψου κάτι μικρό που σε ενόχλησε σήμερα. Σε 2 λεπτά θα δεις πώς δουλεύει.","Think of something small that bothered you today. In 2 minutes you'll see how it works.")]
  ];
  const p=P3[i];
@@ -100,7 +100,7 @@ window.GAL_tables=tablesPage;
 function coach(topic,cont){
  app.innerHTML=`<div class="card"><h2>🎯 ${L("Ας το κάνουμε συγκεκριμένο","Let's make it specific")}</h2>
  <div class="phrase" style="font-size:15px">${esc(topic)}</div>
- <p>${L("Αυτό μοιάζει με <b>γενικό θέμα</b>, ένα μπερδεμένο σχοινί. Η Γαλήνη δουλεύει πολύ καλύτερα σε <b>μια συγκεκριμένη στιγμή</b>: με πρόσωπα, μέρος και χρόνο.","This looks like a <b>general issue</b>, a tangled rope. Galini works far better on <b>one specific moment</b>: with people, a place and a time.")}</p>
+ <p>${L("Αυτό μοιάζει με <b>γενικό θέμα</b>, ένα μπερδεμένο σχοινί. Το Sosiego δουλεύει πολύ καλύτερα σε <b>μια συγκεκριμένη στιγμή</b>: με πρόσωπα, μέρος και χρόνο.","This looks like a <b>general issue</b>, a tangled rope. Sosiego works far better on <b>one specific moment</b>: with people, a place and a time.")}</p>
  <label>${L("Ποια στιγμή σου έρχεται πρώτη όταν το σκέφτεσαι;","Which moment comes to mind first when you think of it?")}</label>
  <textarea id="sp" placeholder="${L("π.χ. «Όταν στα 12 μου ο πατέρας μου είπε μπροστά σε όλους ότι δεν θα γίνω τίποτα»","e.g. \"When I was 12 and my father said in front of everyone I'd never amount to anything\"")}"></textarea>
  <button class="big acc" id="c1">👆 ${L("Δούλεψε αυτή τη στιγμή","Work on this moment")}</button>
@@ -150,7 +150,7 @@ finish=function(complete){
  if(leg){const A=TB();const tb=A.find(x=>x.id===leg.id);if(tb&&tb.legs[leg.i]){if(last===0)tb.legs[leg.i].done=true;tb.legs[leg.i].sud=last;saveTB(A)}
   const c=app.querySelector(".card");if(c&&tb){c.insertAdjacentHTML("beforeend",`<button class="big acc" id="backTb">⚓ ${L("Πίσω στην προβλήτα","Back to the pier")}: ${esc(tb.top)}</button>`);$("#backTb").onclick=()=>tablePage(tb.id)}}
  // PPP re-test bookkeeping: add to PPP if specific & not done
- if(complete===false&&last>0&&tp&&!leg){const c=app.querySelector(".card");if(c){c.insertAdjacentHTML("beforeend",`<button class="big ghost" id="toPpp">🌿 ${L("Βάλε το στη Λίστα Γαλήνης για αύριο","Add it to the Galini List for tomorrow")}</button>`);$("#toPpp").onclick=e=>{const Lp=LS.get("gal_ppp",[]);if(!Lp.some(x=>x.t===tp))Lp.push({id:Date.now().toString(36),t:tp,sud:last,added:Date.now()});LS.set("gal_ppp",Lp);e.target.textContent="✅"}}}
+ if(complete===false&&last>0&&tp&&!leg){const c=app.querySelector(".card");if(c){c.insertAdjacentHTML("beforeend",`<button class="big ghost" id="toPpp">🌿 ${L("Βάλε το στη Λίστα Ηρεμίας για αύριο","Add it to the Calm List for tomorrow")}</button>`);$("#toPpp").onclick=e=>{const Lp=LS.get("gal_ppp",[]);if(!Lp.some(x=>x.t===tp))Lp.push({id:Date.now().toString(36),t:tp,sud:last,added:Date.now()});LS.set("gal_ppp",Lp);e.target.textContent="✅"}}}
 };
 
 /* ---------- 5. HOME: simple first, today's peace, everything else folded ---------- */
@@ -159,7 +159,7 @@ function todayHTML(){
  const doneToday=Lp.filter(x=>x.done&&dayKey(x.done)===today).length;
  const open=Lp.filter(x=>!x.done).sort((a,b)=>(b.sud??5)-(a.sud??5)).slice(0,3);
  const retest=Lp.filter(x=>x.done&&Date.now()-x.done>7*864e5&&(!x.retest||Date.now()-x.retest>30*864e5)).slice(0,2);
- return `<div class="card today"><h2>🌿 ${L("Η σημερινή σου Γαλήνη","Today's Galini")}</h2>
+ return `<div class="card today"><h2>🌿 ${L("Η σημερινή σου ηρεμία","Today's calm")}</h2>
  <p class="muted">${L(`Στόχος: 1–3 στιγμές σήμερα. Ολοκληρώθηκαν: <b>${doneToday}</b>.`,`Goal: 1–3 moments today. Completed: <b>${doneToday}</b>.`)}</p>
  ${open.length?open.map(x=>`<div class="jitem"><b>${esc(x.t)}</b> <span class="tag">${x.sud??"?"}/10</span><div class="row" style="margin-top:6px"><button data-td="${x.id}">👆 ${L("Χτύπα τώρα","Tap now")}</button></div></div>`).join("")
   :`<p>${L("Η λίστα σου είναι άδεια. Γράψε 3 στιγμές που ακόμα σε ενοχλούν όταν τις θυμάσαι:","Your list is empty. Write 3 moments that still bother you when you remember them:")}</p><div class="row"><input type="text" id="qa" placeholder="${L("π.χ. «Ο καβγάς στον γάμο της αδερφής μου»","e.g. \"The fight at my sister's wedding\"")}" style="flex:3"><button id="qaA" style="flex:1">＋</button></div>`}
@@ -179,7 +179,7 @@ homePage=function(){
  // re-order main buttons: 3 big actions first, the rest folded
  const h1=$("#h1"),h2=$("#h2"),h3=$("#h3"),h4=$("#h4"),h5=$("#h5"),h6=$("#h6");
  const intro=main.querySelector("p");
- if(intro){const d=document.createElement("details");d.className="more";d.innerHTML=`<summary>${L("Τι είναι η Γαλήνη;","What is Galini?")}</summary>`;intro.replaceWith(d);d.appendChild(intro)}
+ if(intro){const d=document.createElement("details");d.className="more";d.innerHTML=`<summary>${L("Τι είναι το Sosiego;","What is Sosiego?")}</summary>`;intro.replaceWith(d);d.appendChild(intro)}
  if(h2){h2.className="big acc";h2.innerHTML="⚡ "+L("Γρήγορη ηρεμία, 2 λεπτά","Quick calm, 2 minutes")}
  if(h1){h1.className="big";h1.innerHTML="👆 "+L("Δούλεψε κάτι συγκεκριμένο","Work on something specific")}
  if(h2&&h1)h2.after(h1);
@@ -195,18 +195,18 @@ homePage=function(){
  // settings additions: big text, reminder, backup
  const setC=[...app.querySelectorAll("details.sect .card")].find(c=>c.querySelector("#dur"));
  if(setC){setC.insertAdjacentHTML("beforeend",`<div class="row" style="margin-top:10px"><button class="${SET.big?"":"ghost"}" id="bigT">🔠 ${L("Μεγάλα γράμματα","Large text")} ${SET.big?"ON":"OFF"}</button></div>
-  <h3>⏰ ${L("Καθημερινή υπενθύμιση","Daily reminder")}</h3><p class="muted">${L("Προσθέτει στο ημερολόγιο του κινητού μια καθημερινή υπενθύμιση για τη Γαλήνη σου.","Adds a daily reminder for your Galini to your phone's calendar.")}</p>
+  <h3>⏰ ${L("Καθημερινή υπενθύμιση","Daily reminder")}</h3><p class="muted">${L("Προσθέτει στο ημερολόγιο του κινητού μια καθημερινή υπενθύμιση για την ηρεμία σου.","Adds a daily reminder for your calm time to your phone's calendar.")}</p>
   <div class="row"><input type="time" id="remT" value="${SET.remT||"21:00"}" style="flex:1;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit"><button id="remB" style="flex:2">📅 ${L("Πρόσθεσε στο ημερολόγιο","Add to calendar")}</button></div>
   <h3>💾 ${L("Αντίγραφο ασφαλείας","Backup")}</h3><p class="muted">${L("Τα δεδομένα σου υπάρχουν μόνο σε αυτό το κινητό. Κράτα ένα αντίγραφο (χωρίς τις ηχογραφήσεις) για να μη χαθούν αν αλλάξεις συσκευή.","Your data exists only on this phone. Keep a copy (without recordings) so nothing is lost if you change device.")}</p>
   <div class="row"><button class="ghost" id="bkE">⬇️ ${L("Εξαγωγή","Export")}</button><label class="ghost" style="flex:1;margin:0;text-align:center;border:1px solid var(--line);border-radius:10px;padding:11px;color:var(--pri);cursor:pointer">⬆️ ${L("Επαναφορά","Restore")}<input type="file" id="bkI" accept=".json,application/json" hidden></label></div><div id="bkM" class="muted"></div>`);
   $("#bigT").onclick=()=>{SET.big=!SET.big;saveSet();document.body.classList.toggle("big",!!SET.big);homePage()};
   $("#remB").onclick=()=>{const tv=$("#remT").value||"21:00";SET.remT=tv;saveSet();const [hh,mm]=tv.split(":");const d=new Date();const pad=n=>String(n).padStart(2,"0");
    const dt=`${d.getFullYear()}${pad(d.getMonth()+1)}${pad(d.getDate())}T${hh}${mm}00`;const url=location.href.split("#")[0];
-   const ics=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//George Barbaris//Galini//EL","BEGIN:VEVENT","UID:galini-daily-"+Date.now()+"@galini","DTSTAMP:"+dt,"DTSTART:"+dt,"DURATION:PT10M","RRULE:FREQ=DAILY","SUMMARY:"+L("🌿 Γαλήνη: η σημερινή στιγμή","🌿 Galini: today's moment"),"DESCRIPTION:"+L("1–3 στιγμές από τη λίστα σου. ","1–3 moments from your list. ")+url,"URL:"+url,"BEGIN:VALARM","ACTION:DISPLAY","DESCRIPTION:Galini","TRIGGER:PT0M","END:VALARM","END:VEVENT","END:VCALENDAR"].join("\r\n");
-   dl(new Blob([ics],{type:"text/calendar"}),"Galini-reminder.ics");$("#bkM").textContent="";};
-  $("#bkE").onclick=()=>{const s2=Object.assign({},SET);const data={app:"galini",v:1,at:Date.now(),set:s2,journal:LS.get("gal_journal",[]),ppp:LS.get("gal_ppp",[]),tables:TB()};
-   dl(new Blob([JSON.stringify(data)],{type:"application/json"}),"Galini-backup-"+new Date().toISOString().slice(0,10)+".json");$("#bkM").textContent="✅ "+L("Το αρχείο δημιουργήθηκε.","Backup file created.")};
-  $("#bkI").onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{const d=JSON.parse(r.result);if(d.app!=="galini")throw 0;
+   const ics=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//George Barbaris//Sosiego//EL","BEGIN:VEVENT","UID:sosiego-daily-"+Date.now()+"@sosiego","DTSTAMP:"+dt,"DTSTART:"+dt,"DURATION:PT10M","RRULE:FREQ=DAILY","SUMMARY:"+L("🌿 Sosiego: η σημερινή στιγμή","🌿 Sosiego: today's moment"),"DESCRIPTION:"+L("1–3 στιγμές από τη λίστα σου. ","1–3 moments from your list. ")+url,"URL:"+url,"BEGIN:VALARM","ACTION:DISPLAY","DESCRIPTION:Sosiego","TRIGGER:PT0M","END:VALARM","END:VEVENT","END:VCALENDAR"].join("\r\n");
+   dl(new Blob([ics],{type:"text/calendar"}),"Sosiego-reminder.ics");$("#bkM").textContent="";};
+  $("#bkE").onclick=()=>{const s2=Object.assign({},SET);const data={app:"sosiego",v:1,at:Date.now(),set:s2,journal:LS.get("gal_journal",[]),ppp:LS.get("gal_ppp",[]),tables:TB()};
+   dl(new Blob([JSON.stringify(data)],{type:"application/json"}),"Sosiego-backup-"+new Date().toISOString().slice(0,10)+".json");$("#bkM").textContent="✅ "+L("Το αρχείο δημιουργήθηκε.","Backup file created.")};
+  $("#bkI").onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{const d=JSON.parse(r.result);if(d.app!=="sosiego")throw 0;
    const mergeBy=(a,b,k)=>{const m=new Map(a.map(x=>[x[k],x]));b.forEach(x=>{if(!m.has(x[k]))m.set(x[k],x)});return [...m.values()]};
    LS.set("gal_journal",mergeBy(LS.get("gal_journal",[]),d.journal||[],"d").sort((a,b)=>b.d-a.d));LS.set("gal_ppp",mergeBy(LS.get("gal_ppp",[]),d.ppp||[],"id"));saveTB(mergeBy(TB(),d.tables||[],"id"));
    $("#bkM").textContent="✅ "+L("Η επαναφορά ολοκληρώθηκε.","Restore complete.")}catch(err){$("#bkM").textContent="⚠️ "+L("Μη έγκυρο αρχείο.","Invalid file.")}};r.readAsText(f)};

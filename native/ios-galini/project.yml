@@ -1,4 +1,4 @@
-# Galini: Tapping for Calm – iOS.  Created by Capt. George Barbaris
+# Sosiego: Guided Tapping (internal name Galini) – iOS.  Created by Capt. George Barbaris
 # Το Xcode project φτιάχνεται με XcodeGen:  cd native/ios-galini && xcodegen generate
 name: Galini
 options:

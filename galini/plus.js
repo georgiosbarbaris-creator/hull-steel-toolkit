@@ -1,4 +1,4 @@
-/* Galini: interactive layer
+/* Sosiego: interactive layer
    Guide avatar, recording studio, sea SUD visual, body map, mirror, SOS,
    progress & garden, guided scripts. (No AI, no network.)
    Loaded after the main script; extends/overrides its global functions. */
