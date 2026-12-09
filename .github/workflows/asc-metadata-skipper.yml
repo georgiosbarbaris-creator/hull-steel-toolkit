@@ -27,6 +27,7 @@ jobs:
           json.dump({"key_id":os.environ["KEY_ID"],"issuer_id":os.environ["ISSUER"],"key":os.environ["P8"],"in_house":False},open(os.environ["RUNNER_TEMP"]+"/keys/asc.json","w"))
           PY
       - name: fastlane deliver
+        shell: bash
         run: |
           sudo gem install fastlane --no-document >/dev/null
           cd native/ios-skipper
@@ -36,6 +37,8 @@ jobs:
             --skip_binary_upload true --overwrite_screenshots true --force true \
             --submit_for_review false --automatic_release true --run_precheck_before_submit false \
             --ignore_language_directory_validation true \
-            --skip_metadata ${{ inputs.only_screenshots || 'false' }}
+            --skip_metadata ${{ inputs.only_screenshots || 'false' }} 2>&1 | tee "$RUNNER_TEMP/out.txt"
+          rc=${PIPESTATUS[0]}
+          if [ "$rc" != "0" ]; then grep -iE "error|fail|invalid|❌|\[!\]" "$RUNNER_TEMP/out.txt" | sed 's/\x1b\[[0-9;]*m//g' | tail -15 | while read -r l; do echo "::error::${l:0:400}"; done; exit 1; fi
       - if: always()
         run: rm -rf "$RUNNER_TEMP/keys"
