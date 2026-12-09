@@ -10,7 +10,9 @@ on:
   push:
     branches: [main]
     paths: ['galini/**', 'native/ios-galini/Galini/**', 'native/ios-galini/project.yml', '.github/workflows/ios-testflight-galini.yml']
-concurrency: { group: ios-galini-${{ inputs.runner || 'default' }}, cancel-in-progress: true }
+concurrency:
+  group: ios-galini-${{ inputs.runner || 'default' }}
+  cancel-in-progress: true
 jobs:
   testflight:
     runs-on: ${{ inputs.runner || 'macos-latest' }}
