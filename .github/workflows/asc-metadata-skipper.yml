@@ -30,6 +30,7 @@ jobs:
         shell: bash
         run: |
           sudo gem install fastlane --no-document >/dev/null
+          set +e +o pipefail
           cd native/ios-skipper
           fastlane deliver --api_key_path "$RUNNER_TEMP/keys/asc.json" \
             --app_identifier gr.barbaris.skipper --platform ios --app_version 1.0 \
@@ -39,6 +40,6 @@ jobs:
             --ignore_language_directory_validation true \
             --skip_metadata ${{ inputs.only_screenshots || 'false' }} 2>&1 | tee "$RUNNER_TEMP/out.txt"
           rc=${PIPESTATUS[0]}
-          if [ "$rc" != "0" ]; then grep -iE "error|fail|invalid|❌|\[!\]" "$RUNNER_TEMP/out.txt" | sed 's/\x1b\[[0-9;]*m//g' | tail -15 | while read -r l; do echo "::error::${l:0:400}"; done; exit 1; fi
+          if [ "$rc" != "0" ]; then sed 's/\x1b\[[0-9;]*m//g' "$RUNNER_TEMP/out.txt" | grep -v '^\s*$' | tail -25 | while IFS= read -r l; do echo "::error::${l:0:300}"; done; exit 1; fi
       - if: always()
         run: rm -rf "$RUNNER_TEMP/keys"
