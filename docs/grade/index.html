@@ -353,6 +353,7 @@ details summary{cursor:pointer;font-weight:600;font-size:14px;color:var(--acc);p
  </div>
 </div></dialog>
 
+<script src="en.js"></script>
 <script src="data.js"></script>
 <script src="tips.js"></script>
 <script>
@@ -395,7 +396,7 @@ const save=()=>{LS.set("grade_state",S);LS.set("grade_custom",CUSTOM);LS.set("gr
 function allV(){return VEH.map(v=>OVER[v.id]?Object.assign({},v,OVER[v.id],{edited:true}):v).concat(CUSTOM)}
 function getV(id){return allV().find(v=>v.id===id)||allV()[0]}
 const terr=id=>TERR.find(t=>t.id===id)||TERR[0];
-const f=(x,d=1)=>isFinite(x)?Number(x).toLocaleString("el-GR",{minimumFractionDigits:d,maximumFractionDigits:d}):"—";
+const f=(x,d=1)=>isFinite(x)?Number(x).toLocaleString(GLANG==="en"?"en-GB":"el-GR",{minimumFractionDigits:d,maximumFractionDigits:d}):"—";
 const srcTag=v=>v.src==="excel"?'<span class="tag">Excel</span>':v.src==="claude"?'<span class="tag">Claude</span>':'<span class="tag">Δικό μου</span>';
 const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const num=x=>{const n=parseFloat(x);return isFinite(n)?n:0};
