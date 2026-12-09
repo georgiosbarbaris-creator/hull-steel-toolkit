@@ -146,6 +146,7 @@ function pMob(){T(L2('🆘 Άνθρωπος στη θάλασσα','🆘 Man ove
   <div class="num" id="mD">–</div><div id="mB" style="font-size:1.3em;font-weight:800"></div><div id="mT" class="muted"></div></div>
   <div class="box"><div class="muted">${L2('Θέση MOB','MOB position')}</div><div class="pos" id="mP">${MOB.lat!=null?fLat(MOB.lat)+'<br>'+fLon(MOB.lon):L2('αναμονή GPS…','waiting for GPS…')}</div></div>
   <button class="big org" onclick="go('radio/mayday/mob')">📻 MAYDAY ${L2('με αυτή τη θέση','with this position')}</button>
+  <button class="big blu" onclick="go('plot')">📡 ${L2('Δες το στο plotter','Show on the plotter')}</button>
   <button class="big gry" onclick="shareTxt('MOB '+hhmm(MOB.t)+' '+(MOB.lat!=null?fLat(MOB.lat)+' '+fLon(MOB.lon):''))">📤 ${L2('Αποστολή θέσης','Send position')}</button>`+mobSteps()+
   `<button class="big red" onclick="if(confirm(L2('Τέλος MOB; Η θέση θα σβηστεί.','End MOB? The position will be cleared.'))){MOB=null;S.set('mob',null);pMob()}">✅ ${L2('Τον ανεβάσαμε – τέλος','Recovered – end')}</button>`;
  const up=()=>{const f=GPS.fix;const s=Math.round((Date.now()-MOB.t)/1000);if($('mT'))$('mT').textContent=L2('Πριν ','')+Math.floor(s/60)+':'+String(s%60).padStart(2,'0')+L2('',' ago')+' · '+hhmm(MOB.t)+(f?' · GPS ±'+Math.round(f.acc)+' m':'');
@@ -410,18 +411,18 @@ function pHome(){T('Skipper’s Habit');const a=ANC.a;
  M.innerHTML=`<button class="big red" onclick="go('mob')">🆘 MOB<small>${MOB?L2('ΕΝΕΡΓΟ – πάτα για κατεύθυνση','ACTIVE – tap for direction'):L2('Άνθρωπος στη θάλασσα – ένα πάτημα','Man overboard – one tap')}</small></button>
  <button class="big org" onclick="go('radio/mayday')">📻 MAYDAY · PAN-PAN<small>${L2('έτοιμο κείμενο με τη θέση σου','ready script with your position')}</small></button>
  <button class="big ${a.on?'grn':'blu'}" onclick="go('anchor')">⚓ ${L2('Συναγερμός άγκυρας','Anchor alarm')}<small>${a.on?L2('ΣΕ ΛΕΙΤΟΥΡΓΙΑ από τις ','WATCHING since ')+hhmm(a.t)+' · '+a.r+' m':L2('ξυπνάει όλο το σκάφος αν σέρνεσαι','wakes the boat if you drag')}</small></button>
- <div class="grid">${[['wx','🌬️',L2('Καιρός','Weather'),L2('πρόγνωση, βαρόμετρο, Μποφόρ','forecast, barometer, Beaufort')],['colreg','🚦',L2('Φώτα & κανόνες','Lights & rules'),'COLREG + quiz'],['buoys','🛟',L2('Σημαντήρες','Buoyage'),'IALA A'],['check','✅','Checklists',L2('αναχώρηση, charter, νύχτα','departure, charter, night')],
-  ['calc','🧮',L2('Υπολογιστές','Calculators'),L2('μάκρος, καύσιμα, ETA','scope, fuel, ETA')],['knots','🪢',L2('Κόμποι','Knots'),L2('με σχέδια','illustrated')],['aid','⛑️',L2('Πρώτες βοήθειες','First aid'),L2('δράκαινα, τσούχτρα, κρύο νερό','weever, jellyfish, cold water')],['pos','🧭',L2('Θέση & ημερολόγιο','Position & log'),'SOG · COG · logbook'],
+ <div class="grid">${[['plot','📡','Plotter',L2('χάρτης, ίχνος, waypoints','chart, track, waypoints')],['compass','🧭',L2('Πυξίδα','Compass'),L2('πορεία, διόπτευση','course, bearings')],['wx','🌬️',L2('Καιρός','Weather'),L2('πρόγνωση, βαρόμετρο, Μποφόρ','forecast, barometer, Beaufort')],['colreg','🚦',L2('Φώτα & κανόνες','Lights & rules'),'COLREG + quiz'],['buoys','🛟',L2('Σημαντήρες','Buoyage'),'IALA A'],['check','✅','Checklists',L2('αναχώρηση, charter, νύχτα','departure, charter, night')],
+  ['calc','🧮',L2('Υπολογιστές','Calculators'),L2('μάκρος, καύσιμα, ETA','scope, fuel, ETA')],['knots','🪢',L2('Κόμποι','Knots'),L2('με σχέδια','illustrated')],['aid','⛑️',L2('Πρώτες βοήθειες','First aid'),L2('δράκαινα, τσούχτρα, κρύο νερό','weever, jellyfish, cold water')],['pos','📍',L2('Θέση & ημερολόγιο','Position & log'),'SOG · COG · logbook'],
   ['guide','📖',L2('Οδηγοί','Guides'),L2('αγκυροβολία, μελτέμι, VHF','anchoring, meltemi, VHF')],['boat','⛵',L2('Το σκάφος μου','My boat'),'MMSI, '+L2('τηλέφωνα','phones')]].map(t=>`<button class="tile" onclick="go('${t[0]}')"><span class="e">${t[1]}</span>${t[2]}<small>${t[3]}</small></button>`).join('')}</div>
  <button class="row" style="margin-top:12px" onclick="go('about')"><span class="e">ℹ️</span><span><b>${L2('Σχετικά & όροι','About & terms')}</b><small>${L2('από Master Mariner, για όσους αγαπάνε τη θάλασσα','by a Master Mariner, for people who love the sea')}</small></span></button>
  <footer>Skipper’s Habit ${VER} · © 2026 ${L2('Γεώργιος Μπαρμπαρής','Georgios Barmparis')}<br>Created by Capt. George Barbaris · Master Mariner</footer>`}
 let CLEAN=[];
-const NAV=[['',`🏠`,L2('Αρχική','Home')],['anchor','⚓',L2('Άγκυρα','Anchor')],['mob','🆘','MOB','mob'],['radio','📻','VHF'],['boat','⛵',L2('Σκάφος','Boat')]];
+const NAV=[['',`🏠`,L2('Αρχική','Home')],['plot','📡','Plotter'],['compass','🧭',L2('Πυξίδα','Compass')],['anchor','⚓',L2('Άγκυρα','Anchor')],['mob','🆘','MOB','mob'],['radio','📻','VHF']];
 function go(p){location.hash='#/'+p}
 function back(){if(history.length>1&&location.hash.length>2)history.back();else go('')}
 function render(){CLEAN.forEach(f=>{try{f()}catch(e){}});CLEAN=[];try{speechSynthesis.cancel()}catch(e){}
  const parts=(location.hash.replace(/^#\/?/,'')||'').split('/');const p=parts[0];window.scrollTo(0,0);$('bk').style.visibility=p?'visible':'hidden';
  $('nav').innerHTML=NAV.map(n=>`<button class="${(n[0]===p)?'on':''} ${n[3]||''}" onclick="go('${n[0]}')"><span>${n[1]}</span>${n[2]}</button>`).join('');
- ({'':pHome,anchor:pAnchor,mob:pMob,radio:()=>pRadio(parts[1],parts[2]),wx:pWx,colreg:()=>pColreg(parts[1]),buoys:pBuoys,check:()=>pChecks(parts[1]),calc:()=>pCalc(parts[1]),knots:pKnots,aid:()=>pAid(parts[1]),boat:pBoat,pos:pPos,guide:()=>pGuide(parts[1]),about:pAbout}[p]||pHome)()}
-window.addEventListener('hashchange',render);render();legalGate();bar();
+ ({'':pHome,anchor:pAnchor,mob:pMob,radio:()=>pRadio(parts[1],parts[2]),wx:pWx,colreg:()=>pColreg(parts[1]),buoys:pBuoys,check:()=>pChecks(parts[1]),calc:()=>pCalc(parts[1]),knots:pKnots,aid:()=>pAid(parts[1]),boat:pBoat,pos:pPos,plot:pPlot,compass:pCompass,guide:()=>pGuide(parts[1]),about:pAbout}[p]||pHome)()}
+window.addEventListener('hashchange',render);const boot=()=>{render();legalGate();bar()};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
 if(!window.NATIVE_APP&&'serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});

@@ -55,7 +55,7 @@ svg.col{width:100%;max-width:420px;display:block;margin:6px auto;background:#050
 #alarmBar.on{display:block;animation:fl 1s infinite}
 @keyframes fl{50%{background:#7a0f0a}}
 body.night{--bg:#000;--card:#120000;--line:#3a0000;--tx:#ff3b30;--mut:#a0201a;--red:#a00;--org:#d02010;--grn:#801010;--yel:#ff4a3a;--blu:#801010}
-body.night header,body.night nav{background:#000}body.night img,body.night svg{filter:sepia(1) saturate(6) hue-rotate(-50deg) brightness(.7)}
+body.night header,body.night nav{background:#000}body.night img,body.night svg,body.night canvas{filter:sepia(1) saturate(6) hue-rotate(-50deg) brightness(.7)}
 #legal{position:fixed;inset:0;z-index:60;background:var(--bg);overflow:auto;padding:calc(env(safe-area-inset-top) + 20px) 18px 40px;display:none}
 .kgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.kfig{margin:0;background:rgba(0,0,0,.25);border-radius:10px;padding:5px;cursor:zoom-in}.kfig.big{grid-column:1/-1;cursor:zoom-out}.ksvg{width:100%;display:block}.kfig figcaption{font-size:.82em;line-height:1.3;margin-top:3px}.ksteps{margin:6px 0 0 18px;padding:0}
 footer{text-align:center;color:var(--mut);font-size:.72em;margin:26px 0 0}
@@ -69,4 +69,5 @@ footer{text-align:center;color:var(--mut);font-size:.72em;margin:26px 0 0}
 <script src="data.js"></script>
 <script src="knots.js"></script>
 <script src="app.js"></script>
+<script src="plotter.js"></script>
 </body></html>
