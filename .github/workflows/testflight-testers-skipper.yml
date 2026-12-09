@@ -1,0 +1,59 @@
+name: TestFlight → Καπετάνιος (Skipper’s Habit)
+# Φτιάχνει εσωτερική ομάδα TestFlight «Kapetanios» για το Skipper’s Habit,
+# με πρόσβαση σε ΟΛΑ τα builds, και βάζει μέσα τους χρήστες App Store Connect (Account Holder / Admin).
+# Ο Καπετάνιος παίρνει email / το βλέπει στην εφαρμογή TestFlight στο iPhone.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/testflight-testers-skipper.yml']
+jobs:
+  testers:
+    runs-on: ubuntu-latest
+    env:
+      KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ISSUER: ${{ secrets.ASC_ISSUER_ID }}
+      P8: ${{ secrets.ASC_KEY_P8 }}
+    steps:
+      - run: python3 -m pip install --quiet pyjwt cryptography
+      - name: Ομάδα + testers + κατάσταση build
+        run: |
+          python3 - <<'PY'
+          import jwt,time,os,json,urllib.request,urllib.error
+          APP="6845061153"
+          tok=jwt.encode({"iss":os.environ["ISSUER"],"iat":int(time.time()),"exp":int(time.time())+900,"aud":"appstoreconnect-v1"},os.environ["P8"],algorithm="ES256",headers={"kid":os.environ["KEY_ID"]})
+          H={"Authorization":"Bearer "+tok,"Content-Type":"application/json"}
+          def call(m,u,b=None):
+              r=urllib.request.Request("https://api.appstoreconnect.apple.com"+u,data=json.dumps(b).encode() if b else None,headers=H,method=m)
+              try:
+                  with urllib.request.urlopen(r) as x:
+                      t=x.read(); return json.loads(t) if t else {}
+              except urllib.error.HTTPError as e:
+                  print("HTTP",e.code,u,e.read().decode()[:500]); return None
+          # 1) Builds
+          b=call("GET",f"/v1/builds?filter[app]={APP}&sort=-uploadedDate&limit=5&include=buildBetaDetail")
+          for d in (b or {}).get("data",[]):
+              a=d["attributes"]; print("BUILD",a.get("version"),a.get("processingState"),"expired=",a.get("expired"))
+          for inc in (b or {}).get("included",[]):
+              print("  beta:",inc["attributes"].get("internalBuildState"),inc["attributes"].get("externalBuildState"))
+          # 2) Ομάδα
+          g=call("GET",f"/v1/apps/{APP}/betaGroups?limit=50")
+          grp=None
+          for d in (g or {}).get("data",[]):
+              print("GROUP",d["attributes"]["name"],"internal=",d["attributes"].get("isInternalGroup"))
+              if d["attributes"].get("isInternalGroup"): grp=grp or d["id"]
+          if not grp:
+              r=call("POST","/v1/betaGroups",{"data":{"type":"betaGroups","attributes":{"name":"Kapetanios","isInternalGroup":True,"hasAccessToAllBuilds":True},"relationships":{"app":{"data":{"type":"apps","id":APP}}}}})
+              grp=r and r["data"]["id"]; print("Νέα ομάδα Kapetanios:",grp)
+          if not grp: raise SystemExit("Δεν φτιάχτηκε ομάδα")
+          # 3) Χρήστες App Store Connect
+          u=call("GET","/v1/users?limit=50")
+          users=[x for x in (u or {}).get("data",[]) if set(x["attributes"].get("roles",[]))&{"ACCOUNT_HOLDER","ADMIN"}]
+          print("Χρήστες:",len(users))
+          for x in users:
+              a=x["attributes"]
+              r=call("POST","/v1/betaTesters",{"data":{"type":"betaTesters","attributes":{"email":a["username"],"firstName":a.get("firstName",""),"lastName":a.get("lastName","")},"relationships":{"betaGroups":{"data":[{"type":"betaGroups","id":grp}]}}}})
+              print("Tester",a.get("firstName"),a.get("lastName"),"OK" if r is not None else "(ίσως υπάρχει ήδη)")
+          t=call("GET",f"/v1/betaGroups/{grp}/betaTesters?limit=50")
+          print("Στην ομάδα:",[d["attributes"].get("firstName") for d in (t or {}).get("data",[])])
+          PY
