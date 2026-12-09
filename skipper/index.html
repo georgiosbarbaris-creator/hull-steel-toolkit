@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="el"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Skipper’s Habit</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Skipper’s Habit">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#0f1c2a">
+<!-- Skipper’s Habit – Created by Capt. George Barbaris, Master Mariner Class A’. © 2026 Georgios Barmparis -->
+<style>
+:root{--bg:#0c1724;--card:#14243a;--line:#24405f;--tx:#eef3f8;--mut:#9fb2c6;--red:#e0483e;--org:#e98a3c;--grn:#3fae74;--yel:#f2c14e;--blu:#4f9bd9;--sea:#1b3a5c}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--tx);font-family:-apple-system,system-ui,"Segoe UI",Roboto,Arial,sans-serif;font-size:18px;line-height:1.45;-webkit-text-size-adjust:100%}
+header{position:sticky;top:0;z-index:5;background:#0a1420;display:flex;align-items:center;gap:8px;padding:calc(env(safe-area-inset-top) + 10px) 10px 8px;border-bottom:1px solid var(--line)}
+.tw{flex:1;min-width:0;display:flex;flex-direction:column}
+header h1{font-size:1.02em;margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#tag{font-size:.7em;color:var(--org);font-style:italic;letter-spacing:.04em;white-space:nowrap}
+.hb{background:var(--card);color:var(--tx);border:1px solid var(--line);border-radius:12px;min-width:44px;height:44px;font-size:.95em;font-weight:700;padding:0 9px}
+main{padding:12px 12px calc(env(safe-area-inset-bottom) + 96px);max-width:760px;margin:0 auto}
+nav{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;background:#0a1420;border-top:1px solid var(--line);padding:4px 4px calc(env(safe-area-inset-bottom) + 4px)}
+nav button{flex:1;background:none;border:0;color:var(--mut);font-size:.62em;font-weight:700;padding:6px 0;display:flex;flex-direction:column;align-items:center;gap:2px}
+nav button span{font-size:1.7em;line-height:1}nav button.on{color:var(--org)}nav button.mob{color:#ff8b82}
+.big{display:block;width:100%;border:0;border-radius:18px;padding:16px 14px;margin:0 0 12px;font-size:1.25em;font-weight:800;color:#fff;text-align:center}
+.big small{display:block;font-size:.6em;font-weight:500;opacity:.92;margin-top:3px}
+.red{background:var(--red)}.org{background:var(--org)}.grn{background:var(--grn)}.blu{background:var(--blu)}.gry{background:#3a4d63}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 6px;text-align:center;color:var(--tx);font-size:.92em;font-weight:700;min-height:100px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}
+.tile .e{font-size:2em;line-height:1}.tile small{font-weight:400;color:var(--mut);font-size:.74em}
+.row{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px;margin-bottom:9px;color:var(--tx);width:100%;text-align:left;font-size:1em}
+.row .e{font-size:1.6em;width:1.4em;text-align:center;flex:none}.row b{display:block}.row small{color:var(--mut)}
+h2{font-size:1.2em;margin:18px 0 8px;color:var(--yel)}
+h3{font-size:1.05em;margin:18px 0 6px;color:var(--yel);border-bottom:1px solid var(--line);padding-bottom:4px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin:0 0 10px}
+.muted{color:var(--mut);font-size:.9em}
+.warn{background:#4a1a18;border-left:6px solid var(--red);padding:10px 12px;border-radius:10px;margin:8px 0;font-weight:600}
+.tip{background:#173527;border-left:6px solid var(--grn);padding:10px 12px;border-radius:10px;margin:8px 0}
+.note{background:#3b2e14;border-left:6px solid var(--yel);padding:10px 12px;border-radius:10px;margin:8px 0}
+.chk{display:flex;gap:12px;align-items:flex-start;padding:11px 6px;border-bottom:1px solid var(--line);cursor:pointer}
+.chk .bx{flex:none;width:1.5em;height:1.5em;border:2px solid var(--mut);border-radius:6px;display:flex;align-items:center;justify-content:center;font-weight:900}
+.chk.ok .bx{background:var(--grn);border-color:var(--grn)}.chk.ok span{color:var(--mut);text-decoration:line-through}
+label{display:block;font-size:.85em;color:var(--mut);margin:10px 0 3px}
+input,select,textarea{width:100%;font-size:1em;padding:11px;border-radius:10px;border:1px solid var(--line);background:#0a1420;color:var(--tx);font-family:inherit}
+.btn{display:inline-block;border:0;border-radius:12px;padding:11px 14px;font-size:.95em;font-weight:700;color:#fff;background:var(--blu);margin:4px 4px 4px 0}
+.btn.s{background:#2f4560}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;align-items:baseline}.kv b{font-variant-numeric:tabular-nums}
+.num{font-size:2.6em;font-weight:900;font-variant-numeric:tabular-nums;line-height:1.05}
+.unit{font-size:.4em;font-weight:600;color:var(--mut)}
+.pos{font-size:1.45em;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:.02em}
+table{width:100%;border-collapse:collapse;font-size:.88em}td,th{padding:7px 5px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{color:var(--mut);font-weight:600}
+.pill{display:inline-block;border-radius:999px;padding:2px 9px;font-weight:800;color:#fff;font-size:.85em}
+.seg{display:flex;gap:6px;margin:6px 0 10px;flex-wrap:wrap}.seg button{flex:1;min-width:70px;border:1px solid var(--line);background:var(--card);color:var(--tx);border-radius:10px;padding:9px 4px;font-weight:700;font-size:.85em}.seg button.on{background:var(--org);border-color:var(--org)}
+.script{background:#071019;border:1px solid var(--line);border-radius:12px;padding:12px;font-size:1.05em;line-height:1.6;white-space:pre-wrap;font-weight:600}
+.script em{color:var(--yel);font-style:normal}
+svg.col{width:100%;max-width:420px;display:block;margin:6px auto;background:#050b13;border-radius:12px}
+#alarmBar{display:none;position:fixed;left:0;right:0;top:0;z-index:50;background:var(--red);color:#fff;font-weight:900;text-align:center;padding:calc(env(safe-area-inset-top) + 14px) 10px 14px;font-size:1.15em}
+#alarmBar.on{display:block;animation:fl 1s infinite}
+@keyframes fl{50%{background:#7a0f0a}}
+body.night{--bg:#000;--card:#120000;--line:#3a0000;--tx:#ff3b30;--mut:#a0201a;--red:#a00;--org:#d02010;--grn:#801010;--yel:#ff4a3a;--blu:#801010}
+body.night header,body.night nav{background:#000}body.night img,body.night svg{filter:sepia(1) saturate(6) hue-rotate(-50deg) brightness(.7)}
+#legal{position:fixed;inset:0;z-index:60;background:var(--bg);overflow:auto;padding:calc(env(safe-area-inset-top) + 20px) 18px 40px;display:none}
+.kgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.kfig{margin:0;background:rgba(0,0,0,.25);border-radius:10px;padding:5px;cursor:zoom-in}.kfig.big{grid-column:1/-1;cursor:zoom-out}.ksvg{width:100%;display:block}.kfig figcaption{font-size:.82em;line-height:1.3;margin-top:3px}.ksteps{margin:6px 0 0 18px;padding:0}
+footer{text-align:center;color:var(--mut);font-size:.72em;margin:26px 0 0}
+</style>
+</head><body>
+<div id="alarmBar" onclick="go('anchor')"></div>
+<header><button class="hb" id="bk" onclick="back()" aria-label="Back">‹</button><div class="tw"><h1 id="ttl">Skipper’s Habit</h1><div id="tag">Fair winds, safe anchor</div></div><button class="hb" id="nightBtn" onclick="night()" aria-label="Night">🔴</button><button class="hb" id="langBtn" onclick="setLang(LANG==='en'?'el':'en')">EN</button></header>
+<main id="M"></main>
+<nav id="nav"></nav>
+<div id="legal"></div>
+<script src="data.js"></script>
+<script src="knots.js"></script>
+<script src="app.js"></script>
+</body></html>

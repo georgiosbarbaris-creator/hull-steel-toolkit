@@ -1,0 +1,1 @@
+anchor alarm,anchor watch,sailing,boat,yacht,charter,MOB,mayday,VHF,COLREG,beaufort,knots,skipper
