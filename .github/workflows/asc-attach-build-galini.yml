@@ -17,13 +17,16 @@ jobs:
       - run: pip install --quiet pyjwt cryptography
       - shell: python
         run: |
-          import jwt,time,os,json,urllib.request
+          import jwt,time,os,json,urllib.request,urllib.error
           tok=jwt.encode({"iss":os.environ["ISSUER"],"iat":int(time.time()),"exp":int(time.time())+1200,"aud":"appstoreconnect-v1"},os.environ["P8"],algorithm="ES256",headers={"kid":os.environ["KEY_ID"]})
           H={"Authorization":"Bearer "+tok,"Content-Type":"application/json"}
           def api(u,m="GET",b=None):
               r=urllib.request.Request("https://api.appstoreconnect.apple.com"+u,data=json.dumps(b).encode() if b else None,headers=H,method=m)
-              with urllib.request.urlopen(r) as x:
-                  t=x.read(); return json.loads(t) if t else {}
+              try:
+                  with urllib.request.urlopen(r) as x:
+                      t=x.read(); return json.loads(t) if t else {}
+              except urllib.error.HTTPError as e:
+                  print("HTTP",e.code,m,u,e.read().decode()[:600]); raise
           APP="6845078313"; VER="819a813b-01ca-4ef3-9c84-53af79808534"
           for i in range(40):
               d=api(f"/v1/builds?filter[app]={APP}&filter[version]={os.environ['BN']}&limit=1")["data"]
