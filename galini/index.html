@@ -211,7 +211,7 @@ function seqSteps(list,rem){return list.map(p=>({pt:p,text:rem}))}
 /* ============ SESSION ============ */
 const EMO=[["θυμό","αυτός ο θυμός","anger"],["φόβο","αυτός ο φόβος","fear"],["άγχος","αυτό το άγχος","anxiety"],["θλίψη","αυτή η θλίψη","sadness"],["ντροπή","αυτή η ντροπή","shame"],["ενοχή","αυτή η ενοχή","guilt"],["απογοήτευση","αυτή η απογοήτευση","disappointment"],["πίκρα","αυτή η πίκρα","bitterness"],["ζήλια","αυτή η ζήλια","jealousy"],["μοναξιά","αυτή η μοναξιά","loneliness"],["πόνο","αυτός ο πόνος","pain"],["λαχτάρα","αυτή η λαχτάρα","craving"]];
 const emoW=i=>i<0?"":EN()?EMO[i][2]:EMO[i][0];
-const ACCEPT=[["είμαι εντάξει και στέκομαι στο πλευρό μου","I'm okay and I'm on my own side"],["φέρομαι στον εαυτό μου με καλοσύνη","I treat myself with kindness"],["είμαι εντάξει","I'm okay"],["είμαι ασφαλής τώρα, εδώ","I'm safe here, right now"],["μου επιτρέπω να ηρεμήσω","I allow myself to settle"]];
+const ACCEPT=[["αποδέχομαι τον εαυτό μου βαθιά και ολοκληρωτικά","I deeply and completely accept myself"],["φέρομαι στον εαυτό μου με καλοσύνη","I treat myself with kindness"],["είμαι εντάξει","I'm okay"],["είμαι ασφαλής τώρα, εδώ","I'm safe here, right now"],["μου επιτρέπω να ηρεμήσω","I allow myself to settle"]];
 const acc=()=>ACCEPT[SET.accept]?(EN()?ACCEPT[SET.accept][1]:ACCEPT[SET.accept][0]):ACCEPT[0][0];
 let S=null;
 const TECH_SESS={
@@ -374,13 +374,13 @@ const TECH=[
  {id:"recipe",ic:"🌊",n:{el:"Ο Πλήρης Γύρος",en:"The Full Round"},tag:{el:"βάση",en:"core"},s:{el:"Φράση έναρξης → 13 σημεία → ανάσα → ξαναμέτρηση",en:"Opening statement → 13 points → breath → re-rate"},start:()=>goSession("basic"),
   b:{el:`<p>Το Sosiego στηρίζεται σε κάτι απλό: όσο κρατάς στο μυαλό σου αυτό που σε ενοχλεί, χτυπάς απαλά σημεία στο πρόσωπο, στο σώμα και στα χέρια, και κάθε λίγο μετράς πόσο έντονο είναι.</p>
   <ol class="steps"><li><b>Διάλεξε ένα θέμα</b>, όσο πιο συγκεκριμένο γίνεται.</li><li><b>Μέτρησέ το</b> από 0 έως 10.</li>
-  <li><b>Φράση έναρξης:</b> πες την 3 φορές, χτυπώντας την πλευρά του χεριού. Π.χ. «Ακόμα κι αν [το θέμα], είμαι εντάξει και στέκομαι στο πλευρό μου».</li>
+  <li><b>Φράση έναρξης:</b> πες την 3 φορές, χτυπώντας την πλευρά του χεριού. Π.χ. «Ακόμα κι αν [το θέμα], αποδέχομαι τον εαυτό μου βαθιά και ολοκληρωτικά».</li>
   <li><b>Τα 13 σημεία:</b> περίπου 7 χτυπήματα στο καθένα, λέγοντας τη <b>φράση-άγκυρα</b> (λίγες λέξεις για το θέμα): φρύδι, άκρη ματιού, κάτω από μάτι, κάτω από μύτη, πηγούνι, κλείδα, πλάι κάτω από μασχάλη, κάτω από στήθος, αντίχειρας, δείκτης, μέσος, μικρό δάχτυλο, πλευρά χεριού.</li>
   <li><b>Μια ήρεμη ανάσα</b> και ξαναμέτρησε.</li><li>Αν δεν είναι 0, επόμενος γύρος με «Ακόμα κι αν μένει λίγο…».</li></ol>
   <div class="tip">Δεν χρειάζεται να πιστεύεις τη φράση. Η καλοσύνη προς τον εαυτό σου μετράει, όχι οι ακριβείς λέξεις. Στις Ρυθμίσεις διαλέγεις τη φράση που σου ταιριάζει.</div>`,
   en:`<p>Sosiego rests on something simple: while you hold in mind what bothers you, you gently tap points on your face, body and hands, and every so often you rate how intense it is.</p>
   <ol class="steps"><li><b>Pick one issue</b>, as specific as you can.</li><li><b>Rate it</b> from 0 to 10.</li>
-  <li><b>Opening statement:</b> say it 3 times while tapping the side of your hand. E.g. "Even though [the issue], I'm okay and I'm on my own side."</li>
+  <li><b>Opening statement:</b> say it 3 times while tapping the side of your hand. E.g. "Even though [the issue], I deeply and completely accept myself."</li>
   <li><b>The 13 points:</b> about 7 taps on each while saying the <b>anchor phrase</b> (a few words about the issue): eyebrow, side of eye, under eye, under nose, chin, collarbone, side below the armpit, below the chest, thumb, index finger, middle finger, little finger, side of hand.</li>
   <li><b>One calm breath</b>, then re-rate.</li><li>If it's not 0, another round with "Even though a little is still here…".</li></ol>
   <div class="tip">You don't have to believe the statement. Kindness towards yourself matters, not the exact words. Choose the phrase that suits you in Settings.</div>`}},
