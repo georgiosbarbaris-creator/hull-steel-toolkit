@@ -27,6 +27,12 @@ jobs:
         run: |
           for v in TEAM KEY_ID ISSUER P8; do [ -n "${!v}" ] || { echo "Λείπει το secret για $v – δες native/README.md"; exit 1; }; done
       - run: brew install xcodegen
+      - name: Xcode 26+ (το Apple το απαιτεί)
+        run: |
+          ls -d /Applications/Xcode*.app || true
+          X=$(ls -d /Applications/Xcode_26*.app 2>/dev/null | sort -V | tail -1)
+          if [ -n "$X" ]; then sudo xcode-select -s "$X"; fi
+          xcodebuild -version
       - name: Bundle ID gr.barbaris.galini (δημιουργείται αν λείπει)
         run: |
           python3 -m pip install --quiet --break-system-packages pyjwt cryptography 2>/dev/null || python3 -m pip install --quiet pyjwt cryptography
