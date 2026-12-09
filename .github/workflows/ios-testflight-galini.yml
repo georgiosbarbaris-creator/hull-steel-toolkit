@@ -3,13 +3,17 @@ name: iOS → TestFlight (Galini)
 # Χρειάζεται τα GitHub secrets: APPLE_TEAM_ID, ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8 (βλ. native/README.md).
 on:
   workflow_dispatch:
+    inputs:
+      runner:
+        description: 'macOS runner label (π.χ. macos-latest, macos-15-intel, macos-14)'
+        default: 'macos-latest'
   push:
     branches: [main]
     paths: ['galini/**', 'native/ios-galini/Galini/**', 'native/ios-galini/project.yml', '.github/workflows/ios-testflight-galini.yml']
-concurrency: { group: ios-galini, cancel-in-progress: true }
+concurrency: { group: ios-galini-${{ inputs.runner || 'default' }}, cancel-in-progress: true }
 jobs:
   testflight:
-    runs-on: macos-latest
+    runs-on: ${{ inputs.runner || 'macos-latest' }}
     env:
       TEAM: ${{ secrets.APPLE_TEAM_ID }}
       KEY_ID: ${{ secrets.ASC_KEY_ID }}
