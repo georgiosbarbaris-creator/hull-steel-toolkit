@@ -1,6 +1,10 @@
 name: ASC attach newest build (Sosiego)
 on:
   workflow_dispatch:
+    inputs:
+      build:
+        description: 'Build number'
+        required: true
 jobs:
   attach:
     runs-on: ubuntu-latest
@@ -8,6 +12,7 @@ jobs:
       KEY_ID: ${{ secrets.ASC_KEY_ID }}
       ISSUER: ${{ secrets.ASC_ISSUER_ID }}
       P8: ${{ secrets.ASC_KEY_P8 }}
+      BN: ${{ inputs.build }}
     steps:
       - run: pip install --quiet pyjwt cryptography
       - shell: python
@@ -21,12 +26,13 @@ jobs:
                   t=x.read(); return json.loads(t) if t else {}
           APP="6845078313"; VER="819a813b-01ca-4ef3-9c84-53af79808534"
           for i in range(40):
-              bs=api(f"/v1/builds?filter[app]={APP}&sort=-uploadedDate&limit=1")["data"][0]
+              bs=api(f"/v1/builds?filter[app]={APP}&filter[version]={os.environ['BN']}&limit=1")["data"][0]
               st=bs["attributes"]["processingState"]; print(bs["attributes"]["version"],st)
               if st=="VALID": break
               time.sleep(30)
           else: raise SystemExit("not processed")
           if bs["attributes"].get("usesNonExemptEncryption") is None:
-              api(f"/v1/builds/{bs['id']}","PATCH",{"data":{"type":"builds","id":bs["id"],"attributes":{"usesNonExemptEncryption":False}}})
+              try: api(f"/v1/builds/{bs['id']}","PATCH",{"data":{"type":"builds","id":bs["id"],"attributes":{"usesNonExemptEncryption":False}}})
+              except Exception as e: print("encryption patch:",e)
           api(f"/v1/appStoreVersions/{VER}/relationships/build","PATCH",{"data":{"type":"builds","id":bs["id"]}})
           print("attached build",bs["attributes"]["version"],"->",api(f"/v1/appStoreVersions/{VER}/build")["data"]["attributes"]["version"])
