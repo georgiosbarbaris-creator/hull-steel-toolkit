@@ -3,6 +3,12 @@ Skipper's Habit is the safety kit of a professional Master Mariner, made simple 
 ANCHOR ALARM
 Set the anchor with one tap. The app draws your swing circle, records your track and sounds a loud siren if the boat drags or the GPS is lost. On iPhone it keeps watching in the background and sends a notification with sound. Built-in scope calculator tells you how much chain you need.
 
+PLOTTER
+A radar-style screen: N-UP, H-UP, C-UP, RM/TM, ranges in nautical miles and range rings. Track, COG/SOG vector, waypoints with GOTO (BRG, RNG, ETA, XTE), MOB and the anchor circle on screen. A map with seamarks you can download for offline use. GPX export.
+
+COMPASS
+A large compass rose from the phone compass or GPS COG, course hold with a beep when you wander off, bearings for collision risk, magnetic variation.
+
 MAN OVERBOARD
 One big button saves the position and time. A large arrow, distance and bearing lead you back, with the recovery procedure step by step.
 
