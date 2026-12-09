@@ -1,0 +1,50 @@
+name: App Store → νεότερο build στην έκδοση (Skipper’s Habit)
+# Περιμένει να γίνει VALID το νεότερο build και το βάζει στην έκδοση iOS που είναι ακόμα «Prepare for Submission».
+# ΔΕΝ κάνει Submit – αυτό το πατάει μόνο ο Καπετάνιος.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/asc-attach-build-skipper.yml']
+jobs:
+  attach:
+    runs-on: ubuntu-latest
+    env:
+      KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ISSUER: ${{ secrets.ASC_ISSUER_ID }}
+      P8: ${{ secrets.ASC_KEY_P8 }}
+    steps:
+      - run: python3 -m pip install --quiet pyjwt cryptography
+      - name: Σύνδεση build
+        run: |
+          python3 - <<'PY'
+          import jwt,time,os,json,urllib.request,urllib.error
+          APP="6845061153"
+          def H():
+              t=jwt.encode({"iss":os.environ["ISSUER"],"iat":int(time.time()),"exp":int(time.time())+900,"aud":"appstoreconnect-v1"},os.environ["P8"],algorithm="ES256",headers={"kid":os.environ["KEY_ID"]})
+              return {"Authorization":"Bearer "+t,"Content-Type":"application/json"}
+          def call(m,u,b=None):
+              r=urllib.request.Request("https://api.appstoreconnect.apple.com"+u,data=json.dumps(b).encode() if b else None,headers=H(),method=m)
+              try:
+                  with urllib.request.urlopen(r) as x:
+                      t=x.read(); return json.loads(t) if t else {}
+              except urllib.error.HTTPError as e:
+                  print("HTTP",e.code,u,e.read().decode()[:500]); return None
+          best=None
+          for i in range(60):
+              b=call("GET",f"/v1/builds?filter[app]={APP}&sort=-uploadedDate&limit=3")
+              d=(b or {}).get("data",[])
+              for x in d: print("BUILD",x["attributes"]["version"],x["attributes"]["processingState"])
+              if d and d[0]["attributes"]["processingState"]=="VALID": best=d[0]; break
+              if d and d[0]["attributes"]["processingState"] in ("FAILED","INVALID"): raise SystemExit("Το build απορρίφθηκε")
+              time.sleep(30)
+          if not best: raise SystemExit("Δεν έγινε VALID σε 30′")
+          v=call("GET",f"/v1/apps/{APP}/appStoreVersions?filter[platform]=IOS&limit=5")
+          ver=[x for x in (v or {}).get("data",[]) if x["attributes"]["appStoreState"] in ("PREPARE_FOR_SUBMISSION","DEVELOPER_REJECTED","REJECTED","METADATA_REJECTED")]
+          if not ver: raise SystemExit("Καμία έκδοση σε Prepare for Submission – δεν αλλάζω τίποτα")
+          vid=ver[0]["id"];print("VERSION",ver[0]["attributes"]["versionString"],ver[0]["attributes"]["appStoreState"])
+          r=call("PATCH",f"/v1/appStoreVersions/{vid}/relationships/build",{"data":{"type":"builds","id":best["id"]}})
+          print("Build",best["attributes"]["version"],"στην έκδοση:", "OK" if r is not None else "ΑΠΟΤΥΧΙΑ")
+          c=call("GET",f"/v1/appStoreVersions/{vid}/build")
+          print("Τώρα:",(c or {}).get("data",{}).get("attributes",{}).get("version"))
+          PY
