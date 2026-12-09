@@ -1,6 +1,6 @@
 name: App Store → νεότερο build στην έκδοση (Skipper’s Habit)
 # Περιμένει να γίνει VALID το νεότερο build και το βάζει στην έκδοση iOS που είναι ακόμα «Prepare for Submission».
-# ΔΕΝ κάνει Submit – αυτό το πατάει μόνο ο Καπετάνιος.
+# WANT = ελάχιστο build. ΔΕΝ κάνει Submit – αυτό το πατάει μόνο ο Καπετάνιος.
 on:
   workflow_dispatch:
   push:
@@ -30,11 +30,13 @@ jobs:
                       t=x.read(); return json.loads(t) if t else {}
               except urllib.error.HTTPError as e:
                   print("HTTP",e.code,u,e.read().decode()[:500]); return None
+          WANT=2  # το build που περιμένουμε (ή νεότερο)
           best=None
           for i in range(60):
               b=call("GET",f"/v1/builds?filter[app]={APP}&sort=-uploadedDate&limit=3")
               d=(b or {}).get("data",[])
               for x in d: print("BUILD",x["attributes"]["version"],x["attributes"]["processingState"])
+              d=[x for x in d if int(x["attributes"]["version"])>=WANT]
               if d and d[0]["attributes"]["processingState"]=="VALID": best=d[0]; break
               if d and d[0]["attributes"]["processingState"] in ("FAILED","INVALID"): raise SystemExit("Το build απορρίφθηκε")
               time.sleep(30)
