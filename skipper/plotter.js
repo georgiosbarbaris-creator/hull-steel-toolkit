@@ -25,13 +25,30 @@ function trkAdd(p){if(!p||p.acc>60)return;const t=p.t||Date.now();
    plAvg.lat+=K*(p.lat-plAvg.lat);plAvg.lon+=K*(p.lon-plAvg.lon);plAvg.P*=(1-K);plAvg.v=plAvg.v*.7+.3*dd(ol,plAvg)/dt;plAvg.t=t;plAvg.n++}}
  const l=TRK[TRK.length-1],sp=Math.max(8,Math.min(25,p.acc*1.1));if(!l&&plAvg.n<3)return;if(l&&dd(l,plAvg)<sp&&t-l.t<300000)return;
  TRK.push({lat:+plAvg.lat.toFixed(6),lon:+plAvg.lon.toFixed(6),t});if(TRK.length>20000)TRK.shift();if(TRK.length%5===0||!l)S.set('trk',TRK)}
-function recSet(on){REC=on?1:0;S.set('rec',REC);if(on&&!recUn)recUn=GPS.on(trkAdd);if(!on&&recUn){recUn();recUn=null;S.set('trk',TRK)}}
+function recSet(on){REC=on?1:0;S.set('rec',REC);if(on&&!recUn)recUn=GPS.on(p=>{CG.feed(p);trkAdd(p)});if(!on&&recUn){recUn();recUn=null;S.set('trk',TRK)}}
 if(REC)recSet(1);
 document.addEventListener('visibilitychange',()=>{if(document.hidden)S.set('trk',TRK)});
 
 /* ---------- COG / SOG ---------- */
-function plCog(){const f=GPS.fix;if(f&&f.hd!=null&&!isNaN(f.hd)&&f.hd>=0&&(f.spd||0)>0.5)return f.hd;const n=TRK.length;if(n>=2&&Date.now()-TRK[n-1].t<120000){for(let i=n-2;i>=0&&i>n-15;i--)if(dd(TRK[i],TRK[n-1])>30)return bb(TRK[i],TRK[n-1])}return null}
-function plSog(){const f=GPS.fix;if(f&&f.spd!=null&&!isNaN(f.spd)&&f.spd>=0)return f.spd;return null}
+/* ---------- ΣΤΑΘΕΡΟ COG / SOG ----------
+   Το GPS του κινητού δίνει «πορεία» που πηδάει όταν το σκάφος πάει αργά. Εδώ:
+   • πορεία από το GPS μόνο με ταχύτητα ≥ ~1,2 kn,
+   • αλλιώς από δύο θέσεις με 15–75″ διαφορά και απόσταση πάνω από το σφάλμα του GPS,
+   • εξομάλυνση (κυκλικός μέσος όρος) και κράτημα της τελευταίας καλής τιμής για 2′ – όχι εναλλαγές. */
+const CG={buf:[],cog:null,sog:null,t:0,ts:0,last:null,
+ feed(f){if(!f||f===this.last||!(f.acc<=50))return;this.last=f;const now=f.t||Date.now();
+  this.buf.push({lat:f.lat,lon:f.lon,t:now,acc:f.acc});while(this.buf.length&&now-this.buf[0].t>90000)this.buf.shift();
+  let sp=f.spd!=null&&!isNaN(f.spd)&&f.spd>=0?f.spd:null,raw=null,w=0;
+  if(sp!=null&&sp>=0.6&&f.hd!=null&&!isNaN(f.hd)&&f.hd>=0){raw=f.hd;w=Math.min(1,sp/3)}
+  else for(const p of this.buf){if(now-p.t<15000)break;if(now-p.t>75000)continue;const d=dd(p,f);if(d>Math.max(25,2.5*Math.max(f.acc,p.acc))){raw=bb(p,f);w=.4;if(sp==null)sp=d/((now-p.t)/1000);break}}
+  if(sp!=null){this.sog=this.sog==null?sp:this.sog*.7+sp*.3;this.ts=now}
+  if(raw!=null){if(this.cog==null||now-this.t>120000)this.cog=raw;else{const dl=((raw-this.cog)%360+540)%360-180;this.cog=(this.cog+dl*(.08+.17*w)+360)%360}this.t=now}},
+ get(){return this.cog!=null&&Date.now()-this.t<120000?this.cog:null},
+ age(){return this.t?Date.now()-this.t:1e9},
+ spd(){return this.sog!=null&&Date.now()-this.ts<30000?this.sog:null}};
+const cgFeed=f=>CG.feed(f);
+function plCog(){return CG.get()}
+function plSog(){return CG.spd()}
 
 /* ---------- πλακίδια χάρτη: IndexedDB (δουλεύει και μέσα στην εφαρμογή iPhone) ---------- */
 const TDB={db:null,open(){return this.db?Promise.resolve(this.db):new Promise((ok,no)=>{try{const r=indexedDB.open('sk_tiles',1);r.onupgradeneeded=()=>r.result.createObjectStore('t');r.onsuccess=()=>{this.db=r.result;ok(this.db)};r.onerror=()=>no(r.error)}catch(e){no(e)}})},
@@ -179,7 +196,7 @@ function pPlot(){T('📡 Plotter');COMP.ask();
   if(!st.moved){st.moved=1;const g=plXY(PLV.CX,PLV.CY);st.c=g;PL.pan=1}const s=PLV.W/PLV.rect.width,g=plXY(PLV.CX-dx*s,PLV.CY-dy*s,st.c);if(g){PL.c=g;plBar();plDraw()}};
  cv.onpointerup=e=>{if(st&&!st.moved&&PLV){const s=PLV.W/PLV.rect.width,g=plXY((e.clientX-PLV.rect.left)*s,(e.clientY-PLV.rect.top)*s);if(g)plTap(g)}if(st&&st.moved)plS();st=null};
  plBar();plList();plDlInfo();setTimeout(fit,0);window.addEventListener('resize',fit);
- const un=GPS.on(()=>{if(Date.now()-(plDraw.t||0)>900){plDraw.t=Date.now();plDraw()}});const iv=setInterval(()=>{plDraw();if(Math.random()<.2)plList()},2000);
+ const un=GPS.on(f=>{CG.feed(f);if(Date.now()-(plDraw.t||0)>900){plDraw.t=Date.now();plDraw()}});const iv=setInterval(()=>{plDraw();if(Math.random()<.2)plList()},2000);
  CLEAN.push(un,()=>clearInterval(iv),()=>window.removeEventListener('resize',fit),()=>{PL.pan=0;plS()})}
 /* οθόνη → θέση (αντίστροφα από το σχέδιο). c = προαιρετικό κέντρο αναφοράς για το σύρσιμο */
 function plXY(sx,sy,c){if(!PLV)return null;const V=PLV;let cx0=V.cx0,cy0=V.cy0;if(c){cx0=mX(c.lon);cy0=mY(c.lat)}
@@ -221,13 +238,13 @@ function pCompass(){T(L2('🧭 Πυξίδα','🧭 Compass'));COMP.ask();
  <div class="tip" style="font-size:.9em">${L2('Η πυξίδα του κινητού δείχνει <b>μαγνητικό</b> βορρά (°M). Ο χάρτης και το COG του GPS είναι <b>αληθής</b> (°T). Αληθής = Μαγνητικός + απόκλιση (E +, W −). Στο Αιγαίο η απόκλιση είναι περίπου 4–5° E.','The phone compass shows <b>magnetic</b> north (°M). Charts and GPS COG are <b>true</b> (°T). True = Magnetic + variation (E +, W −). In the Aegean the variation is about 4–5° E.')}</div>
  <div class="note" style="font-size:.9em">${L2('Κράτα το κινητό οριζόντιο, μακριά από ηχεία, μηχανή, σίδερα και την πυξίδα του σκάφους. Αν δείχνει περίεργα, κάνε «8» στον αέρα με το κινητό. Όταν το σκάφος κινείται, το COG του GPS είναι πιο σίγουρο.','Hold the phone flat, away from speakers, engine, steel and the boat’s compass. If it reads oddly, move the phone in a figure “8”. Under way, GPS COG is more reliable.')}</div>
  <button class="btn s" onclick="const v=prompt(L2('Απόκλιση (variation) σε μοίρες: θετικό = E, αρνητικό = W','Variation in degrees: positive = E, negative = W'),CVAR);if(v!=null){CVAR=Math.max(-30,Math.min(30,Math.round(n0(v,0)*10)/10));S.set('cvar',CVAR);pCompass()}">✏️ ${L2('Απόκλιση','Variation')}</button>`;
- let sm=null,lastBeep=0;
+ let sm=null,rot=null,lastBeep=0;
  const up=()=>{const f=GPS.fix,cog=plCog(),sog=plSog();let h=null,lab='';
-  if(CMODE==='C'&&COMP.hd!=null){h=COMP.hd;lab='°M';}else if(cog!=null){h=cog;lab='°T'}
-  if(h!=null){if(sm==null)sm=h;else{const dl=((h-sm)%360+540)%360-180;sm=(sm+dl*.35+360)%360}}
-  const r=$('cRose');if(!r)return;if(sm!=null)r.style.transform=`rotate(${-sm}deg)`;
-  $('cH').innerHTML=sm==null?'–':String(Math.round(sm)%360).padStart(3,'0')+'<span class="unit">'+lab+'</span>';if(sm==null){if(!$('cAsk'))$('cC').innerHTML=CMODE==='C'?`<button id="cAsk" class="btn" onclick="COMP.ask()">🧭 ${L2('Ενεργοποίηση πυξίδας','Turn on compass')}</button>`:L2('Θέλει κίνηση για COG','COG needs movement')}else $('cC').textContent=card(sm)+(lab==='°M'&&CVAR?' · '+b3(sm+CVAR)+'T':'');
-  $('cS').textContent=CMODE==='C'?L2('Πυξίδα κινητού (μαγνητική)','Phone compass (magnetic)'):L2('Πορεία πάνω από τον βυθό – GPS (αληθής)','Course over ground – GPS (true)');
+  if(CMODE==='C'){if(COMP.hd!=null){h=COMP.hd;lab='°M'}}else if(cog!=null){h=cog;lab='°T'}
+  if(h!=null){if(sm==null)sm=h;else{const dl=((h-sm)%360+540)%360-180;sm=(sm+dl*(CMODE==='C'?.35:.5)+360)%360}}else if(CMODE==='G'&&cog==null)sm=null;
+  const r=$('cRose');if(!r)return;if(sm!=null){const tg=-sm;rot=rot==null?tg:rot+(((tg-rot)%360+540)%360-180);r.style.transform=`rotate(${rot}deg)`}
+  $('cH').innerHTML=sm==null?'–':String(Math.round(sm)%360).padStart(3,'0')+'<span class="unit">'+lab+'</span>';if(sm==null){if(!$('cAsk'))$('cC').innerHTML=CMODE==='C'?`<button id="cAsk" class="btn" onclick="COMP.ask()">🧭 ${L2('Ενεργοποίηση πυξίδας','Turn on compass')}</button>`:L2('Θέλει κίνηση για COG (πάνω από ~1 kn)','COG needs movement (above ~1 kn)')}else $('cC').textContent=card(sm)+(lab==='°M'&&CVAR?' · '+b3(sm+CVAR)+'T':'');
+  $('cS').textContent=CMODE==='C'?L2('Πυξίδα κινητού (μαγνητική)','Phone compass (magnetic)'):L2('Πορεία πάνω από τον βυθό – GPS (αληθής)','Course over ground – GPS (true)')+(cog!=null&&(sog==null||sog<0.3||CG.age()>10000)?L2(' · κρατημένη τιμή – το σκάφος σχεδόν ακίνητο',' · held value – boat almost stopped'):'');
   $('cCog').textContent=cog!=null?b3(cog):'–';$('cSog').textContent=fKn(sog);
   /* στόχοι πάνω στη ροζέτα: κράτημα πορείας, waypoint/MOB */
   let tg='';const T=plTarget();
@@ -238,7 +255,7 @@ function pCompass(){T(L2('🧭 Πυξίδα','🧭 Compass'));COMP.ask();
    ho.innerHTML=`<div class="box" style="text-align:center;border-color:${bad?'var(--red)':'var(--grn)'};${bad?'background:#4a1a18':''}"><div class="muted">${L2('Πορεία','Course')} ${b3(CHOLD.c)} · ${L2('όριο','limit')} ±${CHOLD.l}°</div><div style="font-size:2em;font-weight:900">${dl==null?'–':Math.abs(dl)<2?'⬆ '+L2('ΣΩΣΤΑ','ON COURSE'):(dl>0?L2('ΔΕΞΙΑ ➡ ','STARBOARD ➡ '):L2('⬅ ΑΡΙΣΤΕΡΑ ','⬅ PORT '))+Math.abs(Math.round(dl))+'°'}</div><button class="btn s" onclick="CHOLD=null;S.set('chold',null);pCompass()">✖ ${L2('Τέλος','Stop')}</button></div>`;
    if(bad&&Date.now()-lastBeep>4000){lastBeep=Date.now();SND.beep(dl>0?1300:800,180)}}
   if(ANCB&&$('cBrg')){const b=ANCB.map(x=>x.b);$('cBrg').innerHTML=`<div class="box"><b>👁️ ${L2('Διοπτεύσεις','Bearings')}</b>${ANCB.map(x=>`<div class="muted">${hhmm(x.t)} · ${b3(x.b)}${x.m?'M':'T'}</div>`).join('')}${b.length>=2?(()=>{const dl=((b[b.length-1]-b[0])%360+540)%360-180;return `<div class="${Math.abs(dl)<2?'warn':'tip'}" style="margin-top:6px">${Math.abs(dl)<2?L2('⚠️ Η διόπτευση ΔΕΝ αλλάζει → κίνδυνος σύγκρουσης (COLREG κανόνας 7). Ενέργησε νωρίς και καθαρά.','⚠️ The bearing is NOT changing → risk of collision (COLREG Rule 7). Act early and clearly.'):L2('Η διόπτευση αλλάζει ','The bearing is changing ')+Math.abs(dl).toFixed(0)+'° '+L2('– αλλά με μεγάλο σκάφος ή κοντά, πρόσεχε ακόμα.','– but with a large vessel or at close range, stay careful.')}</div>`})():`<div class="muted">${L2('Πάρε 2η διόπτευση σε 2–3 λεπτά.','Take a 2nd bearing in 2–3 minutes.')}</div>`}<button class="btn s" onclick="ANCB=null;$('cBrg').innerHTML=''">🧹</button></div>`}};
- const un=GPS.on(()=>{});const iv=setInterval(up,200);CLEAN.push(un,()=>clearInterval(iv));up()}
+ const un=GPS.on(cgFeed);const iv=setInterval(up,200);CLEAN.push(un,()=>clearInterval(iv));up()}
 let ANCB=null;
 function cHoldSet(){const cur=COMP.hd!=null&&CMODE==='C'?COMP.hd:plCog();const v=prompt(L2('Πορεία προς κράτημα (μοίρες):','Course to hold (degrees):'),cur!=null?Math.round(cur):'');if(v==null||v==='')return;const c=((Math.round(n0(v,0))%360)+360)%360;
  const l=prompt(L2('Όριο απόκλισης πριν το μπιπ (μοίρες):','Off-course limit before the beep (degrees):'),CHOLD?CHOLD.l:10);if(l==null)return;SND.unlock();CHOLD={c,l:Math.max(3,Math.min(45,Math.round(n0(l,10))))};S.set('chold',CHOLD);pCompass()}
