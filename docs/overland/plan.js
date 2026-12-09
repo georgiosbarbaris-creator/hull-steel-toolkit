@@ -59,14 +59,14 @@ function planPage(){T('🧭 '+L2('Σχέδιο εκδρομής','Trip plan'));c
  <div class="box"><div style="margin-bottom:6px"><b>📡 ${L2('Επικοινωνία','Communications')}</b></div>
  ${fpIn('phones',L2('Κινητά της ομάδας','Group phones'),'69xxxxxxxx, 69xxxxxxxx','tel')}
  ${fpIn('radio',L2('Ασύρματος','Radio'),L2('π.χ. PMR446 κανάλι 3, CB 19','e.g. PMR446 channel 3, CB 19'))}
- ${fpIn('sat',L2('Δορυφορικό / PLB / inReach','Satellite / PLB / inReach'),L2('π.χ. inReach, στο ίδιο κινητό','e.g. inReach, same phone'))}
+ ${fpIn('sat',L2('Δορυφορικό / PLB / δορυφορικό messenger','Satellite / PLB / satellite messenger'),L2('π.χ. δορυφορικό messenger, στο ίδιο κινητό','e.g. satellite messenger, same phone'))}
  ${fpIn('notes',L2('Σημειώσεις (φάρμακα, ιδιαιτερότητες)','Notes (medication, special needs)'),'')}</div>
  <div class="box" style="border-color:var(--org)"><div style="margin-bottom:6px"><b>🏠 ${L2('Η επαφή στη στεριά','Your shore contact')}</b></div><div class="muted">${L2('Κάποιος που ΔΕΝ έρχεται μαζί σας και θα έχει το κινητό ανοιχτό.','Someone who is NOT coming with you and will keep their phone on.')}</div>
  <div class="grid"><div>${fpIn('contact',L2('Όνομα','Name'),'')}</div><div>${fpIn('cphone',L2('Κινητό','Mobile'),'69xxxxxxxx','tel')}</div></div></div>
  <div id="fpst"></div>
  <h3>📨 ${L2('Το μήνυμα','The message')}</h3><pre id="fpprev" class="box" style="white-space:pre-wrap;font-family:inherit;font-size:.9em;margin:6px 0" data-nt></pre>
- <div class="grid"><button class="big grn" style="font-size:1.05em" onclick="fpSend('wa')">💬 WhatsApp</button><button class="big blu" style="font-size:1.05em" onclick="fpSend('sms')">✉️ SMS</button></div>
- <div class="tools"><button class="btn" onclick="fpSend('share')">📤 ${L2('Άλλη εφαρμογή','Other app')}</button><button class="btn" onclick="fpSend('copy')">📋 ${L2('Αντιγραφή','Copy')}</button><button class="btn" onclick="fpIcs()">📅 ${L2('Υπενθύμιση επιστροφής στο ημερολόγιο','Return reminder in calendar')}</button><button class="btn r" onclick="fpNew()">🆕 ${L2('Νέο σχέδιο','New plan')}</button></div>
+ <div class="grid"><button class="big grn" style="font-size:1.05em" onclick="fpSend('share')">📤 ${L2('Αποστολή','Send')}</button><button class="big blu" style="font-size:1.05em" onclick="fpSend('sms')">✉️ SMS</button></div>
+ <div class="tools"><button class="btn" onclick="fpSend('copy')">📋 ${L2('Αντιγραφή','Copy')}</button><button class="btn" onclick="fpIcs()">📅 ${L2('Υπενθύμιση επιστροφής στο ημερολόγιο','Return reminder in calendar')}</button><button class="btn r" onclick="fpNew()">🆕 ${L2('Νέο σχέδιο','New plan')}</button></div>
  <div class="tip" style="font-weight:400"><b>${L2('Τι λες στην επαφή σου:','What to tell your contact:')}</b><div class="li">${L2('Να ΜΗΝ καλέσει 112 πριν την ώρα συναγερμού, αν δεν υπάρχει άλλος λόγος.','NOT to call 112 before the alarm time unless there is another reason.')}</div><div class="li">${L2('Στα βουνά συχνά δεν έχει σήμα: η σιωπή μέχρι την ώρα συναγερμού είναι φυσιολογική.','In the mountains there is often no signal: silence until the alarm time is normal.')}</div><div class="li">${L2('Στο 112 διαβάζει ολόκληρο το μήνυμα: όχημα, πινακίδα, διαδρομή, στίγμα.','On the phone to 112 they read the whole message: vehicle, plate, route, position.')}</div><div class="li">${L2('Αν αλλάξει το πρόγραμμα, στείλε ενημέρωση (⏩ +2 ώρες / +1 μέρα).','If the plan changes, send an update (⏩ +2 hours / +1 day).')}</div></div>`;
  fpPrev();fpStat()}
 function fpPos(){const done=c=>{fpS('sp',{lat:c.lat,lon:c.lon});planPage()};
@@ -84,13 +84,13 @@ function fpSend(how){const p=fpG();if(!p.ret||!p.alarm){if(!confirm(L2('Δεν �
  if((how==='wa'||how==='sms')&&!p.cphone){alert(L2('Γράψε πρώτα το κινητό της επαφής σου.','Enter your contact\'s mobile first.'));return}
  p.sent=Date.now();p.back=0;LS.s('fplan',p);fpOut(fpTxt(p),how);setTimeout(planPage,600)}
 function fpBack(){const p=fpG();const t='✅ '+L2(`Γυρίσαμε καλά${p.name?' από '+p.name:''}. Ευχαριστώ! Το σχέδιο εκδρομής έκλεισε.`,`We're back safe${p.name?' from '+p.name:''}. Thank you! The trip plan is closed.`);
- p.back=Date.now();LS.s('fplan',p);fpOut(t,p.cphone?'wa':'share');setTimeout(planPage,600)}
+ p.back=Date.now();LS.s('fplan',p);fpOut(t,'share');setTimeout(planPage,600)}
 function fpCheck(){const go2=c=>{const t='📍 '+L2('Check-in: όλα καλά.','Check-in: all good.')+` ${c.lat.toFixed(5)}, ${c.lon.toFixed(5)} https://maps.google.com/?q=${c.lat.toFixed(5)},${c.lon.toFixed(5)} · ${new Date().toLocaleTimeString(LOC,{hour:'2-digit',minute:'2-digit',hour12:false})}`;fpOut(t,fpG().cphone?'wa':'share')};
  if(typeof pos!=='undefined'&&pos&&Date.now()-pos.t<120000)return go2(pos);
  if(!navigator.geolocation)return alert(L2('Το κινητό δεν δίνει GPS.','No GPS available.'));
  navigator.geolocation.getCurrentPosition(p=>go2({lat:p.coords.latitude,lon:p.coords.longitude}),()=>alert(L2('Δεν βρέθηκε θέση. Δοκίμασε σε ανοιχτό χώρο.','No position found. Try in the open.')),{enableHighAccuracy:true,timeout:20000})}
 function fpLater(h){const p=fpG();if(!p.ret)return;p.ret=fpAdd(p.ret,h);p.alarm=fpAdd(p.alarm||p.ret,h);LS.s('fplan',p);
- const t='⏩ '+L2(`Αλλαγή προγράμματος: όλα καλά, επιστρέφουμε ${fpD(p.ret)}. Νέα ώρα συναγερμού: ${fpD(p.alarm)}.`,`Change of plan: all good, back ${fpD(p.ret)}. New alarm time: ${fpD(p.alarm)}.`);fpOut(t,p.cphone?'wa':'share');setTimeout(planPage,600)}
+ const t='⏩ '+L2(`Αλλαγή προγράμματος: όλα καλά, επιστρέφουμε ${fpD(p.ret)}. Νέα ώρα συναγερμού: ${fpD(p.alarm)}.`,`Change of plan: all good, back ${fpD(p.ret)}. New alarm time: ${fpD(p.alarm)}.`);fpOut(t,'share');setTimeout(planPage,600)}
 function fpNew(){if(!confirm(L2('Νέο σχέδιο; Κρατάω όχημα, κινητά και επαφή, σβήνω διαδρομή και ώρες.','New plan? Vehicle, phones and contact are kept; route and times are cleared.')))return;const p=fpG(),q=FP0();['ppl','names','veh','plate','color','phones','radio','sat','contact','cphone'].forEach(k=>q[k]=p[k]);LS.s('fplan',q);planPage()}
 function fpIcs(){const p=fpG();if(!p.ret)return alert(L2('Βάλε πρώτα ώρα επιστροφής.','Set a return time first.'));
  const f=d=>{const x=new Date(d);return x.toISOString().replace(/[-:]/g,'').replace(/\.\d+/,'')},e=new Date(new Date(p.ret).getTime()+30*60000);

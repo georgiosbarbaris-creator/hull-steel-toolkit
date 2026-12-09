@@ -79,7 +79,7 @@ details summary{cursor:pointer;font-weight:600;font-size:14px;color:var(--acc);p
 
  <div class="card">
   <h2>⚖️ Βάρος</h2>
-  <div class="seg" id="wMode"><button data-v="gvw">Γεμάτο (GVW) όπως Excel</button><button data-v="load">Κενό + φορτίο</button></div>
+  <div class="seg" id="wMode"><button data-v="gvw">Γεμάτο (GVW)</button><button data-v="load">Κενό + φορτίο</button></div>
   <div class="g2" id="loadBox" style="margin-top:8px">
    <label>Κενό βάρος kg<input id="curb" type="number" inputmode="decimal"></label>
    <label>Επιβάτες + φορτίο kg<input id="load" type="number" inputmode="decimal"></label>
@@ -115,7 +115,7 @@ details summary{cursor:pointer;font-weight:600;font-size:14px;color:var(--acc);p
    <label>Κίνηση<select id="drive"><option value="4wd">4×4 (κλειδωμένο κέντρο / part-time)</option><option value="awd">AWD (ανοιχτό κέντρο)</option><option value="2wd">2WD μόνο πίσω</option></select></label>
    <label>Διαφορικά αξόνων<select id="diff"><option value="open">Ανοιχτά</option><option value="tc">LSD / Traction control</option><option value="rear">Μπλοκέ πίσω</option><option value="reartc">Μπλοκέ πίσω + TC μπρος</option><option value="both">Μπλοκέ μπρος + πίσω</option></select></label>
    <label>Σχέση<select id="gear"><option value="low">1η με Low (κοντές)</option><option value="high">1η με High</option></select></label>
-   <label>Μέθοδος κινητήρα<select id="method"><option value="excel">Excel (συντηρητική)</option><option value="exact">Φυσική (sin θ)</option></select></label>
+   <label>Μέθοδος κινητήρα<select id="method"><option value="excel">Συντηρητική (US Army TM)</option><option value="exact">Φυσική (sin θ)</option></select></label>
   </div>
   <label class="ck" style="margin-top:10px"><input type="checkbox" id="uneven"> Ανώμαλο έδαφος (σταυρώσεις, ρόδα στον αέρα)</label>
  </div>
@@ -238,7 +238,7 @@ details summary{cursor:pointer;font-weight:600;font-size:14px;color:var(--acc);p
   <h2>📚 Βάση 4×4 <span class="tag" id="dbCount"></span></h2>
   <div class="row"><input id="dbSearch" placeholder="🔎 Αναζήτηση" style="flex:1"><button class="btn p" id="dbNew">＋ Νέο</button></div>
   <div class="row" style="margin-top:8px"><button class="btn sm" id="dbExp">⬇ Export JSON</button><label class="btn sm" style="display:inline-block">⬆ Import<input type="file" id="dbImp" accept=".json,application/json" class="hide"></label></div>
-  <div class="note" style="margin-top:6px"><span class="tag">Excel</span> από το GRADEABILITY 3.1 · <span class="tag">Claude</span> στοιχεία κατασκευαστή · <span class="tag m">📐</span> έχει γεωμετρία κατασκευαστή · <span class="tag">Δικό μου</span></div>
+  <div class="note" style="margin-top:6px"><span class="tag">Βάση</span> βασικός πίνακας Overland’s Habit · <span class="tag">Έρευνα</span> στοιχεία κατασκευαστή · <span class="tag m">📐</span> έχει γεωμετρία κατασκευαστή · <span class="tag">Δικό μου</span></div>
   <div id="dbList" style="margin-top:6px"></div>
  </div>
 </section>
@@ -250,7 +250,7 @@ details summary{cursor:pointer;font-weight:600;font-size:14px;color:var(--acc);p
   <div class="g2"><label>Πίεση πλακέτας (δρόμου)<input id="psiRoad" type="number" inputmode="decimal"></label><label>Μονάδα<select id="psiUnit"><option value="psi">psi</option><option value="bar">bar</option></select></label></div>
   <label class="ck" style="margin-top:8px"><input type="checkbox" id="psiMT"> M/T ελαστικά ή πολύ φορτωμένο (+2–4 psi)</label>
   <div class="scroll" style="margin-top:8px"><table id="psiCalc"></table></div>
-  <div class="note" style="margin-top:6px">Ποσοστά από οδηγούς Cooper Tires, CarsGuide και Isuzu (άμμος −30 έως −50%). Είναι αρχικές τιμές: δοκίμασε και διόρθωσε. Χωρίς beadlock μην πας κάτω από ~12 psi (0,8 bar).</div>
+  <div class="note" style="margin-top:6px">Ποσοστά από οδηγούς κατασκευαστών ελαστικών, CarsGuide και κατασκευαστών οχημάτων (άμμος −30 έως −50%). Είναι αρχικές τιμές: δοκίμασε και διόρθωσε. Χωρίς beadlock μην πας κάτω από ~12 psi (0,8 bar).</div>
  </div>
  <div class="card">
   <div class="row"><input id="tipSearch" placeholder="🔎 Ψάξε tip (π.χ. άμμος, μπλοκέ, βίντσι)" style="flex:1"></div>
@@ -265,7 +265,7 @@ details summary{cursor:pointer;font-weight:600;font-size:14px;color:var(--acc);p
   <h2>ⓘ Πώς υπολογίζω (Σ10)</h2>
   <p><b>1. Δύναμη στις ρόδες.</b> Τα γρανάζια είναι μοχλοί: η 1η × το διαφορικό × οι κοντές πολλαπλασιάζουν τη ροπή του κινητήρα (crawl ratio). Η μεγάλη ρόδα θέλει περισσότερη δύναμη για να γυρίσει.</p>
   <p><code>F = Ροπή × η × iG × iV × iA / ακτίνα</code></p>
-  <p><b>2. Κλίση από κινητήρα.</b> Excel: <code>P% = 100 × (F/W − fr)</code>. Είναι η ίδια φόρμουλα με το εγχειρίδιο TM 9-8000 του αμερικανικού στρατού. Φυσική: <code>sin θ + fr·cos θ = F/W</code>.</p>
+  <p><b>2. Κλίση από κινητήρα.</b> Συντηρητική μέθοδος: <code>P% = 100 × (F/W − fr)</code>. Είναι η ίδια φόρμουλα με το εγχειρίδιο TM 9-8000 του αμερικανικού στρατού. Φυσική: <code>sin θ + fr·cos θ = F/W</code>.</p>
   <p><b>3. Κλίση από κράτηση.</b> Οι ρόδες γλιστράνε όταν <code>tan θ &gt; μ × k − fr</code>. Το <b>μ</b> δείχνει πόσο πιάνει το έδαφος: άσφαλτος 0.85, λάσπη 0.25, πάγος 0.08. Το <b>k</b> δείχνει πόσο από αυτό αξιοποιείς. Με ανοιχτά διαφορικά σε σταύρωση, η ρόδα στον αέρα παίρνει όλη τη δύναμη (k ≈ 0.5). Με μπλοκέ μπρος και πίσω k = 1.</p>
   <p><b>4. Πλάγια.</b> Το αυτοκίνητο αναποδογυρίζει όταν η κάθετη γραμμή από το κέντρο βάρους βγει έξω από τη ρόδα που είναι χαμηλά: <code>tan θ = μετατρόχιο / (2 × ύψος κ.β.)</code>. Είναι το Static Stability Factor της NHTSA. Στην πράξη η ανάρτηση γέρνει και τα ελαστικά πατιούνται, οπότε ανατρέπεται νωρίτερα. Γι' αυτό το ασφαλές όριο είναι τα <b>2/3</b>. Αν ο κατασκευαστής δίνει όριο (π.χ. Defender 35°, Prado 42°), κρατάω το μικρότερο.</p>
   <p><b>5. Γωνίες.</b> Από ίσιωμα σε ανηφόρα: μπροστά θέλεις γωνία προσέγγισης ≥ κλίση. Πίσω θέλεις γωνία εξόδου ≥ κλίση. Στην κορυφή θέλεις γωνία ράμπας ≥ κλίση. Ράμπα: <code>2 × atan(2 × απόσταση / μεταξόνιο)</code>.</p>
@@ -308,12 +308,12 @@ details summary{cursor:pointer;font-weight:600;font-size:14px;color:var(--acc);p
  <div class="card info">
   <h2>📎 Πηγές</h2>
   <ul style="font-size:13px">
-   <li>Rolling resistance (Good asphalt 0.007 … Loose sand 0.15–0.30): <a href="https://www.engineersedge.com/calculators/rolling_resistance_force_14728.htm">Engineers Edge</a>, ίδιος πίνακας με το Excel σου</li>
+   <li>Rolling resistance (Good asphalt 0.007 … Loose sand 0.15–0.30): <a href="https://www.engineersedge.com/calculators/rolling_resistance_force_14728.htm">Engineers Edge</a>, ίδιος πίνακας με τον βασικό</li>
    <li>Gradeability = (tractive factor − fr) × 100: <a href="https://automotiveenginemechanics.tpub.com/TM-9-8000/TM-9-80000585.htm">US Army TM 9-8000</a></li>
    <li>Static Stability Factor T/2H: <a href="https://www.nationalacademies.org/read/10308/chapter/7">National Academies / NHTSA</a></li>
    <li>Breakover = 2·atan(2c/L): <a href="https://everycalculators.com/breakover-angle-calculator.html">Breakover calculator</a></li>
    <li>Νερό: <a href="https://www.club4x4.com.au/wading-depths-and-why-your-4x4-needs-a-snorkel/">Club 4x4 (bow wave, 7 km/h)</a> · <a href="https://www.carsales.com.au/editorial/details/all-you-need-to-know-about-water-crossings-in-a-4wd-130669">carsales</a> · <a href="https://blackland.tamu.edu/media/giklncvi/fording-steps-for-military-vehicles_updated_print_6252025.pdf">Texas A&amp;M fording steps (τεστ ρεύματος)</a></li>
-   <li>Πιέσεις: <a href="https://coopertires.com.au/general-advice/tyre-pressure-guide/">Cooper Tires</a> · <a href="https://www.carsguide.com.au/adventure/how-to/how-to-deflate-your-tyres-for-off-roading-69089">CarsGuide</a></li>
+   <li>Πιέσεις: <a href="https://coopertires.com.au/general-advice/tyre-pressure-guide/">Οδηγός πίεσης κατασκευαστή ελαστικών (AU)</a> · <a href="https://www.carsguide.com.au/adventure/how-to/how-to-deflate-your-tyres-for-off-roading-69089">CarsGuide</a></li>
    <li>Γεωμετρία οχημάτων: brochures/tech specs Toyota, Suzuki, Land Rover, Jeep, Ineos, Mitsubishi, Ford, carsales, auto-data (η πηγή φαίνεται σε κάθε όχημα)</li>
   </ul>
  </div>
@@ -396,7 +396,7 @@ function allV(){return VEH.map(v=>OVER[v.id]?Object.assign({},v,OVER[v.id],{edit
 function getV(id){return allV().find(v=>v.id===id)||allV()[0]}
 const terr=id=>TERR.find(t=>t.id===id)||TERR[0];
 const f=(x,d=1)=>isFinite(x)?Number(x).toLocaleString("el-GR",{minimumFractionDigits:d,maximumFractionDigits:d}):"—";
-const srcTag=v=>v.src==="excel"?'<span class="tag">Excel</span>':v.src==="claude"?'<span class="tag">Claude</span>':'<span class="tag">Δικό μου</span>';
+const srcTag=v=>v.src==="excel"?'<span class="tag">Βάση</span>':v.src==="claude"?'<span class="tag">Έρευνα</span>':'<span class="tag">Δικό μου</span>';
 const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const num=x=>{const n=parseFloat(x);return isFinite(n)?n:0};
 
@@ -519,7 +519,7 @@ function svgFront(v,o,phi){const G2=geoEff(v,o),e=G2.eff;const sc=sideCalc(v,o,1
  return svg}
 
 /* ---- UI: vehicle select ---- */
-function fillVSel(){const vs=allV();const grp={excel:"📗 Από το Excel σου",claude:"📘 Βάση Claude",mine:"📙 Δικά μου"};
+function fillVSel(){const vs=allV();const grp={excel:"📗 Βασικός πίνακας",claude:"📘 Από έρευνα",mine:"📙 Δικά μου"};
  let h="";for(const s of ["mine","excel","claude"]){const L=vs.filter(v=>(v.src||"mine")===s);if(!L.length)continue;h+=`<optgroup label="${grp[s]}">`+L.map(v=>`<option value="${v.id}">${v.geo?"📐 ":""}${esc(v.name)}</option>`).join("")+"</optgroup>"}
  $("#vSel").innerHTML=h;if(!vs.find(v=>v.id===S.vid))S.vid=vs[0].id;$("#vSel").value=S.vid}
 function terrOpts(){return TERR.map(t=>`<option value="${t.id}">${t.n}</option>`).join("")}
@@ -563,7 +563,7 @@ function renderVeh(){
   <div class="k"><span>Βάρος</span><b>${f(c.m,0)} kg</b></div>`;
  const dirt=calc(v,terr("drt"));
  $("#engWhy").innerHTML=`<b>Τι σημαίνει:</b> τα γρανάζια πολλαπλασιάζουν τη ροπή ${f(c.cr,0)} φορές. Οι ρόδες σπρώχνουν με ${f(c.F/G,0)} kg δύναμη για ένα αυτοκίνητο ${f(c.m,0)} kg. Σε στεγνό χωματόδρομο ${dirt.lim==="grip"?`<b>σε σταματάει το έδαφος πριν τον κινητήρα</b>, περίπου στις ${f(dirt.finDeg,0)}° (${f(dirt.fin,0)}%)`:`<b>σε σταματάει ο κινητήρας</b>, περίπου στις ${f(dirt.finDeg,0)}°`}.`;
- $("#engNote").innerHTML=(S.gear==="low"&&v.ia===1?'<span class="wrn">Αυτό το όχημα δεν έχει κοντές (iA = 1).</span> ':"")+(S.method==="exact"?`Με τη μέθοδο Excel θα ήταν ${f(ex.pct,1)}% · ${f(ex.deg,1)}°.`:"Μέθοδος Excel: ίδια με το φύλλο σου (US Army TM 9-8000).");
+ $("#engNote").innerHTML=(S.gear==="low"&&v.ia===1?'<span class="wrn">Αυτό το όχημα δεν έχει κοντές (iA = 1).</span> ':"")+(S.method==="exact"?`Με τη συντηρητική μέθοδο θα ήταν ${f(ex.pct,1)}% · ${f(ex.deg,1)}°.`:"Συντηρητική μέθοδος (US Army TM 9-8000).");
  let h=`<tr><th>Έδαφος</th><th>⚙️ %</th><th>🛞 %</th><th>Ανεβαίνω</th><th></th></tr>`;
  for(const t of TERR){const r=calc(v,t);h+=`<tr><td>${t.n}</td><td>${f(r.eng.pct,0)}</td><td>${f(r.gripPct,0)}</td><td><b>${f(r.fin,0)}%</b> <span class="note">${f(r.finDeg,0)}°</span></td><td>${r.lim==="eng"?"⚙️":"🛞"}</td></tr>`}
  $("#terrTbl").innerHTML=h;
@@ -591,7 +591,7 @@ function renderGears(v){const t=terr(S.gTerr),gi=gearsOf(v),au=isAuto(v),rows=ge
   const dnOK=Math.tan(th*RAD)<=c.mu*0.9;const dnTxt=!dnOK?'<span class="bad">🛞 γλιστράει</span>':`<b>${dn.row.lab}</b> <span class="note">${f(dn.row.vI,1)} km/h</span>`;
   return `<tr><td>${p}% <span class="note">${f(th,0)}°</span></td><td>${upTxt}</td><td>${dnTxt}</td></tr>`}).join("");
  $("#gTbl").innerHTML=`<tr><th>Σχέση</th><th>Κιβ.</th><th>Συνολική</th><th>⚙️ max %</th><th>km/h ροπή</th><th>km/h ρελαντί</th></tr>`+rows.map(r=>{const e=engPct(r.x,fr,S.method);return `<tr${r.low?"":' style="opacity:.75"'}><td><b>${r.lab}</b></td><td>${f(r.g,3)}</td><td>${f(r.tot,1)}</td><td>${e.pct>300?"300+":f(e.pct,0)}</td><td>${f(r.vT,1)}</td><td>${f(r.vI,1)}</td></tr>`}).join("");
- $("#gNote").innerHTML=(gi.src==="src"?"Σχέσεις κιβωτίου από spec κατασκευαστή.":gi.src==="mem"?"Σχέσεις κιβωτίου από τη βάση Claude (από μνήμη, έλεγξέ τες).":gi.src==="est"?'<span class="wrn">Σχέσεις 2η και πάνω = εκτίμηση από την 1η. Βάλε τις πραγματικές στη Βάση → ✏️.</span>':"Δικές σου σχέσεις.")+` Ροπή στις ~${f(rpmT(v),0)} rpm, ρελαντί 800 rpm.`;
+ $("#gNote").innerHTML=(gi.src==="src"?"Σχέσεις κιβωτίου από spec κατασκευαστή.":gi.src==="mem"?"Σχέσεις κιβωτίου από έρευνα (μη επιβεβαιωμένες, έλεγξέ τες).":gi.src==="est"?'<span class="wrn">Σχέσεις 2η και πάνω = εκτίμηση από την 1η. Βάλε τις πραγματικές στη Βάση → ✏️.</span>':"Δικές σου σχέσεις.")+` Ροπή στις ~${f(rpmT(v),0)} rpm, ρελαντί 800 rpm.`;
  $("#gWhy").innerHTML=`<b>Πώς διαλέγω:</b> παίρνω τη <b>μακρύτερη</b> σχέση που έχει τουλάχιστον <b>30% παραπάνω δύναμη</b> από όση θέλει η κλίση, ώστε να μη χρειαστεί να αλλάξεις στη μέση, και που δεν σε πάει πιο γρήγορα από ${t.vmax} km/h σε ${t.n.toLowerCase()}. Η μακρύτερη σχέση δίνει λιγότερη ροπή στις ρόδες, άρα λιγότερο σπινάρισμα σε γλιστερό. Στην κατηφόρα διαλέγω σχέση που στο ρελαντί κατεβαίνει αργά (≤4 km/h πάνω από 25°, ≤6 km/h για 15–25°).<br>${au?"<b>Αυτόματο:</b> βάλε Low και κλείδωσε τη σχέση με το χειροκίνητο (M/S ή L/2). Ο μετατροπέας ροπής δίνει επιπλέον δύναμη στο ξεκίνημα, οπότε είναι πιο ανεκτικό από το manual.":"<b>Manual:</b> διάλεξε τη σχέση <b>πριν</b> την ανηφόρα και μην αλλάξεις μέσα της. Αν σβήσει: φρένο, μίζα σε ταχύτητα αν το επιτρέπει το εγχειρίδιο, ή όπισθεν κάτω ίσια."} Σε άμμο, λάσπη και βαθύ χιόνι θέλεις <b>ορμή</b> (${t.vmin?`τουλάχιστον ~${t.vmin} km/h`:"σταθερή ταχύτητα"}). Σε βράχια θέλεις <b>αργά και σταθερά</b> (1η–2η L).`;
 }
 

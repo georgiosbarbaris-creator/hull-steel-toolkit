@@ -1,7 +1,7 @@
 /* ===== Overland’s Habit: Καταφύγια & Camper stops Ελλάδας =====
    Όλη η Ελλάδα από το OpenStreetMap (Overpass). Κατεβαίνει μία φορά με WiFi (⬇️ Ενημέρωση λίστας) και μένει στο κινητό (IndexedDB «huts»).
    Περιοχή: η πλησιέστερη πόλη από τη λίστα HTOWN (κατά προσέγγιση). Υψόμετρο: ετικέτα ele του OSM, αλλιώς (αν το ζητήσεις) Open-Meteo (≈).
-   Export όλης της λίστας (με τα φίλτρα) σε GPX / KML για Organic Maps, OsmAnd κ.λπ. Δεδομένα © OpenStreetMap contributors (ODbL). */
+   Export όλης της λίστας (με τα φίλτρα) σε GPX / KML για εφαρμογές offline χαρτών. Δεδομένα © OpenStreetMap contributors (ODbL). */
 
 const HC=[
  {id:'hut',e:'🛖',n:['Καταφύγια','Mountain huts'],s:['Καταφύγιο','Mountain hut'],col:'#a0785a',om:'brown'},
@@ -85,14 +85,14 @@ async function hutPage(){T('🛖 '+L2('Καταφύγια & camper stops','Huts 
   <div class="tools" style="margin-top:8px"><button class="btn p" onclick="hutUpdate()">⬇️ ${L2('Ενημέρωση λίστας','Update list')}</button>${A.some(h=>h.ele==null)?`<button class="btn" onclick="hutEle()">⛰️ ${L2('Υψόμετρα που λείπουν','Missing altitudes')} (${A.filter(h=>h.ele==null).length})</button>`:''}</div>
   <div class="muted">${L2('Μία φορά με WiFi, μετά δουλεύει offline. Ξαναπάτα κάθε λίγους μήνες για νέα σημεία.','Once on WiFi, then it works offline. Tap again every few months for new places.')}</div></div><div id="hto"></div>
   <div class="muted">${L2('Πηγή: OpenStreetMap (ODbL), ό,τι έχουν καταγράψει εθελοντές. Μπορεί να λείπουν ή να έχουν κλείσει σημεία. Η «περιοχή» είναι η πλησιέστερη πόλη, κατά προσέγγιση.','Source: OpenStreetMap (ODbL), whatever volunteers have mapped. Places may be missing or closed. The «area» is the nearest town, approximately.')}</div>`;
- if(!A.length){M.innerHTML=`<div class="note">${L2('Όλα τα καταφύγια (ορειβατικά, ΕΟΣ, στέγαστρα), οι χώροι για camper, τα dump station, τα κάμπινγκ και οι πηγές της Ελλάδας, σε μία λίστα που δουλεύει χωρίς internet. Κάθε σημείο με συντεταγμένες και υψόμετρο, για να το ανοίξεις στο Organic Maps / OsmAnd / Google ή να τα περάσεις όλα με ένα αρχείο.','All the huts (mountain, club, shelters), camper areas, dump stations, campsites and springs of Greece, in one list that works offline. Each with coordinates and altitude, to open in Organic Maps / OsmAnd / Google or move them all with one file.')}</div>`+upd;return}
+ if(!A.length){M.innerHTML=`<div class="note">${L2('Όλα τα καταφύγια (ορειβατικά, ΕΟΣ, στέγαστρα), οι χώροι για camper, τα dump station, τα κάμπινγκ και οι πηγές της Ελλάδας, σε μία λίστα που δουλεύει χωρίς internet. Κάθε σημείο με συντεταγμένες και υψόμετρο, για να το ανοίξεις σε εφαρμογή χαρτών ή να τα περάσεις όλα με ένα αρχείο.','All the huts (mountain, club, shelters), camper areas, dump stations, campsites and springs of Greece, in one list that works offline. Each with coordinates and altitude, to open in a map app or move them all with one file.')}</div>`+upd;return}
  const byC={},byR={};A.forEach(h=>{if(f[h.c]!==false){byR[h.rg]=(byR[h.rg]||0)+1}byC[h.c]=(byC[h.c]||0)+1});
  M.innerHTML=`<div class="mchip" style="margin:0 0 6px">${HC.map(c=>`<button class="${f[c.id]!==false?'on':''}" onclick="hutC('${c.id}')" style="font-size:.9em">${c.e} ${hcN(c)} <small>${byC[c.id]||0}</small></button>`).join('')}</div>
  <select id="htr" onchange="LS.s('hutr',this.value);HUT.lim=150;hutDraw()"><option value="">🇬🇷 ${L2('Όλη η Ελλάδα','All of Greece')}</option>${HRG.map((r,i)=>byR[i]?`<option value="${i}" ${String(rg)===String(i)?'selected':''}>${hrN(i)} (${byR[i]})</option>`:'').join('')}</select>
  <input id="htq" placeholder="🔎 ${L2('Όνομα, πόλη ή χωριό…','Name, town or village…')}" oninput="HUT.lim=150;hutDraw()">
  <div id="hts" class="muted"></div><div id="htl"></div>
  <h3>📤 ${L2('Όλη η λίστα σε άλλη εφαρμογή','The whole list to another app')}</h3><div class="tools"><button class="btn p" onclick="hutExp('kml')">📤 KML</button><button class="btn" onclick="hutExp('gpx')">📤 GPX</button></div>
- <div class="muted">${L2('Βγάζει ό,τι δείχνει η λίστα (με τα φίλτρα από πάνω). Στο Organic Maps: άνοιξε το αρχείο ή «Κοινή χρήση → Organic Maps» και μπαίνει ως λίστα σελιδοδεικτών, χρωματισμένη ανά είδος, offline. Στο OsmAnd: άνοιξε το GPX.','Exports what the list shows (with the filters above). In Organic Maps: open the file or «Share → Organic Maps» and it becomes a bookmark list, coloured by type, offline. In OsmAnd: open the GPX.')}</div>`+upd;
+ <div class="muted">${L2('Βγάζει ό,τι δείχνει η λίστα (με τα φίλτρα από πάνω). Σε εφαρμογή offline χαρτών: άνοιξε το αρχείο GPX ή KML (ή «Κοινή χρήση» προς την εφαρμογή) και μπαίνουν όλα ως λίστα σημείων, offline.','Exports what the list shows (with the filters above). In an offline map app: open the GPX or KML file (or «Share» to the app) and they all go in as a list of points, offline.')}</div>`+upd;
  hutDraw()}
 function hutC(id){const f=LS.g('hutf',null)||{};f[id]=f[id]===false;LS.s('hutf',f);HUT.lim=150;const q=($('#htq')||{}).value;hutPage().then(()=>{if(q){$('#htq').value=q;hutDraw()}})}
 function hutDraw(){const e=$('#htl');if(!e)return;const R=hutF(),ref=pos||LS.g('lastfix',null);
@@ -111,7 +111,7 @@ async function hutInfo(k){k=decodeURIComponent(k||'');const h=await DB.get('huts
  <div class="msh" style="box-shadow:none"><div class="mg"><button class="o" onclick="mGoTo(${h.lat},${h.lon},'${nq}')">➡️ ${L2('Πάμε','Go')}</button><button onclick="mCopy(${h.lat},${h.lon})">📋 ${L2('Συντεταγμένες','Coordinates')}</button><button onclick="mFocus('h','${h.k}',${h.lat},${h.lon})">🗺️ ${L2('Στον χάρτη','On the map')}</button>${mApps(h.lat,h.lon,nm)}</div></div>
  <div class="muted" id="minfo"></div>
  <div class="tools"><button class="btn" onclick="hutToSpot('${h.k}')">⭐ ${L2('Κράτα το στα δικά μου','Keep it in mine')}</button><a class="btn" href="https://www.openstreetmap.org/${{n:'node',w:'way',r:'relation'}[h.k[0]]}/${h.k.slice(1)}" target="_blank">OSM ↗</a></div>
- <div class="muted">${L2('Το «Organic» ανοίγει την εφαρμογή Organic Maps αν είναι εγκατεστημένη. Τα στοιχεία είναι από το OpenStreetMap και μπορεί να μην είναι ενημερωμένα.','«Organic» opens the Organic Maps app if installed. Details come from OpenStreetMap and may be out of date.')}</div>`}
+ <div class="muted">${L2('Τα στοιχεία είναι από το OpenStreetMap και μπορεί να μην είναι ενημερωμένα.','Details come from OpenStreetMap and may be out of date.')}</div>`}
 async function hutToSpot(k){const h=await DB.get('huts',k);if(!h)return;const cat={hut:'hut',shel:'hut',camp:'camp',caravan:'camp',spring:'water'}[h.c]||'other';
  LS.s('spdraft',{id:'s'+Date.now(),lat:h.lat,lon:h.lon,n:hutName(h),cat,acc:'2wd',r:0,note:hcS(HCI[h.c])+', '+h.town+(h.ele!=null?', '+h.ele+' m':''),t:Date.now(),new:1});go('map/edit/new')}
 

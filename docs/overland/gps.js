@@ -1,6 +1,6 @@
 /* ===== Overland’s Habit · 🛰️ GPS Ακριβείας / Precision GPS
    Ο ίδιος κώδικας με την Επιβίωση 72+ (v51–v52), © 2026 Γεώργιος Μπαρμπαρής – Created by George Barbaris.
-   Μέσα στην εφαρμογή iPhone/Android το navigator.geolocation έρχεται από τον δέκτη GPS του κινητού (shim.js). ===== */
+   Μέσα στην εφαρμογή για κινητό το navigator.geolocation έρχεται από τον δέκτη GPS του κινητού (shim.js). ===== */
 var ALT=window.ALT||{v:null,P:0,t:0};
 function altUpd(p){if(!p||p.alt==null||isNaN(p.alt))return;const ac=p.altAcc!=null&&!isNaN(p.altAcc)&&p.altAcc>0?p.altAcc:Math.max(8,(p.acc||10)*1.5);if(ac>40)return;
  const t=p.t||Date.now();if(ALT.v==null||t-ALT.t>180000){ALT.v=p.alt;ALT.P=ac*ac;ALT.t=t;return}
@@ -20,7 +20,7 @@ function spdFix(p){const t=p.t||Date.now();rawF.push({lat:p.lat,lon:p.lon,acc:p.
 function trkAdd(p){if(!(p.acc<60))return;const l=trk[trk.length-1];if(!l||dist(l,p)>15){trk.push({lat:+p.lat.toFixed(6),lon:+p.lon.toFixed(6)});if(trk.length>3000)trk.shift();LS.s('trk',trk)}}
 var tdt=t=>new Date(t).toLocaleString(LANG==='en'?'en-GB':'el-GR',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
 /* ===== v51: 🛰️ GPS Ακριβείας – δέκτης GPS κινητού (εφαρμογές), φίλτρο Kalman, βαρομετρικό υψόμετρο, σημείο με μέσο όρο,
-   UTM / MGRS / ΕΓΣΑ87, υπολογιστής διαδρομής, δορυφόροι (Android) – © 2026 Γεώργιος Μπαρμπαρής ===== */
+   UTM / MGRS / ΕΓΣΑ87, υπολογιστής διαδρομής, δορυφόροι (όπου το επιτρέπει το κινητό) – © 2026 Γεώργιος Μπαρμπαρής ===== */
 /* συντεταγμένες: UTM, MGRS, ΕΓΣΑ87 */
 function gfTM(lat,lon,a,f,lon0,k0,FE,FN){const e2=f*(2-f),ep=e2/(1-e2),e4=e2*e2,e6=e4*e2,p=lat*Math.PI/180,s=Math.sin(p),c=Math.cos(p),t=Math.tan(p);
  const N=a/Math.sqrt(1-e2*s*s),T=t*t,C=ep*c*c,A=(lon-lon0)*Math.PI/180*c;
@@ -76,8 +76,8 @@ startGeo=function(){if(geoW!==null)return;if(!navigator.geolocation){const g=$('
 {const _s=stopGeo;stopGeo=function(){_s();if(!rec&&!GF.on)gfBaro(0)}}
 function gfPermTxt(){const app=window.NATIVE_APP;
  if(app==='ios')return L2('iPhone: Ρυθμίσεις → Overland’s Habit → Τοποθεσία → «Κατά τη χρήση» + «Ακριβής θέση».','iPhone: Settings → Overland’s Habit → Location → «While Using» + «Precise Location».');
- if(app==='android')return L2('Android: Ρυθμίσεις → Εφαρμογές → Overland’s Habit → Άδειες → Τοποθεσία → «Κατά τη χρήση» + «Ακριβής τοποθεσία».','Android: Settings → Apps → Overland’s Habit → Permissions → Location → «While using» + «Precise location».');
- return L2('iPhone: Ρυθμίσεις → Απόρρητο → Υπηρεσίες τοποθεσίας → Safari → «Κατά τη χρήση». Android: άδεια τοποθεσίας στον Chrome.','iPhone: Settings → Privacy → Location Services → Safari → «While Using». Android: allow location in Chrome.')}
+ if(app==='android')return L2('Άλλα κινητά: Ρυθμίσεις → Εφαρμογές → Overland’s Habit → Άδειες → Τοποθεσία → «Κατά τη χρήση» + «Ακριβής τοποθεσία».','Other phones: Settings → Apps → Overland’s Habit → Permissions → Location → «While using» + «Precise location».');
+ return L2('iPhone: Ρυθμίσεις → Απόρρητο → Υπηρεσίες τοποθεσίας → Safari → «Κατά τη χρήση». Άλλα κινητά: άδεια τοποθεσίας στον browser.','iPhone: Settings → Privacy → Location Services → Safari → «While Using». Other phones: allow location in the browser.')}
 
 /* ---- βαρομετρικό υψόμετρο (σαν συσκευή GPS): το βαρόμετρο δίνει τις ΑΛΛΑΓΕΣ ύψους (±1 m), το GPS δίνει τη βάση (αργός μέσος όρος) ---- */
 const gfHB=p=>44330.8*(1-Math.pow(p/1013.25,.190263));
@@ -187,7 +187,7 @@ function gfUI(force){if(!GF.on||!$('#gfst'))return;const now=Date.now(),p=pos,ap
   <div class="bar"><i style="width:${q[2]}%;background:${q[1]}"></i></div>
   <div class="muted" style="font-size:.9em">${GF.src==='net'?'📶 '+L2('Θέση από κεραίες/Wi-Fi – ΟΧΙ από GPS. Βγες σε ανοιχτό ουρανό.','Position from cell/Wi-Fi – NOT GPS. Go under open sky.'):GF.src==='gps'?'🛰️ '+L2('Κατευθείαν από τον δέκτη GPS του κινητού','Straight from the phone GPS receiver'):'🌐 '+L2('GPS μέσω browser','GPS via the browser')} · ${L2('φίλτρο Kalman','Kalman filter')} ✓${GF.rej?` · ${L2('απορρίφθηκαν','rejected')} ${GF.rej} ${L2('κακές μετρήσεις','bad fixes')}`:''}</div>
   ${GF.rough?`<div class="warn" style="font-weight:400;text-align:left">${L2('Το iPhone δίνει μόνο «κατά προσέγγιση» θέση. Ρυθμίσεις → Overland’s Habit → Τοποθεσία → «Ακριβής θέση» ON.','The iPhone gives only «approximate» location. Settings → Overland’s Habit → Location → «Precise Location» ON.')}</div>`:''}`}
- if(!app)st+=`<div class="tip" style="text-align:left;margin-top:8px">📱 <b>${L2('Στην εφαρμογή iPhone / Android','In the iPhone / Android app')}</b>: ${L2('θέση κατευθείαν από τον δέκτη GPS (όχι από τον browser), βαρομετρικό υψόμετρο ±1 m και δορυφόροι (Android).','position straight from the GPS receiver (not the browser), barometric altitude ±1 m and satellites (Android).')}</div>`;
+ if(!app)st+=`<div class="tip" style="text-align:left;margin-top:8px">📱 <b>${L2('Στην εφαρμογή για κινητό','In the phone app')}</b>: ${L2('θέση κατευθείαν από τον δέκτη GPS (όχι από τον browser), βαρομετρικό υψόμετρο ±1 m και δορυφόροι (όπου το επιτρέπει το κινητό).','position straight from the GPS receiver (not the browser), barometric altitude ±1 m and satellites (where the phone allows it).')}</div>`;
  else if(!gfNat())st+=`<div class="warn" style="font-weight:400;text-align:left">${L2('Ενημέρωσε την εφαρμογή (νέα έκδοση) για GPS κατευθείαν από τον δέκτη. Μέχρι τότε δουλεύει μέσω browser.','Update the app (new version) for GPS straight from the receiver. Until then it works via the browser.')}</div>`;
  $('#gfst').innerHTML=st;
  /* μορφή συντεταγμένων */
@@ -243,8 +243,8 @@ function gfUI(force){if(!GF.on||!$('#gfst'))return;const now=Date.now(),p=pos,ap
    <div><div class="hd" style="font-size:1.6em">${S.u} / ${S.n}</div><div class="muted">${L2('σε χρήση / ορατοί','in use / visible')}</div>${S.l5?`<div>✅ <b>L1 + L5</b> <small class="muted">${L2('(διπλή συχνότητα – πιο ακριβές)','(dual frequency – more accurate)')}</small></div>`:''}${GF.ttff?`<div class="muted" style="font-size:.85em">${L2('Πρώτη θέση σε','First fix in')} ${Math.round(GF.ttff/1000)}″</div>`:''}</div></div>
    ${[1,6,3,5,4,7,2].filter(k=>by[k]).map(k=>`<div style="margin:3px 0"><span style="color:${GN[k][2]}">●</span> <b>${GN[k][0]}</b> <small class="muted">${L2(GN[k][1][0],GN[k][1][1])}</small> – ${by[k][1]} / ${by[k][0]}</div>`).join('')}
    <div class="muted" style="font-size:.85em">${L2('Γεμάτος κύκλος = σε χρήση. Στο κέντρο = πάνω από το κεφάλι σου.','Filled circle = in use. Centre = right above your head.')}</div>`}}
- else if(app==='ios')sb.innerHTML=`<div class="muted">${L2('Το iPhone δεν δείχνει δορυφόρους σε εφαρμογές (κανόνας Apple). Χρησιμοποιεί όλα τα συστήματα (GPS, Galileo, GLONASS, BeiDou) – η «Ακρίβεια ±m» πάνω λέει το ίδιο.','The iPhone does not show satellites to apps (Apple rule). It uses all systems (GPS, Galileo, GLONASS, BeiDou) – the «Accuracy ±m» above tells the same.')}</div>`;
- else sb.innerHTML=`<div class="muted">${L2('Χάρτης δορυφόρων: διαθέσιμος στην εφαρμογή Android.','Satellite sky view: available in the Android app.')}</div>`}
+ else if(app==='ios')sb.innerHTML=`<div class="muted">${L2('Το iPhone δεν δείχνει δορυφόρους σε εφαρμογές (κανόνας του iOS). Χρησιμοποιεί όλα τα συστήματα (GPS, Galileo, GLONASS, BeiDou) – η «Ακρίβεια ±m» πάνω λέει το ίδιο.','The iPhone does not show satellites to apps (iOS rule). It uses all systems (GPS, Galileo, GLONASS, BeiDou) – the «Accuracy ±m» above tells the same.')}</div>`;
+ else sb.innerHTML=`<div class="muted">${L2('Χάρτης δορυφόρων: όπου το επιτρέπει το κινητό.','Satellite sky view: where the phone allows it.')}</div>`}
 document.addEventListener('nativegnss',e=>{const d=e.detail||{};if(d.ttff!=null){GF.ttff=d.ttff;return}GF.sat=d});
 document.addEventListener('nativegps',e=>{const d=e.detail||{};if(d.err){GF.err=d.err;gfUI()}});
 {const _r=render;render=function(r){const [a]=r.split('/');if(a==='gps')return gpsPage();return _r(r)}}

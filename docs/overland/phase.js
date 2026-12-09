@@ -26,7 +26,7 @@ function phBody(p){
   fpHomeRow()+
   logRow()+
   hR('t/pnr','🔙','Point of No Return',L2('πόσο ακόμα μπορείς να πας και να γυρίσεις','how much further you can go and still get back'))+
-  hR('map','🗺️',L2('Χάρτης «Πού είμαι»','Map «Where am I»'),L2('θέση, υψόμετρο, στίγματα · Organic Maps / OsmAnd / Google','position, altitude, pins · Organic Maps / OsmAnd / Google'))+
+  hR('map','🗺️',L2('Χάρτης «Πού είμαι»','Map «Where am I»'),L2('θέση, υψόμετρο, στίγματα · εφαρμογή χαρτών','position, altitude, pins · map app'))+
   hR('convoy','🚐','Κομβόι, ζωντανά',(typeof cvMe==='function'&&cvMe())?'🟢 ενεργό · κωδικός '+cvMe().code:'όλα τα αυτοκίνητα στον χάρτη, συναγερμός αν χαθεί κάποιος, SOS')+
   hR('rally','🏁','Ράλι, Tripmaster & Roadbook',(typeof RL==='function'&&RL().run?'🟢 μετράει · ':'')+'Total/Partial, regularity, CAP, roadbook με κουτιά')+
   hR('t/radio','📻','Ασύρματοι & κομβόι','PMR446, κανόνες ασυρμάτου');

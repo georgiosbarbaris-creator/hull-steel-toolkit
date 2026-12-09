@@ -70,7 +70,7 @@ function cvStatus(){const e=$('#cvst');if(!e)return;const me=cvMe();e.innerHTML=
 function convoy(sub,arg){if(sub==='join'&&arg){const[c,b]=arg.split('.');LS.s('cvjoin',{code:c.toUpperCase(),b:+b||0});location.replace('#convoy');return}
  const me=cvMe();if(!me)return cvSetup();cvStart();cvPage()}
 function cvSetup(){T('🚐 Κομβόι');const j=LS.g('cvjoin',null),v=veh(),last=LS.g('cvlast',{n:'',col:CV_COL[0]});
- M.innerHTML=`<div class="tip">Όλα τα αυτοκίνητα στον χάρτη, ζωντανά. Ο αρχηγός φτιάχνει ομάδα και στέλνει link στους άλλους (WhatsApp / SMS). Δεν θέλει λογαριασμό. Τα μηνύματα είναι κρυπτογραφημένα με τον κωδικό της ομάδας.</div>
+ M.innerHTML=`<div class="tip">Όλα τα αυτοκίνητα στον χάρτη, ζωντανά. Ο αρχηγός φτιάχνει ομάδα και στέλνει link στους άλλους (μήνυμα ή SMS). Δεν θέλει λογαριασμό. Τα μηνύματα είναι κρυπτογραφημένα με τον κωδικό της ομάδας.</div>
  <label>Το όνομά σου στο κομβόι</label><input id="cvn" value="${esc(last.n)}" placeholder="π.χ. Γιώργος"><label>Αυτοκίνητο</label><input id="cvv" value="${esc(last.veh||(v?v.name||v.model:''))}" placeholder="π.χ. LC120 λευκό">
  <label>Χρώμα</label><div class="seg">${CV_COL.map(c=>`<button style="background:${c};min-width:16%;height:38px" class="${c===last.col?'on':''}" onclick="LS.s('cvlast',Object.assign(LS.g('cvlast',{}),{col:'${c}'}));this.parentNode.querySelectorAll('button').forEach(x=>x.style.outline='');this.style.outline='3px solid #fff'">${c===last.col?'✓':''}</button>`).join('')}</div>
  <h3>🤝 Μπες σε ομάδα</h3><label>Κωδικός ομάδας</label><input id="cvc" value="${j?esc(j.code):''}" placeholder="8 γράμματα" style="text-transform:uppercase;font-family:ui-monospace,monospace;font-size:1.3em;letter-spacing:3px">

@@ -1,5 +1,5 @@
 /* ===== Overland’s Habit: Χάρτης «Πού είμαι» (απλός, βοηθητικός), δικά μου στίγματα, διαδρομές GPX για προβολή =====
-   Η πλοήγηση γίνεται σε άλλη εφαρμογή (Organic Maps / OsmAnd / Google) με συντεταγμένες.
+   Η πλοήγηση γίνεται σε άλλη εφαρμογή χαρτών με συντεταγμένες.
    Η λίστα «Καταφύγια & camper stops Ελλάδας» είναι στο huts.js. Δεδομένα σημείων © OpenStreetMap contributors (ODbL). */
 
 /* ---------- IndexedDB (v2: + huts) ---------- */
@@ -98,8 +98,8 @@ function mItem(k,id){if(k==='s'){const s=MP.S.find(x=>x.id===id);if(!s)return nu
  if(k==='w'){const w=LS.g('wps',[])[id];if(!w)return null;return{lat:w.lat,lon:w.lon,e:'⭐',n:w.n||L2('Σημείο πυξίδας','Compass point'),sub:L2('σημείο της πυξίδας','compass point')}}return null}
 /* Κουμπιά «άνοιξε σε άλλη εφαρμογή»: εκεί γίνεται η πλοήγηση */
 function mApps(lat,lon,nm){const q=(+lat).toFixed(6)+','+(+lon).toFixed(6),e=encodeURIComponent(nm||'');
- return `<a href="https://www.google.com/maps/dir/?api=1&destination=${q}" target="_blank">🧭 Google</a><a href="om://map?v=1&ll=${q}&n=${e}">🟢 Organic</a><a href="https://osmand.net/map?pin=${q}#15/${(+lat).toFixed(5)}/${(+lon).toFixed(5)}" target="_blank">🔶 OsmAnd</a>`}
-function mCopy(lat,lon){const t=(+lat).toFixed(6)+', '+(+lon).toFixed(6),ok=()=>{mToast('📋 '+L2('Αντιγράφηκε','Copied')+': <b class="mono">'+t+'</b> · '+L2('επικόλλησέ το στην αναζήτηση του Organic Maps / OsmAnd / Google.','paste it into the search of Organic Maps / OsmAnd / Google.'))};
+ return `<a href="https://www.google.com/maps/dir/?api=1&destination=${q}" target="_blank">🧭 ${L2('Πλοήγηση','Navigate')}</a>`}
+function mCopy(lat,lon){const t=(+lat).toFixed(6)+', '+(+lon).toFixed(6),ok=()=>{mToast('📋 '+L2('Αντιγράφηκε','Copied')+': <b class="mono">'+t+'</b> · '+L2('επικόλλησέ το στην αναζήτηση της εφαρμογής χαρτών σου.','paste it into the search of your map app.'))};
  (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(ok,()=>prompt(L2('Αντέγραψε:','Copy:'),t))}
 function mCard(k,id){const it=mItem(k,id),b=$('#mbar');if(!it||!b)return mBarHome();MP.card={k,id};mHi(it.lat,it.lon);const ref=pos||LS.g('lastfix',null),nm=esc(it.n.replace(/'/g,''));
  const img=it.ph?`<img src="${URL.createObjectURL(it.ph)}" style="width:64px;height:64px;object-fit:cover;border-radius:10px">`:`<span style="font-size:2em">${it.e}</span>`;
@@ -181,9 +181,9 @@ function parseGpx(txt){const d=new DOMParser().parseFromString(txt,'application/
  const nm=(d.querySelector('trk>name,rte>name,metadata>name')||{}).textContent||'';return{pts:P,wps:W,n:nm}}
 function rStats(P){let km=0,up=0,dn=0;for(let i=1;i<P.length;i++){km+=dist({lat:P[i-1][0],lon:P[i-1][1]},{lat:P[i][0],lon:P[i][1]})/1000;if(P[i][2]!=null&&P[i-1][2]!=null){const d=P[i][2]-P[i-1][2];if(d>0)up+=d;else dn-=d}}return{km,up,dn}}
 async function mRoutes(){T('🛣️ '+L2('Διαδρομές GPX','GPX routes'));const R=(await DB.all('routes').catch(()=>[])).sort((a,b)=>b.t-a.t),act=LS.g('ract',null);
- M.innerHTML=`<label class="big org" style="font-size:1em;cursor:pointer;display:block">📥 ${L2('Φόρτωσε GPX','Load GPX')}<small>Wikiloc, OsmAnd, Organic Maps, Garmin, ${L2('φίλοι','friends')}</small><input type="file" accept=".gpx,application/gpx+xml,application/xml,text/xml" style="display:none" onchange="rImport(this.files[0])"></label>`+
+ M.innerHTML=`<label class="big org" style="font-size:1em;cursor:pointer;display:block">📥 ${L2('Φόρτωσε GPX','Load GPX')}<small>${L2('Εφαρμογές διαδρομών, συσκευές GPS','Route apps, GPS units')}, ${L2('φίλοι','friends')}</small><input type="file" accept=".gpx,application/gpx+xml,application/xml,text/xml" style="display:none" onchange="rImport(this.files[0])"></label>`+
  (R.length?R.map(r=>`<button class="row" onclick="go('map/r/${r.id}')"><span class="e">${r.id===act?'✅':'🛣️'}</span><span style="flex:1"><b>${esc(r.n)}</b><small>${f1(r.km)} km${r.up?' · ↗ '+f0(r.up)+' m':''}${r.id===act?' · '+L2('φαίνεται στον χάρτη','shown on the map'):''}</small></span></button>`).join(''):`<div class="note">${L2('Καμία διαδρομή ακόμα. Φόρτωσε ένα GPX για να το βλέπεις πάνω στον χάρτη.','No routes yet. Load a GPX to see it on the map.')}</div>`)+
- `<div class="muted">${L2('Οι διαδρομές είναι μόνο για προβολή: τις βλέπεις στον χάρτη, offline, με «πόσο μένει» και «εκτός διαδρομής». Η πλοήγηση γίνεται σε Organic Maps / OsmAnd.','Routes are view-only: you see them on the map, offline, with distance left and off-route warning. Navigate in Organic Maps / OsmAnd.')}</div>`}
+ `<div class="muted">${L2('Οι διαδρομές είναι μόνο για προβολή: τις βλέπεις στον χάρτη, offline, με «πόσο μένει» και «εκτός διαδρομής». Η πλοήγηση γίνεται στην εφαρμογή χαρτών σου.','Routes are view-only: you see them on the map, offline, with distance left and off-route warning. Navigate in your map app.')}</div>`}
 async function rImport(f){if(!f)return;try{const g=parseGpx(await f.text());if(g.pts.length<2&&!g.wps.length)throw 0;let P=g.pts.length>=2?g.pts:g.wps.map(w=>[w.lat,w.lon,null]);P=simplify(P,6000);
  const s=rStats(P),r={id:'r'+Date.now(),n:g.n||f.name.replace(/\.gpx$/i,''),pts:P,wps:g.wps,km:s.km,up:s.up,dn:s.dn,t:Date.now()};await DB.put('routes',r);LS.s('ract',r.id);go('map/r/'+r.id)}catch(e){alert('Το GPX δεν διαβάστηκε.')}}
 async function mRoute(id){const r=await DB.get('routes',id);if(!r)return go('map/routes');T('🛣️ '+r.n);const act=LS.g('ract',null)===id;

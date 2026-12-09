@@ -76,7 +76,7 @@ footer b{color:var(--org)}
 let LANG=localStorage.getItem('winch_lang')||((navigator.language||'el').startsWith('el')?'el':'en');
 const L=(el,en)=>LANG==='el'?el:en;
 const LB=2.20462, ETA=0.92; /* απόδοση ανά τροχαλία ≈ 92% (5–10% απώλεια) */
-const LAY=[1,0.85,0.73,0.65,0.58]; /* Warn: 8.000 → 6.777 → 5.878 → 5.189 lb (~15% ανά στρώση) */
+const LAY=[1,0.85,0.73,0.65,0.58]; /* κατασκευαστής: 8.000 → 6.777 → 5.878 → 5.189 lb (~15% ανά στρώση) */
 const SIZES=[8000,8500,9000,9500,10000,12000,12500,13000,15000,16500,17500];
 /* Αντίσταση εδάφους (ground condition): βάρος ÷ GC */
 const SURF={road:{k:1/25,el:'🛣 Άσφαλτος / σκληρό',en:'🛣 Tarmac / hard'},grass:{k:1/7,el:'🌱 Γρασίδι',en:'🌱 Grass'},
@@ -158,7 +158,7 @@ function render(){
  <div class="note" id="lbnote"></div></div>
  <div style="margin-top:12px"><label>${L('Σε ποια στρώση (layer) είναι το σχοινί στο ταμπούρο;','Which layer is the rope on the drum?')}</label>
  <div class="chips" id="laych">${LAY.map((p,i)=>`<button class="chip${i+1===+S.layer?' on':''}" data-ly="${i+1}" style="padding:7px 12px;line-height:1.15">${i+1}${L('η','')}<small>${f(p*100)}%</small></button>`).join('')}</div>
- <div class="note">${L('Ο εργάτης βγάζει τη γραμμένη δύναμη <b>μόνο στην 1η στρώση</b>. Κάθε στρώση πάνω χάνει ~15% (Warn). Βγάλε όσο περισσότερο σχοινί μπορείς, αφήνοντας τουλάχιστον 5 βόλτες.','The winch gives its rated pull <b>only on the 1st layer</b>. Each layer above loses ~15% (Warn). Pull out as much rope as you can, leaving at least 5 wraps.')}</div>
+ <div class="note">${L('Ο εργάτης βγάζει τη γραμμένη δύναμη <b>μόνο στην 1η στρώση</b>. Κάθε στρώση πάνω χάνει ~15% (κατασκευαστής). Βγάλε όσο περισσότερο σχοινί μπορείς, αφήνοντας τουλάχιστον 5 βόλτες.','The winch gives its rated pull <b>only on the 1st layer</b>. Each layer above loses ~15% (maker). Pull out as much rope as you can, leaving at least 5 wraps.')}</div>
  <div class="opt" style="padding-top:8px"><div class="t">${L('Η δύναμή σου τώρα','Your pull right now')}<small id="laynote"></small></div><div class="n" id="laycap"></div></div></div>
 </div>
 
@@ -245,7 +245,7 @@ function calc(){
  $('r20').innerHTML=`${f(m20*LB/1000,1)}k<small style="display:block;font-size:.5em;color:var(--mut)">lb · ${tS(m20)}</small>`;
  const okSize=P1>=m15-1;
  $('sizev').innerHTML=isFinite(P1)&&P1>0?(okSize?`✅ ${L('Ο εργάτης','The')} <b>${f(num(S.lb))} lb</b> (${tS(P1)}) ${L('καλύπτει τον κανόνα 1,5 × μικτό βάρος','winch meets the 1.5 × GVW rule')}${P1>=m20?L(' και το × 2 για βαρύ overland.',' and the × 2 for heavy overland.'):'.'}`:`⚠️ <b>${f(num(S.lb))} lb</b> ${L('είναι <b>μικρός</b> για αυτό το αυτοκίνητο. Θέλει τουλάχιστον','is <b>too small</b> for this vehicle. It needs at least')} <b>${f(Math.ceil(m15*LB/100)*100)} lb</b>${buy?` (${L('εμπορικά','commercially')} ${f(buy)} lb)`:''}. ${L('Αλλιώς δούλευε πάντα με τροχαλία.','Otherwise always rig with a snatch block.')}`)
-  +`<div class="note">${L('Ο κανόνας του κατασκευαστή (Warn): μικτό βάρος (GVW) × 1,5 = ελάχιστη δύναμη εργάτη. Για βαριά φορτωμένο overland, λάσπη και ανηφόρες, πολλοί πάνε προς το × 2.','The maker’s rule (Warn): gross weight (GVW) × 1.5 = minimum winch pull. For heavily loaded overland, mud and climbs, many go towards × 2.')}${buy2&&buy2!==buy?' '+L('Για × 2: ','For × 2: ')+f(buy2)+' lb.':''}</div>`:'';
+  +`<div class="note">${L('Ο κανόνας των κατασκευαστών: μικτό βάρος (GVW) × 1,5 = ελάχιστη δύναμη εργάτη. Για βαριά φορτωμένο overland, λάσπη και ανηφόρες, πολλοί πάνε προς το × 2.','The makers’ rule: gross weight (GVW) × 1.5 = minimum winch pull. For heavily loaded overland, mud and climbs, many go towards × 2.')}${buy2&&buy2!==buy?' '+L('Για × 2: ','For × 2: ')+f(buy2)+' lb.':''}</div>`:'';
  $('lbnote').innerHTML=isFinite(P1)?`${f(num(S.lb))} lb = <b>${kgS(P1)}</b> · ${tS(P1)} · ${kN(P1)}`:'';
  $('laycap').innerHTML=isFinite(cap)?`${kgS(cap)}<small>${lbS(cap)} · ${tS(cap)}</small>`:'–';
  $('laynote').textContent=L(`${lay}η στρώση = ${f(LAY[lay-1]*100)}% της ονομαστικής`,`layer ${lay} = ${f(LAY[lay-1]*100)}% of rated`);
