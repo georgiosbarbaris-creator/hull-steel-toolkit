@@ -26,8 +26,9 @@ jobs:
                   t=x.read(); return json.loads(t) if t else {}
           APP="6845078313"; VER="819a813b-01ca-4ef3-9c84-53af79808534"
           for i in range(40):
-              bs=api(f"/v1/builds?filter[app]={APP}&filter[version]={os.environ['BN']}&limit=1")["data"][0]
-              st=bs["attributes"]["processingState"]; print(bs["attributes"]["version"],st)
+              d=api(f"/v1/builds?filter[app]={APP}&filter[version]={os.environ['BN']}&limit=1")["data"]
+              if not d: print("not yet visible"); time.sleep(30); continue
+              bs=d[0]; st=bs["attributes"]["processingState"]; print(bs["attributes"]["version"],st)
               if st=="VALID": break
               time.sleep(30)
           else: raise SystemExit("not processed")
