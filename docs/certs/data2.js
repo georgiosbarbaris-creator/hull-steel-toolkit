@@ -266,3 +266,4 @@ UPDATES.push(
  ["2027-07-06","Revised EU PSC Directive applies – new environmental parameters in the Ship Risk Profile","Νέα Οδηγία ΕΕ για PSC – περιβαλλοντικά κριτήρια στο Ship Risk Profile"],
  ["2027-09-01","Paris & Tokyo MoU CIC 2027: Enclosed Space Entry (exact dates to be announced)","CIC 2027 Paris & Tokyo MoU: Enclosed Space Entry (ημερομηνίες θα ανακοινωθούν)"]
 );
+UPDATES.push(["2026-12-10","15 items added from the Samios IMS certificate status list (Form D 006a/b): SERS, CAP, crew accommodation, delivery protocol, ISM/DPA declarations, management agreement, marking & carving note, foam analysis, resuscitator, winch brake test, whistle/bell/gong, navigation lights, anchor chain & stern tube wear-down, master calibrator, alcohol meter","15 νέα από τη λίστα πιστοποιητικών IMS Samios (D 006a/b)"]);

@@ -1,6 +1,7 @@
 # Ship Certs Check – update log
 
 ## Log
+- 2026-12-10: v1.10 — 15 items added from Samios IMS Form D 006a/b (Surveys Certificates Status): sers, cap, crewacc, pda, ismdecl, mgmtagr, carving, foam, resus, wbrake, soundsig, navlights, anchwd, calib, alcmeter. Used by the new /super/ app (Samios list mapped to these ids).
 - 2026-12-02: v1.9 · Dec 2026 — monthly watch (log created this run; earlier history is in the app's UPDATES list in docs/certs/data2.js).
 - 2026-12-02: IMSBC 08-25 (mandatory 1 Jan 2027) details added to item `imsbc`: new schedules, Fish Meal stabilized → class 9, DRI (A) briquettes shipper cert, coal "No Naked Flames" + "No Smoking" signs (https://www.dromon.com/2026/11/25/imsbc-code-8th-amendment/ , https://www.ukpandi.com/news-and-resources/news/article/imo-regulatory-update-2027/)
 - 2026-12-02: Item `exem` — holds CO2 Exemption Certificate tied to MSC/Circ.1395, Rev.7 from 1 Jan 2027 (same sources)

@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="el"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Superintendent</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Superintendent"><meta name="theme-color" content="#1d3a5c">
+<style>
+:root{--navy:#1d3a5c;--acc:#d35400;--bg:#eef2f6;--card:#fff;--ink:#14212e;--mute:#5a6b7c;--line:#d6dee7;--ok:#2e7d5b;--warn:#c98a00;--bad:#c0392b}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 -apple-system,system-ui,"Segoe UI",Roboto,sans-serif}
+header{position:sticky;top:0;z-index:20;background:var(--navy);color:#fff;padding:calc(env(safe-area-inset-top) + 10px) 14px 10px;display:flex;gap:10px;align-items:center}
+header h1{font-size:18px;margin:0;flex:1;line-height:1.15}header small{display:block;font-weight:400;opacity:.8;font-size:12px}
+#back{background:rgba(255,255,255,.15);border:0;color:#fff;border-radius:10px;padding:8px 12px;font-size:16px}
+main{padding:12px 12px calc(env(safe-area-inset-bottom) + 24px);max-width:820px;margin:0 auto}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:0 0 12px}
+h2{font-size:16px;margin:0 0 8px;color:var(--navy)}.note{color:var(--mute);font-size:13px}
+.btn{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:9px 12px;font-size:14px;font-weight:600}
+.btn.p{background:var(--navy);color:#fff;border-color:var(--navy)}.btn.a{background:var(--acc);color:#fff;border-color:var(--acc)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;text-align:left;font-size:16px;font-weight:700;color:var(--ink);min-height:92px;display:flex;flex-direction:column;gap:4px}
+.tile span{font-size:26px}.tile small{font-weight:400;color:var(--mute);font-size:12.5px}
+.tile.key{border-color:var(--navy);box-shadow:inset 0 -4px 0 var(--navy)}
+.chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px}.chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 12px;font-weight:600;white-space:nowrap}
+.chip.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+input,select,textarea{font:inherit;border:1px solid var(--line);border-radius:10px;padding:9px 10px;background:#fff;color:var(--ink);width:100%}
+label{display:block;font-size:13px;color:var(--mute);margin:6px 0 2px}
+.cert{display:grid;grid-template-columns:8px 1fr;gap:10px;padding:10px 0;border-top:1px solid var(--line)}
+.cert:first-of-type{border-top:0}.bar{border-radius:4px;background:var(--line)}
+.bar.ok{background:var(--ok)}.bar.w{background:var(--warn)}.bar.b{background:var(--bad)}.bar.p{background:#9fb0c2}
+.cert b{display:block}.dates{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px}
+.st{font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--bg)}
+.st.ok{color:var(--ok)}.st.w{color:var(--warn)}.st.b{color:var(--bad)}
+.sum{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.sum div{background:var(--bg);border-radius:10px;padding:8px;text-align:center}.sum b{display:block;font-size:20px}
+.info{background:#f3f6fa;border-left:4px solid var(--navy);border-radius:8px;padding:8px 10px;margin-top:6px;font-size:13.5px}
+.res{padding:10px 0;border-top:1px solid var(--line);cursor:pointer}.res:first-child{border-top:0}
+.res b{color:var(--navy)}mark{background:#ffe08a;padding:0 1px;border-radius:2px}
+pre.pg{white-space:pre-wrap;font:13px/1.45 ui-monospace,Menlo,monospace;background:#fbfcfd;border:1px solid var(--line);border-radius:10px;padding:10px;overflow-x:auto}
+#frame{position:fixed;inset:0;z-index:30;background:#fff;display:none;flex-direction:column}
+#frame .fbar{background:var(--navy);color:#fff;padding:calc(env(safe-area-inset-top) + 6px) 10px 6px;display:flex;gap:8px;align-items:center}
+#frame iframe{flex:1;border:0;width:100%}
+.hide{display:none!important}
+button:focus-visible,input:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1720;--card:#17222e;--ink:#e6edf3;--mute:#93a4b5;--line:#26364a;--navy:#2c5282}
+ input,select,textarea{background:#0f1720}.info{background:#16283b}pre.pg{background:#0f1720}h2{color:#8fb3d9}.res b{color:#8fb3d9}}
+</style></head><body>
+<header><button id="back" class="hide" aria-label="Πίσω">‹</button><h1 id="ttl">Superintendent<small id="sub">Created by George Barbaris</small></h1></header>
+<main id="main"></main>
+<div id="frame"><div class="fbar"><button class="btn" id="fclose">‹ Superintendent</button><b id="ftitle" style="flex:1"></b><a id="fopen" class="btn" href="#" target="_blank" rel="noopener">↗</a></div><iframe id="fif" title="app"></iframe></div>
+<script src="../certs/data.js"></script>
+<script>
+/* ===== Superintendent – Samios fleet desk · offline PWA · Created by George Barbaris ===== */
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const KEY="sup_v1";let S={vs:[],cur:null,cert:{}};
+try{S=Object.assign(S,JSON.parse(localStorage.getItem(KEY)||"{}"));}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){alertBox("Δεν αποθηκεύτηκε – μνήμη γεμάτη;");}};
+const V=()=>S.vs.find(v=>v.id===S.cur)||null;
+function alertBox(t){const d=document.createElement("div");d.textContent=t;d.style.cssText="position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#14212e;color:#fff;padding:10px 14px;border-radius:10px;z-index:99;font-size:14px";document.body.appendChild(d);setTimeout(()=>d.remove(),2600);}
+
+/* ----- Samios IMS Ch.18 Form D 006a / D 006b – Surveys Certificates Status ----- */
+/* [key, name, interval, Ship-Certs-Check id, permanent?] */
+const D006=[
+["H","A · Form D 006a – Statutory & company documents"],
+["doc","(ISM) Document of Compliance (DOC)","Every 5 years","ism_doc"],["doca","(ISM) DOC annual endorsement","Annually","ism_doc"],
+["smc","(ISM) Safety Management Certificate (SMC)","Every 5 years","smc"],["smci","(ISM) SMC intermediate endorsement","Between 2nd – 3rd anniversary","smc"],
+["issc","(ISPS) International Ship Security Certificate (ISSC)","Every 5 years","issc"],["issci","(ISPS) ISSC intermediate endorsement","Between 2nd – 3rd anniversary","issc"],
+["csr","Continuous Synopsis Record (CSR)","Permanent","csr",1],["reg","Certificate of Registry","Permanent","reg",1],["tonn","International Tonnage Certificate 1969","Permanent","tonn",1],
+["sr","Cargo Ship Safety Radio Certificate (with Form R)","Every 5 years","sr"],["sra","Safety Radio annual endorsement","Annually","sr"],
+["rad","Ship's Radio Station Licence / GMDSS installation approval","Permanent","rad",1],["smdc","Certificate of Safe Manning","Permanent","smdc",1],
+["cc","Class certificate","Every 5 years","cc"],["cca","Class certificate – annual survey","Annually","cstat"],
+["se","Cargo Ship Safety Equipment Certificate + Record (Form E)","Every 5 years","se"],["sea","Safety Equipment annual endorsement","Annually","se"],["sei","Safety Equipment intermediate endorsement","Between 2nd – 3rd anniversary","se"],
+["gmdssm","GMDSS shore-based maintenance contract","Annually","gmdssm"],
+["ll","International Load Line Certificate","Every 5 years","ll"],["lla","Load Line annual endorsement","Annually","ll"],
+["iapp","IAPP Certificate + Supplement","Every 5 years","iapp"],["iappa","IAPP annual endorsement","Annually","iapp"],["iappi","IAPP intermediate endorsement","2nd – 3rd anniversary","iapp"],
+["eiapp","Engine IAPP Certificate (EIAPP)","Permanent","eiapp",1],
+["iopp","IOPP Certificate + Supplement","Every 5 years","iopp"],["ioppa","IOPP annual endorsement","Annually","iopp"],["ioppi","IOPP intermediate endorsement","Between 2nd – 3rd anniversary","iopp"],
+["sc","Cargo Ship Safety Construction Certificate","Every 5 years","sc"],["sca","Safety Construction annual endorsement","Annually","sc"],["sci","Safety Construction intermediate endorsement","Between 2nd – 3rd anniversary","sc"],
+["clc","Civil Liability Certificate (Bunkers)","Annually","bunkerc"],
+["ispp","International Sewage Pollution Prevention Certificate","Every 5 years","ispp"],["isppa","ISPP annual endorsement","Annually","ispp"],
+["cofr","Certificate of Financial Responsibility (COFR)","Annually","cofr"],["derat","De-ratting / Ship Sanitation certificate","Every 6 months","sscec"],
+["pi","P&I Entry Certificate","Annually","pi"],["suez","Suez Canal Certificate","Permanent","suez",1],["pan","Panama Canal Certificate","Permanent","pan",1],
+["gear","Cargo Gear Certificate","Every 5 years","liftap"],["sers","Ship Emergency Response Services (SERS)","Annually","sers"],
+["loadi","Loading computer Class certificate","Permanent","loadi",1],["ssas","Ship Security Alert System","Annually","ssas"],
+["afs","Antifouling Certificate","Every 5 years","afs"],["cap","CAP (if applicable)","After 15 years, then every 5","cap"],
+["crewacc","Crew Accommodation Certificate","Permanent","crewacc",1],["pda","Protocol of Delivery and Acceptance","Permanent","pda",1],
+["ismd","Company's declaration for ISM","Permanent","ismdecl",1],["dpad","Company's DPA declaration","When it changes","ismdecl",1],
+["mgmt","Management Agreement","When it changes","mgmtagr",1],["carv","Ship's Marking & Carving Note","Permanent","carving",1],
+["ihm","International Certificate on Inventory of Hazardous Materials","Permanent","ihm",1],
+["H","B · Form D 006b – LSA / FFE / navigation / calibration"],
+["ext","Portable fire extinguishers certificate","Annually","ffe"],["exth","Portable extinguishers hydraulic test (foam/water – DP – CO2)","Every 10 years","ffe"],
+["co2","Fixed CO2 cylinders & system certificate","Annually","co2"],["co2h","Fixed CO2 cylinders hydro-test","Every 10 years","co2"],
+["foam","Foam system inspection & analysis","Annually","foam"],["foamt","Foam tank","Every 3 years","foam"],
+["lr1","Liferaft No.1 certificate","Annually","lraft"],["lr2","Liferaft No.2 certificate","Annually","lraft"],["lr3","Liferaft No.3 certificate","Annually","lraft"],["lr4","Liferaft No.4 certificate","Annually","lraft"],["lr5","Liferaft No.5 certificate","Annually","lraft"],
+["hru","Liferaft hydrostatic release units","Annually","lraft"],["davw","Davit winches load test","Every 2½ – 5 years","lbdav"],["imm","Immersion suits","Date marked","immers"],
+["epa","EPIRB annual test report","Annually","epirb"],["eph","EPIRB hydrostatic release","Every 2 years","epirb"],["epb","EPIRB battery","Every 4 years","epirb"],["sartb","SART battery","Every 4 years","sart"],
+["eebd","EEBDs","As per maker","scba"],["ba","Breathing apparatus certificate","Annually","scba"],["bab","BA air bottles pressure test","Every 5 years","scba"],
+["resus","Resuscitator bottle pressure test","Annually","resus"],["fman","Fireman's outfits","Annually","fireman"],["wbr","Winch brake holding capacity test","Annually","wbrake"],
+["medc","Medical chest certificate","Annually","medchest"],["magc","Magnetic compass deviation table","Annually","compass"],["dat","Drug & alcohol test (as applicable)","Annually","drug"],
+["gyro","Gyro compass service","Annually","bnwas"],["bell","Bell & gong certificate","Permanent","soundsig",1],["whis","Ship's whistle certificate","Permanent","soundsig",1],
+["navl","Navigation lights certificate","Permanent","navlights",1],["anch","Anchor chain & stern tube measurement","Every 5 years","anchwd"],
+["o2m","Oxygen meter calibration (portable)","Annually","medox"],["gasm","Gas detector calibration (portable)","Annually","medox"],["alcm","Alcohol meter calibration (portable)","Annually","alcmeter"],
+["pms","PMS certificate","Permanent","cmonit",1],["bac","Breathing air compressor certificate","Annually","scba"],
+["rope","Ropes certificates","Permanent","tmap",1],["wire","Wires certificates","Permanent","tmap",1],["lift","Lifting appliances certificate","Annually","liftsm"],["mcal","Master calibrator certificate","Annually","calib"]
+];
+const CI={};try{(typeof ITEMS!=="undefined"?ITEMS:[]).forEach(i=>CI[i.id]=i);}catch(e){}
+
+/* ----- navigation ----- */
+let view="home",hist=[];
+function go(v,push=true){if(push&&view!==v)hist.push(view);view=v;render();window.scrollTo(0,0);}
+$("#back").onclick=()=>{view=hist.pop()||"home";render();};
+function hdr(t,s){$("#ttl").innerHTML=esc(t)+`<small>${esc(s||"")}</small>`;$("#back").classList.toggle("hide",view==="home");}
+function render(){({home:rHome,vessels:rVessels,certs:rCerts,ims:rIms,imsdoc:rImsDoc,settings:rSettings})[view]();}
+
+/* ----- embedded apps (they stay unchanged, own storage & updates) ----- */
+const APPS={risq:["🛡","RISQ Anti-RightShip","../risq/"],risqcrew:["👥","RISQ Crew","../risqcrew/"],shipcerts:["📑","Ship Certs Check","../certs/"],attendance:["📝","Attendance Forms","../attendance/"]};
+function openApp(k){const a=APPS[k];$("#ftitle").textContent=a[1];$("#fopen").href=a[2];$("#fif").src=a[2];$("#frame").style.display="flex";}
+$("#fclose").onclick=()=>{$("#frame").style.display="none";$("#fif").src="about:blank";if(view==="home")rHome();};
+
+/* ----- certificate status ----- */
+function days(d){if(!d)return null;const t=new Date(d+"T00:00:00");return Math.round((t-new Date(new Date().toDateString()))/864e5);}
+function stat(row,v){const r=(S.cert[v.id]||{})[row[0]]||{};const n=days(r.x);
+ if(r.na)return["p","N/A"];if(n===null)return row[4]?(r.i?["p","Permanent ✓"]:["","—"]):["","—"];
+ if(n<0)return["b",`Έληξε ${-n} μ.`];if(n<=30)return["b",`${n} μέρες`];if(n<=90)return["w",`${n} μέρες`];return["ok",`${n} μέρες`];}
+function certSum(v){let b=0,w=0,ok=0,e=0;D006.forEach(r=>{if(r[0]==="H")return;const s=stat(r,v)[0];if(s==="b")b++;else if(s==="w")w++;else if(s==="ok"||s==="p")ok++;else e++;});return{b,w,ok,e};}
+
+/* ----- HOME ----- */
+function rHome(){hdr("Superintendent","Created by George Barbaris");const v=V();
+ const vs=S.vs.map(x=>`<button class="chip${x.id===S.cur?" on":""}" data-v="${x.id}">🚢 ${esc(x.n)}</button>`).join("");
+ const s=v?certSum(v):null;
+ $("#main").innerHTML=`<div class="card"><div class="row" style="justify-content:space-between"><h2 style="margin:0">Πλοίο</h2><button class="btn" id="mv">✏️ Στόλος</button></div>
+  <div class="chips" style="margin-top:8px">${vs||`<span class="note">Πρόσθεσε τα πλοία σου από το «✏️ Στόλος».</span>`}</div>
+  ${v?`<p class="note" style="margin:8px 0 0">IMO ${esc(v.imo||"-")} · ${esc(v.flag||"")} ${v.cls?"· Class "+esc(v.cls):""}</p>`:""}</div>
+ ${v?`<div class="card"><h2>📜 Certificates – ${esc(v.n)}</h2><div class="sum"><div><b style="color:var(--bad)">${s.b}</b><span class="note">Έληξαν / ≤30 μ.</span></div><div><b style="color:var(--warn)">${s.w}</b><span class="note">≤90 μ.</span></div><div><b style="color:var(--ok)">${s.ok}</b><span class="note">OK</span></div><div><b>${s.e}</b><span class="note">Χωρίς ημ/νία</span></div></div></div>`:""}
+ <div class="tiles">
+  <button class="tile key" data-go="certs"><span>📜</span>Certificates Samios<small>Λίστα IMS D 006a/b, λήξεις ανά πλοίο</small></button>
+  <button class="tile key" data-go="ims"><span>🔎</span>IMS – Ψάξε<small>Βρες ό,τι θες στο IMS της Samios</small></button>
+  <button class="tile" data-app="risq"><span>🛡</span>RISQ<small>RightShip walk-round, PSC ανά περιοχή, λίστα inspector</small></button>
+  <button class="tile" data-app="risqcrew"><span>👥</span>RISQ Crew<small>Για το πλήρωμα · EN / Filipino</small></button>
+  <button class="tile" data-app="shipcerts"><span>📑</span>Ship Certs Check<small>Όλα τα certs με «τι κοιτάει ο PSC», surveys</small></button>
+  <button class="tile" data-app="attendance"><span>📝</span>Attendance<small>Attendance reports</small></button>
+ </div>
+ <div class="card" style="margin-top:12px"><div class="row" style="justify-content:space-between"><span class="note">⚙️ Backup, ενημέρωση εφαρμογής</span><button class="btn" data-go="settings">Ρυθμίσεις</button></div></div>`;
+ $$("[data-v]").forEach(b=>b.onclick=()=>{S.cur=b.dataset.v;save();rHome();});
+ $("#mv").onclick=()=>go("vessels");$$("[data-go]").forEach(b=>b.onclick=()=>go(b.dataset.go));$$("[data-app]").forEach(b=>b.onclick=()=>openApp(b.dataset.app));}
+
+/* ----- VESSELS ----- */
+function rVessels(){hdr("Στόλος","Πλοία που παρακολουθείς");
+ $("#main").innerHTML=`<div class="card"><h2>Νέο πλοίο</h2><label for="vn">Όνομα</label><input id="vn" placeholder="π.χ. AGIA DOXA"><div class="dates"><div><label for="vi">IMO</label><input id="vi" inputmode="numeric"></div><div><label for="vf">Σημαία</label><input id="vf" placeholder="Liberia"></div></div><label for="vc">Class</label><input id="vc" placeholder="RINA / BV / LR…"><button class="btn p" id="vadd" style="margin-top:10px">＋ Προσθήκη</button></div>
+ <div class="card"><h2>Τα πλοία μου</h2>${S.vs.map(x=>`<div class="row" style="justify-content:space-between;padding:8px 0;border-top:1px solid var(--line)"><span><b>${esc(x.n)}</b> <span class="note">IMO ${esc(x.imo||"-")} · ${esc(x.flag||"")} · ${esc(x.cls||"")}</span></span><button class="btn" data-del="${x.id}">🗑</button></div>`).join("")||`<p class="note">Κανένα ακόμα.</p>`}</div>`;
+ $("#vadd").onclick=()=>{const n=$("#vn").value.trim().toUpperCase();if(!n)return;const id="v"+Date.now();S.vs.push({id,n,imo:$("#vi").value.trim(),flag:$("#vf").value.trim(),cls:$("#vc").value.trim()});S.cur=id;save();rVessels();};
+ $$("[data-del]").forEach(b=>b.onclick=()=>{const x=S.vs.find(z=>z.id===b.dataset.del);if(!x)return;if(b.dataset.sure!=="1"){b.dataset.sure="1";b.textContent="Σίγουρα;";return;}S.vs=S.vs.filter(z=>z!==x);delete S.cert[x.id];if(S.cur===x.id)S.cur=S.vs[0]?.id||null;save();rVessels();});}
+
+/* ----- CERTIFICATES (Samios D 006a/b) ----- */
+let cF="all",openInfo=null;
+function rCerts(){const v=V();hdr("Certificates Samios",v?v.n:"Διάλεξε πλοίο");
+ if(!v){$("#main").innerHTML=`<div class="card"><p>Πρώτα πρόσθεσε / διάλεξε πλοίο.</p><button class="btn p" id="gv">✏️ Στόλος</button></div>`;$("#gv").onclick=()=>go("vessels");return;}
+ const C=S.cert[v.id]=S.cert[v.id]||{};const s=certSum(v);
+ const show=r=>{const st=stat(r,v)[0];return cF==="all"||(cF==="due"&&(st==="b"||st==="w"))||(cF==="empty"&&st==="");};
+ let h="",cur="",buf=[];const flush=()=>{const L=buf.filter(show);if(L.length)h+=`<div class="card"><h2>${esc(cur)}</h2>${L.map(r=>{const d=C[r[0]]||{},st=stat(r,v),ci=CI[r[3]];
+  return `<div class="cert"><div class="bar ${st[0]}"></div><div><div class="row" style="justify-content:space-between"><b style="flex:1">${esc(r[1])}</b><span class="st ${st[0]}">${st[1]}</span></div>
+   <span class="note">${esc(r[2])}</span>
+   <div class="dates"><div><label for="i_${r[0]}">Issue</label><input type="date" id="i_${r[0]}" data-k="${r[0]}" data-f="i" value="${esc(d.i||"")}"></div><div><label for="x_${r[0]}">Expiry / next due</label><input type="date" id="x_${r[0]}" data-k="${r[0]}" data-f="x" value="${esc(d.x||"")}"></div></div>
+   <div class="row" style="margin-top:6px"><input data-k="${r[0]}" data-f="m" value="${esc(d.m||"")}" placeholder="Σχόλιο (αρ. πιστοποιητικού, survey…)" style="flex:1;min-width:160px">
+   <button class="btn" data-na="${r[0]}">${d.na?"✓ N/A":"N/A"}</button>${ci?`<button class="btn" data-inf="${r[0]}">ℹ️</button>`:""}</div>
+   ${openInfo===r[0]&&ci?`<div class="info"><b>${esc(ci.n)}</b><br><span class="note">${esc(ci.r||"")} · ${esc(ci.v||"")}</span><br>${esc(ci.g||ci.e||"")}<br><b>Τι ελέγχεις:</b> ${esc(ci.kg||ci.k||"")}</div>`:""}</div></div>`;}).join("")}</div>`;buf=[];};
+ D006.forEach(r=>{if(r[0]==="H"){flush();cur=r[1];}else buf.push(r);});flush();
+ $("#main").innerHTML=`<div class="card"><div class="sum"><div><b style="color:var(--bad)">${s.b}</b><span class="note">Έληξαν / ≤30</span></div><div><b style="color:var(--warn)">${s.w}</b><span class="note">≤90</span></div><div><b style="color:var(--ok)">${s.ok}</b><span class="note">OK</span></div><div><b>${s.e}</b><span class="note">Κενά</span></div></div>
+  <div class="chips" style="margin-top:10px">${[["all","Όλα"],["due","⚠️ Λήγουν"],["empty","Χωρίς ημ/νία"]].map(([k,l])=>`<button class="chip${cF===k?" on":""}" data-cf="${k}">${l}</button>`).join("")}</div>
+  <div class="row" style="margin-top:8px"><button class="btn p" id="shDue">📤 Στείλε τα ληξιπρόθεσμα</button><button class="btn" id="shAll">📤 Όλη η λίστα</button></div>
+  <p class="note" style="margin:8px 0 0">Λίστα: Samios IMS Ch.18 – Form D 006a/b «Surveys Certificates Status». Το ℹ️ δείχνει τι είναι και τι ελέγχει ο PSC (από το Ship Certs Check).</p></div>${h||`<div class="card note">Τίποτα σε αυτό το φίλτρο.</div>`}`;
+ $$("[data-cf]").forEach(b=>b.onclick=()=>{cF=b.dataset.cf;rCerts();});
+ $$("input[data-k]").forEach(i=>i.onchange=()=>{const k=i.dataset.k;C[k]=C[k]||{};C[k][i.dataset.f]=i.value.trim();save();if(i.dataset.f!=="m")rCerts();});
+ $$("[data-na]").forEach(b=>b.onclick=()=>{const k=b.dataset.na;C[k]=C[k]||{};C[k].na=!C[k].na;save();rCerts();});
+ $$("[data-inf]").forEach(b=>b.onclick=()=>{openInfo=openInfo===b.dataset.inf?null:b.dataset.inf;const y=window.scrollY;rCerts();window.scrollTo(0,y);});
+ $("#shDue").onclick=()=>share(`${v.n} – certificates due`,certTxt(v,true));$("#shAll").onclick=()=>share(`${v.n} – certificates`,certTxt(v,false));}
+function certTxt(v,due){const C=S.cert[v.id]||{};const L=[];let cur="";
+ D006.forEach(r=>{if(r[0]==="H"){cur=r[1];return;}const st=stat(r,v);if(due&&!(st[0]==="b"||st[0]==="w"))return;const d=C[r[0]]||{};
+  const n=days(d.x),en=d.na?"N/A":n===null?(r[4]?"Permanent":"no date"):n<0?`EXPIRED ${-n} days ago`:`due in ${n} days`;
+  L.push(`${cur.split("–")[0].trim()} | ${r[1]} | issue ${d.i||"-"} | expiry ${d.x||"-"} | ${en}${d.m?" | "+d.m:""}`);});
+ return `M/V ${v.n} (IMO ${v.imo||"-"}) – ${due?"CERTIFICATES EXPIRED / DUE ≤90 DAYS":"SURVEYS & CERTIFICATES STATUS"} – ${new Date().toISOString().slice(0,10)}\n\n${L.join("\n")||"Nothing due ✔"}\n\nCapt. George Barbaris – Marine Superintendent`;}
+async function share(t,x){try{if(navigator.share){await navigator.share({title:t,text:x});return;}}catch(e){if(e.name==="AbortError")return;}
+ try{await navigator.clipboard.writeText(x);alertBox("Αντιγράφηκε – κάνε επικόλληση στο email");}catch(e){alertBox("Δεν έγινε αντιγραφή");}}
+
+/* ----- IMS (private pack, only on this device) ----- */
+let IMS=null;
+const idb=()=>new Promise((res,rej)=>{const r=indexedDB.open("sup_ims",1);r.onupgradeneeded=()=>r.result.createObjectStore("k");r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error);});
+async function imsGet(){try{const db=await idb();return await new Promise(r=>{const q=db.transaction("k").objectStore("k").get("pack");q.onsuccess=()=>r(q.result||null);q.onerror=()=>r(null);});}catch(e){return null;}}
+async function imsPut(p){const db=await idb();return new Promise((r,j)=>{const t=db.transaction("k","readwrite");t.objectStore("k").put(p,"pack");t.oncomplete=r;t.onerror=()=>j(t.error);});}
+const norm=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+const SYN=[["συχνοτ","frequency interval"],["ληξ","expiry"],["πιστοποιητ","certificate"],["γυμνασ","drill"],["ασκηση","drill"],["κλειστ","enclosed space"],["αλκοολ","alcohol"],["ναρκωτ","drug"],["κουρασ","fatigue"],["αναπαυσ","rest hours"],["σωσιβ","lifejacket lifeboat"],["λεμβ","lifeboat"],["σχεδι","liferaft"],
+["φωτι","fire"],["πυρκαγ","fire"],["πυροσβεσ","fire extinguisher"],["ρυπανσ","pollution"],["πετρελαι","oil"],["σκουπιδ","garbage"],["ερμα","ballast"],["φορτ","cargo"],["κυτ","hold"],["καπακ","hatch cover"],["προσδεσ","mooring"],["κάβ","mooring line"],["αγκυρ","anchor"],
+["γεφυρ","bridge navigation"],["ναυσιπλο","navigation"],["μηχανοστασ","engine room"],["συντηρησ","maintenance"],["βλαβ","defect"],["ανταλλακτ","spare"],["εκπαιδευσ","training"],["εξοικειωσ","familiarization"],["επιθεωρησ","inspection"],["ελεγχ","audit"],
+["ατυχημ","accident"],["παρ ολιγον","near miss"],["αναφορ","report"],["κινδυν","risk assessment"],["αδεια εργασ","permit to work"],["ηλεκτροσυγκολ","hot work welding"],["κολλησ","hot work"],["υψος","working aloft"],["ιατρ","medical"],["φαρμακ","medicine"],
+["τροφ","food provision"],["νερο","water"],["πειρατ","piracy"],["ασφαλει","security"],["αλλαγ","change"],["πληρωμ","crew"],["πλοιαρχ","master"],["υποπλοιαρχ","chief officer"],["μηχανικ","engineer"],["γραφει","office"],["αγορ","purchasing"],["καυσιμ","fuel bunker"],
+["δεξαμεν","tank"],["δεξαμενισμ","dry dock"],["ταξιδ","voyage passage"],["καιρ","weather"],["εκκενωσ","abandon"],["διασωσ","rescue"],["τραυματ","injury"],["θανατ","death"],["παρενοχλ","harassment bullying"],["ψυχικ","mental health"],["πολιτικ","policy"],["φορμ","form"],["εντυπ","form"],
+["γερανο","crane"],["σκαλ","ladder"],["πιλοτ","pilot"],["ρυμουλκ","towing"],["συγκρουσ","collision"],["προσαραξ","grounding"],["κυβερνοασφ","cyber"],["εργολαβ","contractor"],["ναυλωτ","charterer"]];
+function terms(q){q=norm(q);let x=q;SYN.forEach(([g,e])=>{if(q.includes(g))x+=" "+e;});return [...new Set(x.split(/[^a-z0-9α-ω.]+/).filter(w=>w.length>1&&!["the","and","for","του","της","των","και","για","στο","στη","πως","τι","να","με","σε","απο"].includes(w)))];}
+function search(q){const T=terms(q).filter(t=>/[a-z0-9]/.test(t));if(!T.length||!IMS)return[];const D=IMS.docs;const out=[];
+ IMS.pages.forEach(([di,pg,tx],ix)=>{const L=IMS._l[ix];let sc=0,hit=0;T.forEach(t=>{const n=L.split(t).length-1;if(n){hit++;sc+=Math.min(n,6);}});
+  if(!hit)return;const nm=IMS._n[di];T.forEach(t=>{if(nm.includes(t))sc+=4;});sc*=hit/T.length;if(hit===T.length)sc+=10;out.push([sc,ix]);});
+ D.forEach((d,i)=>{if(d.x==="pdf")return;let sc=0,hit=0;T.forEach(t=>{if(IMS._n[i].includes(t)){hit++;sc+=6;}});if(hit)out.push([sc*hit/T.length+(hit===T.length?8:0),-1-i]);});
+ return out.sort((a,b)=>b[0]-a[0]).slice(0,40);}
+function snip(tx,T){const L=norm(tx);let p=-1;for(const t of T){p=L.indexOf(t);if(p>=0)break;}const a=Math.max(0,p-90),s=tx.slice(a,a+260).replace(/\s+/g," ");return hl((a?"…":"")+s+"…",T);}
+function hl(s,T){let h=esc(s);T.filter(t=>t.length>2).forEach(t=>{const re=new RegExp("("+t.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+")","gi");h=h.replace(re,"<mark>$1</mark>");});return h;}
+let imsQ="",imsDoc=null,imsPg=1;
+async function rIms(){hdr("IMS – Ψάξε","Samios IMS · μόνο σε αυτή τη συσκευή");
+ if(!IMS){$("#main").innerHTML=`<div class="card note">Φόρτωση…</div>`;const p=await imsGet();if(p)prepIms(p);}
+ if(!IMS){$("#main").innerHTML=`<div class="card"><h2>🔒 Φόρτωσε το IMS pack</h2><p>Το IMS της Samios δεν είναι μέσα στην εφαρμογή (το site είναι δημόσιο). Το φορτώνεις <b>μία φορά</b> από το αρχείο <b>Samios_IMS_pack.json</b> και μένει μόνο σε αυτή τη συσκευή.</p>
+  <label for="pk">Αρχείο IMS pack</label><input type="file" id="pk" accept=".json,application/json"><p class="note" id="pkst"></p></div>`;
+  $("#pk").onchange=async e=>{const f=e.target.files[0];if(!f)return;$("#pkst").textContent="Διαβάζω…";try{const p=JSON.parse(await f.text());if(p.kind!=="ims-pack")throw new Error("Δεν είναι IMS pack");await imsPut(p);prepIms(p);rIms();}catch(err){$("#pkst").textContent="Σφάλμα: "+err.message;}};return;}
+ const T=terms(imsQ),R=imsQ?search(imsQ):[];
+ const chs=[...new Set(IMS.docs.map(d=>d.c))].sort((a,b)=>parseFloat(a.slice(4))-parseFloat(b.slice(4))||a.localeCompare(b));
+ $("#main").innerHTML=`<div class="card"><label for="q">Τι ψάχνεις; (ελληνικά ή αγγλικά)</label><input id="q" type="search" value="${esc(imsQ)}" placeholder="π.χ. enclosed space, drug test, hatch cover form, γυμνάσια">
+  <div class="chips" style="margin-top:8px">${["enclosed space entry","drills frequency","drug alcohol test","hot work permit","garbage","bunkering","near miss","master's review","PSC inspection","familiarization"].map(x=>`<button class="chip" data-qq="${esc(x)}">${esc(x)}</button>`).join("")}</div>
+  <p class="note" style="margin:8px 0 0">IMS pack ${esc(IMS.v||"")} · ${IMS.docs.length} έγγραφα · ${IMS.pages.length} σελίδες</p></div>
+ ${imsQ?`<div class="card"><h2>${R.length} αποτελέσματα</h2>${R.map(([sc,ix])=>{if(ix<0){const d=IMS.docs[-1-ix];return `<div class="res" data-doc="${d.i}" data-pg="1"><b>📝 ${esc(d.n)}</b><br><span class="note">${esc(d.c)} · Form (${esc(d.x)}) – άνοιξε το αρχείο στον φάκελο IMS</span></div>`;}
+   const [di,pg,tx]=IMS.pages[ix],d=IMS.docs[di];return `<div class="res" data-doc="${di}" data-pg="${pg}"><b>${d.t==="chap"?"📘":"📎"} ${esc(d.n)}</b> <span class="note">· σελ. ${pg}</span><br><span class="note">${esc(d.c)}</span><div style="font-size:13.5px;margin-top:3px">${snip(tx,T)}</div></div>`;}).join("")||`<p class="note">Τίποτα. Δοκίμασε άλλη λέξη (αγγλικά όπως στο IMS).</p>`}</div>`
+ :`<div class="card"><h2>📚 Κεφάλαια</h2>${chs.map(c=>{const ds=IMS.docs.filter(d=>d.c===c);return `<details><summary style="padding:7px 0;font-weight:600">${esc(c)} <span class="note">(${ds.length})</span></summary>${ds.map(d=>`<div class="res" data-doc="${d.i}" data-pg="1" style="padding:6px 0 6px 10px">${d.t==="form"?"📝":d.t==="app"?"📎":"📘"} ${esc(d.n)}${d.p?` <span class="note">· ${d.p} σελ.</span>`:""}</div>`).join("")}</details>`;}).join("")}</div>`}`;
+ const q=$("#q");q.onkeydown=e=>{if(e.key==="Enter"){imsQ=q.value.trim();rIms();}};q.onsearch=()=>{imsQ=q.value.trim();rIms();};
+ $$("[data-qq]").forEach(b=>b.onclick=()=>{imsQ=b.dataset.qq;rIms();});
+ $$("[data-doc]").forEach(b=>b.onclick=()=>{imsDoc=+b.dataset.doc;imsPg=+b.dataset.pg;go("imsdoc");});}
+function prepIms(p){IMS=p;IMS._l=p.pages.map(x=>norm(x[2]));IMS._n=p.docs.map(d=>norm(d.n+" "+d.c));IMS._bp={};p.pages.forEach((x,i)=>{(IMS._bp[x[0]]=IMS._bp[x[0]]||{})[x[1]]=i;});}
+function rImsDoc(){const d=IMS.docs[imsDoc];hdr(d.n,d.c);const pages=Object.keys(IMS._bp[imsDoc]||{}).map(Number).sort((a,b)=>a-b);
+ if(!pages.length){$("#main").innerHTML=`<div class="card"><p>📝 <b>${esc(d.n)}</b> είναι φόρμα (${esc(d.x)}). Άνοιξέ τη από τον φάκελο <b>IMS EFFECTIVE COPY › ${esc(d.c)}</b>.</p></div>`;return;}
+ if(!pages.includes(imsPg))imsPg=pages[0];const tx=IMS.pages[IMS._bp[imsDoc][imsPg]][2],T=terms(imsQ),i=pages.indexOf(imsPg);
+ $("#main").innerHTML=`<div class="card"><div class="row" style="justify-content:space-between"><button class="btn" id="pp" ${i<=0?"disabled":""}>‹</button><b>Σελίδα ${imsPg} / ${d.p||pages[pages.length-1]}</b><button class="btn" id="np" ${i>=pages.length-1?"disabled":""}>›</button></div>
+  <pre class="pg" style="margin-top:10px">${T.length?hl(tx,T):esc(tx)}</pre><div class="row"><button class="btn" id="cp">📋 Αντιγραφή σελίδας</button></div></div>`;
+ $("#pp").onclick=()=>{imsPg=pages[i-1];rImsDoc();window.scrollTo(0,0);};$("#np").onclick=()=>{imsPg=pages[i+1];rImsDoc();window.scrollTo(0,0);};
+ $("#cp").onclick=()=>share(d.n+" p."+imsPg,`${d.c} – ${d.n} – page ${imsPg}\n\n${tx}`);}
+
+/* ----- SETTINGS: backup + update ----- */
+function rSettings(){hdr("Ρυθμίσεις","Backup · ενημέρωση");
+ $("#main").innerHTML=`<div class="card"><h2>💾 Backup στόλου & certificates</h2><p class="note">Τα δεδομένα μένουν στο κινητό. Κράτα αντίγραφο.</p><div class="row"><button class="btn p" id="bx">📤 Εξαγωγή backup</button></div><label for="bi">Επαναφορά από backup</label><input type="file" id="bi" accept=".json"></div>
+ <div class="card"><h2>🔎 IMS pack</h2><p class="note" id="imsst">…</p><button class="btn" id="imsdel">🗑 Αφαίρεση IMS από τη συσκευή</button></div>
+ <div class="card" id="upCard"><h2>🔄 Ενημέρωση εφαρμογής</h2><p class="note" id="upSt">…</p><button class="btn p" id="upBtn">🔄 Ενημέρωση</button><p class="note" style="margin:8px 0 0">Οι εφαρμογές μέσα (RISQ, Crew, Certs, Attendance) ενημερώνονται μόνες τους όταν τις ανοίγεις με internet.</p></div>`;
+ $("#bx").onclick=()=>{const x=JSON.stringify({kind:"super-backup",at:new Date().toISOString(),S});share("Superintendent backup",x);};
+ $("#bi").onchange=async e=>{try{const p=JSON.parse(await e.target.files[0].text());if(p.kind!=="super-backup")throw 0;S=p.S;save();alertBox("Επαναφέρθηκε ✔");go("home");}catch(err){alertBox("Λάθος αρχείο");}};
+ imsGet().then(p=>{$("#imsst").textContent=p?`Φορτωμένο: ${p.v} · ${p.docs.length} έγγραφα`:"Δεν έχει φορτωθεί";});
+ $("#imsdel").onclick=async()=>{const db=await idb();db.transaction("k","readwrite").objectStore("k").delete("pack");IMS=null;alertBox("Αφαιρέθηκε");rSettings();};
+ $("#upBtn").onclick=()=>{if(!navigator.onLine){$("#upSt").textContent="Χωρίς internet – δοκίμασε με σήμα";return;}updNow();};updInfo().then(({inst,latest})=>{$("#upSt").textContent=`Έκδοση: v${upNum(inst||latest)||"?"}`+(latest&&inst&&upNum(latest)>upNum(inst)?` → v${upNum(latest)} διαθέσιμη`:latest?" · τελευταία":" · χωρίς internet");});}
+const upNum=s=>+((s||"").match(/-v(\d+)$/)||[0,0])[1];
+async function updInfo(){let inst="",latest="";try{inst=(await caches.keys()).filter(x=>x.startsWith("super-v")).sort((a,b)=>upNum(a)-upNum(b)).pop()||"";}catch(e){}
+ try{latest=((await (await fetch("sw.js?u="+Date.now(),{cache:"no-store"})).text()).match(/C="([^"]+)"/)||[])[1]||"";}catch(e){}return{inst,latest};}
+async function updNow(){const scope=location.origin+location.pathname.replace(/[^\/]*$/,"");
+ try{for(const r of await navigator.serviceWorker.getRegistrations())if(r.scope===scope)await r.unregister();}catch(e){}
+ try{for(const k of await caches.keys())if(k.startsWith("super-v"))await caches.delete(k);}catch(e){}location.replace(location.pathname+"?v="+Date.now());}
+
+if(location.search.includes("v="))history.replaceState(null,"",location.pathname);
+if(!S.cur&&S.vs[0])S.cur=S.vs[0].id;
+render();
+if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
+</script></body></html>
