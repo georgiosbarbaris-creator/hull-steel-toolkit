@@ -93,6 +93,7 @@ input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:
 <!-- VESSEL -->
 <section id="v-ves" class="hide">
   <div class="row" style="margin-top:4px"><button class="btn p" id="wrStart" style="flex:1">🚶 Walk-round</button><button class="btn" id="xPdf">📄 Job Order List</button></div>
+  <div class="row" style="margin:6px 0 0;align-items:center;gap:8px"><span class="note" style="white-space:nowrap">Photo labels in report:</span><select id="phLab" style="flex:1"><option value="num">Number only (1/12)</option><option value="ba">BEFORE / AFTER + number</option><option value="none">No labels</option></select></div>
   <div class="row" style="margin:8px 0"><button class="btn" id="xIcs" style="flex:1">📅 Phone reminders</button><button class="btn" id="xTxt">💬</button><button class="btn" id="xCsv">📊</button></div>
   <div class="row" style="margin:0 0 8px"><button class="btn" id="xZip" style="flex:1">🗂 Photos + voice notes (ZIP)</button></div>
   <button class="btn big mic" id="vVoice" style="margin-bottom:8px">🎙 Quick finding — speak now, write later</button>
@@ -393,7 +394,7 @@ $("#xPdf").onclick=async e=>{const b=e.currentTarget,tx=b.textContent;b.disabled
     const CW=(W-2*M-60)/2,CH=430,TOP=130,BOT=H-60;let open=false;
     const nb=()=>{if(open)ep(.6);np();open=true;y=TOP;};
     const ihead=(i,cont)=>{g.fillStyle="#123b3a";g.font=`bold 26px ${Fn}`;g.fillText(fit(`#${i.no}  ${i.en||i.title||""}${cont?"  (cont.)":""}`,W-2*M-40),M+20,y+32);
-      if(!cont){g.font=`17px ${Fn}`;g.fillStyle="#555";g.fillText(fit(`${AN[i.area].replace(/^\S+\s/,"")} · ${i.phase} · ${i.resp} · ${i.prio} · Given ${fd(i.given)} · Due ${fd(i.due)} · ${i.st}${i.closed?" "+fd(i.closed):""} · Photos: before ${i.photos.length}${i.after.length?" / after "+i.after.length:""}`,W-2*M-40),M+20,y+60);
+      if(!cont){g.font=`17px ${Fn}`;g.fillStyle="#555";g.fillText(fit(`${AN[i.area].replace(/^\S+\s/,"")} · ${i.phase} · ${i.resp} · ${i.prio} · Given ${fd(i.given)} · Due ${fd(i.due)} · ${i.st}${i.closed?" "+fd(i.closed):""} · Photos: ${PHL()==="ba"?"before ":""}${i.photos.length}${i.after.length?(PHL()==="ba"?" / after ":" + after ")+i.after.length:""}`,W-2*M-40),M+20,y+60);
         g.fillStyle="#14231f";g.fillText(fit(i.en||i.desc||"",W-2*M-40),M+20,y+86);y+=104;}else y+=48;};
     for(const i of [...op,...dn].filter(i=>i.photos.length||i.after.length)){
       const ph=[...i.photos.map((k,n)=>["BEFORE",n+1,i.photos.length,k]),...i.after.map((k,n)=>["AFTER",n+1,i.after.length,k])];
@@ -403,8 +404,8 @@ $("#xPdf").onclick=async e=>{const b=e.currentTarget,tx=b.textContent;b.disabled
         for(let cI=0;cI<2&&r+cI<ph.length;cI++){const [lab,n,tot,k]=ph[r+cI],x=M+20+cI*(CW+20);
           g.strokeStyle="#d4ddda";g.lineWidth=1;g.strokeRect(x,y,CW,CH-40);
           const d=await IDB.get(k).catch(()=>null);if(d){const im=await loadImg(d),sc=Math.min((CW-8)/im.width,(CH-48)/im.height),iw=im.width*sc,ih=im.height*sc;g.drawImage(im,x+(CW-iw)/2,y+4+(CH-48-ih)/2,iw,ih);}
-          g.fillStyle=lab==="AFTER"?"#1d7a46":"#c0392b";g.fillRect(x,y,150,30);g.fillStyle="#fff";g.font=`bold 18px ${Fn}`;g.fillText(`${lab} ${n}/${tot}`,x+8,y+22);
-          g.fillStyle="#555";g.font=`15px ${Fn}`;g.fillText(`#${i.no} · ${lab.toLowerCase()} ${n}`,x+4,y+CH-18);}
+          const pm=PHL();if(pm!=="none"){const bt=pm==="ba"?`${lab} ${n}/${tot}`:(lab==="AFTER"?`AFTER ${n}/${tot}`:`${n}/${tot}`);g.font=`bold 18px ${Fn}`;const bw=g.measureText(bt).width+16;g.fillStyle=lab==="AFTER"?"#1d7a46":(pm==="ba"?"#c0392b":"#123b3a");g.fillRect(x,y,bw,30);g.fillStyle="#fff";g.fillText(bt,x+8,y+22);}
+          g.fillStyle="#555";g.font=`15px ${Fn}`;if(PHL()!=="none")g.fillText(`#${i.no} · ${PHL()==="ba"||lab==="AFTER"?lab.toLowerCase()+" ":""}${n}`,x+4,y+CH-18);}
         y+=CH;}
       y+=10;}
     if(open)ep(.6);await shareFile(new Blob([makePdf(pages)],{type:"application/pdf"}),`${v.name}${lTitle()}_Job_Order_List_${today()}.pdf`.replace(/\s+/g,"_"));}
@@ -437,6 +438,9 @@ async function saveAll(w){const arr=w==="B"?draft.photos:draft.after;if(!arr.len
   fl.forEach(f=>{const a=document.createElement("a");a.href=URL.createObjectURL(f);a.download=f.name;document.body.appendChild(a);a.click();a.remove();});}
 $("#svB").onclick=()=>saveAll("B");$("#svA").onclick=()=>saveAll("A");
 
+const PHL=()=>{try{return localStorage.getItem("jo_phlab")||"num";}catch(e){return "num";}};
+$("#phLab").value=PHL();$("#phLab").onchange=e=>{try{localStorage.setItem("jo_phlab",e.target.value);}catch(x){}toast("✔ Saved");};
+
 /* ---------- photos → folder (ZIP, no compression) ---------- */
 const CRC=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;t[n]=c>>>0;}return t;})();
 const crc32=u=>{let c=0xFFFFFFFF;for(let i=0;i<u.length;i++)c=CRC[(c^u[i])&255]^(c>>>8);return (c^0xFFFFFFFF)>>>0;};
@@ -456,7 +460,7 @@ async function photosZip(vids,lid){const files=[],root=`JobOrders_Photos_${today
     for(const i of items(vid).filter(i=>lid==null||lid==="all"||(i.lid||"")===lid).sort((a,b)=>a.no-b.no)){
       const dir=`${root}/${fsName(v.name)}/${fsName(lName(vid,i.lid||""))}/${String(i.no).padStart(3,"0")}_${fsName(i.title)}`;
       for(const [w,arr] of [["before",i.photos||[]],["after",i.after||[]]])for(const [k,key] of arr.entries()){const du=await IDB.get(key).catch(()=>null);if(!du)continue;
-        files.push({name:`${dir}/${w}_${k+1}.jpg`,data:new Uint8Array(await (await fetch(du)).arrayBuffer())});n++;}
+        files.push({name:`${dir}/${w==="before"&&PHL()!=="ba"?"":w+"_"}${String(k+1).padStart(2,"0")}.jpg`,data:new Uint8Array(await (await fetch(du)).arrayBuffer())});n++;}
       for(const [k,key] of (i.voice||[]).entries()){const o=await IDB.get(key).catch(()=>null);if(!o||!o.b)continue;files.push({name:`${dir}/voice_${k+1}.${aExt(o.t)}`,data:new Uint8Array(o.b)});n++;}}}
   return {files,n,root};}
 async function exportZip(btn,vids,lid,label){const t=btn.textContent;btn.disabled=true;btn.textContent="⏳ Preparing…";
