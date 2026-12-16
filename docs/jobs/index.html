@@ -112,6 +112,7 @@ input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:
   <div class="card">
     <div class="note">Photos (before)</div><div class="ph" id="phB"></div>
     <div class="row" style="margin-top:6px;flex-wrap:nowrap"><button class="cam" data-burst="B" style="background:var(--acc);color:#fff;border-color:var(--acc)">📸 Camera</button><label class="cam" title="iPhone camera (single photo)">📷<input type="file" accept="image/*" capture="environment" id="cB" style="display:none"></label><label class="cam" title="From album">🖼<input type="file" accept="image/*" multiple id="fB" style="display:none"></label><button class="btn sm" id="svB" title="All to Photos">💾</button><button class="cam tq" data-tq="B">🔦 Torch</button></div>
+    <button class="btn p" id="i_save2" style="width:100%;margin:10px 0 4px;padding:16px;font-size:20px;font-weight:800;border-radius:14px">💾 SAVE</button>
     <div class="qk hide" style="display:none"><div class="row" style="justify-content:space-between"><b style="font-size:13.5px">⚡ Quick label</b><button class="btn sm" id="qkClr">⌫ Clear</button></div>
       <div class="lb2">ACTION</div><div class="chips" id="qkA"></div>
       <div class="lb2" id="qkOL">ITEM</div><div class="chips" id="qkO"></div>
@@ -221,7 +222,7 @@ const lTitle=()=>cl==="all"?"":" — "+lName(cv,cl);
 function stat(i){if(i.st==="Done")return"dn";const d=daysTo(i.due);if(d!==null&&d<0)return"ov";if(d!==null&&d<=7)return"soon";return"op";}
 function go(v){view=v;["home","ves","item","wr"].forEach(x=>$("#v-"+x).classList.toggle("hide",x!==v));$("#back").classList.toggle("hide",v==="home");
   $("#fab").classList.toggle("hide",v!=="ves");window.scrollTo(0,0);({home:rHome,ves:rVes,item:()=>{},wr:rWr})[v]();}
-$("#back").onclick=()=>{if(TC)torchClose();if(MR){toast("Stop the recording first ⏹");return;}if(view==="item"){if(draft&&draft._new&&draft._tmp)draft._tmp.forEach(k=>IDB.del(k).catch(()=>{}));go(retWr?"wr":"ves");}else if(view==="wr")go("ves");else{cv=null;go("home");}};
+$("#back").onclick=()=>{if(TC)torchClose();if(MR){toast("Stop the recording first ⏹");return;}if(view==="item"){if(draft&&itemHas()){readItem();$("#i_save").click();toast("💾 Auto-saved");return;}if(draft&&draft._new&&draft._tmp)draft._tmp.forEach(k=>IDB.del(k).catch(()=>{}));go(retWr?"wr":"ves");}else if(view==="wr")go("ves");else{cv=null;go("home");}};
 
 /* ---------- home ---------- */
 function rHome(){$("#ttl").textContent="Job Orders";$("#sub").textContent="Outstandings per vessel · offline";
@@ -291,6 +292,12 @@ async function addPh(e,w){const fs=[...e.target.files];e.target.value="";for(con
 $("#fB").onchange=e=>addPh(e,"B");$("#fA").onchange=e=>addPh(e,"A");
 function logR(){$("#i_log").innerHTML=(draft.log||[]).map(l=>`<div>• ${fd(l.t)} — ${esc(l.x)}</div>`).join("")||"<span class='note'>—</span>";}
 $("#i_logadd").onclick=()=>{const x=$("#i_logtxt").value.trim();if(!x)return;draft.log.push({t:today(),x});$("#i_logtxt").value="";logR();};
+
+/* big SAVE under the camera + auto-save when leaving the job (back button / app goes to background) */
+function itemHas(){if(!draft)return false;readItem();return !!(draft.title||draft.desc||draft.photos.length||draft.after.length||(draft.voice||[]).length||!draft._new);}
+$("#i_save2").onclick=()=>$("#i_save").click();
+let LASTTAP=0;document.addEventListener("pointerdown",()=>{LASTTAP=Date.now();},true);document.addEventListener("click",()=>{LASTTAP=Date.now();},true);
+document.addEventListener("visibilitychange",()=>{if(document.hidden&&view==="item"&&!MR&&!TC&&Date.now()-LASTTAP>4000&&itemHas())$("#i_save").click();});
 $("#i_save").onclick=async()=>{if(MR)await recStop();readItem();
   if(!draft.title&&!draft.desc){if(!(draft.voice||[]).length&&!draft.photos.length){toast("Write what is to be done or record 🎙");$("#i_title").focus();return;}draft.pend=true;}
   else{if(!draft.title)draft.title=draft.desc.split(/\n|\.\s/)[0].slice(0,70);if(draft.pend){draft.pend=false;draft.log.push({t:today(),x:"Written up from voice note"});}}
