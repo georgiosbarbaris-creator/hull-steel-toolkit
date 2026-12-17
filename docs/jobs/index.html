@@ -112,6 +112,7 @@ input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:
   <div class="card">
     <div class="note">Photos (before)</div><div class="ph" id="phB"></div>
     <div class="row" style="margin-top:6px;flex-wrap:nowrap"><button class="cam" data-burst="B" style="background:var(--acc);color:#fff;border-color:var(--acc)">📸 Camera</button><label class="cam" title="iPhone camera (single photo)">📷<input type="file" accept="image/*" capture="environment" id="cB" style="display:none"></label><label class="cam" title="From album">🖼<input type="file" accept="image/*" multiple id="fB" style="display:none"></label><button class="btn sm" id="svB" title="All to Photos">💾</button><button class="cam tq" data-tq="B">🔦 Torch</button></div>
+    <div class="row" style="margin-top:6px"><label class="btn sm" style="flex:1;text-align:center">🎬 Video → photos<input type="file" accept="video/*" capture="environment" data-vid="B" style="display:none"></label><label class="btn sm" style="flex:1;text-align:center">🎞 Video from album<input type="file" accept="video/*" data-vid="B" style="display:none"></label></div>
     <button class="btn p" id="i_save2" style="width:100%;margin:10px 0 4px;padding:16px;font-size:20px;font-weight:800;border-radius:14px">💾 SAVE</button>
     <div class="qk hide" style="display:none"><div class="row" style="justify-content:space-between"><b style="font-size:13.5px">⚡ Quick label</b><button class="btn sm" id="qkClr">⌫ Clear</button></div>
       <div class="lb2">ACTION</div><div class="chips" id="qkA"></div>
@@ -141,7 +142,8 @@ input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:
     <div class="seg st" id="i_st"><button data-v="Open">Open</button><button data-v="In progress">In progress</button><button data-v="Done">✓ Done</button></div>
     <div id="doneBox" class="hide" style="margin-top:10px"><div class="g2"><label>Closed<input type="date" id="i_closed"></label><div></div></div>
       <div class="note" style="margin-top:8px">Photos (after) — close-out evidence</div><div class="ph" id="phA"></div>
-      <div class="row" style="margin-top:6px;flex-wrap:nowrap"><button class="cam" data-burst="A" style="background:var(--acc);color:#fff;border-color:var(--acc)">📸 After</button><label class="cam" title="iPhone camera (single photo)">📷<input type="file" accept="image/*" capture="environment" id="cA" style="display:none"></label><label class="cam" title="From album">🖼<input type="file" accept="image/*" multiple id="fA" style="display:none"></label><button class="btn sm" id="svA">💾</button><button class="cam tq" data-tq="A">🔦 Torch</button></div></div>
+      <div class="row" style="margin-top:6px;flex-wrap:nowrap"><button class="cam" data-burst="A" style="background:var(--acc);color:#fff;border-color:var(--acc)">📸 After</button><label class="cam" title="iPhone camera (single photo)">📷<input type="file" accept="image/*" capture="environment" id="cA" style="display:none"></label><label class="cam" title="From album">🖼<input type="file" accept="image/*" multiple id="fA" style="display:none"></label><button class="btn sm" id="svA">💾</button><button class="cam tq" data-tq="A">🔦 Torch</button></div>
+    <div class="row" style="margin-top:6px"><label class="btn sm" style="flex:1;text-align:center">🎬 Video → photos<input type="file" accept="video/*" capture="environment" data-vid="A" style="display:none"></label><label class="btn sm" style="flex:1;text-align:center">🎞 Video from album<input type="file" accept="video/*" data-vid="A" style="display:none"></label></div></div>
     <div class="note" style="margin-top:12px">History</div><div id="i_log" class="note" style="color:var(--ink)"></div>
     <div class="row" style="margin-top:6px"><input id="i_logtxt" placeholder="Update, e.g. spares ordered" style="flex:1"><button class="btn sm" id="i_logadd">+</button></div>
   </div>
@@ -161,6 +163,13 @@ input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:
 </section>
 </main>
 <button class="fab hide" id="fab">+</button>
+<div class="mdl hide" id="vf"><div class="card" style="max-height:92vh;overflow:auto"><h2 style="margin-top:0">🎬 Video → photos</h2>
+  <video id="vfV" playsinline muted preload="auto" style="display:none"></video>
+  <div class="row" style="align-items:center;gap:8px"><span class="note">One photo every</span><select id="vfI" style="flex:1"><option value="0.5">0.5 s</option><option value="1" selected>1 s</option><option value="2">2 s</option><option value="3">3 s</option></select><button class="btn sm" id="vfRun">↻</button></div>
+  <p class="note" id="vfN">Preparing…</p>
+  <div class="row" style="margin:4px 0"><button class="btn sm" id="vfAll">☑ All</button><button class="btn sm" id="vfNone">☐ None</button><button class="btn sm" id="vfSharp">✨ Only sharp</button></div>
+  <div id="vfG" style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px"></div>
+  <div class="row" style="margin-top:12px"><button class="btn p" id="vfAdd" style="flex:1">➕ Add photos</button><button class="btn" id="vfX">Cancel</button></div></div></div>
 <div class="mdl hide" id="bed"><div class="card"><h2 id="bedT" style="margin-top:0">✎ Edit all</h2><p class="note" id="bedN"></p>
   <label>Responsible<select id="bedR"></select></label><label>Area<select id="bedA"></select></label><label>Phase<select id="bedP"></select></label>
   <div class="row" style="margin-top:12px"><button class="btn p" id="bedGo" style="flex:1">✔ Apply</button><button class="btn" id="bedX">Cancel</button></div></div></div>
@@ -292,6 +301,31 @@ async function addPh(e,w){const fs=[...e.target.files];e.target.value="";for(con
 $("#fB").onchange=e=>addPh(e,"B");$("#fA").onchange=e=>addPh(e,"A");
 function logR(){$("#i_log").innerHTML=(draft.log||[]).map(l=>`<div>• ${fd(l.t)} — ${esc(l.x)}</div>`).join("")||"<span class='note'>—</span>";}
 $("#i_logadd").onclick=()=>{const x=$("#i_logtxt").value.trim();if(!x)return;draft.log.push({t:today(),x});$("#i_logtxt").value="";logR();};
+
+/* ---------- 🎬 video → photos (frames every N s, blurry ones unticked) ---------- */
+let VF=null;
+const vfSharp=c=>{const w=96,h=Math.round(96*c.height/c.width),t=document.createElement("canvas");t.width=w;t.height=h;const g=t.getContext("2d");g.drawImage(c,0,0,w,h);const d=g.getImageData(0,0,w,h).data;let s=0,n=0;
+  for(let y=1;y<h-1;y++)for(let x=1;x<w-1;x++){const i=(y*w+x)*4,l=v=>d[v]*.3+d[v+1]*.59+d[v+2]*.11;const L=4*l(i)-l(i-4)-l(i+4)-l(i-w*4)-l(i+w*4);s+=L*L;n++;}return s/n;};
+function vfDraw(){const fr=VF.fr;$("#vfG").innerHTML=fr.map((f,k)=>`<div data-k="${k}" style="position:relative;border-radius:8px;overflow:hidden;border:3px solid ${f.on?"var(--acc)":"transparent"};opacity:${f.on?1:.45}"><img src="${f.du}" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block"><span style="position:absolute;top:2px;left:4px;color:#fff;font-weight:800;text-shadow:0 0 3px #000">${f.on?"☑":"☐"} ${f.t.toFixed(1)}s${f.blur?" · blur":""}</span></div>`).join("");
+  $$("#vfG [data-k]").forEach(e=>e.onclick=()=>{const f=VF.fr[+e.dataset.k];f.on=!f.on;vfDraw();});const n=fr.filter(f=>f.on).length;$("#vfAdd").textContent=`➕ Add ${n} photo${n===1?"":"s"}`;}
+async function vfRun(){if(!VF)return;const v=$("#vfV"),step=+$("#vfI").value,job=++VF.job;VF.fr=[];vfDraw();
+  if(!isFinite(v.duration)||!v.duration){await new Promise(r=>{v.onloadedmetadata=r;setTimeout(r,4000);});}
+  const D=v.duration||0;if(!D){$("#vfN").textContent="⚠ Could not read this video";return;}
+  const times=[];for(let t=Math.min(.2,D/2);t<D;t+=step)times.push(t);if(times.length>120)times.length=120;
+  for(const [k,t] of times.entries()){if(job!==VF.job)return;$("#vfN").textContent=`⏳ Extracting ${k+1} / ${times.length}…`;
+    await new Promise(r=>{const done=()=>{v.removeEventListener("seeked",done);r();};v.addEventListener("seeked",done);v.currentTime=t;setTimeout(done,3000);});
+    const W=v.videoWidth,H=v.videoHeight;if(!W)continue;const sc=Math.min(1,1280/Math.max(W,H)),c=document.createElement("canvas");c.width=Math.round(W*sc);c.height=Math.round(H*sc);c.getContext("2d").drawImage(v,0,0,c.width,c.height);
+    VF.fr.push({t,du:c.toDataURL("image/jpeg",.75),sh:vfSharp(c),on:true});if(k%4===3)vfDraw();}
+  const sh=VF.fr.map(f=>f.sh).sort((a,b)=>a-b),med=sh[Math.floor(sh.length/2)]||0;VF.fr.forEach(f=>{f.blur=f.sh<med*.45;f.on=!f.blur;});
+  $("#vfN").textContent=`${VF.fr.length} photos from ${D.toFixed(0)} s video · ${VF.fr.filter(f=>f.blur).length} blurry unticked · tap to tick/untick`;vfDraw();}
+$$("[data-vid]").forEach(inp=>inp.onchange=e=>{const f=e.target.files[0];e.target.value="";if(!f)return;if(VF&&VF.url)URL.revokeObjectURL(VF.url);
+  VF={w:inp.dataset.vid,url:URL.createObjectURL(f),fr:[],job:0};const v=$("#vfV");v.src=VF.url;v.load();$("#vf").classList.remove("hide");$("#vfN").textContent="Preparing…";vfRun();});
+$("#vfRun").onclick=vfRun;$("#vfI").onchange=vfRun;
+$("#vfAll").onclick=()=>{VF.fr.forEach(f=>f.on=true);vfDraw();};$("#vfNone").onclick=()=>{VF.fr.forEach(f=>f.on=false);vfDraw();};$("#vfSharp").onclick=()=>{VF.fr.forEach(f=>f.on=!f.blur);vfDraw();};
+const vfClose=()=>{if(VF){VF.job++;if(VF.url)URL.revokeObjectURL(VF.url);}VF=null;$("#vfV").removeAttribute("src");$("#vf").classList.add("hide");};
+$("#vfX").onclick=vfClose;
+$("#vfAdd").onclick=async()=>{if(!VF||!draft)return;const sel=VF.fr.filter(f=>f.on),w=VF.w;for(const f of sel){const k="p_"+uid();await IDB.put(k,f.du);(w==="A"?draft.after:draft.photos).push(k);draft._tmp.push(k);}
+  vfClose();phs(w);toast(`🎬 ${sel.length} photos added — tap 💾 SAVE`,3000);};
 
 /* big SAVE under the camera + auto-save when leaving the job (back button / app goes to background) */
 function itemHas(){if(!draft)return false;readItem();return !!(draft.title||draft.desc||draft.photos.length||draft.after.length||(draft.voice||[]).length||!draft._new);}
