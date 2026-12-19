@@ -193,7 +193,7 @@ function vHome(v){let h="";
     if(v){const op=v.jobs.filter(j=>!isDone(j)),ov=op.filter(j=>jStat(j)==="ov"),cd=v.certs.filter(c=>c.exp&&days(c.exp)<=90),rn=v.ut.filter(r=>utEval(v,r)?.status==="R");
       h+=`<div class="kpis" style="margin-top:10px"><div class="kpi"><b>${op.length}</b>${t("openJobs")}</div><div class="kpi r"><b>${ov.length}</b>${t("overdue")}</div><div class="kpi s"><b>${cd.length}</b>${t("certsDue")}</div><div class="kpi r"><b>${rn.length}</b>${t("renew")}</div></div>`}
     h+=`</div><div class="card"><h2>${t("quick")}</h2><div class="row"><button class="btn p" data-act="inspNew" data-type="tp">🔍 ${t("newTp")}</button></div>
-     <div class="row" style="margin-top:8px"><button class="btn" data-act="jobNew">🛠️ ${t("newJob")}</button><button class="btn" data-act="goUt">📏 ${t("newUt")}</button></div></div>`}
+     <div class="row" style="margin-top:8px"><button class="btn" data-act="jobNew">🛠️ ${t("newJob")}</button><button class="btn" data-act="goUt">📏 ${t("newUt")}</button></div></div>`+navCard()}
   h+=`<div class="card"><h2>⚙️ ${t("settings")}</h2><label>${t("company")}<input id="setCo" value="${esc(S.set.company)}" placeholder="—"></label>
    <label>${t("me")}<input id="setMe" value="${esc(S.set.me)}" placeholder="Capt. …"></label>
    <label>${t("phl")}<select id="setPhl">${[["num","phlNum"],["ba","phlBa"],["none","phlNone"]].map(([k,l])=>`<option value="${k}"${(S.set.phl||"num")===k?" selected":""}>${t(l)}</option>`).join("")}</select></label>
@@ -232,7 +232,7 @@ function inspForm(type){const v=V();modal(t("newInsp"),`<label>${t("itype")}<sel
   <label style="display:flex;gap:8px;align-items:center;font-size:14px;color:var(--ink)"><input type="checkbox" id="iGrain" style="width:auto"${v.type==="bulk"?" checked":""}> ${t("grain")}</label></div>
   <p class="note">${t("tpNote")}</p><button class="btn p" id="iGo" style="width:100%;margin-top:6px">${t("start")}</button>`);
   const sync=()=>$("#iOpts").classList.toggle("hidden",$("#iType").value!=="tp");$("#iType").onchange=sync;sync();
-  $("#iGo").onclick=()=>{const ins={id:uid(),type:$("#iType").value,date:$("#iDate").value||today(),port:$("#iPort").value.trim(),by:$("#iBy").value.trim(),geared:$("#iGeared").checked,grain:$("#iGrain").checked,res:{}};
+  $("#iGo").onclick=()=>{const ins={id:uid(),type:$("#iType").value,date:$("#iDate").value||today(),port:$("#iPort").value.trim(),by:$("#iBy").value.trim(),geared:$("#iGeared").checked,grain:$("#iGrain").checked,res:{},fix:NAV.stamp()};if(ins.fix.lat==null)NAV.auto(st=>{if(st&&st.lat!=null){ins.fix=st;save()}});
     v.insps.push(ins);save();closeModal();U.tab="insp";U.insp=ins.id;U.area=null;render();scrollTo(0,0)}}
 function vInspOne(v,ins){const s=inspStats(ins);
   let h=`<div class="card"><button class="btn sm" data-act="inspBack">← ${t("inspections")}</button><h2 style="margin-top:8px">${esc(t(ins.type))}</h2>
@@ -269,7 +269,7 @@ function inspText(v,ins){let s=`${t(ins.type).toUpperCase()} — ${v.name}\n${fd
   const st=inspStats(ins);s+=`${st.dn}/${st.tot} checked · ${st.fi} findings\n`;
   tplOf(ins).forEach(a=>{const fs=a.i.filter(q=>ins.res[q[0]]?.s==="f");if(!fs.length)return;s+=`\n${a.en.toUpperCase()}\n`;fs.forEach(q=>{const r=ins.res[q[0]];s+=`• ${q[0]} ${q[2]}${r.n?"\n   → "+r.n.replace(/\n/g,"\n     "):""}\n`})});return s}
 async function inspPdf(v,ins){const R=new Rep(`${t(ins.type).toUpperCase()} — ${v.name}`,repSub(v));
-  R.text(`${t("date")}: ${fd(ins.date)}   ${t("port")}: ${ins.port||"–"}   ${t("inspector")}: ${ins.by||"–"}`,{size:18,color:"#5d6b78"});
+  R.text(`${t("date")}: ${fd(ins.date)}   ${t("port")}: ${ins.port||"–"}   ${t("inspector")}: ${ins.by||"–"}`,{size:18,color:"#5d6b78"});navPdf(R,ins.fix);
   if(ins.type==="own"){const js=v.jobs.filter(j=>j.insp===ins.id);R.h(`${t("findings")} (${js.length})`);for(const j of js){R.text(`#${j.no}  ${j.title}`,{bold:true});if(j.desc)R.text(j.desc,{size:17,ind:20});if(j.photos.length)await R.photos(j.photos.map((k,i)=>[k,`#${j.no} · ${i+1}`]))}
     return shareFile(R.out(),fname(`${v.name}_${ins.type}_${ins.date}.pdf`))}
   const st=inspStats(ins);R.text(`${st.dn}/${st.tot} checked · ${st.fi} findings`,{bold:true});
@@ -283,7 +283,7 @@ async function inspPdf(v,ins){const R=new Rep(`${t(ins.type).toUpperCase()} — 
   return shareFile(R.out(),fname(`${v.name}_${ins.type}_${ins.date}.pdf`))}
 
 /* ---------- JOBS ---------- */
-function newJob(v,o){v.jn=(v.jn||0)+1;const j=Object.assign({id:uid(),no:v.jn,title:"",desc:"",area:"OTH",prio:"Normal",resp:"Ship's crew",src:"Own inspection",ref:"",given:today(),due:"",st:"Open",closed:"",spares:"",photos:[],after:[],voice:[],phase:"At sea",insp:null,kg:""},o);v.jobs.push(j);return j}
+function newJob(v,o){v.jn=(v.jn||0)+1;const j=Object.assign({id:uid(),no:v.jn,title:"",desc:"",area:"OTH",prio:"Normal",resp:"Ship's crew",src:"Own inspection",ref:"",given:today(),due:"",st:"Open",closed:"",spares:"",photos:[],after:[],voice:[],phase:"At sea",insp:null,kg:"",fix:NAV.stamp()},o);if(j.fix&&j.fix.lat==null)NAV.auto(st=>{if(st&&st.lat!=null){j.fix=st;save()}});v.jobs.push(j);return j}
 const prioB=p=>p==="High"?"b-r":p==="Low"?"b-n":"b-p";
 function jobRow(j){const s=jStat(j);return `<div class="it" data-act="jobEdit" data-id="${j.id}"><div style="min-width:34px;font-weight:700;color:var(--mut)">#${j.no}</div><div style="flex:1"><div class="t">${esc(j.title||"—")}</div>
   <div class="m">${AN(j.area)} · ${esc(t(j.phase||"At sea"))} · ${esc(j.resp)}${(j.voice||[]).length?" · 🎙 "+j.voice.length:""}${j.due?` · ${t("due")} ${fd(j.due)}`:""}${j.photos.length||j.after.length?` · 📷 ${j.photos.length}${j.after.length?"/"+j.after.length:""}`:""}</div></div>
@@ -318,13 +318,13 @@ function jobForm(j,isNew){const v=V();const opt=(arr,cur,tr)=>arr.map(x=>`<optio
   $("#jSave").onclick=()=>{grab();if(!j.title&&!j.desc){$("#jT").focus();return}U.curJobNew=false;save();closeModal();U.jobDraft=null;render();toast(t("saved"))};
   $("#jDel").onclick=()=>{if(!confirm(t("confirmDel")))return;v.jobs=v.jobs.filter(x=>x!==j);v.insps.forEach(i=>Object.values(i.res).forEach(r=>{if(r.job===j.id)r.job=null}));U.curJobNew=false;save();closeModal();U.jobDraft=null;render()}}
 async function jobsPdf(v){const all=[...v.jobs].sort((a,b)=>a.no-b.no),op=all.filter(j=>!isDone(j)),dn=all.filter(isDone);
-  const R=new Rep(`JOB ORDER LIST — ${v.name}`,repSub(v));R.text(`Open ${op.length} · Overdue ${op.filter(j=>jStat(j)==="ov").length} · Done ${dn.length}`,{bold:true});
+  const R=new Rep(`JOB ORDER LIST — ${v.name}`,repSub(v));R.text(`Open ${op.length} · Overdue ${op.filter(j=>jStat(j)==="ov").length} · Done ${dn.length}`,{bold:true});navPdf(R,NAV.stamp());
   const cols=[["#",60],["Job",440],["Area",180],["Resp.",130],["Due",110],["Status",130]];
   const row=j=>[j.no,(j.prio==="High"?"[High] ":"")+j.title,AN(j.area).replace(/^\S+\s/,""),j.resp,fd(j.due),j.st];
   for(const ph of PHASES){const L2=op.filter(j=>(j.phase||"At sea")===ph);if(!L2.length)continue;R.h(`${ph.toUpperCase()} (${L2.length})`);R.table(cols,L2.map(row),(r,ci)=>{const j=L2.find(x=>x.no===r[0]);return ci===4&&jStat(j)==="ov"?"#c0392b":null})}
   if(dn.length){R.h(`DONE (${dn.length})`);R.table(cols,dn.map(row),(r,ci)=>ci===5?"#1d7a46":null)}
   const withPh=all.filter(j=>j.photos.length||j.after.length||j.desc);if(withPh.length)R.h("Details & photos");
-  for(const j of withPh){R.need(80);R.text(`#${j.no}  ${j.title}`,{bold:true,size:20});R.text(`${AN(j.area).replace(/^\S+\s/,"")} · ${j.src}${j.ref?" "+j.ref:""} · ${j.prio} · ${t("given")} ${fd(j.given)} · ${t("due")} ${fd(j.due)} · ${j.st}${j.closed?" "+fd(j.closed):""}`,{size:15,color:"#5d6b78"});
+  for(const j of withPh){R.need(80);R.text(`#${j.no}  ${j.title}`,{bold:true,size:20});R.text(`${AN(j.area).replace(/^\S+\s/,"")} · ${j.src}${j.ref?" "+j.ref:""} · ${j.prio} · ${t("given")} ${fd(j.given)} · ${t("due")} ${fd(j.due)} · ${j.st}${j.closed?" "+fd(j.closed):""}`,{size:15,color:"#5d6b78"});if(j.fix&&j.fix.lat!=null)R.text(`📍 ${fixTx(j.fix)}${wxTx(j.fix)?" · "+wxTx(j.fix):""}`,{size:14,color:"#0f2d4a"});
     if(j.desc)R.text(j.desc,{size:17,ind:20});const pl=S.set.phl||"num",ph=[...j.photos.map((k,i)=>[k,pl==="none"?"":pl==="ba"?`#${j.no} BEFORE ${i+1}`:`#${j.no} · ${i+1}`]),...j.after.map((k,i)=>[k,pl==="none"?"":`#${j.no} AFTER ${i+1}`])];if(ph.length)await R.photos(ph);R.y+=6}
   return shareFile(R.out(),fname(`${v.name}_Job_Order_List_${today()}.pdf`))}
 
@@ -448,7 +448,7 @@ document.addEventListener("click",async e=>{const b=e.target.closest("[data-act]
   case"utJob":{const r=v.ut.find(x=>x.id===id),a=utEval(v,r);const kg=n(r.L)*n(r.W)*n(r.t0)*n(v.steel.dens||7.85);
     const j=newJob(v,{title:`Crop & renew ${r.mem||"plating"} ${r.loc} ${r.pos}`.trim(),desc:`UT: t₀ ${r.t0} mm, mean ${f(a.mean)} / min ${f(a.min)} mm, diminution ${f(a.dim,1)}%${a.allow!=null?" (allowable "+a.allow+"%)":""}.${n(r.L)&&n(r.W)?` Extent ${r.L} × ${r.W} m, new plate ${r.t0} mm ≈ ${f(kg,0)} kg.`:""} ${r.note||""}`.trim(),area:"STEEL",src:"UT gauging",ref:[r.loc,r.pos].filter(Boolean).join(" "),prio:"High",resp:"Yard",kg:kg?f(kg,0):""});
     r.job=j.id;if(n(r.L)&&n(r.W))v.steel.items.push({id:uid(),type:"plate",desc:`${r.loc} ${r.pos} ${r.mem}`.trim(),L:r.L,W:r.W,t:r.t0,qty:1,yard:""});save();render();toast(`Job #${j.no}`);break}
-  case"utPdf":busy(b,async()=>{const R=new Rep(`UT GAUGING — ${v.name}`,repSub(v));const c={OK:0,S:0,R:0};const rows=v.ut.map(x=>{const a=utEval(v,x);if(a)c[a.status]++;return [x.loc,x.pos,x.mem,f(n(x.t0),1),a?f(a.mean):"",a?f(a.min):"",a?f(a.dim,1)+"%":"",a?(a.allow!=null?a.allow+"%":"CSR"):"",a?SN[a.status]:""]});
+  case"utPdf":busy(b,async()=>{const R=new Rep(`UT GAUGING — ${v.name}`,repSub(v));navPdf(R,NAV.stamp());const c={OK:0,S:0,R:0};const rows=v.ut.map(x=>{const a=utEval(v,x);if(a)c[a.status]++;return [x.loc,x.pos,x.mem,f(n(x.t0),1),a?f(a.mean):"",a?f(a.min):"",a?f(a.dim,1)+"%":"",a?(a.allow!=null?a.allow+"%":"CSR"):"",a?SN[a.status]:""]});
     R.text(`Readings ${v.ut.length} · OK ${c.OK} · Substantial ${c.S} · Renew ${c.R}`,{bold:true});R.text(t("utHelp"),{size:14,color:"#5d6b78"});
     R.table([["Location",190],["Pos.",120],["Member",250],["t₀",70],["Mean",80],["Min",80],["Dim",90],["Allow",80],["Status",140]],rows,(r,ci)=>ci===8?(r[8]==="RENEW"?"#c0392b":r[8]==="SUBSTANTIAL"?"#c98a00":"#1d7a46"):null);
     const T=steelTot(v);if(v.steel.items.length){R.h("Steel renewal estimate");R.text(`Net ${f(T.net,0)} kg · with ${n(v.steel.allow)}% = ${f(T.gross,0)} kg${T.yard!=null?` · Yard billed ${f(T.yard,0)} kg`:""}`)}
@@ -484,5 +484,5 @@ document.querySelectorAll("#nav button").forEach(b=>b.onclick=()=>go(b.dataset.t
 document.addEventListener("visibilitychange",()=>{if(document.hidden&&U.jobDraft)U.jobDraft()});
 
 /* ---------- start ---------- */
-load();if(!S.cur&&S.vessels[0])S.cur=S.vessels[0].id;render();if(!S.set.legalOk)legalShow(true);
+load();if(!S.cur&&S.vessels[0])S.cur=S.vessels[0].id;NAV.fix=S.set.fix||null;NAV.wx=S.set.wx||null;NAV.baro();render();if(!S.set.legalOk)legalShow(true);
 if("serviceWorker" in navigator&&location.protocol!=="file:")navigator.serviceWorker.register("sw.js").catch(()=>{});
