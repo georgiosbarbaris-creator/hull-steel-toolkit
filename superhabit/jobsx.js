@@ -53,22 +53,26 @@ async function videoFrames(file,onKeys){const url=URL.createObjectURL(file),ov=d
   ov.innerHTML=`<div class="sheet"><div class="hd"><h2>🎬 ${t("vidPhotos")}</h2><button class="btn sm" id="vfX">✕</button></div>
    <div class="row"><label style="flex:1">${t("every")}<select id="vfI"><option value="0.5">0.5 s</option><option value="1" selected>1 s</option><option value="2">2 s</option><option value="3">3 s</option></select></label></div>
    <p class="note" id="vfN">…</p><div id="vfG" style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px"></div>
-   <div class="row" style="margin-top:10px"><button class="btn p" id="vfAdd">➕</button></div><video id="vfV" playsinline muted preload="auto" style="display:none"></video></div>`;
-  document.body.appendChild(ov);const v=ov.querySelector("#vfV");v.src=url;let fr=[],job=0;
-  const close=()=>{job++;URL.revokeObjectURL(url);ov.remove()};ov.querySelector("#vfX").onclick=close;
-  const draw=()=>{ov.querySelector("#vfG").innerHTML=fr.map((f,k)=>`<div data-k="${k}" style="position:relative;border-radius:8px;overflow:hidden;border:3px solid ${f.on?"var(--sea)":"transparent"};opacity:${f.on?1:.45}"><img src="${f.du}" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block"><span style="position:absolute;top:2px;left:4px;color:#fff;font-weight:700;font-size:11px;text-shadow:0 0 3px #000">${f.on?"☑":"☐"} ${f.t.toFixed(1)}s${f.blur?" · blur":""}</span></div>`).join("");
+   <div class="row" style="margin-top:10px"><button class="btn p" id="vfAdd">➕</button></div><video id="vfV" playsinline muted preload="auto" style="position:fixed;left:0;top:0;width:2px;height:2px;opacity:0;pointer-events:none"></video></div>`;
+  document.body.appendChild(ov);const v=ov.querySelector("#vfV");v.src=url;try{v.load()}catch(e){}let fr=[],job=0,primed=false;
+  const close=()=>{job++;try{v.removeAttribute("src");v.load()}catch(e){}URL.revokeObjectURL(url);ov.remove()};ov.querySelector("#vfX").onclick=close;
+  const draw=()=>{ov.querySelector("#vfG").innerHTML=fr.map((f,k)=>`<div data-k="${k}" style="position:relative;border-radius:8px;overflow:hidden;border:3px solid ${f.on?"var(--sea)":"transparent"};opacity:${f.on?1:.45}"><img src="${f.th}" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block"><span style="position:absolute;top:2px;left:4px;color:#fff;font-weight:700;font-size:11px;text-shadow:0 0 3px #000">${f.on?"☑":"☐"} ${f.t.toFixed(1)}s${f.blur?" · blur":""}</span></div>`).join("");
     ov.querySelectorAll("[data-k]").forEach(e=>e.onclick=()=>{fr[+e.dataset.k].on=!fr[+e.dataset.k].on;draw()});ov.querySelector("#vfAdd").textContent=`➕ ${fr.filter(f=>f.on).length}`};
   const run=async()=>{const my=++job,step=+ov.querySelector("#vfI").value;fr=[];draw();
     if(!isFinite(v.duration)||!v.duration)await new Promise(r=>{v.onloadedmetadata=r;setTimeout(r,4000)});const D=v.duration||0;if(!D){ov.querySelector("#vfN").textContent="⚠ Video?";return}
-    const times=[];for(let x=Math.min(.2,D/2);x<D;x+=step)times.push(x);if(times.length>120)times.length=120;
+    if(!primed){primed=true;if(v.readyState<2)await new Promise(r=>{v.addEventListener("loadeddata",r,{once:true});setTimeout(r,3000)});try{await v.play();v.pause()}catch(e){}}
+    const MAXF=30,st=Math.max(step,D/MAXF),times=[];for(let x=Math.min(.2,D/2);x<D&&times.length<MAXF;x+=st)times.push(x);
+    const big=document.createElement("canvas"),sm=document.createElement("canvas");
     for(const [k,x] of times.entries()){if(my!==job)return;ov.querySelector("#vfN").textContent=`⏳ ${k+1} / ${times.length}`;
-      await new Promise(r=>{const done=()=>{v.removeEventListener("seeked",done);r()};v.addEventListener("seeked",done);v.currentTime=x;setTimeout(done,3000)});
-      const W=v.videoWidth,H=v.videoHeight;if(!W)continue;const sc=Math.min(1,1280/Math.max(W,H)),c=document.createElement("canvas");c.width=Math.round(W*sc);c.height=Math.round(H*sc);c.getContext("2d").drawImage(v,0,0,c.width,c.height);
-      fr.push({t:x,du:c.toDataURL("image/jpeg",.7),sh:vfSharp(c),on:true});if(k%4===3)draw()}
+      await new Promise(r=>{let ok=false;const done=()=>{if(ok)return;ok=true;v.removeEventListener("seeked",done);r()};v.addEventListener("seeked",done);v.currentTime=x;setTimeout(done,1500)});
+      const W=v.videoWidth,H=v.videoHeight;if(!W)continue;const sc=Math.min(1,1280/Math.max(W,H));big.width=Math.round(W*sc);big.height=Math.round(H*sc);big.getContext("2d").drawImage(v,0,0,big.width,big.height);
+      const ts=240/Math.max(big.width,big.height);sm.width=Math.round(big.width*ts);sm.height=Math.round(big.height*ts);sm.getContext("2d").drawImage(big,0,0,sm.width,sm.height);
+      const blob=await new Promise(r=>big.toBlob(r,"image/jpeg",.7));
+      fr.push({t:x,blob,th:sm.toDataURL("image/jpeg",.6),sh:vfSharp(sm),on:true});if(k%3===2)draw();await new Promise(r=>setTimeout(r,0))}
     const sh=fr.map(f=>f.sh).sort((a,b)=>a-b),med=sh[Math.floor(sh.length/2)]||0;fr.forEach(f=>{f.blur=f.sh<med*.45;f.on=!f.blur});
     ov.querySelector("#vfN").textContent=`${fr.length} · ${fr.filter(f=>f.blur).length} blur`;draw()};
   ov.querySelector("#vfI").onchange=run;
-  ov.querySelector("#vfAdd").onclick=async()=>{const keys=[];for(const f of fr.filter(f=>f.on)){const k="p"+uid();await IDB.put(k,f.du);phCache[k]=f.du;keys.push(k)}close();onKeys(keys)};
+  ov.querySelector("#vfAdd").onclick=async()=>{const b=ov.querySelector("#vfAdd");b.disabled=true;const keys=[];for(const f of fr.filter(f=>f.on)){const du=await new Promise(r=>{const fr2=new FileReader();fr2.onload=()=>r(fr2.result);fr2.readAsDataURL(f.blob)});const k="p"+uid();await IDB.put(k,du);phCache[k]=du;keys.push(k)}close();onKeys(keys)};
   run()}
 
 /* ---------- ZIP (store) ---------- */

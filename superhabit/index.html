@@ -83,6 +83,9 @@ textarea{min-height:70px}
 .res.OK{background:#e5f4ec}.res.S{background:#fdf3dc}.res.R{background:#fbe5e2}
 .navfix{text-align:center;margin:4px 0 10px}.navfix b{display:block;font-size:22px;letter-spacing:.5px;font-variant-numeric:tabular-nums}.navfix small{display:block;color:var(--mut);font-size:12px}
 table.wx{width:100%;border-collapse:collapse;font-size:12px;margin-top:8px}table.wx td,table.wx th{border-bottom:1px solid #e3e8ee;padding:4px 3px;text-align:left}
+.rose{text-align:center;margin:8px 0}.rose small{display:block;color:var(--mut);font-size:12px}.rose b{display:block;font-size:26px;font-variant-numeric:tabular-nums;margin:2px 0 6px}
+#hHelp{background:none;border:0;font-size:22px;padding:4px 6px;cursor:pointer}
+.help{background:#f3f6f9;border-radius:10px;padding:10px 12px;margin:8px 0}.help h3{margin:0 0 4px;font-size:15px}.help p{margin:0;font-size:15px;line-height:1.5}
 .motto{font-style:italic;text-align:center;color:#d62828;font-weight:600;margin:12px 0 10px;font-size:14px}
 .foot{text-align:center;font-size:11px;color:var(--mut);margin:18px 0 6px}
 .hidden{display:none!important}
@@ -92,7 +95,7 @@ table.wx{width:100%;border-collapse:collapse;font-size:12px;margin-top:8px}table
 </style>
 </head>
 <body>
-<header><span id="hLogo" style="display:flex"></span><h1 id="hTitle">Superintendent's Habit</h1><select id="langSel" aria-label="Language"></select></header>
+<header><span id="hLogo" style="display:flex"></span><h1 id="hTitle">Superintendent's Habit</h1><button id="hHelp" data-act="help" aria-label="Help">❓</button><select id="langSel" aria-label="Language"></select></header>
 <main id="view"></main>
 <nav id="nav">
  <button data-tab="home"><b>🏠</b><span data-t="tHome">Vessel</span></button>
@@ -114,6 +117,8 @@ table.wx{width:100%;border-collapse:collapse;font-size:12px;margin-top:8px}table
 <script src="jobsx.js"></script>
 <script src="legal.js"></script>
 <script src="nav.js"></script>
+<script src="help.js"></script>
+<script src="jobsync.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

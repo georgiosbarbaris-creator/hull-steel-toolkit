@@ -123,10 +123,13 @@ const CATS=[["deck","Strength deck plating",20],["bottom","Bottom / bilge platin
 const CATN=Object.fromEntries(CATS.map(c=>[c[0],c[1]]));
 
 /* ---------- photos ---------- */
-function shrink(file,max=1280,q=.7){return new Promise((res,rej)=>{const u=URL.createObjectURL(file),im=new Image();im.onload=()=>{const s=Math.min(1,max/Math.max(im.width,im.height)),c=document.createElement("canvas");c.width=Math.round(im.width*s);c.height=Math.round(im.height*s);c.getContext("2d").drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);res(c.toDataURL("image/jpeg",q))};im.onerror=()=>{URL.revokeObjectURL(u);rej(new Error("img"))};im.src=u})}
+function shrink(file,max=1280,q=.7){return new Promise((res,rej)=>{const u=URL.createObjectURL(file),im=new Image();im.decoding="async";
+  im.onload=async()=>{try{if(im.decode)await im.decode().catch(()=>{})}catch(e){}const s=Math.min(1,max/Math.max(im.width,im.height)),c=document.createElement("canvas");c.width=Math.round(im.width*s);c.height=Math.round(im.height*s);c.getContext("2d").drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);
+   c.toBlob(b=>{if(!b){res(c.toDataURL("image/jpeg",q));return}const r=new FileReader();r.onload=()=>{c.width=c.height=0;res(r.result)};r.onerror=()=>rej(new Error("img"));r.readAsDataURL(b)},"image/jpeg",q)};
+  im.onerror=()=>{URL.revokeObjectURL(u);rej(new Error("img"))};im.src=u})}
 let phTarget=null;
 function pickPhoto(cam,target){phTarget=target;const i=cam?$("#fileCam"):$("#fileLib");i.value="";i.click()}
-async function onFiles(files){if(!phTarget||!files.length)return;const keys=[];for(const fl of files){try{const d=await shrink(fl),k="p"+uid();await IDB.put(k,d);phCache[k]=d;keys.push(k)}catch(e){toast("Photo error")}}const tg=phTarget;phTarget=null;tg(keys)}
+async function onFiles(files){if(!phTarget||!files.length)return;const keys=[];let n=0;for(const fl of files){n++;if(files.length>1)toast(`⏳ ${n}/${files.length}`);await new Promise(r=>setTimeout(r,0));try{const d=await shrink(fl),k="p"+uid();await IDB.put(k,d);phCache[k]=d;keys.push(k)}catch(e){toast("Photo error")}}const tg=phTarget;phTarget=null;tg(keys)}
 $("#fileCam").onchange=e=>onFiles([...e.target.files]);$("#fileLib").onchange=e=>onFiles([...e.target.files]);
 function thumbs(keys,owner,field,label){return `<div class="ph">${(keys||[]).map((k,i)=>`<div class="th"><img data-k="${k}" alt=""><span class="lb">${label?label+" ":""}${i+1}</span><button class="x" data-act="phDel" data-owner="${owner}" data-field="${field}" data-k="${k}">✕</button></div>`).join("")}</div>`}
 async function hydrate(root=document){for(const im of root.querySelectorAll("img[data-k]")){if(im.src)continue;const d=await phGet(im.dataset.k);if(d)im.src=d}}
@@ -175,7 +178,7 @@ const repSub=v=>[S.set.company,v.name+(v.imo?" · IMO "+v.imo:""),fd(today()),S.
 async function busy(btn,fn){const tx=btn.textContent;btn.disabled=true;btn.textContent="⏳";try{await fn()}catch(e){console.error(e);toast("Error")}btn.disabled=false;btn.textContent=tx}
 
 /* ---------- UI state ---------- */
-const U={tab:"home",insp:null,area:null,jf:"op",jph:"",jq:"",sTab:"ut",editUt:null,open:{}};
+const U={tab:location.hash==="#jobs"?"jobs":"home",insp:null,area:null,jf:"op",jph:"",jq:"",sTab:"ut",editUt:null,open:{}};
 function go(tab){U.tab=tab;U.insp=null;U.area=null;U.editUt=null;render();scrollTo(0,0)}
 function render(){document.documentElement.lang=S.set.lang==="fil"?"tl":S.set.lang;const ls=$("#langSel");if(ls)ls.value=S.set.lang;
   document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t(e.dataset.t));
@@ -187,13 +190,13 @@ function render(){document.documentElement.lang=S.set.lang==="fil"?"tl":S.set.la
 
 /* ---------- HOME ---------- */
 function vHome(v){let h="";
-  if(!S.vessels.length)h+=`<div class="card"><h2>⚓ ${t("welcome")}</h2><p>${t("welcomeTx")}</p><button class="btn p" data-act="vesselNew">➕ ${t("addVessel")}</button></div>`;
+  if(!S.vessels.length)h+=`<div class="card"><h2>⚓ ${t("welcome")}</h2><p>${t("welcomeTx")}</p><button class="btn p" data-act="vesselNew">➕ ${t("addVessel")}</button><button class="btn" style="margin-top:8px;width:100%" data-act="help">${HLP().btn}</button></div>`;
   else{h+=`<div class="card"><div class="row"><select id="vSel">${S.vessels.map(x=>`<option value="${x.id}"${x.id===S.cur?" selected":""}>${esc(x.name)}</option>`).join("")}</select>
     <button class="btn sm" style="flex:0" data-act="vesselEdit">✏️</button><button class="btn sm" style="flex:0" data-act="vesselNew">➕</button></div>`;
     if(v){const op=v.jobs.filter(j=>!isDone(j)),ov=op.filter(j=>jStat(j)==="ov"),cd=v.certs.filter(c=>c.exp&&days(c.exp)<=90),rn=v.ut.filter(r=>utEval(v,r)?.status==="R");
       h+=`<div class="kpis" style="margin-top:10px"><div class="kpi"><b>${op.length}</b>${t("openJobs")}</div><div class="kpi r"><b>${ov.length}</b>${t("overdue")}</div><div class="kpi s"><b>${cd.length}</b>${t("certsDue")}</div><div class="kpi r"><b>${rn.length}</b>${t("renew")}</div></div>`}
     h+=`</div><div class="card"><h2>${t("quick")}</h2><div class="row"><button class="btn p" data-act="inspNew" data-type="tp">🔍 ${t("newTp")}</button></div>
-     <div class="row" style="margin-top:8px"><button class="btn" data-act="jobNew">🛠️ ${t("newJob")}</button><button class="btn" data-act="goUt">📏 ${t("newUt")}</button></div></div>`+navCard()}
+     <div class="row" style="margin-top:8px"><button class="btn" data-act="jobNew">🛠️ ${t("newJob")}</button><button class="btn" data-act="goUt">📏 ${t("newUt")}</button></div>${joBtn()}<div class="row" style="margin-top:8px"><button class="btn" data-act="help">${HLP().btn}</button></div></div>`+navCard()}
   h+=`<div class="card"><h2>⚙️ ${t("settings")}</h2><label>${t("company")}<input id="setCo" value="${esc(S.set.company)}" placeholder="—"></label>
    <label>${t("me")}<input id="setMe" value="${esc(S.set.me)}" placeholder="Capt. …"></label>
    <label>${t("phl")}<select id="setPhl">${[["num","phlNum"],["ba","phlBa"],["none","phlNone"]].map(([k,l])=>`<option value="${k}"${(S.set.phl||"num")===k?" selected":""}>${t(l)}</option>`).join("")}</select></label>
@@ -292,7 +295,7 @@ function vJobs(v){const q=U.jq.toLowerCase();let L=v.jobs.filter(j=>U.jf==="all"
   if(U.jph)L=L.filter(j=>(j.phase||"At sea")===U.jph);
   if(q)L=L.filter(j=>(j.title+" "+j.desc+" "+j.ref+" #"+j.no).toLowerCase().includes(q));
   L.sort((a,b)=>(PRIOS.indexOf(a.prio)-PRIOS.indexOf(b.prio))||((a.due||"9")<(b.due||"9")?-1:1)||a.no-b.no);
-  return `<div class="card"><div class="row"><h2 style="margin:0">${t("jobs")}</h2><button class="btn p" style="flex:0" data-act="jobNew">➕</button></div>
+  return `<div class="card"><div class="row"><h2 style="margin:0">${t("jobs")}</h2><button class="btn p" style="flex:0" data-act="jobNew">➕</button></div>${joBtn()}
    <div class="chips" style="margin-top:10px">${[["op","filterOpen"],["ov","filterOver"],["soon","soon"],["hi","high"],["done","filterDone"],["all","filterAll"]].map(([k,l])=>`<button class="${U.jf===k?"on":""}" data-act="jf" data-id="${k}">${t(l)}</button>`).join("")}</div>
    <div class="row"><select id="jphSel"><option value="">${t("phaseAll")}</option>${PHASES.map(p=>`<option value="${p}"${U.jph===p?" selected":""}>${esc(t(p))}</option>`).join("")}</select><input id="jq" placeholder="🔎 ${t("search")}" value="${esc(U.jq)}"></div>
    <div class="row" style="margin-top:8px"><button class="btn sm" data-act="jobsPdf">${t("pdfJobs")}</button><button class="btn sm" data-act="jobsCsv">${t("csv")}</button><button class="btn sm" data-act="jobsTxt">${t("txt")}</button><button class="btn sm" data-act="jobsZip">${t("zip")}</button></div>
@@ -307,8 +310,8 @@ function jobForm(j,isNew){const v=V();const opt=(arr,cur,tr)=>arr.map(x=>`<optio
    <div class="qc" style="margin-top:4px">${QD.map(([l,d])=>`<button type="button" data-qdue="${d}">${t("due")} ${l}</button>`).join("")}</div>
    <label>${t("ref")}<input id="jRef" value="${esc(j.ref)}"></label>
    <label>${t("spares")}<input id="jSp" value="${esc(j.spares)}"></label>${j.kg?`<p class="note">Steel ≈ ${esc(j.kg)} kg</p>`:""}
-   <h3>📷 ${t("before")}</h3><div id="jPhB">${thumbs(j.photos,"j:"+j.id,"photos","")}</div><div class="row"><button class="btn sm" data-act="jPh" data-f="photos" data-cam="1">${t("camera")}</button><button class="btn sm" data-act="jPh" data-f="photos">${t("library")}</button><button class="btn sm" data-act="jVid" data-f="photos">🎬 ${t("vidPhotos")}</button></div>
-   <h3>✅ ${t("after")}</h3><div id="jPhA">${thumbs(j.after,"j:"+j.id,"after","A")}</div><div class="row"><button class="btn sm" data-act="jPh" data-f="after" data-cam="1">${t("camera")}</button><button class="btn sm" data-act="jPh" data-f="after">${t("library")}</button><button class="btn sm" data-act="jVid" data-f="after">🎬 ${t("vidPhotos")}</button></div>
+   <h3>📷 ${t("before")}</h3><div id="jPhB">${thumbs(j.photos,"j:"+j.id,"photos","")}</div><div class="row"><button class="btn sm" data-act="jPh" data-f="photos" data-cam="1">${t("camera")}</button><button class="btn sm" data-act="jPh" data-f="photos">${t("library")}</button></div>
+   <h3>✅ ${t("after")}</h3><div id="jPhA">${thumbs(j.after,"j:"+j.id,"after","A")}</div><div class="row"><button class="btn sm" data-act="jPh" data-f="after" data-cam="1">${t("camera")}</button><button class="btn sm" data-act="jPh" data-f="after">${t("library")}</button></div>
    ${voiceHtml(j)}<div class="row" style="margin-top:8px"><button class="btn sm" data-act="jIcs">${t("remind")}</button></div>
    <div class="row" style="margin-top:14px"><button class="btn p" id="jSave">${t("save")}</button><button class="btn d" id="jDel" style="flex:0">${t("del")}</button></div>`);
   const grab=()=>{Object.assign(j,{title:$("#jT").value.trim(),desc:$("#jD").value.trim(),area:$("#jA").value,phase:$("#jPh").value,prio:$("#jP").value,resp:$("#jR").value,src:$("#jS").value,given:$("#jG").value,due:$("#jDu").value,ref:$("#jRef").value.trim(),spares:$("#jSp").value.trim()});
@@ -406,7 +409,7 @@ document.addEventListener("click",async e=>{const b=e.target.closest("[data-act]
   switch(act){
   case"closeModal":closeModal();U.jobDraft=null;break;
   case"vesselNew":vesselForm(null);break;case"vesselEdit":vesselForm(v);break;
-  case"legal":legalShow(false);break;case"legalAccept":S.set.legalOk="1.0";save();closeModal();render();break;case"backup":busy(b,backup);break;case"restore":$("#fileJson").value="";$("#fileJson").click();break;
+  case"legal":legalShow(false);break;case"legalAccept":S.set.legalOk="1.0";save();closeModal();render();if(!S.set.helpSeen){S.set.helpSeen=1;save();helpShow()}break;case"backup":busy(b,backup);break;case"restore":$("#fileJson").value="";$("#fileJson").click();break;
   case"goUt":U.tab="steel";U.sTab="ut";U.editUt=null;render();break;
   case"inspNew":inspForm(b.dataset.type);break;
   case"inspOpen":U.insp=id;U.area=null;render();scrollTo(0,0);break;
@@ -422,6 +425,7 @@ document.addEventListener("click",async e=>{const b=e.target.closest("[data-act]
   case"inspTxt":{const ins=curIns();shareText(inspText(v,ins),`${t(ins.type)} ${v.name}`);break}
   case"inspPdf":busy(b,()=>inspPdf(v,curIns()));break;
   case"ownFinding":{const ins=curIns();const j=newJob(v,{src:"Own inspection",insp:ins.id,given:ins.date,area:id||"OTH"});save();jobForm(j,true);break}
+  case"joOpen":{joOpen(v);break}
   case"jobNew":{if(!v)return;const j=newJob(v,{});save();jobForm(j,true);break}
   case"jobEdit":{const j=v.jobs.find(x=>x.id===id);if(j)jobForm(j,false);break}
   case"jPh":{const j=U.curJob;if(!j)return;const fld=b.dataset.f;U.jobDraft&&U.jobDraft();

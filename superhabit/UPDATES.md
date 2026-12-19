@@ -12,3 +12,8 @@ Paid App Store app by **Barbaris Maritime** (Created by Capt. George Barbaris). 
 ## Content rules
 - Third-party checklist text is our own wording ("what an independent inspector typically looks for"). No vetting company name, logo, questionnaire text or numbering. Disclaimer shown in app and in the PDF.
 - No company/fleet content: no Samios, no IMS form numbers, no ship names, no AI/API keys.
+
+## build 8 (19 Dec 2026)
+- Compass rose on home card; simple user guide (❓) in 5 languages; legal texts per language.
+- Full Job Order app embedded as-is in `jobs/` (from the web Job Orders), minus API-key/AI, video and third-party brand names. Jobs made in the app are copied there (with photos) by "📋 Full Job Order".
+- Photos only (no video buttons); multi-photo pick; faster photo shrink.
