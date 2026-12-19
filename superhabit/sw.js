@@ -1,4 +1,4 @@
-const CACHE="superhabit-v3";
+const CACHE="superhabit-v4";
 const FILES=["./","index.html","app.js","jobsx.js","legal.js","nav.js","lang.js","tr-fil.js","tr-ru.js","tr-uk.js","tpi.js","psc.js","manifest.webmanifest","icon-192.png","icon-512.png","apple-touch-icon.png"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith("superhabit-")&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
