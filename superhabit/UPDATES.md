@@ -17,3 +17,7 @@ Paid App Store app by **Barbaris Maritime** (Created by Capt. George Barbaris). 
 - Compass rose on home card; simple user guide (❓) in 5 languages; legal texts per language.
 - Full Job Order app embedded as-is in `jobs/` (from the web Job Orders), minus API-key/AI, video and third-party brand names. Jobs made in the app are copied there (with photos) by "📋 Full Job Order".
 - Photos only (no video buttons); multi-photo pick; faster photo shrink.
+
+## build 9 (19 Dec 2026)
+- Jobs tab, ➕ new job, findings → job: all open the embedded web Job Order directly (same form, camera, torch, burst, video → photos). Changes there flow back to reports/home counts (joPull).
+- Everywhere else a photo is added: 📸 live camera (torch, 1-5× zoom, photo after photo) + sheet with album (many) / 🎬 video → photos (camx.js).

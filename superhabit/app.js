@@ -128,7 +128,8 @@ function shrink(file,max=1280,q=.7){return new Promise((res,rej)=>{const u=URL.c
    c.toBlob(b=>{if(!b){res(c.toDataURL("image/jpeg",q));return}const r=new FileReader();r.onload=()=>{c.width=c.height=0;res(r.result)};r.onerror=()=>rej(new Error("img"));r.readAsDataURL(b)},"image/jpeg",q)};
   im.onerror=()=>{URL.revokeObjectURL(u);rej(new Error("img"))};im.src=u})}
 let phTarget=null;
-function pickPhoto(cam,target){phTarget=target;const i=cam?$("#fileCam"):$("#fileLib");i.value="";i.click()}
+function pickPhoto(cam,target){phTarget=target;const lib=()=>{phTarget=target;const i=$("#fileLib");i.value="";i.click()};
+  if(cam)camOpen(target,()=>{phTarget=target;const i=$("#fileCam");i.value="";i.click()});else photoSheet(target,lib)}
 async function onFiles(files){if(!phTarget||!files.length)return;const keys=[];let n=0;for(const fl of files){n++;if(files.length>1)toast(`⏳ ${n}/${files.length}`);await new Promise(r=>setTimeout(r,0));try{const d=await shrink(fl),k="p"+uid();await IDB.put(k,d);phCache[k]=d;keys.push(k)}catch(e){toast("Photo error")}}const tg=phTarget;phTarget=null;tg(keys)}
 $("#fileCam").onchange=e=>onFiles([...e.target.files]);$("#fileLib").onchange=e=>onFiles([...e.target.files]);
 function thumbs(keys,owner,field,label){return `<div class="ph">${(keys||[]).map((k,i)=>`<div class="th"><img data-k="${k}" alt=""><span class="lb">${label?label+" ":""}${i+1}</span><button class="x" data-act="phDel" data-owner="${owner}" data-field="${field}" data-k="${k}">✕</button></div>`).join("")}</div>`}
@@ -178,8 +179,8 @@ const repSub=v=>[S.set.company,v.name+(v.imo?" · IMO "+v.imo:""),fd(today()),S.
 async function busy(btn,fn){const tx=btn.textContent;btn.disabled=true;btn.textContent="⏳";try{await fn()}catch(e){console.error(e);toast("Error")}btn.disabled=false;btn.textContent=tx}
 
 /* ---------- UI state ---------- */
-const U={tab:location.hash==="#jobs"?"jobs":"home",insp:null,area:null,jf:"op",jph:"",jq:"",sTab:"ut",editUt:null,open:{}};
-function go(tab){U.tab=tab;U.insp=null;U.area=null;U.editUt=null;render();scrollTo(0,0)}
+const U={tab:"home",insp:null,area:null,jf:"op",jph:"",jq:"",sTab:"ut",editUt:null,open:{}};
+function go(tab){if(tab==="jobs"){joOpen(V());return}U.tab=tab;U.insp=null;U.area=null;U.editUt=null;render();scrollTo(0,0)}
 function render(){document.documentElement.lang=S.set.lang==="fil"?"tl":S.set.lang;const ls=$("#langSel");if(ls)ls.value=S.set.lang;
   document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t(e.dataset.t));
   document.querySelectorAll("#nav button").forEach(b=>b.classList.toggle("on",b.dataset.tab===U.tab));
@@ -193,7 +194,7 @@ function vHome(v){let h="";
   if(!S.vessels.length)h+=`<div class="card"><h2>⚓ ${t("welcome")}</h2><p>${t("welcomeTx")}</p><button class="btn p" data-act="vesselNew">➕ ${t("addVessel")}</button><button class="btn" style="margin-top:8px;width:100%" data-act="help">${HLP().btn}</button></div>`;
   else{h+=`<div class="card"><div class="row"><select id="vSel">${S.vessels.map(x=>`<option value="${x.id}"${x.id===S.cur?" selected":""}>${esc(x.name)}</option>`).join("")}</select>
     <button class="btn sm" style="flex:0" data-act="vesselEdit">✏️</button><button class="btn sm" style="flex:0" data-act="vesselNew">➕</button></div>`;
-    if(v){const op=v.jobs.filter(j=>!isDone(j)),ov=op.filter(j=>jStat(j)==="ov"),cd=v.certs.filter(c=>c.exp&&days(c.exp)<=90),rn=v.ut.filter(r=>utEval(v,r)?.status==="R");
+    if(v){const op=joItems(v).filter(j=>!isDone(j)),ov=op.filter(j=>jStat(j)==="ov"),cd=v.certs.filter(c=>c.exp&&days(c.exp)<=90),rn=v.ut.filter(r=>utEval(v,r)?.status==="R");
       h+=`<div class="kpis" style="margin-top:10px"><div class="kpi"><b>${op.length}</b>${t("openJobs")}</div><div class="kpi r"><b>${ov.length}</b>${t("overdue")}</div><div class="kpi s"><b>${cd.length}</b>${t("certsDue")}</div><div class="kpi r"><b>${rn.length}</b>${t("renew")}</div></div>`}
     h+=`</div><div class="card"><h2>${t("quick")}</h2><div class="row"><button class="btn p" data-act="inspNew" data-type="tp">🔍 ${t("newTp")}</button></div>
      <div class="row" style="margin-top:8px"><button class="btn" data-act="jobNew">🛠️ ${t("newJob")}</button><button class="btn" data-act="goUt">📏 ${t("newUt")}</button></div>${joBtn()}<div class="row" style="margin-top:8px"><button class="btn" data-act="help">${HLP().btn}</button></div></div>`+navCard()}
@@ -420,14 +421,14 @@ document.addEventListener("click",async e=>{const b=e.target.closest("[data-act]
   case"qToggle":U.open[id]=!U.open[id];render();break;
   case"qSet":{const ins=curIns();const r=ins.res[id]||(ins.res[id]={});r.s=r.s===b.dataset.v?null:b.dataset.v;save();const y=b.getBoundingClientRect().top;render();const el=document.getElementById("q-"+id);if(el)scrollBy(0,el.getBoundingClientRect().top-y+60);break}
   case"qPh":{const ins=curIns();pickPhoto(!!b.dataset.cam,keys=>{const r=ins.res[id]||(ins.res[id]={});r.ph=[...(r.ph||[]),...keys];const j=r.job&&v.jobs.find(x=>x.id===r.job);if(j)j.photos=[...j.photos,...keys];save();render();document.getElementById("q-"+id)?.scrollIntoView({block:"center"})});break}
-  case"qJob":{const ins=curIns();const j=jobFromFinding(v,ins,id);save();if(j)jobForm(j,false);render();break}
+  case"qJob":{const ins=curIns();let j=jobFromFinding(v,ins,id);if(!j){const r=ins.res[id];j=r&&r.job&&v.jobs.find(x=>x.id===r.job)}save();if(j)joOpen(v,"open=sh_"+j.id);break}
   case"inspAllJobs":{const ins=curIns();let c=0;tplOf(ins).forEach(a=>a.i.forEach(q=>{if(ins.res[q[0]]?.s==="f"&&jobFromFinding(v,ins,q[0]))c++}));save();render();toast(`+${c} job orders`);break}
   case"inspTxt":{const ins=curIns();shareText(inspText(v,ins),`${t(ins.type)} ${v.name}`);break}
   case"inspPdf":busy(b,()=>inspPdf(v,curIns()));break;
-  case"ownFinding":{const ins=curIns();const j=newJob(v,{src:"Own inspection",insp:ins.id,given:ins.date,area:id||"OTH"});save();jobForm(j,true);break}
+  case"ownFinding":{const ins=curIns();const j=newJob(v,{src:"Own inspection",insp:ins.id,given:ins.date,area:id||"OTH"});save();joOpen(v,"open=sh_"+j.id);break}
   case"joOpen":{joOpen(v);break}
-  case"jobNew":{if(!v)return;const j=newJob(v,{});save();jobForm(j,true);break}
-  case"jobEdit":{const j=v.jobs.find(x=>x.id===id);if(j)jobForm(j,false);break}
+  case"jobNew":{if(!v)return;joOpen(v,"new=1");break}
+  case"jobEdit":{const j=v.jobs.find(x=>x.id===id);if(j)joOpen(v,"open=sh_"+j.id);break}
   case"jPh":{const j=U.curJob;if(!j)return;const fld=b.dataset.f;U.jobDraft&&U.jobDraft();
     pickPhoto(!!b.dataset.cam,keys=>{j[fld]=[...j[fld],...keys];save();const box=fld==="photos"?$("#jPhB"):$("#jPhA");if(box){box.innerHTML=thumbs(j[fld],"j:"+j.id,fld,fld==="after"?"A":"");hydrate(box)}});break}
   case"phDel":{const [kind,oid]=b.dataset.owner.split(":"),k=b.dataset.k,fld=b.dataset.field;if(!confirm(t("del")+"?"))return;
@@ -489,4 +490,5 @@ document.addEventListener("visibilitychange",()=>{if(document.hidden&&U.jobDraft
 
 /* ---------- start ---------- */
 load();if(!S.cur&&S.vessels[0])S.cur=S.vessels[0].id;NAV.fix=S.set.fix||null;NAV.wx=S.set.wx||null;NAV.baro();render();if(!S.set.legalOk)legalShow(true);
+joPull().then(c=>{if(c)render()}).catch(()=>{});window.addEventListener("pageshow",e=>{if(e.persisted)joPull().then(c=>{if(c)render()}).catch(()=>{})});
 if("serviceWorker" in navigator&&location.protocol!=="file:")navigator.serviceWorker.register("sw.js").catch(()=>{});
