@@ -155,7 +155,7 @@ class Rep{constructor(title,sub){this.W=1240;this.H=1754;this.M=70;this.title=ti
     const cx=this.W-this.M-36,cy=55;g.beginPath();g.arc(cx,cy,38,0,7);g.strokeStyle="#fff";g.lineWidth=4;g.stroke();g.beginPath();g.arc(cx,cy,31,0,7);g.strokeStyle="#e63030";g.lineWidth=2;g.stroke();g.font=`bold 30px Georgia,serif`;const wb=g.measureText("B").width,wm=g.measureText("M").width,x0=cx-(wb+wm)/2;g.fillStyle="#e63030";g.fillText("B",x0,cy+11);g.fillStyle="#fff";g.fillText("M",x0+wb,cy+11);
     g.fillStyle="#fff";g.font=`bold 34px ${this.Fn}`;g.fillText(this.fit(this.title,this.W-2*this.M-100),this.M,52);
     g.font=`20px ${this.Fn}`;g.fillText(this.fit(this.sub,this.W-2*this.M-100),this.M,88);g.fillStyle="#8795a1";g.font=`16px ${this.Fn}`;
-    g.fillText(`Superintendent's Habit · Barbaris Maritime`,this.M,this.H-32);const pt=`${t("page")} ${this.pn}`;g.fillText(pt,this.W-this.M-g.measureText(pt).width,this.H-32);this.y=160}
+    g.fillText(`Superintendent's Habit · Barbaris Maritime`,this.M,this.H-32);g.font=`12px ${this.Fn}`;g.fillText(this.fit(LGL().short,this.W-2*this.M),this.M,this.H-12);g.font=`16px ${this.Fn}`;const pt=`${t("page")} ${this.pn}`;g.fillText(pt,this.W-this.M-g.measureText(pt).width,this.H-32);this.y=160}
   flush(){const d=this.c.toDataURL("image/jpeg",.72),b=atob(d.split(",")[1]),u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);this.pages.push(u);this.c=null}
   fit(s,mw){const g=this.g;s=String(s??"");if(g.measureText(s).width<=mw)return s;while(s&&g.measureText(s+"…").width>mw)s=s.slice(0,-1);return s+"…"}
   need(h){if(this.y+h>this.H-80)this.np()}
@@ -199,7 +199,7 @@ function vHome(v){let h="";
    <label>${t("phl")}<select id="setPhl">${[["num","phlNum"],["ba","phlBa"],["none","phlNone"]].map(([k,l])=>`<option value="${k}"${(S.set.phl||"num")===k?" selected":""}>${t(l)}</option>`).join("")}</select></label>
    <div class="row" style="margin-top:10px"><button class="btn" data-act="backup">💾 ${t("backup")}</button><button class="btn" data-act="restore">📂 ${t("restore")}</button></div>
    <p class="note">${t("photosLowRes")}</p></div>
-   <div class="card"><div class="row" style="align-items:center;flex-wrap:nowrap"><div style="flex:0">${BM_SVG.replace(/width="30" height="30"/,'width="56" height="56"')}</div><h2 style="margin:0">${t("about")} · Barbaris Maritime</h2></div><p style="margin:0 0 6px">${t("aboutTx")}</p><p class="note" style="margin:0">${t("tpNote")}</p></div>
+   <div class="card"><div class="row" style="align-items:center;flex-wrap:nowrap"><div style="flex:0">${BM_SVG.replace(/width="30" height="30"/,'width="56" height="56"')}</div><h2 style="margin:0">${t("about")} · Barbaris Maritime</h2></div><p style="margin:0 0 6px">${t("aboutTx")}</p><p class="note" style="margin:0">${t("tpNote")}</p><p class="motto">«${esc(MOTTO[S.set.lang]||MOTTO.en)}»</p><button class="btn" style="width:100%" data-act="legal">${LGL().btn}</button><p class="note" style="margin:8px 0 0">${esc(LGL().short)}</p></div>
    <div class="foot">Superintendent's Habit ${VER} · © 2026 Barbaris Maritime · Created by Capt. George Barbaris</div>`;return h}
 function vesselForm(v){const isNew=!v;v=v||newVessel({});
   modal(isNew?t("addVessel"):t("editVessel"),`<label>${t("name")}<input id="vName" value="${esc(v.name)}"></label>
@@ -215,7 +215,7 @@ function vesselForm(v){const isNew=!v;v=v||newVessel({});
 /* ---------- modal ---------- */
 function modal(title,html){closeModal();const m=document.createElement("div");m.className="modal";m.id="modal";m.innerHTML=`<div class="sheet"><div class="hd"><h2>${esc(title)}</h2><button class="btn sm" data-act="closeModal">✕</button></div>${html}</div>`;
   m.addEventListener("click",e=>{if(e.target===m)closeModal()});document.body.appendChild(m);hydrate(m)}
-function closeModal(){const m=$("#modal");if(m)m.remove();const j=U.curJob;if(typeof MR!=="undefined"&&MR)try{MR.stop()}catch(e){}if(j&&U.curJobNew&&!j.title&&!j.desc&&!j.photos.length&&!j.after.length&&!(j.voice||[]).length){const v=V();v.jobs=v.jobs.filter(x=>x!==j);if(v.jn===j.no)v.jn--;save();render()}U.curJob=null;U.curJobNew=false}
+function closeModal(){const m=$("#modal");if(m)m.remove();if(!S.set.legalOk){setTimeout(()=>{if(!$("#modal")&&!S.set.legalOk)legalShow(true)},0)}const j=U.curJob;if(typeof MR!=="undefined"&&MR)try{MR.stop()}catch(e){}if(j&&U.curJobNew&&!j.title&&!j.desc&&!j.photos.length&&!j.after.length&&!(j.voice||[]).length){const v=V();v.jobs=v.jobs.filter(x=>x!==j);if(v.jn===j.no)v.jn--;save();render()}U.curJob=null;U.curJobNew=false}
 
 /* ---------- INSPECTIONS ---------- */
 const tplOf=ins=>ins.type==="psc"?PSC:ins.type==="tp"?TPI.filter(a=>(a.a!=="GRN"||ins.grain)&&(a.a!=="CRN"||ins.geared)):[];
@@ -406,7 +406,7 @@ document.addEventListener("click",async e=>{const b=e.target.closest("[data-act]
   switch(act){
   case"closeModal":closeModal();U.jobDraft=null;break;
   case"vesselNew":vesselForm(null);break;case"vesselEdit":vesselForm(v);break;
-  case"backup":busy(b,backup);break;case"restore":$("#fileJson").value="";$("#fileJson").click();break;
+  case"legal":legalShow(false);break;case"legalAccept":S.set.legalOk="1.0";save();closeModal();render();break;case"backup":busy(b,backup);break;case"restore":$("#fileJson").value="";$("#fileJson").click();break;
   case"goUt":U.tab="steel";U.sTab="ut";U.editUt=null;render();break;
   case"inspNew":inspForm(b.dataset.type);break;
   case"inspOpen":U.insp=id;U.area=null;render();scrollTo(0,0);break;
@@ -479,10 +479,10 @@ document.addEventListener("input",e=>{const el=e.target,v=V();
   else if(lv==="sti"){const it=v.steel.items.find(x=>x.id===el.dataset.id);it[el.dataset.k]=el.value;save();const x=document.getElementById("sti-"+it.id);if(x)x.textContent=`≈ ${f(unitKg(it,v.steel.dens)*(n(it.qty)||1),1)} kg`;$("#stTot").innerHTML=steelTotHtml(v,steelTot(v))}});
 document.addEventListener("change",e=>{const el=e.target;if(el.id==="vSel"){S.cur=el.value;U.insp=null;U.area=null;save();render()}if(el.id==="uMin"){V().useMin=el.checked;save();render()}if(el.id==="setPhl"){S.set.phl=el.value;save()}if(el.id==="jphSel"){U.jph=el.value;render()}});
 function bindLive(){if($("#uRes"))utLive()}
-$("#langSel").innerHTML=LANGS.map(([k,l])=>`<option value="${k}">${l}</option>`).join("");$("#langSel").onchange=e=>{S.set.lang=e.target.value;save();render()};
+$("#langSel").innerHTML=LANGS.map(([k,l])=>`<option value="${k}">${l}</option>`).join("");$("#langSel").onchange=e=>{S.set.lang=e.target.value;save();render();if(!S.set.legalOk)legalShow(true)};
 document.querySelectorAll("#nav button").forEach(b=>b.onclick=()=>go(b.dataset.tab));
 document.addEventListener("visibilitychange",()=>{if(document.hidden&&U.jobDraft)U.jobDraft()});
 
 /* ---------- start ---------- */
-load();if(!S.cur&&S.vessels[0])S.cur=S.vessels[0].id;render();
+load();if(!S.cur&&S.vessels[0])S.cur=S.vessels[0].id;render();if(!S.set.legalOk)legalShow(true);
 if("serviceWorker" in navigator&&location.protocol!=="file:")navigator.serviceWorker.register("sw.js").catch(()=>{});
