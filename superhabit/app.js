@@ -112,7 +112,7 @@ const AREAS=[["BRG","🧭","Bridge","Γέφυρα",["ECDIS/Radar/GMDSS working, 
  ["DOC","📁","Documents & certificates","Έγγραφα & πιστοποιητικά",["Certificates validity & surveys due","Class conditions / memoranda, PSC deficiencies","Crew certificates, drills, PMS overdue"]],
  ["OTH","📌","Other","Άλλο",[]]];
 const AN=a=>{const x=AREAS.find(r=>r[0]===a)||AREAS[AREAS.length-1];const lx=L[LG()]&&L[LG()].area;return x[1]+" "+(LG()==="el"?x[3]:(lx&&lx[x[0]])||x[2])};
-const AREA_MAP={DOC:"DOC",BRG:"BRG",RAD:"BRG",ISM:"DOC",LSA:"LSA",FFE:"LSA",ACS:"DECK",DECK:"FWD",HULL:"HULL",HOLD:"HOLD",CRN:"CRN",CGO:"HOLD",GRN:"HOLD",ER:"ER",STG:"STG",POL:"ER",ACC:"ACC",P1:"DOC",P2:"LSA",P3:"BRG",P4:"ER",P5:"DECK"};
+const AREA_MAP={OT:"DECK",CH:"DECK",CT:"HOLD",LP:"DECK",LN:"DECK",PX:"ACC",OS:"DECK",GC:"HOLD",P6:"DOC",P7:"ACC",P8:"ER",P9:"HULL",P10:"DOC",P11:"DECK",PT:"DECK",DOC:"DOC",BRG:"BRG",RAD:"BRG",ISM:"DOC",LSA:"LSA",FFE:"LSA",ACS:"DECK",DECK:"FWD",HULL:"HULL",HOLD:"HOLD",CRN:"CRN",CGO:"HOLD",GRN:"HOLD",ER:"ER",STG:"STG",POL:"ER",ACC:"ACC",P1:"DOC",P2:"LSA",P3:"BRG",P4:"ER",P5:"DECK"};
 const PHASES=["Yard / DD","After yard","At sea","Next port","Next DD"];
 const PRIOS=["High","Normal","Low"],STATS=["Open","In progress","Done","Verified"];
 const RESPS=["Ship's crew","Yard","Maker / service","Office","Contractor"];
@@ -184,7 +184,7 @@ function go(tab){if(tab==="jobs"){joOpen(V());return}U.tab=tab;U.insp=null;U.are
 function render(){document.documentElement.lang=S.set.lang==="fil"?"tl":S.set.lang;const ls=$("#langSel");if(ls)ls.value=S.set.lang;
   document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t(e.dataset.t));
   document.querySelectorAll("#nav button").forEach(b=>b.classList.toggle("on",b.dataset.tab===U.tab));
-  const v=V();$("#hLogo").innerHTML=BM_SVG;$("#hTitle").innerHTML=`${v?esc(v.name):"Superintendent's Habit"}<small>${v?esc([v.imo&&"IMO "+v.imo,t(v.type),v.flag].filter(Boolean).join(" · ")):"Barbaris Maritime"}</small>`;
+  const v=V();$("#hLogo").innerHTML=BM_SVG;$("#hTitle").innerHTML=`${v?esc(v.name):"Superintendent's Habit"}<small>${v?esc([v.imo&&"IMO "+v.imo,vtName(v.type),v.flag].filter(Boolean).join(" · ")):"Barbaris Maritime"}</small>`;
   const view=$("#view");
   if(!v&&U.tab!=="home"){view.innerHTML=`<div class="card">${t("noVessel")}</div>`;return}
   view.innerHTML=({home:vHome,insp:vInsp,jobs:vJobs,steel:vSteel,certs:vCerts}[U.tab])(v);hydrate(view);bindLive()}
@@ -207,7 +207,7 @@ function vHome(v){let h="";
    <div class="foot">Superintendent's Habit ${VER} · © 2026 Barbaris Maritime · Created by Capt. George Barbaris</div>`;return h}
 function vesselForm(v){const isNew=!v;v=v||newVessel({});
   modal(isNew?t("addVessel"):t("editVessel"),`<label>${t("name")}<input id="vName" value="${esc(v.name)}"></label>
-   <div class="grid2"><label>${t("imo")}<input id="vImo" inputmode="numeric" value="${esc(v.imo)}"></label><label>${t("type")}<select id="vType">${["bulk","tanker","general"].map(x=>`<option value="${x}"${v.type===x?" selected":""}>${t(x)}</option>`).join("")}</select></label>
+   <div class="grid2"><label>${t("imo")}<input id="vImo" inputmode="numeric" value="${esc(v.imo)}"></label><label>${t("type")}<select id="vType">${VTYPES.map(r=>r[0]).map(x=>`<option value="${x}"${v.type===x?" selected":""}>${esc(vtName(x))}</option>`).join("")}</select></label>
    <label>${t("flag")}<input id="vFlag" value="${esc(v.flag)}"></label><label>${t("cls")}<input id="vCls" value="${esc(v.cls)}"></label>
    <label>${t("built")}<input id="vBuilt" inputmode="numeric" value="${esc(v.built)}"></label><label>${t("dwt")}<input id="vDwt" inputmode="numeric" value="${esc(v.dwt)}"></label></div>
    <div class="row" style="margin-top:12px"><button class="btn p" id="vSave">${t("save")}</button>${isNew?"":`<button class="btn d" id="vDel" style="flex:0">${t("del")}</button>`}</div>`);
@@ -222,7 +222,9 @@ function modal(title,html){closeModal();const m=document.createElement("div");m.
 function closeModal(){const m=$("#modal");if(m)m.remove();if(!S.set.legalOk){setTimeout(()=>{if(!$("#modal")&&!S.set.legalOk)legalShow(true)},0)}const j=U.curJob;if(typeof MR!=="undefined"&&MR)try{MR.stop()}catch(e){}if(j&&U.curJobNew&&!j.title&&!j.desc&&!j.photos.length&&!j.after.length&&!(j.voice||[]).length){const v=V();v.jobs=v.jobs.filter(x=>x!==j);if(v.jn===j.no)v.jn--;save();render()}U.curJob=null;U.curJobNew=false}
 
 /* ---------- INSPECTIONS ---------- */
-const tplOf=ins=>ins.type==="psc"?PSC:ins.type==="tp"?TPI.filter(a=>(a.a!=="GRN"||ins.grain)&&(a.a!=="CRN"||ins.geared)):[];
+const insVt=ins=>ins.vt||(V()||{}).type||"bulk";
+const tplOf=ins=>{const vt=insVt(ins);if(ins.type==="psc"){const px=PSX[vt==="tanker"?"tanker":vt]||[];return [...PSC,...PSC2,...(px.length?[Object.assign({},PSX_AREA,{i:px})]:[])]}
+  if(ins.type==="tp"){const sk=TP_BASE_SKIP[vt]||[];const si=TP_ITEM_SKIP[vt]||[];return TPI.filter(a=>!sk.includes(a.a)&&(a.a!=="GRN"||ins.grain)&&(a.a!=="CRN"||ins.geared)).map(a=>si.length?Object.assign({},a,{i:a.i.filter(q=>!si.includes(q[0]))}):a).concat(TPX[vt]||[])}return[]};
 function inspStats(ins){let tot=0,dn=0,fi=0;tplOf(ins).forEach(a=>a.i.forEach(q=>{tot++;const r=ins.res[q[0]];if(r&&r.s){dn++;if(r.s==="f")fi++}}));
   if(ins.type==="own"){fi=V().jobs.filter(j=>j.insp===ins.id).length}return{tot,dn,fi}}
 function vInsp(v){if(U.insp){const ins=v.insps.find(i=>i.id===U.insp);if(ins)return U.area?vArea(v,ins):vInspOne(v,ins);U.insp=null}
@@ -236,7 +238,7 @@ function inspForm(type){const v=V();modal(t("newInsp"),`<label>${t("itype")}<sel
   <label style="display:flex;gap:8px;align-items:center;font-size:14px;color:var(--ink)"><input type="checkbox" id="iGrain" style="width:auto"${v.type==="bulk"?" checked":""}> ${t("grain")}</label></div>
   <p class="note">${t("tpNote")}</p><button class="btn p" id="iGo" style="width:100%;margin-top:6px">${t("start")}</button>`);
   const sync=()=>$("#iOpts").classList.toggle("hidden",$("#iType").value!=="tp");$("#iType").onchange=sync;sync();
-  $("#iGo").onclick=()=>{const ins={id:uid(),type:$("#iType").value,date:$("#iDate").value||today(),port:$("#iPort").value.trim(),by:$("#iBy").value.trim(),geared:$("#iGeared").checked,grain:$("#iGrain").checked,res:{},fix:NAV.stamp()};if(ins.fix.lat==null)NAV.auto(st=>{if(st&&st.lat!=null){ins.fix=st;save()}});
+  $("#iGo").onclick=()=>{const ins={id:uid(),vt:(V()||{}).type||"bulk",type:$("#iType").value,date:$("#iDate").value||today(),port:$("#iPort").value.trim(),by:$("#iBy").value.trim(),geared:$("#iGeared").checked,grain:$("#iGrain").checked,res:{},fix:NAV.stamp()};if(ins.fix.lat==null)NAV.auto(st=>{if(st&&st.lat!=null){ins.fix=st;save()}});
     v.insps.push(ins);save();closeModal();U.tab="insp";U.insp=ins.id;U.area=null;render();scrollTo(0,0)}}
 function vInspOne(v,ins){const s=inspStats(ins);
   let h=`<div class="card"><button class="btn sm" data-act="inspBack">← ${t("inspections")}</button><h2 style="margin-top:8px">${esc(t(ins.type))}</h2>
@@ -387,7 +389,7 @@ const cStat=c=>{const d=days(c.exp);return d==null?"n":d<0?"x":d<=30?"r":d<=90?"
 const cBadge=c=>{const s=cStat(c),d=days(c.exp);return s==="n"?`<span class="badge b-n">${t("noDate")}</span>`:s==="x"?`<span class="badge b-r">${t("expired")}</span>`:`<span class="badge ${s==="ok"?"b-ok":s==="s"?"b-s":"b-r"}">${d} d</span>`};
 function vCerts(v){const L=[...v.certs].sort((a,b)=>(a.exp||"9999")<(b.exp||"9999")?-1:1);
   return `<div class="card"><div class="row"><h2 style="margin:0">${t("certs")}</h2><button class="btn p" style="flex:0" data-act="certNew">➕</button></div>
-   ${!v.certs.length?`<button class="btn" style="width:100%;margin-top:10px" data-act="certTpl">📋 ${t("loadTpl")} (${t(v.type)})</button>`:""}
+   ${!v.certs.length?`<button class="btn" style="width:100%;margin-top:10px" data-act="certTpl">📋 ${t("loadTpl")} (${vtName(v.type)})</button>`:""}
    <div class="row" style="margin-top:8px"><button class="btn sm" data-act="certShare">${t("shareDue")}</button><button class="btn sm" data-act="certPdf">${t("pdfCerts")}</button><button class="btn sm" data-act="certCsv">${t("csv")}</button></div></div>
    <div class="card list">${L.map(c=>`<div class="it" data-act="certEdit" data-id="${c.id}"><div style="flex:1"><div class="t">${esc(c.name)}</div><div class="m">${t("expires")} ${fd(c.exp)}${c.ann?` · ${t("annual")} ${fd(c.ann)}`:""}${c.note?" · "+esc(c.note):""}</div></div>${cBadge(c)}</div>`).join("")||`<p class="note">${t("empty")}</p>`}</div>`}
 function certForm(c,isNew){const v=V();modal(isNew?t("addCert"):c.name,`<label>${t("name")}<input id="cN" value="${esc(c.name)}"></label><div class="grid2"><label>${t("issued")}<input id="cI" type="date" value="${esc(c.iss||"")}"></label><label>${t("expires")}<input id="cE" type="date" value="${esc(c.exp||"")}"></label></div>
@@ -463,7 +465,7 @@ document.addEventListener("click",async e=>{const b=e.target.closest("[data-act]
   case"stDel":v.steel.items=v.steel.items.filter(x=>x.id!==id);save();render();break;
   case"stCsv":{const rows=[["#","Type","Description","Dimensions","Qty","kg","Yard kg"]];v.steel.items.forEach((it,i)=>rows.push([i+1,STYPES[it.type][0],it.desc||"",STYPES[it.type][1].map(([k])=>k+"="+(it[k]||"")).join(" "),it.qty||1,f(unitKg(it,v.steel.dens)*(n(it.qty)||1),1),it.yard??""]));shareFile(csvBlob(rows),fname(`${v.name}_steel.csv`));break}
   case"stTxt":{const T=steelTot(v);let s=`STEEL RENEWAL — ${v.name}\nDensity ${v.steel.dens} t/m³ · allowance ${v.steel.allow}%\n`;v.steel.items.forEach((it,i)=>s+=`${i+1}. ${STYPES[it.type][0]} ${it.desc||""} × ${it.qty||1} = ${f(unitKg(it,v.steel.dens)*(n(it.qty)||1),1)} kg${it.yard?` (yard ${it.yard} kg)`:""}\n`);s+=`\n${$("#stTot").innerText}`;shareText(s,"Steel "+v.name);break}
-  case"certTpl":{const names=[...CERT_TPL.common,...(CERT_TPL[v.type]||[])];names.forEach(nm=>v.certs.push({id:uid(),name:nm,iss:"",exp:"",ann:"",note:""}));save();render();break}
+  case"certTpl":{const names=[...new Set([...CERT_TPL.common,...(CERT_TPL[v.type==="chem"?"tanker":v.type]||[]),...(CERT_X[v.type]||[])])];names.forEach(nm=>v.certs.push({id:uid(),name:nm,iss:"",exp:"",ann:"",note:""}));save();render();break}
   case"certNew":certForm({id:uid(),name:"",iss:"",exp:"",ann:"",note:""},true);break;
   case"certEdit":{const c=v.certs.find(x=>x.id===id);if(c)certForm(c,false);break}
   case"certShare":{const L=v.certs.filter(c=>c.exp&&days(c.exp)<=90).sort((a,b)=>a.exp<b.exp?-1:1);let s=`CERTIFICATES DUE ≤90 DAYS — ${v.name} — ${fd(today())}\n`;L.forEach(c=>s+=`\n• ${c.name}: ${fd(c.exp)} (${days(c.exp)<0?"EXPIRED":days(c.exp)+" d"})`);if(!L.length)s+="\nNone.";shareText(s,"Certificates "+v.name);break}

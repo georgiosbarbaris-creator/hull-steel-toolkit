@@ -21,3 +21,7 @@ Paid App Store app by **Barbaris Maritime** (Created by Capt. George Barbaris). 
 ## build 9 (19 Dec 2026)
 - Jobs tab, ➕ new job, findings → job: all open the embedded web Job Order directly (same form, camera, torch, burst, video → photos). Changes there flow back to reports/home counts (joPull).
 - Everywhere else a photo is added: 📸 live camera (torch, 1-5× zoom, photo after photo) + sheet with album (many) / 🎬 video → photos (camx.js).
+
+## build 10 (19 Dec 2026)
+- 9 ship types (types.js): bulk, general, oil/product tanker, chemical, container, LPG, LNG, passenger/Ro-Pax, offshore. Type modules for the third-party pre-inspection (bulk-only sections/items hidden for other types), certificates per type.
+- Full PSC: ISM/ISPS & crew, MLC, MARPOL I–VI, structure & machinery safety, detention-risk quick check, 2026 focus (CIC cargo securing 1 Sep–30 Nov 2026, new 2026 SOLAS items), plus type items. Translations FIL/RU/UK in tr-types.js.
