@@ -2,6 +2,7 @@
    Offline. All data stays on this device (localStorage + IndexedDB for photos). */
 "use strict";
 const VER="1.0";
+const BM_SVG=`<svg viewBox="0 0 64 64" width="30" height="30" aria-label="Barbaris Maritime"><circle cx="32" cy="32" r="30" fill="#0f2d4a" stroke="#fff" stroke-width="3"/><circle cx="32" cy="32" r="24" fill="none" stroke="#d62828" stroke-width="1.5"/><text x="32" y="41" text-anchor="middle" font-family="Georgia,serif" font-size="24" font-weight="700"><tspan fill="#e63030">B</tspan><tspan fill="#fff">M</tspan></text></svg>`;
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const n=v=>{const x=parseFloat(String(v??"").replace(",","."));return isFinite(x)?x:0};
@@ -37,7 +38,10 @@ pdfUt:"📄 UT report",items:"Items",addItem:"Add item",price:"Owners' price / t
 certs:"Certificates",loadTpl:"Load certificate list",addCert:"Add certificate",issued:"Issued",expires:"Expires",annual:"Next annual / window",expired:"Expired",noDate:"No date",shareDue:"📤 Share due list",pdfCerts:"📄 PDF",
 saved:"Saved",restored:"Restored",photosLowRes:"Photos are saved in low resolution to keep reports small.",ofItems:"items",resultOk:"Within limits — no action.",resultS:"Substantial corrosion — keep, monitor at next surveys, add readings around.",resultR:"Exceeds allowable — crop & renew. Mark the extent and enter L × W.",
 mean:"mean",min:"min",margin:"margin",kg:"kg",total:"Total",perVessel:"Per vessel",page:"Page",selectVessel:"Select vessel",noVessel:"Add a vessel first.",
-jobFromInsp:"Created from inspection",empty:"Nothing here yet.",areaOther:"Other"
+jobFromInsp:"Created from inspection",empty:"Nothing here yet.",areaOther:"Other",
+quickLbl:"Quick label (action · item · location)",voice:"Voice notes",record:"Record",stop:"Stop",noMic:"Microphone not available — allow it in Settings",vidPhotos:"Video → photos",every:"One photo every",phase:"When",remind:"📅 Reminder",zip:"🗜️ Photos ZIP",shareJobs:"📤 Send job list",importJobs:"📥 Import job list",
+phl:"Photo labels in reports",phlNum:"Number only",phlBa:"BEFORE / AFTER",phlNone:"None",walkTx:"Walk round area by area. Tap ➕ to write a finding there; it becomes a job order.",addHere:"➕ Finding here",soon:"In 7 days",high:"High",phaseAll:"All phases",
+"Yard / DD":"Yard / DD","After yard":"After yard","At sea":"At sea","Next port":"Next port","Next DD":"Next DD"
 },el:{
 tHome:"Πλοίο",tInsp:"Επιθεώρηση",tJobs:"Εργασίες",tSteel:"Λαμαρίνες",tCerts:"Πιστοπ.",
 welcome:"Καλώς ήρθες",welcomeTx:"Το γραφείο τσέπης για επιθεωρήσεις, job orders, hull steel και certificates. Δουλεύει offline, τα δεδομένα μένουν στο κινητό.",
@@ -63,16 +67,24 @@ pdfUt:"📄 UT αναφορά",items:"Τεμάχια",addItem:"Προσθήκη"
 certs:"Πιστοποιητικά",loadTpl:"Φόρτωσε λίστα πιστοποιητικών",addCert:"Νέο πιστοποιητικό",issued:"Έκδοση",expires:"Λήξη",annual:"Επόμενο annual / παράθυρο",expired:"Έληξε",noDate:"Χωρίς ημ/νία",shareDue:"📤 Λίστα λήξεων",pdfCerts:"📄 PDF",
 saved:"Αποθηκεύτηκε",restored:"Επαναφέρθηκε",photosLowRes:"Οι φωτογραφίες αποθηκεύονται σε χαμηλή ανάλυση για μικρές αναφορές.",ofItems:"θέματα",resultOk:"Εντός ορίων — καμία ενέργεια.",resultS:"Substantial corrosion — δεν κόβεται, παρακολούθηση στα επόμενα surveys, πύκνωσε τα readings.",resultR:"Πάνω από το allowable — crop & renew. Οριοθέτησε και βάλε Μ × Π.",
 mean:"μέσος",min:"ελάχ.",margin:"περιθώριο",kg:"kg",total:"Σύνολο",perVessel:"Ανά πλοίο",page:"Σελίδα",selectVessel:"Επιλογή πλοίου",noVessel:"Πρόσθεσε πρώτα πλοίο.",
-jobFromInsp:"Από επιθεώρηση",empty:"Τίποτα ακόμα.",areaOther:"Άλλο"
+jobFromInsp:"Από επιθεώρηση",empty:"Τίποτα ακόμα.",areaOther:"Άλλο",
+quickLbl:"Γρήγορη ετικέτα (ενέργεια · αντικείμενο · θέση)",voice:"Φωνητικές σημειώσεις",record:"Ηχογράφηση",stop:"Τέλος",noMic:"Δεν υπάρχει μικρόφωνο — επίτρεψέ το στις Ρυθμίσεις",vidPhotos:"Βίντεο → φωτογραφίες",every:"Μία φωτο κάθε",phase:"Πότε",remind:"📅 Υπενθύμιση",zip:"🗜️ ZIP φωτο",shareJobs:"📤 Αποστολή λίστας",importJobs:"📥 Εισαγωγή λίστας",
+phl:"Ετικέτες φωτο στις αναφορές",phlNum:"Μόνο αριθμός",phlBa:"BEFORE / AFTER",phlNone:"Καμία",walkTx:"Γύρισε το πλοίο χώρο-χώρο. Πάτα ➕ για finding εκεί· γίνεται job order.",addHere:"➕ Finding εδώ",soon:"Σε 7 ημέρες",high:"Υψηλή",phaseAll:"Όλες οι φάσεις",
+"Yard / DD":"Ναυπηγείο / DD","After yard":"Μετά το ναυπηγείο","At sea":"Στη θάλασσα","Next port":"Επόμενο λιμάνι","Next DD":"Επόμενο DD"
 }};
+Object.assign(L,typeof LX!=="undefined"?LX:{});
 let S;
+const LG=()=>(S&&S.set.lang)||"en";
+const TRL=()=>(window.TRX||{})[LG()]||{};
+const qT=q=>LG()==="en"?q[2]:LG()==="el"?q[3]:(TRL()[q[0]]||q[2]);
+const aT=a=>LG()==="en"?a.en:LG()==="el"?a.el:(TRL()["@"+a.a]||a.en);
 const t=k=>{const d=L[(S&&S.set.lang)||"en"];return d[k]??L.en[k]??k};
 const EL=()=>S.set.lang==="el";
 
 /* ---------- storage ---------- */
 const KEY="superhabit-v1";
 function load(){try{S=JSON.parse(localStorage.getItem(KEY)||"null")}catch(e){S=null}
-  if(!S)S={set:{lang:(navigator.language||"").startsWith("el")?"el":"en",company:"",me:""},vessels:[],cur:null};}
+  if(!S){const nl=(navigator.language||"en").toLowerCase(),dl=nl.startsWith("fil")||nl.startsWith("tl")?"fil":({el:"el",ru:"ru",uk:"uk"}[nl.slice(0,2)]||"en");S={set:{lang:dl,company:"",me:""},vessels:[],cur:null}}}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){toast("Storage full")}}
 const IDB={db:null,open(){return this.db?Promise.resolve(this.db):new Promise((res,rej)=>{const r=indexedDB.open("superhabit",1);r.onupgradeneeded=()=>r.result.createObjectStore("ph");r.onsuccess=()=>{this.db=r.result;res(this.db)};r.onerror=()=>rej(r.error)})},
  tx(m,fn){return this.open().then(db=>new Promise((res,rej)=>{const x=db.transaction("ph",m),s=x.objectStore("ph"),r=fn(s);x.oncomplete=()=>res(r&&r.result);x.onerror=()=>rej(x.error)}))},
@@ -85,9 +97,23 @@ async function phGet(k){if(phCache[k])return phCache[k];const d=await IDB.get(k)
 function toast(m){const e=$("#toast");e.textContent=m;e.classList.add("on");clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove("on"),1800)}
 const V=()=>S.vessels.find(v=>v.id===S.cur)||null;
 function newVessel(o){return Object.assign({id:uid(),name:"",imo:"",type:"bulk",flag:"",cls:"",built:"",dwt:"",jobs:[],jn:0,insps:[],ut:[],useMin:false,limits:Object.fromEntries(CATS.map(c=>[c[0],c[2]])),steel:{items:[],price:"",yprice:"",cur:"USD",dens:7.85,allow:5},certs:[]},o)}
-const AREAS=[["BRG","🧭","Bridge","Γέφυρα"],["DECK","⚓","Deck & mooring","Κατάστρωμα"],["HOLD","🟫","Hatch covers & holds","Hatch covers & holds"],["ER","⚙️","Engine room","Μηχανοστάσιο"],["ACC","🛏️","Accommodation","Ενδιαίτηση"],["LSA","🛟","LSA / FFE","LSA / FFE"],["HULL","🚢","Hull & structure","Γάστρα & δομή"],["STEEL","📏","Steel renewal","Ανανέωση λαμαρίνας"],["DOC","📁","Documents","Έγγραφα"],["OTH","📌","Other","Άλλο"]];
-const AN=a=>{const x=AREAS.find(r=>r[0]===a)||AREAS[AREAS.length-1];return x[1]+" "+(EL()?x[3]:x[2])};
-const AREA_MAP={DOC:"DOC",BRG:"BRG",RAD:"BRG",ISM:"DOC",LSA:"LSA",FFE:"LSA",ACS:"DECK",DECK:"DECK",HULL:"HULL",HOLD:"HOLD",CRN:"HOLD",CGO:"HOLD",GRN:"HOLD",ER:"ER",STG:"ER",POL:"ER",ACC:"ACC",P1:"DOC",P2:"LSA",P3:"BRG",P4:"ER",P5:"DECK"};
+const AREAS=[["BRG","🧭","Bridge","Γέφυρα",["ECDIS/Radar/GMDSS working, alarms, BNWAS","Charts & publications updated, permits","Navigation lights, signal lamp, whistle","Emergency steering comms, VDR, SSAS"]],
+ ["ACC","🛏️","Accommodation & galley","Ενδιαίτηση & μαγειρείο",["Fire doors close, self-closing","Galley: hood/filters clean, fire blanket, deep fryer","Hospital, provisions temps, hygiene","Escape routes clear, emergency lights"]],
+ ["LSA","🛟","LSA / FFE","LSA / FFE",["Lifeboats/rescue boat: engine, falls, hooks, release gear","Liferafts + HRU dates, embarkation ladders","Lifebuoys/lights/smoke, EEBDs, BA sets & air","Fire hoses/nozzles, extinguishers dates, fire dampers"]],
+ ["FWD","⚓","Forecastle & mooring fwd","Πρόσταλο & πρόσδεση πλώρη",["Windlass/brakes, chain stoppers, anchor marks","Mooring winches, ropes/tails condition","Fairleads/rollers free, pedestal bollards","Bosun store, paint locker fire protection, sounding pipes"]],
+ ["DECK","🚢","Main deck P/S","Κύριο κατάστρωμα",["Air vents/flaps, sounding pipe caps, closing devices","Deck corrosion, handrails, walkways, pilot ladder","Fire line/hydrants, valves, deck lighting","Oil spill kit, scuppers plugged, save-alls"]],
+ ["HOLD","📦","Holds & hatch covers","Αμπάρια & hatch covers",["Hatch cover rubbers/compression bars, cleats, drains","Hold ladders, frames, bilge wells, sounding","Hatch cover hydraulics, leaks","Coating / steel damage, ventilators"]],
+ ["CRN","🏗️","Cranes","Γερανοί",["Wires & sheaves, limit switches, brakes","Hydraulic leaks, cabin, emergency stop","SWL marks, test certificates, grab"]],
+ ["AFT","⚓","Poop deck & mooring aft","Πρύμνη & πρόσδεση πρύμα",["Mooring winches/brakes, ropes","Emergency towing arrangement","Provision crane, garbage store & segregation","Rescue boat area, liferaft aft"]],
+ ["ER","⚙️","Engine room","Μηχανοστάσιο",["Main engine/generators leaks, insulation, hot surfaces","OWS/15ppm, sludge/bilge, oil record","Fire: quick-closing valves, fixed system, ER fire pump","Purifier room, workshop, fuel leaks"]],
+ ["STG","🔧","Steering gear & emergency","Πηδάλιο & έκτακτα",["Steering gear: oil, alarms, emergency instructions & comms","Emergency generator: start/test, fuel, auto start","Emergency fire pump, CO2 room, foam"]],
+ ["HULL","🌊","Hull & tanks","Γάστρα & δεξαμενές",["Hull/draught marks, load line, rudder/propeller (DD)","Ballast tanks, BWTS operation & records","Manholes, tank vents, coatings"]],
+ ["STEEL","📏","Steel renewal","Ανανέωση λαμαρίνας",[]],
+ ["DOC","📁","Documents & certificates","Έγγραφα & πιστοποιητικά",["Certificates validity & surveys due","Class conditions / memoranda, PSC deficiencies","Crew certificates, drills, PMS overdue"]],
+ ["OTH","📌","Other","Άλλο",[]]];
+const AN=a=>{const x=AREAS.find(r=>r[0]===a)||AREAS[AREAS.length-1];const lx=L[LG()]&&L[LG()].area;return x[1]+" "+(LG()==="el"?x[3]:(lx&&lx[x[0]])||x[2])};
+const AREA_MAP={DOC:"DOC",BRG:"BRG",RAD:"BRG",ISM:"DOC",LSA:"LSA",FFE:"LSA",ACS:"DECK",DECK:"FWD",HULL:"HULL",HOLD:"HOLD",CRN:"CRN",CGO:"HOLD",GRN:"HOLD",ER:"ER",STG:"STG",POL:"ER",ACC:"ACC",P1:"DOC",P2:"LSA",P3:"BRG",P4:"ER",P5:"DECK"};
+const PHASES=["Yard / DD","After yard","At sea","Next port","Next DD"];
 const PRIOS=["High","Normal","Low"],STATS=["Open","In progress","Done","Verified"];
 const RESPS=["Ship's crew","Yard","Maker / service","Office","Contractor"];
 const SRCS=["Own inspection","Third-party inspection","PSC","Class","Flag","Internal audit","External audit","Master","UT gauging"];
@@ -125,8 +151,10 @@ function makePdf(pages){const enc=new TextEncoder(),ch=[],off=[];let len=0;const
 const loadImg=src=>new Promise((res,rej)=>{const i=new Image();i.onload=()=>res(i);i.onerror=rej;i.src=src});
 class Rep{constructor(title,sub){this.W=1240;this.H=1754;this.M=70;this.title=title;this.sub=sub;this.pages=[];this.pn=0;this.Fn="-apple-system,system-ui,'Segoe UI',Roboto,sans-serif";this.np()}
   np(){if(this.c)this.flush();const c=document.createElement("canvas");c.width=this.W;c.height=this.H;const g=c.getContext("2d");this.c=c;this.g=g;this.pn++;
-    g.fillStyle="#fff";g.fillRect(0,0,this.W,this.H);g.fillStyle="#0f2d4a";g.fillRect(0,0,this.W,110);g.fillStyle="#fff";g.font=`bold 34px ${this.Fn}`;g.fillText(this.fit(this.title,this.W-2*this.M),this.M,52);
-    g.font=`20px ${this.Fn}`;g.fillText(this.fit(this.sub,this.W-2*this.M),this.M,88);g.fillStyle="#8795a1";g.font=`16px ${this.Fn}`;
+    g.fillStyle="#fff";g.fillRect(0,0,this.W,this.H);g.fillStyle="#0f2d4a";g.fillRect(0,0,this.W,110);
+    const cx=this.W-this.M-36,cy=55;g.beginPath();g.arc(cx,cy,38,0,7);g.strokeStyle="#fff";g.lineWidth=4;g.stroke();g.beginPath();g.arc(cx,cy,31,0,7);g.strokeStyle="#e63030";g.lineWidth=2;g.stroke();g.font=`bold 30px Georgia,serif`;const wb=g.measureText("B").width,wm=g.measureText("M").width,x0=cx-(wb+wm)/2;g.fillStyle="#e63030";g.fillText("B",x0,cy+11);g.fillStyle="#fff";g.fillText("M",x0+wb,cy+11);
+    g.fillStyle="#fff";g.font=`bold 34px ${this.Fn}`;g.fillText(this.fit(this.title,this.W-2*this.M-100),this.M,52);
+    g.font=`20px ${this.Fn}`;g.fillText(this.fit(this.sub,this.W-2*this.M-100),this.M,88);g.fillStyle="#8795a1";g.font=`16px ${this.Fn}`;
     g.fillText(`Superintendent's Habit · Barbaris Maritime`,this.M,this.H-32);const pt=`${t("page")} ${this.pn}`;g.fillText(pt,this.W-this.M-g.measureText(pt).width,this.H-32);this.y=160}
   flush(){const d=this.c.toDataURL("image/jpeg",.72),b=atob(d.split(",")[1]),u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);this.pages.push(u);this.c=null}
   fit(s,mw){const g=this.g;s=String(s??"");if(g.measureText(s).width<=mw)return s;while(s&&g.measureText(s+"…").width>mw)s=s.slice(0,-1);return s+"…"}
@@ -147,12 +175,12 @@ const repSub=v=>[S.set.company,v.name+(v.imo?" · IMO "+v.imo:""),fd(today()),S.
 async function busy(btn,fn){const tx=btn.textContent;btn.disabled=true;btn.textContent="⏳";try{await fn()}catch(e){console.error(e);toast("Error")}btn.disabled=false;btn.textContent=tx}
 
 /* ---------- UI state ---------- */
-const U={tab:"home",insp:null,area:null,jf:"op",jq:"",sTab:"ut",editUt:null,open:{}};
-function go(tab){U.tab=tab;if(tab!=="insp"){U.insp=null;U.area=null}render();scrollTo(0,0)}
-function render(){document.documentElement.lang=S.set.lang;$("#langBtn").textContent=EL()?"EN":"EL";
+const U={tab:"home",insp:null,area:null,jf:"op",jph:"",jq:"",sTab:"ut",editUt:null,open:{}};
+function go(tab){U.tab=tab;U.insp=null;U.area=null;U.editUt=null;render();scrollTo(0,0)}
+function render(){document.documentElement.lang=S.set.lang==="fil"?"tl":S.set.lang;const ls=$("#langSel");if(ls)ls.value=S.set.lang;
   document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t(e.dataset.t));
   document.querySelectorAll("#nav button").forEach(b=>b.classList.toggle("on",b.dataset.tab===U.tab));
-  const v=V();$("#hTitle").innerHTML=`${v?esc(v.name):"Superintendent's Habit"}<small>${v?esc([v.imo&&"IMO "+v.imo,t(v.type),v.flag].filter(Boolean).join(" · ")):"Barbaris Maritime"}</small>`;
+  const v=V();$("#hLogo").innerHTML=BM_SVG;$("#hTitle").innerHTML=`${v?esc(v.name):"Superintendent's Habit"}<small>${v?esc([v.imo&&"IMO "+v.imo,t(v.type),v.flag].filter(Boolean).join(" · ")):"Barbaris Maritime"}</small>`;
   const view=$("#view");
   if(!v&&U.tab!=="home"){view.innerHTML=`<div class="card">${t("noVessel")}</div>`;return}
   view.innerHTML=({home:vHome,insp:vInsp,jobs:vJobs,steel:vSteel,certs:vCerts}[U.tab])(v);hydrate(view);bindLive()}
@@ -168,9 +196,10 @@ function vHome(v){let h="";
      <div class="row" style="margin-top:8px"><button class="btn" data-act="jobNew">🛠️ ${t("newJob")}</button><button class="btn" data-act="goUt">📏 ${t("newUt")}</button></div></div>`}
   h+=`<div class="card"><h2>⚙️ ${t("settings")}</h2><label>${t("company")}<input id="setCo" value="${esc(S.set.company)}" placeholder="—"></label>
    <label>${t("me")}<input id="setMe" value="${esc(S.set.me)}" placeholder="Capt. …"></label>
+   <label>${t("phl")}<select id="setPhl">${[["num","phlNum"],["ba","phlBa"],["none","phlNone"]].map(([k,l])=>`<option value="${k}"${(S.set.phl||"num")===k?" selected":""}>${t(l)}</option>`).join("")}</select></label>
    <div class="row" style="margin-top:10px"><button class="btn" data-act="backup">💾 ${t("backup")}</button><button class="btn" data-act="restore">📂 ${t("restore")}</button></div>
    <p class="note">${t("photosLowRes")}</p></div>
-   <div class="card"><h2>ℹ️ ${t("about")}</h2><p style="margin:0 0 6px">${t("aboutTx")}</p><p class="note" style="margin:0">${t("tpNote")}</p></div>
+   <div class="card"><div class="row" style="align-items:center;flex-wrap:nowrap"><div style="flex:0">${BM_SVG.replace(/width="30" height="30"/,'width="56" height="56"')}</div><h2 style="margin:0">${t("about")} · Barbaris Maritime</h2></div><p style="margin:0 0 6px">${t("aboutTx")}</p><p class="note" style="margin:0">${t("tpNote")}</p></div>
    <div class="foot">Superintendent's Habit ${VER} · © 2026 Barbaris Maritime · Created by Capt. George Barbaris</div>`;return h}
 function vesselForm(v){const isNew=!v;v=v||newVessel({});
   modal(isNew?t("addVessel"):t("editVessel"),`<label>${t("name")}<input id="vName" value="${esc(v.name)}"></label>
@@ -186,7 +215,7 @@ function vesselForm(v){const isNew=!v;v=v||newVessel({});
 /* ---------- modal ---------- */
 function modal(title,html){closeModal();const m=document.createElement("div");m.className="modal";m.id="modal";m.innerHTML=`<div class="sheet"><div class="hd"><h2>${esc(title)}</h2><button class="btn sm" data-act="closeModal">✕</button></div>${html}</div>`;
   m.addEventListener("click",e=>{if(e.target===m)closeModal()});document.body.appendChild(m);hydrate(m)}
-function closeModal(){const m=$("#modal");if(m)m.remove();const j=U.curJob;if(j&&U.curJobNew&&!j.title&&!j.desc&&!j.photos.length&&!j.after.length){const v=V();v.jobs=v.jobs.filter(x=>x!==j);if(v.jn===j.no)v.jn--;save();render()}U.curJob=null;U.curJobNew=false}
+function closeModal(){const m=$("#modal");if(m)m.remove();const j=U.curJob;if(typeof MR!=="undefined"&&MR)try{MR.stop()}catch(e){}if(j&&U.curJobNew&&!j.title&&!j.desc&&!j.photos.length&&!j.after.length&&!(j.voice||[]).length){const v=V();v.jobs=v.jobs.filter(x=>x!==j);if(v.jn===j.no)v.jn--;save();render()}U.curJob=null;U.curJobNew=false}
 
 /* ---------- INSPECTIONS ---------- */
 const tplOf=ins=>ins.type==="psc"?PSC:ins.type==="tp"?TPI.filter(a=>(a.a!=="GRN"||ins.grain)&&(a.a!=="CRN"||ins.geared)):[];
@@ -211,23 +240,24 @@ function vInspOne(v,ins){const s=inspStats(ins);
    ${s.tot?`<div class="bar" style="margin-top:8px"><i style="width:${Math.round(s.dn/s.tot*100)}%"></i></div><div class="note">${s.dn}/${s.tot} ${t("done")} · <b style="color:var(--r)">${s.fi} ${t("findings")}</b></div>`:""}
    <div class="row" style="margin-top:10px"><button class="btn" data-act="inspPdf">${t("pdfRep")}</button><button class="btn" data-act="inspTxt">${t("shareTx")}</button></div>
    ${ins.type!=="own"?`<button class="btn" style="width:100%;margin-top:8px" data-act="inspAllJobs">${t("allJobs")}</button>`:""}</div>`;
-  if(ins.type==="own"){const js=v.jobs.filter(j=>j.insp===ins.id);
-    h+=`<div class="card"><button class="btn p" style="width:100%" data-act="ownFinding">${t("addFinding")}</button><div class="list" style="margin-top:6px">${js.map(jobRow).join("")||`<p class="note">${t("empty")}</p>`}</div></div>`}
+  if(ins.type==="own"){const js=v.jobs.filter(j=>j.insp===ins.id);h+=`<div class="card note">${t("walkTx")}</div>`;
+    h+=AREAS.filter(a=>a[0]!=="STEEL").map(a=>{const aj=js.filter(j=>j.area===a[0]);return `<div class="card"><div class="row"><h2 style="margin:0">${AN(a[0])}</h2><button class="btn sm p" style="flex:0;white-space:nowrap" data-act="ownFinding" data-id="${a[0]}">${t("addHere")}</button></div>
+     ${a[4].length?`<ul class="checks">${a[4].map(c=>`<li>${esc(c)}</li>`).join("")}</ul>`:""}${aj.length?`<div class="list" style="margin-top:6px">${aj.map(jobRow).join("")}</div>`:""}</div>`}).join("")}
   else h+=`<div class="card list">${tplOf(ins).map(a=>{let dn=0,fi=0;a.i.forEach(q=>{const r=ins.res[q[0]];if(r&&r.s){dn++;if(r.s==="f")fi++}});
-    return `<div class="it" data-act="areaOpen" data-id="${a.a}"><div style="font-size:22px">${a.ic}</div><div style="flex:1"><div class="t">${esc(EL()?a.el:a.en)}</div><div class="bar"><i style="width:${Math.round(dn/a.i.length*100)}%"></i></div><div class="m">${dn}/${a.i.length}</div></div>${fi?`<span class="badge b-r">${fi}</span>`:""}</div>`}).join("")}</div>`;
+    return `<div class="it" data-act="areaOpen" data-id="${a.a}"><div style="font-size:22px">${a.ic}</div><div style="flex:1"><div class="t">${esc(aT(a))}</div><div class="bar"><i style="width:${Math.round(dn/a.i.length*100)}%"></i></div><div class="m">${dn}/${a.i.length}</div></div>${fi?`<span class="badge b-r">${fi}</span>`:""}</div>`}).join("")}</div>`;
   h+=`<div class="card"><button class="btn d sm" data-act="inspDel">${t("del")}</button></div>`;return h}
 function vArea(v,ins){const a=tplOf(ins).find(x=>x.a===U.area);if(!a){U.area=null;return vInspOne(v,ins)}
-  let h=`<div class="card"><button class="btn sm" data-act="areaBack">← ${esc(t(ins.type))}</button><h2 style="margin-top:8px">${a.ic} ${esc(EL()?a.el:a.en)}</h2>`;
+  let h=`<div class="card"><button class="btn sm" data-act="areaBack">← ${esc(t(ins.type))}</button><h2 style="margin-top:8px">${a.ic} ${esc(aT(a))}</h2>`;
   h+=a.i.map(q=>{const r=ins.res[q[0]]||{},op=U.open[q[0]];const job=r.job&&v.jobs.find(j=>j.id===r.job);
     return `<div class="q" id="q-${q[0]}"><div class="code">${q[0]}${q[1]?` · <span class="key">● ${t("keyItem")}</span>`:""}</div>
-    <div data-act="qToggle" data-id="${q[0]}" style="cursor:pointer">${esc(EL()?q[3]:q[2])} <span class="note">${op?"▲":"▼ "+t("checks")}</span></div>
-    ${op?`<ul class="checks">${q[4].map(c=>`<li>${esc(c)}</li>`).join("")}</ul>${EL()?`<div class="note" style="margin-top:4px">EN: ${esc(q[2])}</div>`:""}`:""}
+    <div data-act="qToggle" data-id="${q[0]}" style="cursor:pointer">${esc(qT(q))} <span class="note">${op?"▲":"▼ "+t("checks")}</span></div>
+    ${op?`<ul class="checks">${q[4].map(c=>`<li>${esc(c)}</li>`).join("")}</ul>${LG()!=="en"?`<div class="note" style="margin-top:4px">EN: ${esc(q[2])}</div>`:""}`:""}
     <div class="seg"><button class="ok${r.s==="ok"?" on":""}" data-act="qSet" data-id="${q[0]}" data-v="ok">✓ ${t("ok")}</button><button class="f${r.s==="f"?" on":""}" data-act="qSet" data-id="${q[0]}" data-v="f">✗ ${t("finding")}</button><button class="na${r.s==="na"?" on":""}" data-act="qSet" data-id="${q[0]}" data-v="na">${t("na")}</button></div>
     ${r.s==="f"?`<textarea class="live" data-live="qNote" data-id="${q[0]}" placeholder="${t("note")}">${esc(r.n||"")}</textarea>
       ${thumbs(r.ph,"q:"+q[0],"ph")}<div class="row" style="margin-top:6px"><button class="btn sm" data-act="qPh" data-id="${q[0]}" data-cam="1">${t("camera")}</button><button class="btn sm" data-act="qPh" data-id="${q[0]}">${t("library")}</button>
       ${job?`<button class="btn sm" data-act="jobEdit" data-id="${job.id}">🛠️ #${job.no} · ${esc(t(job.st))}</button>`:`<button class="btn sm p" data-act="qJob" data-id="${q[0]}">${t("mkJob")}</button>`}</div>`:""}</div>`}).join("");
   const all=tplOf(ins),ix=all.findIndex(x=>x.a===a.a),nx=all[ix+1];
-  h+=`${nx?`<button class="btn p" style="width:100%;margin-top:10px" data-act="areaOpen" data-id="${nx.a}">${nx.ic} ${esc(EL()?nx.el:nx.en)} →</button>`:""}</div>`;return h}
+  h+=`${nx?`<button class="btn p" style="width:100%;margin-top:10px" data-act="areaOpen" data-id="${nx.a}">${nx.ic} ${esc(aT(nx))} →</button>`:""}</div>`;return h}
 const curIns=()=>V().insps.find(i=>i.id===U.insp);
 const qOf=(ins,code)=>{for(const a of tplOf(ins))for(const q of a.i)if(q[0]===code)return [q,a];return [null,null]};
 function jobFromFinding(v,ins,code){const [q,a]=qOf(ins,code),r=ins.res[code];if(!q||!r)return null;if(r.job&&v.jobs.find(j=>j.id===r.job))return null;
@@ -253,43 +283,49 @@ async function inspPdf(v,ins){const R=new Rep(`${t(ins.type).toUpperCase()} — 
   return shareFile(R.out(),fname(`${v.name}_${ins.type}_${ins.date}.pdf`))}
 
 /* ---------- JOBS ---------- */
-function newJob(v,o){v.jn=(v.jn||0)+1;const j=Object.assign({id:uid(),no:v.jn,title:"",desc:"",area:"OTH",prio:"Normal",resp:"Ship's crew",src:"Own inspection",ref:"",given:today(),due:"",st:"Open",closed:"",spares:"",photos:[],after:[],insp:null,kg:""},o);v.jobs.push(j);return j}
+function newJob(v,o){v.jn=(v.jn||0)+1;const j=Object.assign({id:uid(),no:v.jn,title:"",desc:"",area:"OTH",prio:"Normal",resp:"Ship's crew",src:"Own inspection",ref:"",given:today(),due:"",st:"Open",closed:"",spares:"",photos:[],after:[],voice:[],phase:"At sea",insp:null,kg:""},o);v.jobs.push(j);return j}
 const prioB=p=>p==="High"?"b-r":p==="Low"?"b-n":"b-p";
 function jobRow(j){const s=jStat(j);return `<div class="it" data-act="jobEdit" data-id="${j.id}"><div style="min-width:34px;font-weight:700;color:var(--mut)">#${j.no}</div><div style="flex:1"><div class="t">${esc(j.title||"—")}</div>
-  <div class="m">${AN(j.area)} · ${esc(j.resp)}${j.due?` · ${t("due")} ${fd(j.due)}`:""}${j.photos.length||j.after.length?` · 📷 ${j.photos.length}${j.after.length?"/"+j.after.length:""}`:""}</div></div>
+  <div class="m">${AN(j.area)} · ${esc(t(j.phase||"At sea"))} · ${esc(j.resp)}${(j.voice||[]).length?" · 🎙 "+j.voice.length:""}${j.due?` · ${t("due")} ${fd(j.due)}`:""}${j.photos.length||j.after.length?` · 📷 ${j.photos.length}${j.after.length?"/"+j.after.length:""}`:""}</div></div>
   <div style="text-align:right">${j.prio!=="Normal"?`<span class="badge ${prioB(j.prio)}">${esc(t(j.prio))}</span><br>`:""}<span class="badge ${s==="done"?"b-ok":s==="ov"?"b-r":j.st==="In progress"?"b-s":"b-n"}">${esc(t(j.st))}</span></div></div>`}
-function vJobs(v){const q=U.jq.toLowerCase();let L=v.jobs.filter(j=>U.jf==="all"||(U.jf==="op"&&!isDone(j))||(U.jf==="ov"&&jStat(j)==="ov")||(U.jf==="done"&&isDone(j)));
+function vJobs(v){const q=U.jq.toLowerCase();let L=v.jobs.filter(j=>U.jf==="all"||(U.jf==="op"&&!isDone(j))||(U.jf==="ov"&&jStat(j)==="ov")||(U.jf==="soon"&&!isDone(j)&&j.due&&days(j.due)>=0&&days(j.due)<=7)||(U.jf==="hi"&&!isDone(j)&&j.prio==="High")||(U.jf==="done"&&isDone(j)));
+  if(U.jph)L=L.filter(j=>(j.phase||"At sea")===U.jph);
   if(q)L=L.filter(j=>(j.title+" "+j.desc+" "+j.ref+" #"+j.no).toLowerCase().includes(q));
   L.sort((a,b)=>(PRIOS.indexOf(a.prio)-PRIOS.indexOf(b.prio))||((a.due||"9")<(b.due||"9")?-1:1)||a.no-b.no);
   return `<div class="card"><div class="row"><h2 style="margin:0">${t("jobs")}</h2><button class="btn p" style="flex:0" data-act="jobNew">➕</button></div>
-   <div class="chips" style="margin-top:10px">${[["op","filterOpen"],["ov","filterOver"],["done","filterDone"],["all","filterAll"]].map(([k,l])=>`<button class="${U.jf===k?"on":""}" data-act="jf" data-id="${k}">${t(l)}</button>`).join("")}</div>
-   <input id="jq" placeholder="🔎 ${t("search")}" value="${esc(U.jq)}">
-   <div class="row" style="margin-top:8px"><button class="btn sm" data-act="jobsPdf">${t("pdfJobs")}</button><button class="btn sm" data-act="jobsCsv">${t("csv")}</button><button class="btn sm" data-act="jobsTxt">${t("txt")}</button></div></div>
+   <div class="chips" style="margin-top:10px">${[["op","filterOpen"],["ov","filterOver"],["soon","soon"],["hi","high"],["done","filterDone"],["all","filterAll"]].map(([k,l])=>`<button class="${U.jf===k?"on":""}" data-act="jf" data-id="${k}">${t(l)}</button>`).join("")}</div>
+   <div class="row"><select id="jphSel"><option value="">${t("phaseAll")}</option>${PHASES.map(p=>`<option value="${p}"${U.jph===p?" selected":""}>${esc(t(p))}</option>`).join("")}</select><input id="jq" placeholder="🔎 ${t("search")}" value="${esc(U.jq)}"></div>
+   <div class="row" style="margin-top:8px"><button class="btn sm" data-act="jobsPdf">${t("pdfJobs")}</button><button class="btn sm" data-act="jobsCsv">${t("csv")}</button><button class="btn sm" data-act="jobsTxt">${t("txt")}</button><button class="btn sm" data-act="jobsZip">${t("zip")}</button></div>
+   <div class="row" style="margin-top:6px"><button class="btn sm" data-act="jobsShare">${t("shareJobs")}</button><button class="btn sm" data-act="jobsImport">${t("importJobs")}</button></div></div>
    <div class="card list">${L.map(jobRow).join("")||`<p class="note">${t("noJobs")}</p>`}</div>`}
 function jobForm(j,isNew){const v=V();const opt=(arr,cur,tr)=>arr.map(x=>`<option value="${esc(x)}"${x===cur?" selected":""}>${esc(tr?t(x):x)}</option>`).join("");
-  modal(`${isNew?t("newJob"):"Job #"+j.no}`,`<label>${t("title")}<input id="jT" value="${esc(j.title)}"></label><label>${t("desc")}<textarea id="jD">${esc(j.desc)}</textarea></label>
+  modal(`${isNew?t("newJob"):"Job #"+j.no}`,`<label>${t("title")}<input id="jT" value="${esc(j.title)}"></label><div id="jQC">${chipsHtml(j.area)}</div><label>${t("desc")}<textarea id="jD">${esc(j.desc)}</textarea></label>
    <div class="grid2"><label>${t("area")}<select id="jA">${AREAS.map(a=>`<option value="${a[0]}"${a[0]===j.area?" selected":""}>${AN(a[0])}</option>`).join("")}</select></label><label>${t("prio")}<select id="jP">${opt(PRIOS,j.prio,1)}</select></label>
    <label>${t("resp")}<select id="jR">${opt(RESPS,j.resp)}</select></label><label>${t("src")}<select id="jS">${opt(SRCS,j.src)}</select></label>
    <label>${t("given")}<input id="jG" type="date" value="${esc(j.given)}"></label><label>${t("due")}<input id="jDu" type="date" value="${esc(j.due)}"></label>
-   <label>${t("status")}<select id="jSt">${opt(STATS,j.st,1)}</select></label><label>${t("ref")}<input id="jRef" value="${esc(j.ref)}"></label></div>
+   <label>${t("status")}<select id="jSt">${opt(STATS,j.st,1)}</select></label><label>${t("phase")}<select id="jPh">${opt(PHASES,j.phase||"At sea",1)}</select></label></div>
+   <div class="qc" style="margin-top:4px">${QD.map(([l,d])=>`<button type="button" data-qdue="${d}">${t("due")} ${l}</button>`).join("")}</div>
+   <label>${t("ref")}<input id="jRef" value="${esc(j.ref)}"></label>
    <label>${t("spares")}<input id="jSp" value="${esc(j.spares)}"></label>${j.kg?`<p class="note">Steel ≈ ${esc(j.kg)} kg</p>`:""}
-   <h3>📷 ${t("before")}</h3><div id="jPhB">${thumbs(j.photos,"j:"+j.id,"photos","")}</div><div class="row"><button class="btn sm" data-act="jPh" data-f="photos" data-cam="1">${t("camera")}</button><button class="btn sm" data-act="jPh" data-f="photos">${t("library")}</button></div>
-   <h3>✅ ${t("after")}</h3><div id="jPhA">${thumbs(j.after,"j:"+j.id,"after","A")}</div><div class="row"><button class="btn sm" data-act="jPh" data-f="after" data-cam="1">${t("camera")}</button><button class="btn sm" data-act="jPh" data-f="after">${t("library")}</button></div>
+   <h3>📷 ${t("before")}</h3><div id="jPhB">${thumbs(j.photos,"j:"+j.id,"photos","")}</div><div class="row"><button class="btn sm" data-act="jPh" data-f="photos" data-cam="1">${t("camera")}</button><button class="btn sm" data-act="jPh" data-f="photos">${t("library")}</button><button class="btn sm" data-act="jVid" data-f="photos">🎬 ${t("vidPhotos")}</button></div>
+   <h3>✅ ${t("after")}</h3><div id="jPhA">${thumbs(j.after,"j:"+j.id,"after","A")}</div><div class="row"><button class="btn sm" data-act="jPh" data-f="after" data-cam="1">${t("camera")}</button><button class="btn sm" data-act="jPh" data-f="after">${t("library")}</button><button class="btn sm" data-act="jVid" data-f="after">🎬 ${t("vidPhotos")}</button></div>
+   ${voiceHtml(j)}<div class="row" style="margin-top:8px"><button class="btn sm" data-act="jIcs">${t("remind")}</button></div>
    <div class="row" style="margin-top:14px"><button class="btn p" id="jSave">${t("save")}</button><button class="btn d" id="jDel" style="flex:0">${t("del")}</button></div>`);
-  const grab=()=>{Object.assign(j,{title:$("#jT").value.trim(),desc:$("#jD").value.trim(),area:$("#jA").value,prio:$("#jP").value,resp:$("#jR").value,src:$("#jS").value,given:$("#jG").value,due:$("#jDu").value,ref:$("#jRef").value.trim(),spares:$("#jSp").value.trim()});
+  const grab=()=>{Object.assign(j,{title:$("#jT").value.trim(),desc:$("#jD").value.trim(),area:$("#jA").value,phase:$("#jPh").value,prio:$("#jP").value,resp:$("#jR").value,src:$("#jS").value,given:$("#jG").value,due:$("#jDu").value,ref:$("#jRef").value.trim(),spares:$("#jSp").value.trim()});
     j.descEdited=true;const st=$("#jSt").value;if(isDone({st})&&!isDone(j))j.closed=today();if(!isDone({st}))j.closed="";j.st=st};
-  U.jobDraft=()=>{grab();save()};U.curJob=j;U.curJobNew=isNew;
+  U.jobDraft=()=>{grab();save()};U.curJob=j;U.curJobNew=isNew;chipsBind();voiceBind(j);
+  $("#jA").onchange=()=>{$("#jQC").innerHTML=chipsHtml($("#jA").value);chipsBind()};
   $("#jSave").onclick=()=>{grab();if(!j.title&&!j.desc){$("#jT").focus();return}U.curJobNew=false;save();closeModal();U.jobDraft=null;render();toast(t("saved"))};
   $("#jDel").onclick=()=>{if(!confirm(t("confirmDel")))return;v.jobs=v.jobs.filter(x=>x!==j);v.insps.forEach(i=>Object.values(i.res).forEach(r=>{if(r.job===j.id)r.job=null}));U.curJobNew=false;save();closeModal();U.jobDraft=null;render()}}
 async function jobsPdf(v){const all=[...v.jobs].sort((a,b)=>a.no-b.no),op=all.filter(j=>!isDone(j)),dn=all.filter(isDone);
   const R=new Rep(`JOB ORDER LIST — ${v.name}`,repSub(v));R.text(`Open ${op.length} · Overdue ${op.filter(j=>jStat(j)==="ov").length} · Done ${dn.length}`,{bold:true});
   const cols=[["#",60],["Job",440],["Area",180],["Resp.",130],["Due",110],["Status",130]];
   const row=j=>[j.no,(j.prio==="High"?"[High] ":"")+j.title,AN(j.area).replace(/^\S+\s/,""),j.resp,fd(j.due),j.st];
-  if(op.length){R.h(`OPEN (${op.length})`);R.table(cols,op.map(row),(r,ci)=>{const j=op.find(x=>x.no===r[0]);return ci===4&&jStat(j)==="ov"?"#c0392b":null})}
+  for(const ph of PHASES){const L2=op.filter(j=>(j.phase||"At sea")===ph);if(!L2.length)continue;R.h(`${ph.toUpperCase()} (${L2.length})`);R.table(cols,L2.map(row),(r,ci)=>{const j=L2.find(x=>x.no===r[0]);return ci===4&&jStat(j)==="ov"?"#c0392b":null})}
   if(dn.length){R.h(`DONE (${dn.length})`);R.table(cols,dn.map(row),(r,ci)=>ci===5?"#1d7a46":null)}
   const withPh=all.filter(j=>j.photos.length||j.after.length||j.desc);if(withPh.length)R.h("Details & photos");
   for(const j of withPh){R.need(80);R.text(`#${j.no}  ${j.title}`,{bold:true,size:20});R.text(`${AN(j.area).replace(/^\S+\s/,"")} · ${j.src}${j.ref?" "+j.ref:""} · ${j.prio} · ${t("given")} ${fd(j.given)} · ${t("due")} ${fd(j.due)} · ${j.st}${j.closed?" "+fd(j.closed):""}`,{size:15,color:"#5d6b78"});
-    if(j.desc)R.text(j.desc,{size:17,ind:20});const ph=[...j.photos.map((k,i)=>[k,`#${j.no} BEFORE ${i+1}`]),...j.after.map((k,i)=>[k,`#${j.no} AFTER ${i+1}`])];if(ph.length)await R.photos(ph);R.y+=6}
+    if(j.desc)R.text(j.desc,{size:17,ind:20});const pl=S.set.phl||"num",ph=[...j.photos.map((k,i)=>[k,pl==="none"?"":pl==="ba"?`#${j.no} BEFORE ${i+1}`:`#${j.no} · ${i+1}`]),...j.after.map((k,i)=>[k,pl==="none"?"":`#${j.no} AFTER ${i+1}`])];if(ph.length)await R.photos(ph);R.y+=6}
   return shareFile(R.out(),fname(`${v.name}_Job_Order_List_${today()}.pdf`))}
 
 /* ---------- STEEL: UT gauging + steel calc ---------- */
@@ -359,9 +395,11 @@ function certForm(c,isNew){const v=V();modal(isNew?t("addCert"):c.name,`<label>$
 /* ---------- backup ---------- */
 async function backup(){const photos={};const keys=new Set();S.vessels.forEach(v=>{v.jobs.forEach(j=>[...j.photos,...j.after].forEach(k=>keys.add(k)));v.insps.forEach(i=>Object.values(i.res).forEach(r=>(r.ph||[]).forEach(k=>keys.add(k))))});
   for(const k of keys){const d=await phGet(k);if(d)photos[k]=d}
-  await shareFile(new Blob([JSON.stringify({app:"superintendents-habit",v:1,date:today(),S,photos})],{type:"application/json"}),`Superintendents_Habit_backup_${today()}.json`)}
+  const voice={};for(const v of S.vessels)for(const j of v.jobs)for(const k of (j.voice||[])){const o=await IDB.get(k).catch(()=>null);if(o){const u=new Uint8Array(o.b);let bs="";for(let i=0;i<u.length;i+=8192)bs+=String.fromCharCode.apply(null,u.subarray(i,i+8192));voice[k]={t:o.t,d:o.d,b:btoa(bs)}}}
+  await shareFile(new Blob([JSON.stringify({app:"superintendents-habit",v:1,date:today(),S,photos,voice})],{type:"application/json"}),`Superintendents_Habit_backup_${today()}.json`)}
 $("#fileJson").onchange=async e=>{const fl=e.target.files[0];if(!fl)return;try{const o=JSON.parse(await fl.text());if(o.app!=="superintendents-habit"||!o.S)throw 0;if(!confirm(t("restore")+"?"))return;
-  for(const [k,d] of Object.entries(o.photos||{})){await IDB.put(k,d);phCache[k]=d}const lang=S.set.lang;S=o.S;S.set.lang=S.set.lang||lang;save();render();toast(t("restored"))}catch(x){toast("Invalid file")}};
+  for(const [k,d] of Object.entries(o.photos||{})){await IDB.put(k,d);phCache[k]=d}
+  for(const [k,x] of Object.entries(o.voice||{})){const bs=atob(x.b),u=new Uint8Array(bs.length);for(let i=0;i<bs.length;i++)u[i]=bs.charCodeAt(i);await IDB.put(k,{t:x.t,d:x.d,b:u.buffer})}const lang=S.set.lang;S=o.S;S.set.lang=S.set.lang||lang;save();render();toast(t("restored"))}catch(x){toast("Invalid file")}};
 
 /* ---------- events ---------- */
 document.addEventListener("click",async e=>{const b=e.target.closest("[data-act]");if(!b)return;const act=b.dataset.act,id=b.dataset.id,v=V();
@@ -383,7 +421,7 @@ document.addEventListener("click",async e=>{const b=e.target.closest("[data-act]
   case"inspAllJobs":{const ins=curIns();let c=0;tplOf(ins).forEach(a=>a.i.forEach(q=>{if(ins.res[q[0]]?.s==="f"&&jobFromFinding(v,ins,q[0]))c++}));save();render();toast(`+${c} job orders`);break}
   case"inspTxt":{const ins=curIns();shareText(inspText(v,ins),`${t(ins.type)} ${v.name}`);break}
   case"inspPdf":busy(b,()=>inspPdf(v,curIns()));break;
-  case"ownFinding":{const ins=curIns();const j=newJob(v,{src:"Own inspection",insp:ins.id,given:ins.date});save();jobForm(j,true);break}
+  case"ownFinding":{const ins=curIns();const j=newJob(v,{src:"Own inspection",insp:ins.id,given:ins.date,area:id||"OTH"});save();jobForm(j,true);break}
   case"jobNew":{if(!v)return;const j=newJob(v,{});save();jobForm(j,true);break}
   case"jobEdit":{const j=v.jobs.find(x=>x.id===id);if(j)jobForm(j,false);break}
   case"jPh":{const j=U.curJob;if(!j)return;const fld=b.dataset.f;U.jobDraft&&U.jobDraft();
@@ -393,6 +431,11 @@ document.addEventListener("click",async e=>{const b=e.target.closest("[data-act]
     else{const r=curIns().res[oid];r.ph=(r.ph||[]).filter(x=>x!==k);render()}
     save();if(!stillUsed(k))IDB.del(k).catch(()=>{});break}
   case"jf":U.jf=id;render();break;
+  case"jobsZip":busy(b,()=>jobsZip(v));break;
+  case"jobsShare":busy(b,()=>jobsShare(v));break;
+  case"jobsImport":jobsImport();break;
+  case"jIcs":{const j=U.curJob;if(!j)return;U.jobDraft&&U.jobDraft();jobIcs(v,j);break}
+  case"jVid":{const j=U.curJob;if(!j)return;const fld=b.dataset.f;U.jobDraft&&U.jobDraft();videoPick(keys=>{j[fld]=[...j[fld],...keys];save();const box=fld==="photos"?$("#jPhB"):$("#jPhA");if(box){box.innerHTML=thumbs(j[fld],"j:"+j.id,fld,fld==="after"?"A":"");hydrate(box)}});break}
   case"jobsPdf":busy(b,()=>jobsPdf(v));break;
   case"jobsCsv":{const rows=[["No","Job","Description","Area","Priority","Responsible","Source","Ref","Given","Due","Status","Closed","Spares/PO","Photos before","Photos after"]];[...v.jobs].sort((a,b)=>a.no-b.no).forEach(j=>rows.push([j.no,j.title,j.desc,AN(j.area).replace(/^\S+\s/,""),j.prio,j.resp,j.src,j.ref,j.given,j.due,j.st,j.closed,j.spares,j.photos.length,j.after.length]));shareFile(csvBlob(rows),fname(`${v.name}_Job_Orders.csv`));break}
   case"jobsTxt":{const op=v.jobs.filter(j=>!isDone(j)).sort((a,b)=>a.no-b.no);let s=`JOB ORDER LIST — ${v.name} — ${fd(today())}\nOpen: ${op.length}\n`;op.forEach(j=>s+=`\n#${j.no} ${j.prio==="High"?"[HIGH] ":""}${j.title}\n   ${AN(j.area).replace(/^\S+\s/,"")} · ${j.resp}${j.due?" · due "+fd(j.due):""}${jStat(j)==="ov"?" ⚠ OVERDUE":""}${j.desc?"\n   "+j.desc:""}`);shareText(s,`Job Orders ${v.name}`);break}
@@ -434,9 +477,9 @@ document.addEventListener("input",e=>{const el=e.target,v=V();
   else if(lv==="lim"){v.limits[el.dataset.id]=el.value;save()}
   else if(lv==="st"){v.steel[el.dataset.id]=el.value;save();$("#stTot").innerHTML=steelTotHtml(v,steelTot(v));v.steel.items.forEach(it=>{const x=document.getElementById("sti-"+it.id);if(x)x.textContent=`≈ ${f(unitKg(it,v.steel.dens)*(n(it.qty)||1),1)} kg`})}
   else if(lv==="sti"){const it=v.steel.items.find(x=>x.id===el.dataset.id);it[el.dataset.k]=el.value;save();const x=document.getElementById("sti-"+it.id);if(x)x.textContent=`≈ ${f(unitKg(it,v.steel.dens)*(n(it.qty)||1),1)} kg`;$("#stTot").innerHTML=steelTotHtml(v,steelTot(v))}});
-document.addEventListener("change",e=>{const el=e.target;if(el.id==="vSel"){S.cur=el.value;U.insp=null;U.area=null;save();render()}if(el.id==="uMin"){V().useMin=el.checked;save();render()}});
+document.addEventListener("change",e=>{const el=e.target;if(el.id==="vSel"){S.cur=el.value;U.insp=null;U.area=null;save();render()}if(el.id==="uMin"){V().useMin=el.checked;save();render()}if(el.id==="setPhl"){S.set.phl=el.value;save()}if(el.id==="jphSel"){U.jph=el.value;render()}});
 function bindLive(){if($("#uRes"))utLive()}
-$("#langBtn").onclick=()=>{S.set.lang=EL()?"en":"el";save();render()};
+$("#langSel").innerHTML=LANGS.map(([k,l])=>`<option value="${k}">${l}</option>`).join("");$("#langSel").onchange=e=>{S.set.lang=e.target.value;save();render()};
 document.querySelectorAll("#nav button").forEach(b=>b.onclick=()=>go(b.dataset.tab));
 document.addEventListener("visibilitychange",()=>{if(document.hidden&&U.jobDraft)U.jobDraft()});
 
