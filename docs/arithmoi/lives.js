@@ -52,21 +52,22 @@ function livesFor(fn,ln,bd,g){
  debts.slice(0,nd).forEach(d=>plan.push({debt:d,n:single(d),why:`το καρμικό χρέος ${d} στο προφίλ σου`}));
  // πολεμιστής: όταν ο αριθμός είναι 1 ή 9 (Άρης) ή 8, με πιθανότητα· σίγουρα μία φορά αν η Πορεία/Κρυφό Πάθος/ημέρα είναι 1 ή 9
  const mars=[single(r.lp),single(D),...r.hp].some(n=>n===1||n===9);let warDone=false;
- const used=new Set();let ceil=Math.min(Y-8,1950);const out=[];
+ const used=new Set();let ceil=Y;const out=[];const S=(Y+1700)/plan.length;
  plan.forEach((pl,i)=>{
-  const left=plan.length-i;const span=(ceil+1700)/left;
+  const top=i===0?Y-35:ceil-(70+Math.floor(R()*60));const tgt=Y-(i+.5)*S;
+  const win=(a,b,k)=>{const strict=k<45;const hi=Math.min(b,top,strict?tgt+.6*S:1e9),lo=Math.max(a,strict?tgt-.6*S:-1e9);return hi<lo?null:[lo,hi]};
   let life=null;
   const wantWar=!pl.debt&&[1,8,9].includes(pl.n)&&((mars&&!warDone&&(pl.n!==8))||R()<.35);
-  for(let k=0;k<60&&!life;k++){
-   if(wantWar&&k<30){const w=WAR[Math.floor(R()*WAR.length)];const t=w[3+gi];if(!t||used.has(w[0]))continue;const hi=Math.min(w[2],ceil-12),lo=Math.max(w[1],ceil-span*2.2);if(hi<lo)continue;
-    life={place:w[0],year:Math.round(hi-R()*(hi-lo)),role:t,n:pl.n,war:true};continue}
+  for(let k=0;k<90&&!life;k++){
+   if(wantWar&&k<30){const w=WAR[Math.floor(R()*WAR.length)];const t=w[3+gi];if(!t||used.has(w[0]))continue;const ww=win(w[1],w[2],k*2);if(!ww)continue;
+    life={place:w[0],year:Math.round(ww[1]-R()*(ww[1]-ww[0])),role:t,n:pl.n,war:true};continue}
    const p=PLACES[Math.floor(R()*PLACES.length)];if(used.has(p[0]))continue;
-   const hi=Math.min(p[2],ceil-15),lo=Math.max(p[1],ceil-span*1.8);if(hi<lo)continue;
-   const y=Math.round(hi-R()*(hi-lo));
+   const pw=win(p[1],p[2],k);if(!pw)continue;
+   const y=Math.round(pw[1]-R()*(pw[1]-pw[0]));
    let role;if(pl.debt)role=DEBT[pl.debt][g];else{const rs=ROLES[pl.n].filter(x=>(!x[2]||x[2]<=y)&&(!x[3]||y<=x[3]));if(!rs.length)continue;role=rs[Math.floor(R()*rs.length)][gi]}
    life={place:p[0],year:y,role,n:pl.n};
   }
-  if(!life){const y=Math.round(ceil-40-R()*200);life={place:"ΕΝΑ ΝΗΣΙ ΤΟΥ ΑΙΓΑΙΟΥ",year:y,role:pl.debt?DEBT[pl.debt][g]:ROLES[pl.n][0][gi],n:pl.n}}
+  if(!life){const y=Math.round(Math.min(top,tgt));life={place:"ΕΝΑ ΝΗΣΙ ΤΟΥ ΑΙΓΑΙΟΥ",year:y,role:pl.debt?DEBT[pl.debt][g]:ROLES[pl.n][0][gi],n:pl.n}}
   if(life.war)warDone=true;
   life.debt=pl.debt;life.why=pl.why;life.feel=PLACE_FEEL[Math.floor(R()*PLACE_FEEL.length)];
   used.add(life.place);ceil=life.year;out.push(life);
