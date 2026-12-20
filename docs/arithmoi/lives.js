@@ -74,6 +74,9 @@ function livesFor(fn,ln,bd,g){
  });
  return{count,lives:out,r,g};
 }
+function soulAge(res){const r=res.r;const master=[r.lp,r.ex.n,r.su.n].some(n=>n>9);const c=res.count;
+ const a=c<=3?["Νέα ψυχή","Λίγες περάσεις από τη Γη: όλα μοιάζουν ακόμη καινούργια, γι' αυτό μαθαίνεις γρήγορα και με ενθουσιασμό."]:c<=6?["Ώριμη ψυχή","Αρκετές ζωές πίσω σου: ξέρεις τι σημαίνει αγάπη, απώλεια και δουλειά, και τώρα ψάχνεις νόημα."]:["Παλιά ψυχή","Πολλές ζωές πίσω σου: νιώθεις συχνά πιο μεγάλος από την ηλικία σου και οι άλλοι έρχονται σε σένα για συμβουλή."];
+ if(master)a[1]+=` Ο κύριος αριθμός ${[r.lp,r.ex.n,r.su.n].find(n=>n>9)} στο προφίλ σου δείχνει ψυχή που επέστρεψε για να διδάξει.`;return a}
 function lifeText(l){
  if(l.debt)return `${DEBT[l.debt].why}`;
  const les=l.war&&WLESSON[l.n]?WLESSON[l.n]:LESSON[l.n],tr=l.war?WTRACE:TRACE[l.n];
@@ -125,13 +128,13 @@ $("lvGo").onclick=()=>{
  if(!letters(fn+ln).length){$("lvErr").textContent="Γράψε το όνομα με ελληνικά ή λατινικά γράμματα";return}
  $("lvErr").textContent="";timers.forEach(clearTimeout);timers=[];
  const g=curG();lvG[fn+"|"+ln+"|"+bd]=g;store.set("ar_lv_g",lvG);const res=livesFor(fn,ln,bd,g);last={fn,ln,bd,...res};
- $("lvOut").innerHTML=`<div class="lv-stage"><div class="lv-t">ΑΡΙΘΜΟΣ ΠΡΟΗΓΟΥΜΕΝΩΝ ΖΩΩΝ</div><div class="lv-n" id="lvN">0</div><div class="lv-hr"></div><div id="lvList"></div></div><div id="lvSum" class="lv-sum"></div>`;
+ $("lvOut").innerHTML=`<div class="lv-stage"><div class="lv-t">ΑΡΙΘΜΟΣ ΠΡΟΗΓΟΥΜΕΝΩΝ ΖΩΩΝ</div><div style="font-size:12px;opacity:.6;margin-top:4px">οι μετενσαρκώσεις της ψυχής σου πριν από αυτή τη ζωή</div><div class="lv-n" id="lvN">0</div><div class="lv-hr"></div><div id="lvList"></div></div><div id="lvSum" class="lv-sum"></div>`;
  $("lvOut").scrollIntoView({behavior:"smooth"});
  let i=0;const step=()=>{i++;$("lvN").textContent=i;tick(300+i*40);if(i<res.count)later(step,420+i*60);else later(showLives,900)};later(step,500);
  function showLives(){res.lives.forEach((l,k)=>later(()=>{$("lvList").insertAdjacentHTML("beforeend",`<div class="lv-life" data-k="${k}">${l.war||l.debt===19?"⚔ ":""}${esc(l.place)}, ${fmtY(l.year)}: ${esc(l.role)}<small>${esc(lifeText(l))}<span class="lv-why">${esc(whyText(l))}</span></small></div>`);requestAnimationFrame(()=>$("lvList").lastElementChild.classList.add("on"));tick(520)},k*1100));
   later(summary,res.lives.length*1100+600)}
  function summary(){const r=res.r;const th=THREAD[r.su.n]||THREAD[single(r.su.n)];
-  $("lvSum").innerHTML=`<div class="card"><h2>🧵 Το νήμα που ενώνει τις ζωές σου</h2><p style="margin:4px 0 8px">Η Ψυχή σου (<b>${r.su.n}</b>) δείχνει τι γυρίζει να ξαναβρεί κάθε φορά: <b>${th}</b>.</p>
+  const sa=soulAge(res);$("lvSum").innerHTML=`<div class="card"><h2>🔄 ${res.count} ${res.count===1?"μετενσάρκωση":"μετενσαρκώσεις"} · ${sa[0]}</h2><p style="margin:4px 0 8px">Η ψυχή σου έχει περάσει <b>${res.count} ${res.count===1?"φορά":"φορές"}</b> από τη Γη πριν από αυτή τη ζωή· αυτή είναι η ${res.count+1}η. ${sa[1]}</p><p class="muted" style="margin:4px 0 8px">Πώς βγαίνει: τα γράμματα του ονόματος + ημέρα + μήνας γέννησης, αναγμένα σε ένα ψηφίο (${res.count}).</p></div><div class="card"><h2>🧵 Το νήμα που ενώνει τις ζωές σου</h2><p style="margin:4px 0 8px">Η Ψυχή σου (<b>${r.su.n}</b>) δείχνει τι γυρίζει να ξαναβρεί κάθε φορά: <b>${th}</b>.</p>
   ${r.debts.length?`<p style="margin:4px 0 8px">⚖️ Ο αριθμός <b>${r.debts.join(", ")}</b> στο προφίλ σου είναι <b>καρμικό χρέος</b>: κάτι που έμεινε μισό από πριν και αυτή η ζωή σού δίνει την ευκαιρία να το κλείσεις.</p>`:""}
   ${r.missing.length?`<p style="margin:4px 0 8px">📘 Τα ψηφία που λείπουν από το όνομά σου (<b>${r.missing.join(", ")}</b>) δείχνουν ενέργειες που <b>δεν έζησες</b> στις προηγούμενες ζωές σου. Γι' αυτό δεν εμφανίζονται παραπάνω: είναι τα καινούργια μαθήματα αυτής της ζωής.</p>`:""}
   <p class="muted" style="margin:4px 0 8px">Πάτα πάνω σε κάθε ζωή για να δεις τι έμαθες εκεί και από ποιον αριθμό σου βγαίνει.</p>
@@ -152,7 +155,7 @@ async function shareCard(){
  x.fillStyle="#fff";x.textAlign="center";
  x.font="500 34px -apple-system,Helvetica,Arial";x.fillText("Α Ρ Ι Θ Μ Ο Σ   Π Ρ Ο Η Γ Ο Υ Μ Ε Ν Ω Ν   Ζ Ω Ω Ν",540,300);
  x.font="800 330px -apple-system,Helvetica,Arial";x.fillText(String(last.count),540,660);
- x.fillStyle="#555";x.fillRect(420,730,240,2);
+ x.fillStyle="#aaa";x.font="500 34px -apple-system,Helvetica,Arial";x.fillText(`${last.count} μετενσαρκώσεις · ${soulAge(last)[0]}`,540,720);x.fillStyle="#555";x.fillRect(420,760,240,2);
  x.fillStyle="#fff";x.font="500 40px -apple-system,Helvetica,Arial";
  let y=840;const show_=last.lives.slice(0,6);
  show_.forEach(l=>{wrapLines(x,`${l.place}, ${fmtY(l.year)}: ${l.role}`,940).forEach(s=>{x.fillText(s,540,y);y+=54});y+=26});
