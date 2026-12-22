@@ -41,11 +41,13 @@ const LEGAL_EN=[
 ['16. Changes and discontinuation','The app and these terms update automatically. If the terms change, you will be asked to accept them again. The creator may change, limit or discontinue the app at any time, without notice.'],
 ['17. Severability','If any term is found invalid, the rest remain in force.'],
 ['18. Governing law','Greek law applies. The courts of Athens have jurisdiction, unless consumer law provides otherwise.']];
+// Τα stores ζητούν σύνδεσμο της πολιτικής απορρήτου και μέσα στην εφαρμογή
+const PRIVACY=()=>`<a href="https://georgiosbarbaris-creator.github.io/hull-steel-toolkit/privacy/overland.html" target="_blank" rel="noopener" style="color:inherit">🔒 ${L2('Πολιτική απορρήτου','Privacy policy')}</a>`;
 function legalHtml(){const L=L2(LEGAL_EL,LEGAL_EN);return `<div>${L.map(([h,t])=>`<h3 style="margin:16px 0 4px">${h}</h3><div style="line-height:1.45">${t}</div>`).join('')}<div class="muted" style="margin-top:14px">${L2('Έκδοση όρων','Terms version')}: ${TERMS_V}</div></div>`}
 function legalPage(){T('⚖️ '+L2('Όροι & αποποίηση','Terms & disclaimer'));const ok=LS.g('terms_ok',null);
  M.innerHTML=`<div class="warn">${L2('Σε έκτακτη ανάγκη κάλεσε <b>112</b>. Η εφαρμογή είναι βοήθημα, όχι αντικατάσταση της εκπαίδευσης, του εγχειριδίου του οχήματος ή των αρχών.','In an emergency call <b>112</b>. The app is an aid, not a replacement for training, your vehicle’s manual or the authorities.')}</div>${legalHtml()}
  <div class="box" style="text-align:center;margin-top:14px">${ok&&ok.v===TERMS_V?`✅ ${L2('Τους αποδέχτηκες στις','You accepted them on')} ${new Date(ok.t).toLocaleString(LOC)}`:`<button class="big grn" onclick="termsAccept();legalPage()">✅ ${L2('Διάβασα και αποδέχομαι','I have read and accept')}</button>`}</div>
- <footer>© 2026 George Barbaris · Overland’s Habit<br><i>Adventure is a Habit.</i></footer>`}
+ <footer>© 2026 George Barbaris · Overland’s Habit<br><i>Adventure is a Habit.</i><br>${PRIVACY()}</footer>`}
 function termsAccept(){LS.s('terms_ok',{v:TERMS_V,t:Date.now()});const g=$('#tgate');if(g)g.remove();document.body.style.overflow=''}
 function termsGate(){const ok=LS.g('terms_ok',null);if(ok&&ok.v===TERMS_V)return;const h=location.hash.slice(1);if(/^(sos|legal)/.test(h))return;if($('#tgate'))return;
  const d=document.createElement('div');d.id='tgate';d.style.cssText='position:fixed;inset:0;z-index:999;background:#000d;display:flex;align-items:flex-end;justify-content:center';
@@ -58,6 +60,6 @@ function termsGate(){const ok=LS.g('terms_ok',null);if(ok&&ok.v===TERMS_V)return
  <div class="muted" style="text-align:center;font-size:.85em">${L2('Αν δεν συμφωνείς, μη χρησιμοποιείς την εφαρμογή.','If you do not agree, do not use the app.')}</div></div>`;
  document.body.appendChild(d);document.body.style.overflow='hidden'}
 {const _r=render;render=function(r){const a=(r||'').split('/')[0];if(a==='legal'){window.scrollTo(0,0);return legalPage()}const x=_r(r);
- if(a==='home'||!a){const f=M.querySelector('footer');if(f&&!f.querySelector('.lgl'))f.insertAdjacentHTML('beforeend',`<div class="lgl" style="margin-top:8px">© 2026 George Barbaris · ${L2('Με την επιφύλαξη παντός δικαιώματος','All rights reserved')}<br><a href="#legal" style="color:inherit">⚖️ ${L2('Όροι χρήσης & αποποίηση ευθύνης','Terms of use & disclaimer')}</a></div>`)}
+ if(a==='home'||!a){const f=M.querySelector('footer');if(f&&!f.querySelector('.lgl'))f.insertAdjacentHTML('beforeend',`<div class="lgl" style="margin-top:8px">© 2026 George Barbaris · ${L2('Με την επιφύλαξη παντός δικαιώματος','All rights reserved')}<br><a href="#legal" style="color:inherit">⚖️ ${L2('Όροι χρήσης & αποποίηση ευθύνης','Terms of use & disclaimer')}</a><br>${PRIVACY()}</div>`)}
  setTimeout(termsGate,50);return x}}
 setTimeout(termsGate,400);
