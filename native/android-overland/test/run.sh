@@ -9,7 +9,7 @@ adb shell pm grant $P android.permission.ACCESS_FINE_LOCATION
 adb shell pm grant $P android.permission.ACCESS_COARSE_LOCATION
 adb shell pm grant $P android.permission.CAMERA
 adb shell settings put global sysui_demo_allowed 1
-D="adb shell am broadcast -a com.android.systemui.demo -e command"
+D="adb shell am broadcast -a com.android.systemui.demo -p com.android.systemui -e command"
 $D enter >/dev/null; $D clock -e hhmm 0900 >/dev/null; $D battery -e level 100 -e plugged false >/dev/null; $D notifications -e visible false >/dev/null; $D network -e wifi show -e level 4 -e mobile hide >/dev/null
 # πρώτο άνοιγμα ΧΩΡΙΣ internet
 adb shell cmd connectivity airplane-mode enable; sleep 4

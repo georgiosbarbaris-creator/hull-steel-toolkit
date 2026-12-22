@@ -19,20 +19,12 @@ const check = (n, ok, x) => { console.log((ok ? 'OK   ' : 'FAIL ') + n + (x !== 
     LS.s('vehs', [{ id: 'v1', name: l === 'en' ? 'My 4x4' : 'Το 4x4 μου', model: '4×4 wagon 3.0 diesel', curb: 2100, gvw: 2900, roof: 80, clr: 220, app: 32, dep: 25, brk: 22, wade: 700, side: '', track: 1.575, h: 1.88, wb: 2790, tyre: '265/65R17', pf: 32, pr: 35, tank: 87, fuel: 'diesel', cr: 10, co: 15, lock: 'LSD', winch: 4300, snork: 'όχι' }]);
     LS.s('vact', 'v1');
   }, lang);
-  for (const lang of ['en', 'el']) {
-    await seed(lang); await ev(() => location.replace(location.pathname + '?r=' + Date.now())); await wait(4000);
-    check(lang + ' γλώσσα', await ev(() => LANG) === lang);
-    let n = 0;
-    for (const [name, r, t] of [['home', 'home', 1500], ['tools', 'tools', 1500], ['gps', 'gps', 14000], ['air', 't/c_air', 3000], ['incl', 't/incl', 2000], ['learn', 'learn', 1500], ['pnr', 't/pnr', 1500], ['grade', 't/c_grade', 3000]]) {
-      await ev(x => go(x), r); await wait(t); await ev(() => scrollTo(0, 0)); await wait(300);
-      await shot(`${lang}_0${++n}_${name}`);
-      if (name === 'gps') { const s = await ev(() => document.querySelector('main').innerText.replace(/\s+/g, ' ').slice(0, 220)); check(lang + ' GPS θέση από τον δέκτη', /±\s*\d+/.test(s), s); }
-    }
-    if (lang === 'en') for (const r of [...tools, 'convoy', 'garage', 'trip', 'map', 'sos', 'backup', 'legal']) {
-      await ev(x => go(x), r); await wait(700);
-      const len = await ev(() => document.querySelector('main').innerText.length + document.querySelectorAll('main iframe').length * 100);
-      check('οθόνη ' + r, len > 40, len);
-    }
+  const open = async lang => { await seed(lang); await ev(() => location.replace(location.pathname + '?r=' + Date.now())); await wait(3500); check(lang + ' γλώσσα', await ev(() => LANG) === lang); };
+  await open('en');
+  for (const r of [...tools, 'home', 'tools', 'learn', 'convoy', 'garage', 'trip', 'map', 'sos', 'backup', 'legal']) {
+    await ev(x => go(x), r); await wait(700);
+    const len = await ev(() => document.querySelector('main').innerText.length + document.querySelectorAll('main iframe').length * 100);
+    check('οθόνη ' + r, len > 40, len);
   }
   // κουμπί «Πίσω» του κινητού
   await ev(() => go('tools')); await wait(600); await ev(() => go('t/fuel')); await wait(600);
@@ -43,10 +35,20 @@ const check = (n, ok, x) => { console.log((ok ? 'OK   ' : 'FAIL ') + n + (x !== 
   execSync('adb shell settings put system accelerometer_rotation 0; adb shell settings put system user_rotation 1'); await wait(3000);
   check('περιστροφή', await ev(() => window.__keep === 1 && innerWidth > innerHeight)); await shot('90_landscape');
   execSync('adb shell settings put system user_rotation 0'); await wait(2500);
-  // χάρτης με internet
+  // screenshots για το Google Play, με internet
   execSync('adb shell cmd connectivity airplane-mode disable'); await wait(12000);
-  await ev(() => go('map')); await wait(12000); await shot('91_map');
-  const tl = await ev(() => [...document.querySelectorAll('.leaflet-tile')].filter(t => t.naturalWidth > 0).length); check('πλακίδια χάρτη', tl > 0, tl);
+  for (const lang of ['en', 'el']) {
+    await open(lang); let n = 0;
+    for (const [name, r, t] of [['home', 'home', 1500], ['map', 'map', 11000], ['gps', 'gps', 12000], ['tools', 'tools', 1500], ['air', 't/c_air', 3000], ['incl', 't/incl', 1500], ['learn', 'learn', 1500], ['grade', 't/c_grade', 3000]]) {
+      await ev(x => go(x), r); await wait(t);
+      if (name === 'air') await ev(() => { const d = document.querySelector('main iframe').contentDocument.querySelector('#howto'); if (d) d.open = false; });
+      if (name === 'incl') { await ev(() => inGo()); await wait(1500); }
+      await ev(() => scrollTo(0, 0)); await wait(500);
+      await shot(`${lang}_0${++n}_${name}`);
+      if (name === 'map') { const k = await ev(() => [...document.querySelectorAll('.leaflet-tile')].filter(x => x.naturalWidth > 0).length); check(lang + ' πλακίδια χάρτη', k > 0, k); }
+      if (name === 'gps') { const s = await ev(() => document.querySelector('main').innerText.replace(/\s+/g, ' ').slice(0, 120)); check(lang + ' GPS από τον δέκτη', /±\s*\d+/.test(s), s); }
+    }
+  }
   // εκτύπωση ημερολογίου
   await ev(() => { LS.s('logs', [{ id: 'a', n: 'Pindos', d1: Date.now(), e: [] }]); return logPrint('a'); }); await wait(8000); await shot('92_print');
   const top = execSync('adb shell dumpsys activity activities').toString().match(/(?:topResumedActivity|ResumedActivity).*/g); check('εκτύπωση', /printspooler/i.test(String(top)), top && top[0]);
