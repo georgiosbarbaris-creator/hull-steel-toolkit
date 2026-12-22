@@ -27,6 +27,10 @@ const check = (n, ok, x) => { console.log((ok ? 'OK   ' : 'FAIL ') + n + (x !== 
     check('οθόνη ' + r, len > 40, len);
   }
   for (const r of ['home', 'legal']) { await ev(x => go(x), r); await wait(700); check('σύνδεσμος πολιτικής απορρήτου: ' + r, await ev(() => !!document.querySelector('main footer a[href$="/privacy/overland.html"]'))); }
+  // έκδοση Google Play: η οθόνη SOS έχει μόνο τηλέφωνα, θέση και σήματα, και πουθενά οδηγίες πρώτων βοηθειών
+  await ev(() => go('sos')); await wait(700); await shot('91_sos');
+  const sos = await ev(() => document.querySelector('main').innerText); check('SOS χωρίς πρώτες βοήθειες', /112/.test(sos) && /166/.test(sos) && !/first aid|bleeding|CPR|fracture/i.test(sos) && await ev(() => typeof AID === 'undefined'));
+  check('Ακαδημία: μαθήματα', await ev(() => ALL.length === 181 && !ALL.some(l => /firstaid|c1214_scene/.test(l.id))), await ev(() => ALL.length));
   // κουμπί «Πίσω» του κινητού, 5 φορές. Το input keyevent επιστρέφει πριν το επεξεργαστεί η εφαρμογή, γι' αυτό περιμένουμε την αλλαγή έως 8″.
   for (let k = 1; k <= 5; k++) {
     await ev(() => go('tools')); await wait(600); await ev(() => go('t/fuel')); await wait(600);
