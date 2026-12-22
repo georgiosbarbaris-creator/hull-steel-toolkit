@@ -2091,7 +2091,7 @@ function setLang(l){try{localStorage.setItem('sv_lang',JSON.stringify(l))}catch(
 const encURI=s=>encodeURIComponent(trS(String(s)));
 const $=s=>document.querySelector(s),M=$('#m');
 const esc=s=>UX(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const APP_V='55',APP_D='07/12/2026';
+const APP_V='56',APP_D='22/12/2026';
 const LS={g(k,d){try{const v=localStorage.getItem('sv_'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},s(k,v){try{localStorage.setItem('sv_'+k,JSON.stringify(v))}catch(e){}}};
 let fs=LS.g('fs',19);document.documentElement.style.setProperty('--fs',fs+'px');
 function fz(d){fs=Math.max(15,Math.min(28,fs+d*2));LS.s('fs',fs);document.documentElement.style.setProperty('--fs',fs+'px')}
@@ -2143,7 +2143,7 @@ function home(){T('Επιβίωση 72+');
  <button class="tile" onclick="go('search')" style="grid-column:1/-1;min-height:70px"><span class="e" style="font-size:1.4em">🔎</span>Αναζήτηση</button>
  </div>
  <div class="tip">Δουλεύει χωρίς internet. Τα δεδομένα σου μένουν μόνο σε αυτό το κινητό. <b>A+</b> πάνω δεξιά για μεγαλύτερα γράμματα.</div>
- <footer>${SPONSOR()}<div class="notr" style="margin-top:10px"><a href="#about" style="color:inherit">🎁 ${L2('Σχετικά','About')}</a> · <a href="#legal" style="color:inherit">⚖️ ${L2('Όροι & αποποίηση ευθύνης','Terms & disclaimer')}</a></div><div class="notr" style="margin-top:6px;opacity:.75">${L2('Έκδοση','Version')} <b>v${APP_V}</b> · ${APP_D}</div><div class="notr" style="margin-top:4px;opacity:.75;font-size:.9em">${L2('© 2026 Γεώργιος Μπαρμπαρής – Με επιφύλαξη παντός δικαιώματος','© 2026 Georgios Barmparis – All rights reserved')}</div><div style="margin-top:6px">Οι οδηγίες δεν αντικαθιστούν το 112, τις επίσημες αρχές ή την εκπαίδευση σε πρώτες βοήθειες.</div></footer>`}
+ <footer>${SPONSOR()}<div class="notr" style="margin-top:10px"><a href="#about" style="color:inherit">🎁 ${L2('Σχετικά','About')}</a> · <a href="#legal" style="color:inherit">⚖️ ${L2('Όροι & αποποίηση ευθύνης','Terms & disclaimer')}</a> · ${PRIVACY()}</div><div class="notr" style="margin-top:6px;opacity:.75">${L2('Έκδοση','Version')} <b>v${APP_V}</b> · ${APP_D}</div><div class="notr" style="margin-top:4px;opacity:.75;font-size:.9em">${L2('© 2026 Γεώργιος Μπαρμπαρής – Με επιφύλαξη παντός δικαιώματος','© 2026 Georgios Barmparis – All rights reserved')}</div><div style="margin-top:6px">Οι οδηγίες δεν αντικαθιστούν το 112, τις επίσημες αρχές ή την εκπαίδευση σε πρώτες βοήθειες.</div></footer>`}
 function cat(c){const k=CATS[c];if(!k)return home();T(k[1]);
  const L=D.filter(a=>a.cat===c);
  let h='';
@@ -3724,7 +3724,9 @@ TOOLS.splice(1,0,['fake','📞','Ψεύτικη κλήση','πρόφαση γι
 ['step','Κράτα τα πάντα: ηχογράφηση (📓 Ημερολόγιο), μηνύματα, φωτογραφίες τραυμάτων με ημερομηνία, ονόματα μαρτύρων.'],
 ['tip','Δεν φταις εσύ. Ό,τι κι αν έκανες για να επιβιώσεις, ήταν το σωστό.']].map(([t,x])=>({t,x}))};D.push(a);byId[a.id]=a})();
 /* ===================== v18: 🎁 Χορηγία · Όροι χρήσης & αποποίηση ευθύνης ===================== */
-const TERMS_V='2026-11-10b';
+const TERMS_V='2026-12-22';
+// Τα stores ζητούν σύνδεσμο της πολιτικής απορρήτου και μέσα στην εφαρμογή
+const PRIVACY=()=>`<a href="https://georgiosbarbaris-creator.github.io/hull-steel-toolkit/privacy/survival.html" target="_blank" rel="noopener" style="color:inherit">🔒 ${L2('Πολιτική απορρήτου','Privacy policy')}</a>`;
 const LEGAL_EL=[
 ['1. Τι είναι η εφαρμογή','Το «Επιβίωση 72+» δίνει <b>γενικές πληροφορίες και εργαλεία ετοιμότητας</b>, για ενημέρωση και εκπαίδευση. <b>Δεν</b> είναι ιατρική, νομική ή άλλη επαγγελματική συμβουλή και <b>δεν</b> αντικαθιστά το 112, το ΕΚΑΒ (166), την Πυροσβεστική (199), την Αστυνομία (100), τις οδηγίες των αρχών ή την εκπαίδευση σε πρώτες βοήθειες.'],
 ['2. Σε έκτακτη ανάγκη','Κάλεσε <b>πρώτα 112</b>. Οι οδηγίες της Πολιτικής Προστασίας, των αρχών και των διασωστών υπερισχύουν πάντα από ό,τι γράφει η εφαρμογή.'],
@@ -3737,7 +3739,8 @@ const LEGAL_EL=[
 ['9. Προσωπικά δεδομένα','Η εφαρμογή <b>δεν συλλέγει τίποτα</b>: δεν έχει λογαριασμούς, διαφημίσεις ή παρακολούθηση. Ό,τι γράφεις (κάρτα, επαφές, έγγραφα, ημερολόγιο) μένει <b>μόνο στη συσκευή σου</b> και σβήνεται αν καθαρίσεις τα δεδομένα του browser. SMS και κλήσεις γίνονται από τις εφαρμογές του κινητού σου.'],
 ['10. Πνευματικά δικαιώματα & άδεια χρήσης','<b>© 2026 Γεώργιος Μπαρμπαρής (Georgios Barmparis). Με την επιφύλαξη παντός δικαιώματος.</b> Το όνομα, το λογότυπο, τα κείμενα, οι οδηγίες, τα σχέδια, ο σχεδιασμός και ο κώδικας της εφαρμογής είναι πνευματική ιδιοκτησία του δημιουργού και προστατεύονται από τον ν. 2121/1993, το δίκαιο της ΕΕ και τη Σύμβαση της Βέρνης, χωρίς να χρειάζεται καταχώριση. Παίρνεις δωρεάν, <b>προσωπική, μη εμπορική, μη μεταβιβάσιμη και ανακλητή άδεια</b> χρήσης και μπορείς να μοιράζεσαι τον <b>επίσημο σύνδεσμο</b>. Χωρίς γραπτή άδεια του δημιουργού <b>απαγορεύεται</b> να αντιγράψεις, να τροποποιήσεις, να μεταφράσεις, να <b>πουλήσεις</b>, να νοικιάσεις, να <b>δώσεις ή να διανείμεις αντίγραφα</b>, να φιλοξενήσεις αλλού ή να παρουσιάσεις ως δική σου την εφαρμογή ή το περιεχόμενό της, να χρησιμοποιήσεις το όνομα ή το λογότυπο, να κάνεις αντίστροφη μηχανική ή να συλλέξεις το περιεχόμενο με αυτόματα μέσα ή για εκπαίδευση τεχνητής νοημοσύνης. Κάθε παραβίαση τερματίζει την άδεια και μπορεί να οδηγήσει σε αστικές και ποινικές κυρώσεις.'],
 ['11. Αλλαγές','Η εφαρμογή και οι όροι ενημερώνονται αυτόματα. Η συνέχιση της χρήσης σημαίνει αποδοχή της τρέχουσας έκδοσης.'],
-['12. Εφαρμοστέο δίκαιο','Ισχύει το ελληνικό δίκαιο. Αρμόδια τα δικαστήρια της Αθήνας, εκτός αν ο νόμος ορίζει διαφορετικά για τον καταναλωτή.']];
+['12. Εφαρμοστέο δίκαιο','Ισχύει το ελληνικό δίκαιο. Αρμόδια τα δικαστήρια της Αθήνας, εκτός αν ο νόμος ορίζει διαφορετικά για τον καταναλωτή.'],
+['13. Μηνύματα Bluetooth','Είσαι υπεύθυνος για ό,τι στέλνεις. <b>Απαγορεύονται</b>: ψεύτικο SOS, απειλές, εκφοβισμός ή παρενόχληση, ρητορική μίσους, σεξουαλικό περιεχόμενο, οτιδήποτε βλάπτει ή εκμεταλλεύεται παιδιά, απάτες, προσωπικά στοιχεία άλλων και κάθε παράνομο περιεχόμενο. Σε κάθε μήνυμα που λαμβάνεις υπάρχουν τα κουμπιά <b>«Αποκλεισμός»</b> και <b>«Αναφορά»</b>. Τα μηνύματα δεν περνούν από server μας, γι\' αυτό δεν μπορούμε να τα δούμε ή να τα σβήσουμε από άλλα κινητά. Για απειλή ή έγκλημα κάλεσε την Αστυνομία (100) ή το 112.']];
 const LEGAL_EN=[
 ['1. What this app is','“Survival 72+” provides <b>general information and preparedness tools</b> for awareness and education. It is <b>not</b> medical, legal or other professional advice and does <b>not</b> replace 112, emergency medical services, fire brigade, police, official instructions or first-aid training.'],
 ['2. In an emergency','Call <b>112 first</b>. Instructions from civil protection, authorities and rescuers always take priority over anything in this app.'],
@@ -3750,13 +3753,14 @@ const LEGAL_EN=[
 ['9. Personal data','The app <b>collects nothing</b>: no accounts, no ads, no tracking. Whatever you enter (card, contacts, documents, diary) stays <b>only on your device</b> and is deleted if you clear the browser data. SMS and calls are made through your phone’s own apps.'],
 ['10. Copyright & licence','<b>© 2026 Georgios Barmparis. All rights reserved.</b> The app’s name, logo, texts, instructions, drawings, design and code are the creator’s intellectual property, protected by Greek Law 2121/1993, EU law and the Berne Convention, with no registration required. You receive a free, <b>personal, non-commercial, non-transferable and revocable licence</b> to use it and you may share the <b>official link</b>. Without the creator’s written permission you may <b>not</b> copy, modify, translate, <b>sell</b>, rent, <b>give away or distribute copies</b> of, host elsewhere or present as your own the app or its content, use its name or logo, reverse-engineer it, or scrape its content or use it to train artificial intelligence. Any breach ends the licence and may lead to civil and criminal penalties.'],
 ['11. Changes','The app and these terms update automatically. Continued use means you accept the current version.'],
-['12. Governing law','Greek law applies. The courts of Athens have jurisdiction, unless consumer law provides otherwise.']];
+['12. Governing law','Greek law applies. The courts of Athens have jurisdiction, unless consumer law provides otherwise.'],
+['13. Bluetooth messages','You are responsible for what you send. <b>Not allowed</b>: false SOS, threats, bullying or harassment, hate speech, sexual content, anything that harms or exploits children, scams, other people’s personal details and any illegal content. Every message you receive has <b>“Block”</b> and <b>“Report”</b> buttons. Messages do not pass through any server of ours, so we cannot see them or delete them from other phones. For a threat or a crime call the police or 112.']];
 const SPONSOR=()=>`<div class="notr" style="text-align:center">🎁 ${L2('Ευγενική χορηγία του','Kindly sponsored by')} <b>George Barbaris</b><br><i>${L2('γιατί τα πράγματα που σώζουν ζωές είναι ανεκτίμητα','because the things that save lives are priceless')}</i><br><span style="opacity:.8">Powered by <b>Overland’s Habit Creator</b></span></div>`;
 function legalHtml(){const L=L2(LEGAL_EL,LEGAL_EN);return `<div class="notr">${L.map(([h,t])=>`<h3>${h}</h3><div class="li" style="margin:0">${t}</div>`).join('')}<div class="muted" style="margin-top:14px">${L2('Έκδοση όρων','Terms version')}: ${TERMS_V}</div></div>`}
 function legalPage(){T(L2('⚖️ Όροι & αποποίηση','⚖️ Terms & disclaimer'));const ok=LS.g('terms_ok',null);
  M.innerHTML=`<div class="warn notr">${L2('Σε έκτακτη ανάγκη κάλεσε <b>112</b>. Η εφαρμογή είναι βοήθημα – όχι αντικατάσταση των αρχών, γιατρού ή εκπαίδευσης.','In an emergency call <b>112</b>. The app is an aid – not a replacement for authorities, a doctor or training.')}</div>${legalHtml()}
  <div class="box notr" style="text-align:center;margin-top:14px">${ok?`✅ ${L2('Τους αποδέχτηκες στις','You accepted them on')} ${tdt(ok.t)}`:`<button class="big grn" onclick="termsAccept();legalPage()">✅ ${L2('Διάβασα και αποδέχομαι','I have read and accept')}</button>`}</div>
- <footer>${SPONSOR()}</footer>`}
+ <footer>${SPONSOR()}<div class="notr" style="margin-top:8px">${PRIVACY()}</div></footer>`}
 function aboutPage(){T(L2('🎁 Σχετικά','🎁 About'));
  M.innerHTML=`<div class="box notr" style="text-align:center;border:2px solid var(--grn);padding:22px 14px">
  <div style="font-size:2.6em">🎁</div><div style="font-size:1.2em;font-weight:900;margin-top:4px">${L2('Ευγενική χορηγία του','Kindly sponsored by')}<br>George Barbaris</div>
@@ -3768,7 +3772,7 @@ function aboutPage(){T(L2('🎁 Σχετικά','🎁 About'));
  <button class="big blu notr" onclick="aboutShare()">📤 ${L2('Μοιράσου την εφαρμογή','Share the app')}</button>
  <div class="box notr" style="text-align:center"><div class="muted">Powered by</div><div style="font-size:1.25em;font-weight:900">Overland’s Habit Creator</div></div>
  <button class="btn notr" onclick="go('legal')">⚖️ ${L2('Όροι χρήσης & αποποίηση ευθύνης','Terms of use & disclaimer')}</button>
- <footer class="notr">${L2('© 2026 Γεώργιος Μπαρμπαρής','© 2026 Georgios Barmparis')} · ${L2('Επιβίωση 72+','Survival 72+')} · ${L2('Έκδοση','Version')} v${APP_V} (${APP_D})</footer>`}
+ <footer class="notr">${PRIVACY()}<br>${L2('© 2026 Γεώργιος Μπαρμπαρής','© 2026 Georgios Barmparis')} · ${L2('Επιβίωση 72+','Survival 72+')} · ${L2('Έκδοση','Version')} v${APP_V} (${APP_D})</footer>`}
 function aboutShare(){const u=location.origin+location.pathname,t=L2('«Επιβίωση 72+» – δωρεάν εφαρμογή επιβίωσης, δουλεύει χωρίς internet. Ευγενική χορηγία του George Barbaris.','“Survival 72+” – free survival app, works offline. Kindly sponsored by George Barbaris.');
  if(navigator.share)navigator.share({title:L2('Επιβίωση 72+','Survival 72+'),text:t,url:u}).catch(()=>{});else(navigator.clipboard?navigator.clipboard.writeText(t+' '+u):Promise.reject()).then(()=>alert(L2('Ο σύνδεσμος αντιγράφηκε.','Link copied.')),()=>prompt('',u))}
 function termsAccept(){LS.s('terms_ok',{v:TERMS_V,t:Date.now()});const g=$('#tgate');if(g)g.remove()}
@@ -4985,6 +4989,15 @@ const msId=()=>{const a=new Uint8Array(6);crypto.getRandomValues(a);return msHex
 const msB64=a=>{let s='';a.forEach(c=>s+=String.fromCharCode(c));return btoa(s)};
 const msUnB64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
 const msName=()=>(LS.g('msname','')||LS.g('me',{}).name||'').trim().slice(0,24)||L2('Χωρίς όνομα','No name');
+/* v56: κάθε κινητό έχει σταθερό τυχαίο αριθμό αποστολέα (u), για να μπορεί να αποκλειστεί. Παλιές εκδόσεις δεν στέλνουν u → αποκλεισμός με το όνομα. */
+const msUid=()=>{let u=LS.g('msuid','');if(!/^[0-9a-f]{12}$/.test(u)){u=msId();LS.s('msuid',u)}return u};
+const msBlocked=m=>LS.g('msblk',[]).some(b=>b.u?b.u===m.u:!m.u&&b.n===m.n);
+function msBlock(i){const m=msFind(i);if(!m||m.me)return;if(!confirm(L2('Να αποκλειστεί ο αποστολέας «','Block the sender “')+m.n+L2('»; Δεν θα βλέπεις τα μηνύματά του, ούτε SOS.','”? You will not see their messages, not even SOS.')))return;msBlockAdd(m)}
+function msBlockAdd(m){if(!msBlocked(m)){const B=LS.g('msblk',[]);B.push({u:m.u||'',n:m.n});LS.s('msblk',B)}const a=$('#msalarm');if(a)a.remove();for(const k in MS.nb)if(msBlocked(MS.nb[k]))delete MS.nb[k];msUI(1)}
+function msUnblock(k){const B=LS.g('msblk',[]);B.splice(k,1);LS.s('msblk',B);msUI(1)}
+function msReport(i){const m=msFind(i);if(!m||m.me)return;if(!confirm(L2('Θα ανοίξει το email σου με το μήνυμα έτοιμο για αποστολή στον δημιουργό, και ο αποστολέας θα αποκλειστεί. Συνέχεια;','Your email app will open with this message ready to send to the creator, and the sender will be blocked. Continue?')))return;
+ const b=[L2('Αναφορά μηνύματος Bluetooth','Bluetooth message report'),L2('Αποστολέας: ','Sender: ')+m.n+' ('+(m.u||'-')+')',L2('Ώρα: ','Time: ')+new Date(m.ts).toISOString(),L2('Μήνυμα: ','Message: ')+(m.x||m.k),'',L2('Τι συνέβη: ','What happened: ')].join('\n');
+ msBlockAdd(m);location.href='mailto:georgiosbarbaris@gmail.com?subject='+encodeURIComponent('Survival 72+ report')+'&body='+encodeURIComponent(b)}
 function msSeen(i){if(MS.seen.has(i))return true;MS.seen.set(i,1);if(MS.seen.size>4000){const it=MS.seen.keys();for(let n=0;n<800;n++)MS.seen.delete(it.next().value)}return false}
 LS.g('mshist',[]).forEach(m=>MS.seen.set(m.i,1));LS.g('msfwd',[]).forEach(f=>MS.seen.set(f.p.i,1));
 /* οικογένεια: ίδιος κωδικός = ίδιο κλειδί. Οι άλλοι απλώς προωθούν χωρίς να μπορούν να διαβάσουν. */
@@ -4994,7 +5007,7 @@ function msKeys(cb){const c=String(LS.g('mscode','')).trim().toLowerCase();if(c.
 function msSeal(o){const n=window.nacl;if(!n||!MS.key)return null;const no=n.randomBytes(24);return {e:msB64(n.secretbox(new TextEncoder().encode(JSON.stringify(o)),no,MS.key)),o:msB64(no)}}
 function msOpen(p){const n=window.nacl;if(!n||!MS.key||p.g!==MS.tag)return null;try{const b=n.secretbox.open(msUnB64(p.e),msUnB64(p.o),MS.key);return b?JSON.parse(new TextDecoder().decode(b)):null}catch(e){return null}}
 /* έλεγχος πακέτου (ό,τι έρχεται από τον αέρα είναι ξένο) */
-function msOk(p){return p&&p.v===1&&typeof p.i==='string'&&/^[0-9a-f]{8,16}$/.test(p.i)&&['m','sos','ok','hi'].includes(p.k)&&Number.isInteger(p.t)&&p.t>=0&&p.t<=15&&typeof p.n==='string'&&p.n.length<=24&&(p.x==null||typeof p.x==='string'&&p.x.length<=400)&&(p.la==null||isFinite(p.la)&&Math.abs(p.la)<=90)&&(p.lo==null||isFinite(p.lo)&&Math.abs(p.lo)<=180)&&(p.g==null||/^[0-9a-f]{8}$/.test(p.g)&&typeof p.e==='string'&&p.e.length<2000&&typeof p.o==='string')}
+function msOk(p){return p&&p.v===1&&typeof p.i==='string'&&/^[0-9a-f]{8,16}$/.test(p.i)&&['m','sos','ok','hi'].includes(p.k)&&Number.isInteger(p.t)&&p.t>=0&&p.t<=15&&typeof p.n==='string'&&p.n.length<=24&&(p.u==null||typeof p.u==='string'&&/^[0-9a-f]{12}$/.test(p.u))&&(p.x==null||typeof p.x==='string'&&p.x.length<=400)&&(p.la==null||isFinite(p.la)&&Math.abs(p.la)<=90)&&(p.lo==null||isFinite(p.lo)&&Math.abs(p.lo)<=180)&&(p.g==null||/^[0-9a-f]{8}$/.test(p.g)&&typeof p.e==='string'&&p.e.length<2000&&typeof p.o==='string')}
 function msTx(p){try{window.nativeMesh.send(JSON.stringify(p))}catch(e){}}
 function msFwdAdd(p){if(p.k==='hi')return;const now=Date.now();let F=LS.g('msfwd',[]).filter(f=>now-f.ts<(f.p.k==='sos'?6:2)*3600e3&&f.p.i!==p.i);F.push({p,ts:now});
  const sos=F.filter(f=>f.p.k==='sos').slice(-10),rest=F.filter(f=>f.p.k!=='sos').slice(-30);LS.s('msfwd',sos.concat(rest))}
@@ -5002,24 +5015,25 @@ function msHistAdd(m){const H=LS.g('mshist',[]);if(H.some(x=>x.i===m.i))return;H
 /* αποστολή από εμένα */
 function msSendKind(k,x,cb){if(!MS.on){alert(L2('Άνοιξε πρώτα τα μηνύματα Bluetooth (πράσινο κουμπί).','Turn on Bluetooth messages first (green button).'));return}
  const fam=MS.ch==='fam'&&k!=='sos',withPos=k!=='m'||LS.g('msshare',false);
- const go=f=>{const p={v:1,i:msId(),k,t:k==='sos'?12:7,h:0,n:msName(),ts:Date.now()};const body={};if(x)body.x=String(x).slice(0,280);
+ const go=f=>{const p={v:1,i:msId(),k,t:k==='sos'?12:7,h:0,n:msName(),u:msUid(),ts:Date.now()};const body={};if(x)body.x=String(x).slice(0,280);
   if(withPos&&f){body.la=+f.lat.toFixed(6);body.lo=+f.lon.toFixed(6);body.a=Math.round(f.acc||0)}
   if(fam){if(!MS.key){alert(L2('Βάλε πρώτα τον κωδικό της οικογένειας.','Set the family code first.'));return}const s=msSeal(body);if(!s)return;p.g=MS.tag;Object.assign(p,s)}else Object.assign(p,body);
   msSeen(p.i);msHistAdd(Object.assign({i:p.i,k,n:p.n,ts:p.ts,h:0,me:1,ch:fam?'fam':'all'},body));msFwdAdd(p);msTx(p);vib(40);msUI();cb&&cb()};
  if(withPos)fixNow(f=>go(f));else go(null)}
 /* λήψη */
 document.addEventListener('nativemesh',e=>{const d=e.detail||{};let p;try{p=JSON.parse(d.d)}catch(x){return}if(!msOk(p))return;
- if(p.k==='hi'){if(p.t!==0)return;MS.nb[String(d.from).slice(0,64)]={n:p.n,ts:Date.now(),la:p.la,lo:p.lo};msUI();return}
+ if(p.k==='hi'){if(p.t!==0||msBlocked(p))return;MS.nb[String(d.from).slice(0,64)]={n:p.n,u:p.u,ts:Date.now(),la:p.la,lo:p.lo};msUI();return}
  if(msSeen(p.i))return;
- let body=p,ch='all';if(p.g){body=msOpen(p);ch='fam'}
- if(body){const m={i:p.i,k:p.k,n:p.n,ts:Math.min(p.ts||Date.now(),Date.now()),h:(p.h||0)+1,ch,rt:Date.now()};
+ const blk=msBlocked(p);if(blk&&p.k!=='sos')return; // SOS αποκλεισμένου: δεν φαίνεται εδώ, αλλά προωθείται στους άλλους
+ let body=blk?null:p,ch='all';if(p.g&&!blk){body=msOpen(p);ch='fam'}
+ if(body){const m={i:p.i,k:p.k,n:p.n,u:p.u,ts:Math.min(p.ts||Date.now(),Date.now()),h:(p.h||0)+1,ch,rt:Date.now()};
   if(typeof body.x==='string')m.x=body.x.slice(0,280);if(isFinite(body.la)&&isFinite(body.lo)){m.la=+body.la;m.lo=+body.lo;m.a=+body.a||0}
   msHistAdd(m);if(p.k==='sos')msAlarm(m);else{vib([60,60,60]);msToast(m)}msUI()}
  if(p.t>0){const q=Object.assign({},p,{t:p.t-1,h:(p.h||0)+1});msFwdAdd(q);setTimeout(()=>msTx(q),80+Math.random()*420)}});
 document.addEventListener('nativemeshstate',e=>{MS.st=e.detail||{};msUI()});
 document.addEventListener('nativemeshpeer',()=>{if(!MS.on)return;msHello();const now=Date.now();if(now-MS.lastPeer<5000)return;MS.lastPeer=now;
  const F=LS.g('msfwd',[]);F.forEach((f,j)=>setTimeout(()=>msTx(f.p),300+j*150))});
-function msHello(){if(!MS.on)return;const p={v:1,i:msId(),k:'hi',t:0,n:msName(),ts:Date.now()};if(LS.g('msshare',false)&&pos&&Date.now()-(pos.t||0)<120e3){p.la=+pos.lat.toFixed(5);p.lo=+pos.lon.toFixed(5)}msTx(p)}
+function msHello(){if(!MS.on)return;const p={v:1,i:msId(),k:'hi',t:0,n:msName(),u:msUid(),ts:Date.now()};if(LS.g('msshare',false)&&pos&&Date.now()-(pos.t||0)<120e3){p.la=+pos.lat.toFixed(5);p.lo=+pos.lon.toFixed(5)}msTx(p)}
 function msStart(){if(!msNat())return;MS.on=true;LS.s('mson',1);msKeys();try{nativeMesh.start()}catch(e){}clearInterval(MS.hiT);MS.hiT=setInterval(msHello,30000);setTimeout(msHello,1500);msUI(1)}
 function msStop(){MS.on=false;LS.s('mson',0);clearInterval(MS.hiT);try{nativeMesh.stop()}catch(e){}MS.nb={};msUI(1)}
 /* SOS που έλαβα – κόκκινη μπάρα σε όποια σελίδα κι αν είσαι */
@@ -5045,7 +5059,7 @@ function msItem(m){const far=m.la!=null&&pos?`${fmD(dist(pos,{lat:m.la,lon:m.lo}
  const ic=m.k==='sos'?'🆘':m.k==='ok'?'✅':'💬',col=m.k==='sos'?'var(--red)':m.me?'var(--blu)':'';
  return `<div class="box" style="margin:6px 0;${col?'border-color:'+col:''}"><div style="display:flex;justify-content:space-between;gap:6px"><b>${ic} ${m.me?L2('Εγώ','Me'):esc(m.n)}</b><small class="muted">${hm(m.ts)}${m.me?'':' · '+(m.h<=1?L2('απευθείας','direct'):L2('μέσω ','via ')+(m.h-1)+' '+L2(m.h===2?'κινητού':'κινητών',m.h===2?'phone':'phones'))}</small></div>
  ${m.k==='ok'?`<div>${L2('Είμαι καλά','I am OK')}</div>`:''}${m.k==='sos'?`<div><b>${L2('ΧΡΕΙΑΖΕΤΑΙ ΒΟΗΘΕΙΑ','NEEDS HELP')}</b></div>`:''}${m.x?`<div style="white-space:pre-wrap">${esc(m.x)}</div>`:''}
- ${m.la!=null?`<div class="muted" style="font-size:.9em">📍 ${ddm(m.la,'N','S')} ${ddm(m.lo,'E','W')}${m.a?` ±${m.a} m`:''}${far?' · '+far:''} ${m.me?'':`<button class="btn" style="padding:2px 8px" onclick="msGoTo('${m.i}')">🧭</button>`}</div>`:''}</div>`}
+ ${m.la!=null?`<div class="muted" style="font-size:.9em">📍 ${ddm(m.la,'N','S')} ${ddm(m.lo,'E','W')}${m.a?` ±${m.a} m`:''}${far?' · '+far:''} ${m.me?'':`<button class="btn" style="padding:2px 8px" onclick="msGoTo('${m.i}')">🧭</button>`}</div>`:''}${m.me?'':`<div style="text-align:right;margin-top:4px"><button class="btn" style="padding:2px 8px;font-size:.8em" onclick="msBlock('${m.i}')">🚫 ${L2('Αποκλεισμός','Block')}</button> <button class="btn" style="padding:2px 8px;font-size:.8em" onclick="msReport('${m.i}')">⚑ ${L2('Αναφορά','Report')}</button></div>`}</div>`}
 function msUI(force){if(!$('#mspg'))return;const now=Date.now();
  $('#msst').innerHTML=msStateTxt();
  const nb=Object.values(MS.nb).filter(x=>now-x.ts<90e3);$('#msnb').innerHTML=MS.on&&nb.length?nb.map(x=>`<span style="display:inline-block;background:#16324f;border:1px solid #2a4060;border-radius:99px;padding:3px 10px;margin:2px">📱 ${esc(x.n)}${x.la!=null&&pos?' · '+fmD(dist(pos,{lat:x.la,lon:x.lo})):''}</span>`).join(' '):'';
@@ -5053,8 +5067,9 @@ function msUI(force){if(!$('#mspg'))return;const now=Date.now();
  const fam=MS.ch==='fam';$('#mschs').innerHTML=`<button class="btn ${fam?'':'p'}" onclick="msCh('all')">👥 ${L2('Όλοι κοντά','Everyone near')}</button><button class="btn ${fam?'p':''}" onclick="msCh('fam')">👨‍👩‍👧 ${L2('Οικογένεια','Family')}</button>`;
  const code=String(LS.g('mscode','')).trim();
  $('#msfam').innerHTML=fam?(code.length>=6?`<div class="muted">🔒 ${L2('Κρυπτογραφημένα: τα διαβάζουν μόνο όσοι έχουν τον ίδιο κωδικό. Οι άλλοι απλώς τα μεταφέρουν.','Encrypted: only people with the same code can read them. Others only carry them.')} <button class="btn" style="padding:2px 8px" onclick="msCode()">${L2('Αλλαγή κωδικού','Change code')}</button></div>`:`<div class="warn" style="font-weight:400">${L2('Συμφωνήστε ΟΛΟΙ στην οικογένεια τον ίδιο κωδικό (φράση 6+ γραμμάτων, π.χ. «σπίτι-λαγονήσι-1985»). Μόνο όσοι τον έχουν διαβάζουν τα μηνύματα.','EVERYONE in the family agrees the same code (a phrase of 6+ letters). Only people who have it can read the messages.')}<br><button class="btn p" onclick="msCode()">🔑 ${L2('Βάλε κωδικό οικογένειας','Set family code')}</button></div>`):'';
- const H=LS.g('mshist',[]).filter(m=>(m.ch||'all')===(fam?'fam':'all')||m.k==='sos').slice(-60).reverse();
- $('#mslist').innerHTML=H.length?H.map(msItem).join(''):`<div class="muted">${L2('Κανένα μήνυμα ακόμα.','No messages yet.')}</div>`}
+ const H=LS.g('mshist',[]).filter(m=>(m.ch||'all')===(fam?'fam':'all')||m.k==='sos').filter(m=>m.me||!msBlocked(m)).slice(-60).reverse();
+ $('#mslist').innerHTML=H.length?H.map(msItem).join(''):`<div class="muted">${L2('Κανένα μήνυμα ακόμα.','No messages yet.')}</div>`;
+ const B=LS.g('msblk',[]);$('#msblk').innerHTML=B.length?`<b>🚫 ${L2('Αποκλεισμένοι','Blocked')}</b>`+B.map((b,k)=>`<div style="margin-top:4px">${esc(b.n)} <button class="btn" style="padding:2px 8px" onclick="msUnblock(${k})">${L2('Άρση','Unblock')}</button></div>`).join(''):''}
 function msCh(c){MS.ch=c;LS.s('msch',c);msUI(1)}
 function msCode(){const v=prompt(L2('Κωδικός οικογένειας (6+ γράμματα, ίδιος σε όλους – μικρά/κεφαλαία δεν παίζουν ρόλο):','Family code (6+ letters, the same for everyone – case does not matter):'),LS.g('mscode',''));if(v===null)return;
  if(v.trim()&&v.trim().length<6){alert(L2('Τουλάχιστον 6 γράμματα.','At least 6 letters.'));return}LS.s('mscode',v.trim());msKeys(()=>msUI(1))}
@@ -5075,7 +5090,7 @@ function msPage(){T('📡 '+L2('Μηνύματα Bluetooth','Bluetooth messages'
   <button class="btn p" style="width:100%;margin-top:6px" onclick="msSendTxt()">📤 ${L2('Στείλε','Send')}</button></div>
  <div id="mslist"></div>
  <div class="box"><b>👤 ${L2('Εγώ','Me')}</b><div style="margin-top:6px">${L2('Το όνομά μου:','My name:')} <input id="msnm" maxlength="24" value="${esc(LS.g('msname','')||LS.g('me',{}).name||'')}" onchange="LS.s('msname',this.value.trim())" style="width:60%"></div>
-  <label style="display:block;margin-top:6px"><input type="checkbox" ${LS.g('msshare',false)?'checked':''} onchange="LS.s('msshare',this.checked)"> ${L2('Δείχνω τη θέση μου στους κοντινούς και στα μηνύματα (το SOS και το «Είμαι καλά» στέλνουν πάντα θέση)','Show my position to people near me and in messages (SOS and «I am OK» always send position)')}</label></div>
+  <label style="display:block;margin-top:6px"><input type="checkbox" ${LS.g('msshare',false)?'checked':''} onchange="LS.s('msshare',this.checked)"> ${L2('Δείχνω τη θέση μου στους κοντινούς και στα μηνύματα (το SOS και το «Είμαι καλά» στέλνουν πάντα θέση)','Show my position to people near me and in messages (SOS and «I am OK» always send position)')}</label><div id="msblk" style="margin-top:8px"></div></div>
  <div class="tip"><b>${L2('Πώς δουλεύει','How it works')}</b><br>
  ① ${L2('Απόσταση ανά κινητό: 10–50 m (σε ανοιχτό χώρο έως ~100 m).','Range per phone: 10–50 m (in the open up to ~100 m).')}<br>
  ② ${L2('Κάθε κινητό με την εφαρμογή ξαναστέλνει το μήνυμα – 10 κινητά στη σειρά καλύπτουν ένα χωριό.','Every phone with the app re-sends the message – 10 phones in a row cover a village.')}<br>
