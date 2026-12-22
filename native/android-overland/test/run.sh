@@ -7,6 +7,8 @@ adb shell wm size 1080x1920; adb shell wm density 420
 # Ο launcher του εικονικού κινητού κολλάει μερικές φορές και το παράθυρο «δεν ανταποκρίνεται» παίρνει τα πατήματα.
 # Κρύβουμε τα παράθυρα· για τη ΔΙΚΗ μας εφαρμογή το test.js ελέγχει ANR και crash στο logcat.
 adb shell settings put global hide_error_dialogs 1
+# αν το παράθυρο άνοιξε ήδη στην εκκίνηση, το κλείνουμε μαζί με τον launcher
+adb shell am force-stop com.google.android.apps.nexuslauncher
 adb install -r ../build/outputs/apk/debug/overlandapp-debug.apk
 adb shell pm grant $P android.permission.ACCESS_FINE_LOCATION
 adb shell pm grant $P android.permission.ACCESS_COARSE_LOCATION

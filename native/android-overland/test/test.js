@@ -3,8 +3,6 @@ const { _android } = require('playwright-core'), fs = require('fs'), { execSync 
 const PKG = 'gr.barbaris.overland', wait = t => new Promise(r => setTimeout(r, t)), bad = [];
 const check = (n, ok, x) => { console.log((ok ? 'OK   ' : 'FAIL ') + n + (x !== undefined ? ' – ' + x : '')); if (!ok) bad.push(n); };
 (async () => {
-  // το launcher του emulator κολλάει μερικές φορές και το παράθυρό του «δεν ανταποκρίνεται» παίρνει το «Πίσω». Τα δικά μας ANR ελέγχονται στο logcat, στο τέλος.
-  execSync('adb shell settings put global hide_error_dialogs 1; adb shell am force-stop com.google.android.apps.nexuslauncher');
   const [dev] = await _android.devices();
   const page = await (await dev.webView({ pkg: PKG }, { timeout: 60000 })).page();
   page.on('pageerror', e => { bad.push('pageerror ' + e); console.log('pageerror', e.message); });
