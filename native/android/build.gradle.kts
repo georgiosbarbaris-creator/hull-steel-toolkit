@@ -7,8 +7,8 @@ android {
         applicationId = "gr.barbaris.survival72"
         minSdk = 26
         targetSdk = 36
-        versionCode = 5
-        versionName = "1.4"
+        versionCode = 6
+        versionName = "1.5"
     }
     // Offline αντίγραφο = docs/survival (όπως είναι τη στιγμή του build) + η native γέφυρα
     sourceSets { getByName("main") { assets.setSrcDirs(listOf("../../docs/survival", "../shared")) } }
@@ -30,6 +30,7 @@ android {
             signingConfig = if (ks != null && file(ks).exists()) signingConfigs.getByName("release") else signingConfigs.getByName("debug")
         }
     }
+    lint { textReport = true } // όλα τα ευρήματα μέσα στο log του GitHub
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
