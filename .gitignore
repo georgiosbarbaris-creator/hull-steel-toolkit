@@ -7,3 +7,5 @@ phone-check/
 native/ios/Survival72.xcodeproj/
 native/ios/build/
 *.jks
+native/android-overland/test/node_modules/
+native/android-overland/test/out/

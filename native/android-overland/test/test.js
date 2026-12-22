@@ -1,0 +1,56 @@
+// Έλεγχος μέσα στην πραγματική εφαρμογή Android: πρώτο άνοιγμα χωρίς internet, όλες οι οθόνες, GPS, πίσω, screenshots.
+const { _android } = require('playwright-core'), fs = require('fs'), { execSync } = require('child_process');
+const PKG = 'gr.barbaris.overland', wait = t => new Promise(r => setTimeout(r, t)), bad = [];
+const check = (n, ok, x) => { console.log((ok ? 'OK   ' : 'FAIL ') + n + (x !== undefined ? ' – ' + x : '')); if (!ok) bad.push(n); };
+(async () => {
+  const [dev] = await _android.devices();
+  const page = await (await dev.webView({ pkg: PKG }, { timeout: 60000 })).page();
+  page.on('pageerror', e => { bad.push('pageerror ' + e); console.log('pageerror', e.message); });
+  const ev = (f, a) => page.evaluate(f, a), shot = n => dev.screenshot({ path: 'out/' + n + '.png' });
+  await wait(4000);
+  await shot('00_first_run');
+  check('native', await ev(() => window.NATIVE_APP) === 'android', await ev(() => location.href + ' · WebView ' + navigator.userAgent.match(/Chrome\/[\d.]+/)));
+  check('offline', !(await ev(() => navigator.onLine)));
+  check('πύλη όρων', await ev(() => !!document.querySelector('#tgate')));
+  check('secure context', await ev(() => isSecureContext && !!crypto.subtle));
+  const tools = await ev(() => TOOLS.flatMap(g => g[1].map(t => 't/' + t[0])).filter(x => !/night|awake/.test(x)));
+  const seed = lang => ev(l => {
+    localStorage.setItem('ov_lang', l); LS.s('terms_ok', { v: TERMS_V, t: Date.now() });
+    LS.s('vehs', [{ id: 'v1', name: l === 'en' ? 'My 4x4' : 'Το 4x4 μου', model: '4×4 wagon 3.0 diesel', curb: 2100, gvw: 2900, roof: 80, clr: 220, app: 32, dep: 25, brk: 22, wade: 700, side: '', track: 1.575, h: 1.88, wb: 2790, tyre: '265/65R17', pf: 32, pr: 35, tank: 87, fuel: 'diesel', cr: 10, co: 15, lock: 'LSD', winch: 4300, snork: 'όχι' }]);
+    LS.s('vact', 'v1');
+  }, lang);
+  for (const lang of ['en', 'el']) {
+    await seed(lang); await ev(() => location.replace(location.pathname + '?r=' + Date.now())); await wait(4000);
+    check(lang + ' γλώσσα', await ev(() => LANG) === lang);
+    let n = 0;
+    for (const [name, r, t] of [['home', 'home', 1500], ['tools', 'tools', 1500], ['gps', 'gps', 14000], ['air', 't/c_air', 3000], ['incl', 't/incl', 2000], ['learn', 'learn', 1500], ['pnr', 't/pnr', 1500], ['grade', 't/c_grade', 3000]]) {
+      await ev(x => go(x), r); await wait(t); await ev(() => scrollTo(0, 0)); await wait(300);
+      await shot(`${lang}_0${++n}_${name}`);
+      if (name === 'gps') { const s = await ev(() => document.querySelector('main').innerText.replace(/\s+/g, ' ').slice(0, 220)); check(lang + ' GPS θέση από τον δέκτη', /±\s*\d+/.test(s), s); }
+    }
+    if (lang === 'en') for (const r of [...tools, 'convoy', 'garage', 'trip', 'map', 'sos', 'backup', 'legal']) {
+      await ev(x => go(x), r); await wait(700);
+      const len = await ev(() => document.querySelector('main').innerText.length + document.querySelectorAll('main iframe').length * 100);
+      check('οθόνη ' + r, len > 40, len);
+    }
+  }
+  // κουμπί «Πίσω» του κινητού
+  await ev(() => go('tools')); await wait(600); await ev(() => go('t/fuel')); await wait(600);
+  execSync('adb shell input keyevent KEYCODE_BACK'); await wait(1200);
+  check('Πίσω', await ev(() => location.hash) === '#tools', await ev(() => location.hash));
+  // περιστροφή: η σελίδα δεν ξαναφορτώνει
+  await ev(() => { window.__keep = 1; });
+  execSync('adb shell settings put system accelerometer_rotation 0; adb shell settings put system user_rotation 1'); await wait(3000);
+  check('περιστροφή', await ev(() => window.__keep === 1 && innerWidth > innerHeight)); await shot('90_landscape');
+  execSync('adb shell settings put system user_rotation 0'); await wait(2500);
+  // χάρτης με internet
+  execSync('adb shell svc wifi enable; adb shell svc data enable'); await wait(12000);
+  await ev(() => go('map')); await wait(12000); await shot('91_map');
+  const tl = await ev(() => [...document.querySelectorAll('.leaflet-tile')].filter(t => t.naturalWidth > 0).length); check('πλακίδια χάρτη', tl > 0, tl);
+  // εκτύπωση ημερολογίου
+  await ev(() => { LS.s('logs', [{ id: 'a', n: 'Pindos', d1: Date.now(), e: [] }]); return logPrint('a'); }); await wait(8000); await shot('92_print');
+  const top = execSync('adb shell dumpsys activity activities').toString().match(/(?:topResumedActivity|ResumedActivity).*/g); check('εκτύπωση', /printspooler/i.test(String(top)), top && top[0]);
+  fs.writeFileSync('out/result.txt', bad.length ? bad.join('\n') : 'ALL OK');
+  console.log(bad.length ? 'ΑΠΟΤΥΧΙΕΣ: ' + bad.join(', ') : 'ΟΛΑ ΟΚ');
+  process.exit(bad.length ? 1 : 0);
+})().catch(e => { console.error(e); process.exit(1); });
