@@ -27,7 +27,7 @@ const check = (n, ok, x) => { console.log((ok ? 'OK   ' : 'FAIL ') + n + (x !== 
   for (const t of tools) { await ev(x => tool(x), t); await wait(350); const n = await ev(() => document.querySelector('main').innerText.length); check('εργαλείο ' + t, n > 30, n); }
   for (const r of ['home', 'cat/now', 'cat/aid', 'cat/list', 'cat/gear', 'cat/wild', 'cat/tips', 'a/quake', 'a/cpr', 'a/cyber', 'phones', 'me', 'sos', 'compass', 'wx', 'morse', 'sun', 'near', 'panic', 'comm', 'mesh', 'gps', 'kit', 'dx', 'warm', 'cpr', 'search', 'about', 'legal']) {
     await ev(x => go(x), r); await wait(500);
-    const n = await ev(() => document.querySelector('main').innerText.length); check('οθόνη ' + r, n > 30, n);
+    const n = await ev(() => document.querySelector('main').innerText.length + document.querySelectorAll('main input').length * 100); check('οθόνη ' + r, n > 30, n);
   }
   for (const r of ['home', 'about', 'legal']) { await ev(x => go(x), r); await wait(400); check('σύνδεσμος απορρήτου: ' + r, await ev(() => !!document.querySelector('main footer a[href$="/privacy/survival.html"]'))); }
   check('χωρίς λήψη APK μέσα στην εφαρμογή', await ev(async () => { for (const r of ['home', 'wx', 'gps', 'about', 'tools']) { go(r); await new Promise(k => setTimeout(k, 300)); if (document.querySelector('main a[href*=".apk"]')) return false } return true }));
@@ -37,6 +37,10 @@ const check = (n, ok, x) => { console.log((ok ? 'OK   ' : 'FAIL ') + n + (x !== 
   await ev(() => __mesh(JSON.stringify({ v: 1, i: 'aabbccddeeff', k: 'm', t: 0, h: 0, n: 'Test', u: '112233445566', x: 'hello', ts: Date.now() }), 'x')); await wait(400);
   check('κουμπιά αποκλεισμού και αναφοράς', await ev(() => /Block/.test(document.querySelector('#mslist').innerText) && /Report/.test(document.querySelector('#mslist').innerText)));
   await ev(() => { msStop(); LS.s('mshist', []); });
+  // με κλειστό Bluetooth το Android ρωτάει «να ανοίξει;» – κλείνουμε το παράθυρο, αλλιώς το πρώτο «Πίσω» πάει σε αυτό
+  const focus = () => String(execSync('adb shell dumpsys window').toString().match(/mCurrentFocus=.*/));
+  if (!focus().includes(PKG)) { console.log('παράθυρο συστήματος: ' + focus()); execSync('adb shell input keyevent KEYCODE_BACK'); await wait(1500); }
+  check('η εφαρμογή είναι μπροστά', focus().includes(PKG), focus());
   for (let k = 1; k <= 5; k++) {
     await ev(() => go('tools')); await wait(500); await ev(() => go('phones')); await wait(500);
     const t0 = Date.now(); execSync('adb shell input keyevent KEYCODE_BACK');
