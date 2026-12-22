@@ -1,6 +1,6 @@
 name: Android (Overland’s Habit)
 # Χτίζει την επί πληρωμή εφαρμογή για το Google Play και τη δοκιμάζει σε εικονικό κινητό.
-# Το repo είναι public: το .aab ΔΕΝ δημοσιεύεται σε release. Πάει μόνο κρυπτογραφημένο σε draft release (native/android-overland/artifact.crt).
+# Το repo είναι public: το .aab ΔΕΝ δημοσιεύεται σε release. Ανεβαίνει μόνο κρυπτογραφημένο ως artifact (native/android-overland/artifact.crt).
 # ΔΕΝ κάνει υποβολή στο Google Play.
 on:
   workflow_dispatch:
@@ -8,7 +8,7 @@ on:
     branches: ['claude/**']
     paths: ['native/android-overland/**', 'settings.gradle.kts', '.github/workflows/android-overland.yml']
 permissions:
-  contents: write   # draft release: το βλέπουν μόνο όσοι έχουν δικαίωμα εγγραφής στο repo
+  contents: read
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -52,12 +52,10 @@ jobs:
           profile: pixel_5
           disable-animations: true
           script: bash native/android-overland/test/run.sh
-      - name: Παράδοση σε draft release (κρυπτογραφημένο .aab + screenshots)
+      - uses: actions/upload-artifact@v4
+        with: { name: overland-aab-encrypted, path: OverlandsHabit.aab.enc, retention-days: 7 }
+      - uses: actions/upload-artifact@v4
         if: always()
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          (cd native/android-overland/test/out 2>/dev/null && zip -qr "$GITHUB_WORKSPACE/screens.zip" .) || true
-          gh release create "overland-android-${{ github.run_id }}" --draft --title "Overland Android build ${{ github.run_number }} (εσωτερικό)" --notes "Εσωτερικό build. Δεν δημοσιεύεται." $(ls OverlandsHabit.aab.enc screens.zip 2>/dev/null)
+        with: { name: overland-screens, path: native/android-overland/test/out, retention-days: 7 }
       - if: always()
         run: rm -f "$RUNNER_TEMP/upload.jks"
