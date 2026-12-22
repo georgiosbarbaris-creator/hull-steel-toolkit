@@ -9,3 +9,5 @@ native/ios/build/
 *.jks
 native/android-overland/test/node_modules/
 native/android-overland/test/out/
+native/android/test/node_modules/
+native/android/test/out/

@@ -606,6 +606,7 @@ public class MainActivity extends Activity {
         meshStart();
     }
 
+    @SuppressWarnings("MissingPermission") // καλείται μόνο αφού δοθούν οι άδειες (mesh / onRequestPermissionsResult)
     private void meshStart() {
         if (!meshWanted) return;
         if (meshBle == null) meshBle = new MeshBLE(this, new MeshBLE.Cb() {

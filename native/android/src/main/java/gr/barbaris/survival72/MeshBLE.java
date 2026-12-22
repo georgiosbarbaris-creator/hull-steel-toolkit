@@ -275,7 +275,7 @@ final class MeshBLE {
         byte[] f = d.poll();
         boolean ok;
         try {
-            if (Build.VERSION.SDK_INT >= 33) ok = gs.notifyCharacteristicChanged(dev, sch, false, f) == BluetoothGatt.GATT_SUCCESS;
+            if (Build.VERSION.SDK_INT >= 33) ok = gs.notifyCharacteristicChanged(dev, sch, false, f) == android.bluetooth.BluetoothStatusCodes.SUCCESS;
             else { sch.setValue(f); ok = gs.notifyCharacteristicChanged(dev, sch, false); }
         } catch (Exception e) { ok = false; }
         if (ok) nbusy.add(a); else h.postDelayed(() -> pumpN(a), 30);
@@ -385,7 +385,7 @@ final class MeshBLE {
         byte[] f = d.poll();
         boolean ok;
         try {
-            if (Build.VERSION.SDK_INT >= 33) ok = g.writeCharacteristic(c, f, BluetoothGattCharacteristic.WRITE_TYPE_DEFAULT) == BluetoothGatt.GATT_SUCCESS;
+            if (Build.VERSION.SDK_INT >= 33) ok = g.writeCharacteristic(c, f, BluetoothGattCharacteristic.WRITE_TYPE_DEFAULT) == android.bluetooth.BluetoothStatusCodes.SUCCESS;
             else { c.setWriteType(BluetoothGattCharacteristic.WRITE_TYPE_DEFAULT); c.setValue(f); ok = g.writeCharacteristic(c); }
         } catch (Exception e) { ok = false; }
         if (ok) { wbusy.add(a); wfail.remove(a); return; }
