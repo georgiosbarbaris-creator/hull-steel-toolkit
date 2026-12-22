@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: ['claude/**']
-    paths: ['native/android-overland/**', '.github/workflows/android-overland.yml']
+    paths: ['native/android-overland/**', 'settings.gradle.kts', '.github/workflows/android-overland.yml']
 permissions:
   contents: write   # draft release: το βλέπουν μόνο όσοι έχουν δικαίωμα εγγραφής στο repo
 jobs:
