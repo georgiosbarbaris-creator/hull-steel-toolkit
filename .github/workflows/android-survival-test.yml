@@ -8,6 +8,14 @@ on:
 permissions:
   contents: read
 jobs:
+  lint:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '17', cache: gradle }
+      - run: chmod +x gradlew && ./gradlew :survivalapp:lintRelease --no-daemon
   test:
     runs-on: ubuntu-latest
     timeout-minutes: 40
@@ -18,7 +26,7 @@ jobs:
       - name: Build
         run: |
           chmod +x gradlew
-          G="./gradlew :survivalapp:assembleDebug :survivalapp:lintRelease --no-daemon"
+          G="./gradlew :survivalapp:assembleDebug --no-daemon"
           $G || { echo "Δεύτερη προσπάθεια (π.χ. 429 από το Maven Central)"; sleep 60; $G; }
       - name: KVM
         run: |
