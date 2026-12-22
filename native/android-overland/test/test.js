@@ -26,10 +26,14 @@ const check = (n, ok, x) => { console.log((ok ? 'OK   ' : 'FAIL ') + n + (x !== 
     const len = await ev(() => document.querySelector('main').innerText.length + document.querySelectorAll('main iframe').length * 100);
     check('οθόνη ' + r, len > 40, len);
   }
-  // κουμπί «Πίσω» του κινητού
-  await ev(() => go('tools')); await wait(600); await ev(() => go('t/fuel')); await wait(600);
-  execSync('adb shell input keyevent KEYCODE_BACK'); await wait(1200);
-  check('Πίσω', await ev(() => location.hash) === '#tools', await ev(() => location.hash));
+  // κουμπί «Πίσω» του κινητού, 5 φορές. Το input keyevent επιστρέφει πριν το επεξεργαστεί η εφαρμογή, γι' αυτό περιμένουμε την αλλαγή έως 8″.
+  for (let k = 1; k <= 5; k++) {
+    await ev(() => go('tools')); await wait(600); await ev(() => go('t/fuel')); await wait(600);
+    const focus = String(execSync('adb shell dumpsys window').toString().match(/mCurrentFocus=.*/));
+    const t0 = Date.now(); execSync('adb shell input keyevent KEYCODE_BACK');
+    let h; do { await wait(100); h = await ev(() => location.hash); } while (h !== '#tools' && Date.now() - t0 < 8000);
+    check('Πίσω ' + k, h === '#tools', `${h} σε ${Date.now() - t0} ms · ${focus}`);
+  }
   // περιστροφή: η σελίδα δεν ξαναφορτώνει
   await ev(() => { window.__keep = 1; });
   execSync('adb shell settings put system accelerometer_rotation 0; adb shell settings put system user_rotation 1'); await wait(3000);
