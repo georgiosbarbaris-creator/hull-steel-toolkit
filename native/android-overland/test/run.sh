@@ -12,7 +12,7 @@ adb shell settings put global sysui_demo_allowed 1
 D="adb shell am broadcast -a com.android.systemui.demo -e command"
 $D enter >/dev/null; $D clock -e hhmm 0900 >/dev/null; $D battery -e level 100 -e plugged false >/dev/null; $D notifications -e visible false >/dev/null; $D network -e wifi show -e level 4 -e mobile hide >/dev/null
 # πρώτο άνοιγμα ΧΩΡΙΣ internet
-adb shell svc wifi disable; adb shell svc data disable; sleep 3
+adb shell cmd connectivity airplane-mode enable; sleep 4
 adb logcat -c
 adb shell am start -W -n $P/.MainActivity
 (while true; do adb emu geo fix 20.9247 40.0897 1650 12 >/dev/null 2>&1; sleep 1; done) & GEO=$!

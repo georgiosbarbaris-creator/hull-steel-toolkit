@@ -15,7 +15,7 @@ const check = (n, ok, x) => { console.log((ok ? 'OK   ' : 'FAIL ') + n + (x !== 
   check('secure context', await ev(() => isSecureContext && !!crypto.subtle));
   const tools = await ev(() => TOOLS.flatMap(g => g[1].map(t => 't/' + t[0])).filter(x => !/night|awake/.test(x)));
   const seed = lang => ev(l => {
-    localStorage.setItem('ov_lang', l); LS.s('terms_ok', { v: TERMS_V, t: Date.now() });
+    LS.s('lang', l); LS.s('terms_ok', { v: TERMS_V, t: Date.now() });
     LS.s('vehs', [{ id: 'v1', name: l === 'en' ? 'My 4x4' : 'Το 4x4 μου', model: '4×4 wagon 3.0 diesel', curb: 2100, gvw: 2900, roof: 80, clr: 220, app: 32, dep: 25, brk: 22, wade: 700, side: '', track: 1.575, h: 1.88, wb: 2790, tyre: '265/65R17', pf: 32, pr: 35, tank: 87, fuel: 'diesel', cr: 10, co: 15, lock: 'LSD', winch: 4300, snork: 'όχι' }]);
     LS.s('vact', 'v1');
   }, lang);
@@ -44,7 +44,7 @@ const check = (n, ok, x) => { console.log((ok ? 'OK   ' : 'FAIL ') + n + (x !== 
   check('περιστροφή', await ev(() => window.__keep === 1 && innerWidth > innerHeight)); await shot('90_landscape');
   execSync('adb shell settings put system user_rotation 0'); await wait(2500);
   // χάρτης με internet
-  execSync('adb shell svc wifi enable; adb shell svc data enable'); await wait(12000);
+  execSync('adb shell cmd connectivity airplane-mode disable'); await wait(12000);
   await ev(() => go('map')); await wait(12000); await shot('91_map');
   const tl = await ev(() => [...document.querySelectorAll('.leaflet-tile')].filter(t => t.naturalWidth > 0).length); check('πλακίδια χάρτη', tl > 0, tl);
   // εκτύπωση ημερολογίου
