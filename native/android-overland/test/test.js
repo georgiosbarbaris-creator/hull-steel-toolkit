@@ -56,6 +56,8 @@ const check = (n, ok, x) => { console.log((ok ? 'OK   ' : 'FAIL ') + n + (x !== 
   // εκτύπωση ημερολογίου
   await ev(() => { LS.s('logs', [{ id: 'a', n: 'Pindos', d1: Date.now(), e: [] }]); return logPrint('a'); }); await wait(8000); await shot('92_print');
   const top = execSync('adb shell dumpsys activity activities').toString().match(/(?:topResumedActivity|ResumedActivity).*/g); check('εκτύπωση', /printspooler/i.test(String(top)), top && top[0]);
+  const log = execSync('adb logcat -d', { maxBuffer: 1 << 28 }).toString().split('\n').filter(l => /ANR in gr\.barbaris\.overland|Process: gr\.barbaris\.overland/.test(l));
+  check('χωρίς ANR ή crash της εφαρμογής', !log.length, log[0] || 'καθαρό');
   fs.writeFileSync('out/result.txt', bad.length ? bad.join('\n') : 'ALL OK');
   console.log(bad.length ? 'ΑΠΟΤΥΧΙΕΣ: ' + bad.join(', ') : 'ΟΛΑ ΟΚ');
   process.exit(bad.length ? 1 : 0);
