@@ -40,31 +40,32 @@ function mCss(){if($('#mcss'))return;const st=document.createElement('style');st
 .mpul{width:40px;height:40px;border-radius:50%;border:4px solid #d97757;animation:mpul 1.4s ease-out infinite}`;document.head.appendChild(st)}
 
 /* ---------- Σελίδα χάρτη ---------- */
-async function mapPage(sub,arg){if(sub==='huts'||sub==='list'||sub==='dl'||sub==='p')return hutPage();if(sub==='h')return hutInfo(arg);if(sub==='my')return mMy();if(sub==='edit')return mEdit(arg);if(sub==='routes')return mRoutes();if(sub==='r')return mRoute(arg);
+async function mapPage(sub,arg){if(sub==='huts'||sub==='list'||sub==='dl'||sub==='p')return hutPage();if(sub==='h')return hutInfo(arg);if(sub==='my')return mMy();if(sub==='edit')return mEdit(arg);if(sub==='routes')return mRoutes();if(sub==='r')return mRoute(arg);if(sub==='route')LS.s('mroute',1);if(sub==='tent')LS.s('mtent',1);
  T('🗺️ '+L2('Πού είμαι','Where am I'));mCss();const lay=LAYK();
- M.innerHTML=`<div class="tools" style="margin:0 0 6px;flex-wrap:nowrap"><button class="btn" style="flex:1" onclick="go('map/huts')">🛖 ${L2('Καταφύγια','Huts')}</button><button class="btn" style="flex:1" onclick="go('map/my')">⭐ ${L2('Δικά μου','Mine')}</button><button class="btn" style="flex:1" onclick="go('map/routes')">🛣️ GPX</button></div>
+ M.innerHTML=`<div class="tools" style="margin:0 0 6px;flex-wrap:nowrap"><button class="btn" style="flex:1" onclick="go('map/huts')">🛖 ${L2('Καταφύγια','Huts')}</button><button class="btn" style="flex:1" onclick="go('map/my')">⭐ ${L2('Δικά μου','Mine')}</button><button class="btn" style="flex:1" onclick="go('map/routes')">🛣️ ${L2('Διαδρομές','Routes')}</button></div>
  <div style="position:relative"><div id="map" style="height:60vh;border-radius:14px;border:1px solid var(--line)"></div>
  <div id="mcross"><svg viewBox="0 0 46 46" width="46" height="46"><circle cx="23" cy="23" r="9" fill="none" stroke="#d97757" stroke-width="3"/><path d="M23 0v14M23 32v14M0 23h14M32 23h14" stroke="#d97757" stroke-width="3"/><circle cx="23" cy="23" r="2" fill="#d97757"/></svg></div>
  <button id="mpos" onclick="mMe()">📡 ${L2('Περιμένω GPS…','Waiting for GPS…')}</button>
  <div id="mld" style="display:none;position:absolute;left:50%;transform:translateX(-50%);bottom:84px;z-index:480;background:#1f1e1dcc;border-radius:10px;padding:3px 10px;font-size:.75em;pointer-events:none">⏳ ${L2('φορτώνει ο χάρτης…','loading map…')}</div>
  <div style="position:absolute;right:8px;top:8px;z-index:500;display:flex;flex-direction:column;gap:6px">
-  ${window.NATIVE_APP?'':`<button class="hb" onclick="offPanel()" title="${L2('Offline περιοχές','Offline areas')}">⬇️</button>`}<button class="hb" id="mfol" onclick="mFollow()" title="${L2('Η θέση μου','My location')}">📍</button><button class="hb" onclick="MP.map.zoomIn()" style="font-size:1.3em">+</button><button class="hb" onclick="MP.map.zoomOut()" style="font-size:1.3em">−</button></div>
+  <button class="hb" onclick="omPanel()" title="${L2('Offline περιοχές','Offline areas')}">⬇️</button><button class="hb" id="mlayb" onclick="omTog()" title="${L2('Χάρτης μονοπατιών','Trail map')}">🥾</button><button class="hb" id="mcab" onclick="csTog()" title="Camper stops">🚐</button><button class="hb" id="mfol" onclick="mFollow()" title="${L2('Η θέση μου','My location')}">📍</button><button class="hb" onclick="MP.map.zoomIn()" style="font-size:1.3em">+</button><button class="hb" onclick="MP.map.zoomOut()" style="font-size:1.3em">−</button></div>
  <div id="mrb" style="position:absolute;left:8px;top:62px;right:60px;z-index:490;pointer-events:none"></div>
  <div id="mbar" style="position:absolute;left:8px;right:8px;bottom:10px;z-index:500"></div></div>
  <div class="muted" id="minfo" style="margin-top:6px"></div>`;
  const h=window.innerHeight-$('#map').getBoundingClientRect().top-($('#nv').offsetHeight||70)-30;$('#map').style.height=Math.max(320,h)+'px';
  const c0=LS.g('mview',null),c=c0||{lat:38.6,lon:22.6,z:7},fo=LS.g('mfocus',null);LS.s('mfocus',null);
  MP.map=L.map('map',{zoomControl:false,attributionControl:true,tapTolerance:20}).setView(fo?[fo.lat,fo.lon]:[c.lat,c.lon],fo?Math.max(c.z||0,14):c.z);
- mSetLayer(lay);MP.hL=L.layerGroup().addTo(MP.map);MP.myL=L.layerGroup().addTo(MP.map);MP.rtL=L.layerGroup().addTo(MP.map);MP.hiL=L.layerGroup().addTo(MP.map);
+ mSetLayer(lay);omSet(omLayK());MP.hL=L.layerGroup().addTo(MP.map);MP.myL=L.layerGroup().addTo(MP.map);MP.rtL=L.layerGroup().addTo(MP.map);MP.hiL=L.layerGroup().addTo(MP.map);
  MP.map.on('moveend',()=>{const ce=MP.map.getCenter();LS.s('mview',{lat:ce.lat,lon:ce.lng,z:MP.map.getZoom()})});
  MP.map.on('dragstart',()=>{MP.follow=false;const b=$('#mfol');if(b)b.style.background=''});
- MP.map.on('click',mClick);MP.map.on('contextmenu',e=>mQuick(e.latlng.lat,e.latlng.lng));
- TS.push(()=>{if(MP.iv)clearInterval(MP.iv);MP.iv=null;if(MP.map){MP.map.remove();MP.map=null}MP.offL=null;OFFRUN&&(OFFRUN.stop=1);MP.add=false;MP.card=null;MP.meM=null;MP.acc=null});
+ MP.map.on('click',mClick);MP.map.on('contextmenu',e=>MP.plan?rpSet(e.latlng.lat,e.latlng.lng):mQuick(e.latlng.lat,e.latlng.lng));
+ TS.push(()=>{rpStop();if(MP.iv)clearInterval(MP.iv);MP.iv=null;if(MP.map){MP.map.remove();MP.map=null}MP.offL=null;MP.omL=null;MP.gl=null;MP.csL=null;OFFRUN&&(OFFRUN.stop=1);MP.add=false;MP.card=null;MP.meM=null;MP.acc=null});
  MP.follow=false;MP.H=[];startGeo();MP.iv=setInterval(mPos,1000);mPos();
  MP.S=await DB.all('spots').catch(()=>[]);if(fo&&fo.k==='h'){const x=await DB.get('huts',fo.id).catch(()=>null);if(x)MP.H=[x]}if(!MP.map)return;
- await mDrawRoute();mDrawMy();mDrawH();offDraw();
- if(fo)mCard(fo.k,fo.id);else mBarHome();if(LS.g('maddon',0)){LS.s('maddon',0);mAddOn()}
+ await mDrawRoute();mDrawMy();mDrawH();offDraw();omDraw();csInit();
+ if(MP.plan){}else if(fo)mCard(fo.k,fo.id);else mBarHome();if(LS.g('maddon',0)){LS.s('maddon',0);mAddOn()}if(LS.g('mroute',0)){LS.s('mroute',0);rpOpen()}if(LS.g('mtent',0)){LS.s('mtent',0);mTent()}
  if(!fo&&!c0)mFollow()}
+function mTent(n){if(!MP.map)return;if(pos)return tentChk(pos.lat,pos.lon);mToast('📡 '+L2('Περιμένω GPS…','Waiting for GPS…'));if((n||0)<40)setTimeout(()=>{if(MP.map&&!MP.card)mTent((n||0)+1)},1000)}
 function mSetLayer(k){const l=LAYERS[k]||LAYERS.topo;if(MP.tl)MP.map.removeLayer(MP.tl);
  MP.tl=L.tileLayer(l[1],{maxZoom:19,maxNativeZoom:l[2],attribution:l[3],crossOrigin:'anonymous',keepBuffer:4,updateWhenIdle:true,updateWhenZooming:false}).addTo(MP.map);MP.map.setMaxZoom(19);LS.s('mlay3',k);LS.s('mlay',k);MP.te=0;
  MP.tl.on('tileerror',e=>{const t=e.tile,u=t.src;MP.te++;if((t._r||0)<2){t._r=(t._r||0)+1;setTimeout(()=>{if(MP.map){t.src='';t.src=u}},1500*t._r)}
@@ -88,10 +89,10 @@ function mDrawMy(){if(!MP.map)return;MP.myL.clearLayers();
  LS.g('wps',[]).forEach((p,i)=>L.marker([p.lat,p.lon],{icon:mapIcon('⭐','#3a2c1c',28),zIndexOffset:400}).on('click',ev=>{L.DomEvent.stop(ev);mTap('w',i)}).addTo(MP.myL));
  MP.trkN=trk.length;if(trk.length>1)L.polyline(trk.map(p=>[p.lat,p.lon]),{color:'#e8b86d',weight:4,opacity:.9,interactive:false}).addTo(MP.myL)}
 function mDraw(){mDrawMy();mDrawH()}
-function mTap(k,id){if(MP.add)mAddOff();mCard(k,id)}
+function mTap(k,id){if(MP.plan){const it=mItem(k,id);if(it)rpSet(it.lat,it.lon);return}if(MP.add)mAddOff();mCard(k,id)}
 function mHi(lat,lon){MP.hiL.clearLayers();L.marker([lat,lon],{interactive:false,zIndexOffset:-10,icon:L.divIcon({className:'',html:'<div class="mpul"></div>',iconSize:[40,40],iconAnchor:[20,20]})}).addTo(MP.hiL)}
 function mFocus(k,id,lat,lon){LS.s('mfocus',{k,id,lat,lon});go('map')}
-function mMe(){if(!pos)return mToast('📡 '+L2('Περιμένω GPS…','Waiting for GPS…'));mCard('me')}
+function mMe(){if(MP.plan)return rpMe();if(!pos)return mToast('📡 '+L2('Περιμένω GPS…','Waiting for GPS…'));mCard('me')}
 function mItem(k,id){if(k==='s'){const s=MP.S.find(x=>x.id===id);if(!s)return null;const c=SPC.find(x=>x[0]===s.cat)||SPC.find(x=>x[0]==='other'),a=ACC.find(x=>x[0]===s.acc)||ACC[0];return{lat:s.lat,lon:s.lon,e:c[1],n:s.n||c[2],sub:`${c[2]} · ${a[1]} ${a[2]}${s.r?' · '+'★'.repeat(s.r):''}`,note:s.note,ph:s.ph}}
  if(k==='h'){const h=MP.H.find(x=>x.k===id);if(!h)return null;const c=HCI[h.c]||HC[0];return{lat:h.lat,lon:h.lon,e:c.e,n:h.n||hcS(c),ele:h.ele,eleA:h.ed,sub:hcS(c)+(h.town?' · '+h.town:'')}}
  if(k==='me'){if(!pos)return null;return{lat:pos.lat,lon:pos.lon,e:'🧍',n:L2('Εδώ είμαι','I am here'),ele:pos.alt!=null?Math.round(pos.alt):null,sub:'GPS ±'+Math.round(pos.acc||0)+' m',me:1}}
@@ -106,14 +107,14 @@ function mCard(k,id){const it=mItem(k,id),b=$('#mbar');if(!it||!b)return mBarHom
  const third=k==='w'?`<button onclick="mWpDel(${id})">🗑 ${L2('Σβήσε','Delete')}</button>`:k==='s'?`<button onclick="go('map/edit/${id}')">✏️ ${L2('Αλλαγή','Edit')}</button>`:k==='h'?`<button onclick="go('map/h/${encodeURIComponent(id)}')">ℹ️ ${L2('Στοιχεία','Details')}</button>`:`<button onclick="mQuick(${it.lat},${it.lon},'${it.me?'':nm}')">➕ ${L2('Στίγμα','Pin')}</button>`;
  b.innerHTML=`<div class="msh"><div style="display:flex;gap:10px;align-items:center">${img}<div style="flex:1;min-width:0"><b style="font-size:1.05em">${esc(it.n)}</b><div class="muted" style="font-size:.8em">${esc(it.sub)}${ref&&!it.me?' · '+fmD(dist(ref,it))+' '+L2('σε ευθεία','straight line'):''}</div>
  <div class="mono" style="font-size:.85em">${it.lat.toFixed(5)}, ${it.lon.toFixed(5)}${it.ele!=null?' · ⛰️ '+(it.eleA?'≈':'')+it.ele+' m':''}</div>${it.note?`<div style="font-size:.8em;margin-top:2px">${esc(it.note).slice(0,120)}</div>`:''}</div><button class="hb" onclick="mBarHome()">✖</button></div>
- <div class="mg">${it.me?'':`<button class="o" onclick="mGoTo(${it.lat},${it.lon},'${nm}')">➡️ ${L2('Πάμε','Go')}</button>`}<button ${it.me?'class="o"':''} onclick="mCopy(${it.lat},${it.lon})">📋 ${L2('Συντεταγμένες','Coordinates')}</button>${third}${mApps(it.lat,it.lon,it.n)}${k==='s'?`<button style="grid-column:span 3;color:var(--red)" onclick="mSpotDel('${id}')">🗑 ${L2('Σβήσε το στίγμα','Delete the pin')}</button>`:k==='h'?`<button style="grid-column:span 3" onclick="mHutHide('${id}')">✖ ${L2('Βγάλ\'το από τον χάρτη','Remove it from the map')}</button>`:''}</div></div>`}
+ <div class="mg">${it.me?'':`<button class="o" onclick="mGoTo(${it.lat},${it.lon},'${nm}')">➡️ ${L2('Πάμε','Go')}</button>`}<button ${it.me?'class="o"':''} onclick="mCopy(${it.lat},${it.lon})">📋 ${L2('Συντεταγμένες','Coordinates')}</button>${third}${it.me?'':`<button onclick="rpTo(${it.lat},${it.lon})">🛣️ ${L2('Διαδρομή ως εδώ','Route to here')}</button>`}${mApps(it.lat,it.lon,it.n)}<button onclick="wfFor(${it.lat},${it.lon},'${it.me?'':nm}')">🌦️ ${L2('Καιρός','Weather')}</button><button onclick="tentChk(${it.lat},${it.lon})">⛺ ${L2('Για σκηνή;','For a tent?')}</button>${k==='s'?`<button style="grid-column:span 3;color:var(--red)" onclick="mSpotDel('${id}')">🗑 ${L2('Σβήσε το στίγμα','Delete the pin')}</button>`:k==='h'?`<button style="grid-column:span 3" onclick="mHutHide('${id}')">✖ ${L2('Βγάλ\'το από τον χάρτη','Remove it from the map')}</button>`:''}</div></div>`}
 function mWpDel(i){const w=LS.g('wps',[]);if(!w[i]||!confirm(L2('Να σβηστεί το ⭐ «','Delete the ⭐ «')+w[i].n+'»;'))return;w.splice(i,1);LS.s('wps',w);
  if(tgt===i)tgt=null;else if(tgt!=null&&tgt>i)tgt--;LS.s('tgt',tgt);if(MP.map){mDrawMy();mBarHome();mToast('🗑 '+L2('Σβήστηκε.','Deleted.'))}else mMy()}
 async function mSpotDel(id){const x=MP.S.find(q=>q.id===id);if(!x||!confirm(L2('Να σβηστεί το στίγμα «','Delete the pin «')+(x.n||'📌')+'»;'))return;await DB.del('spots',id);MP.S=MP.S.filter(q=>q.id!==id);mDrawMy();mBarHome();mToast('🗑 '+L2('Σβήστηκε.','Deleted.'))}
 async function mSpotDel2(id){const x=await DB.get('spots',id).catch(()=>null);if(!x||!confirm(L2('Να σβηστεί το στίγμα «','Delete the pin «')+(x.n||'📌')+'»;'))return;await DB.del('spots',id);mMy()}
 function mHutHide(k){MP.H=MP.H.filter(h=>h.k!==k);mDrawH();mBarHome()}
 function mBarHome(){MP.card=null;MP.hiL&&MP.hiL.clearLayers();const b=$('#mbar');if(!b)return;
- b.innerHTML=`<div class="mfab"><button onclick="mAddOn()">➕ ${L2('Στίγμα','Pin')}</button><button class="b" onclick="mMe()">🧍 ${L2('Εδώ είμαι','I am here')}</button></div>`;
+ b.innerHTML=`<div class="mfab"><button onclick="mAddOn()">➕ ${L2('Στίγμα','Pin')}</button><button class="b" onclick="mMe()">🧍 ${L2('Εδώ είμαι','I am here')}</button><button style="background:#5f9e7a" onclick="rpOpen()">🧭 ${L2('Α→Β','A→B')}</button></div>`;
  mToast(L2(`${MP.S.length} δικά μου στίγματα. Κράτα το δάχτυλο πατημένο στον χάρτη για νέο στίγμα. Για καταφύγια & camper stops: 🛖.`,`${MP.S.length} pins of mine. Long-press the map for a new pin. For huts & camper stops: 🛖.`))}
 
 /* ---------- Νέο στίγμα: σταυρός στο κέντρο, πάτημα ή παρατεταμένο πάτημα ---------- */
@@ -123,14 +124,15 @@ function mAddOn(){MP.add=true;MP.card=null;MP.hiL.clearLayers();$('#mcross').sty
 function mAddOff(){MP.add=false;const c=$('#mcross');if(c)c.style.display='none'}
 function mBarHome2(){mAddOff();mBarHome()}
 function mAddHere(){if(!pos)return alert(L2('Περιμένω GPS…','Waiting for GPS…'));mQuick(pos.lat,pos.lon)}
-function mClick(e){if(MP.add)return mQuick(e.latlng.lat,e.latlng.lng);if(MP.card)mBarHome()}
+function mClick(e){if(MP.plan)return rpSet(e.latlng.lat,e.latlng.lng);if(MP.add)return mQuick(e.latlng.lat,e.latlng.lng);if(MP.card)mBarHome()}
 /* Γρήγορη αποθήκευση πάνω στον χάρτη, χωρίς να φύγεις από αυτόν */
 function mQuick(lat,lon,nm){mAddOff();MP.card=null;mHi(lat,lon);MP.q={id:'s'+Date.now(),lat:+(+lat).toFixed(6),lon:+(+lon).toFixed(6),n:nm||'',cat:'wild',acc:'2wd',r:0,note:'',t:Date.now()};
  $('#mbar').innerHTML=`<div class="msh"><b>⭐ ${L2('Νέο στίγμα','New pin')}</b> <span class="mono muted" style="font-size:.75em">${MP.q.lat.toFixed(5)}, ${MP.q.lon.toFixed(5)}</span>
  <input id="qn" value="${esc(nm||'')}" placeholder="${L2('Όνομα (π.χ. Πλάτωμα στα έλατα)','Name (e.g. Clearing by the firs)')}" style="margin:6px 0 0">
  <div class="mchip" id="qc">${SPC.map(c=>`<button class="${c[0]==='wild'?'on':''}" title="${c[2]}" onclick="MP.q.cat='${c[0]}';[...this.parentNode.children].forEach(x=>x.classList.toggle('on',x===this))">${c[1]}</button>`).join('')}</div>
  <div class="mchip">${ACC.map(a=>`<button class="${a[0]==='2wd'?'on':''}" title="${a[2]}" onclick="MP.q.acc='${a[0]}';[...this.parentNode.children].forEach(x=>x.classList.toggle('on',x===this))">${a[1]}</button>`).join('')}</div>
- <div class="mg"><button class="o" onclick="mQuickSave()">💾 ${L2('Αποθήκευση','Save')}</button><button onclick="mQuickMore()">📷 ${L2('Περισσότερα','More')}</button><button onclick="mBarHome()">✖</button></div></div>`}
+ <div class="mg"><button class="o" onclick="mQuickSave()">💾 ${L2('Αποθήκευση','Save')}</button><button onclick="mQuickMore()">📷 ${L2('Περισσότερα','More')}</button><button onclick="mBarHome()">✖</button></div>
+ <button class="btn" style="width:100%;margin-top:6px" onclick="tentChk(${MP.q.lat},${MP.q.lon})">⛺ ${L2('Κάνει εδώ για σκηνή;','Is this a good tent spot?')}</button></div>`}
 async function mQuickSave(){const s=MP.q;s.n=$('#qn').value.trim();await DB.put('spots',s);MP.S.push(s);mDrawMy();mCard('s',s.id);mToast('✅ '+L2('Αποθηκεύτηκε στα «Δικά μου».','Saved to «My places».'))}
 function mQuickMore(){const s=MP.q;s.n=$('#qn').value.trim();s.new=1;LS.s('spdraft',s);go('map/edit/'+s.id)}
 function mNewSpot(lat,lon){mQuick(lat,lon)}
@@ -180,16 +182,23 @@ function parseGpx(txt){const d=new DOMParser().parseFromString(txt,'application/
  const W=[...d.getElementsByTagName('wpt')].map(e=>({lat:num(e,'lat'),lon:num(e,'lon'),n:(e.getElementsByTagName('name')[0]||{}).textContent||'Σημείο'}));
  const nm=(d.querySelector('trk>name,rte>name,metadata>name')||{}).textContent||'';return{pts:P,wps:W,n:nm}}
 function rStats(P){let km=0,up=0,dn=0;for(let i=1;i<P.length;i++){km+=dist({lat:P[i-1][0],lon:P[i-1][1]},{lat:P[i][0],lon:P[i][1]})/1000;if(P[i][2]!=null&&P[i-1][2]!=null){const d=P[i][2]-P[i-1][2];if(d>0)up+=d;else dn-=d}}return{km,up,dn}}
-async function mRoutes(){T('🛣️ '+L2('Διαδρομές GPX','GPX routes'));const R=(await DB.all('routes').catch(()=>[])).sort((a,b)=>b.t-a.t),act=LS.g('ract',null);
- M.innerHTML=`<label class="big org" style="font-size:1em;cursor:pointer;display:block">📥 ${L2('Φόρτωσε GPX','Load GPX')}<small>${L2('Εφαρμογές διαδρομών, συσκευές GPS','Route apps, GPS units')}, ${L2('φίλοι','friends')}</small><input type="file" accept=".gpx,application/gpx+xml,application/xml,text/xml" style="display:none" onchange="rImport(this.files[0])"></label>`+
- (R.length?R.map(r=>`<button class="row" onclick="go('map/r/${r.id}')"><span class="e">${r.id===act?'✅':'🛣️'}</span><span style="flex:1"><b>${esc(r.n)}</b><small>${f1(r.km)} km${r.up?' · ↗ '+f0(r.up)+' m':''}${r.id===act?' · '+L2('φαίνεται στον χάρτη','shown on the map'):''}</small></span></button>`).join(''):`<div class="note">${L2('Καμία διαδρομή ακόμα. Φόρτωσε ένα GPX για να το βλέπεις πάνω στον χάρτη.','No routes yet. Load a GPX to see it on the map.')}</div>`)+
- `<div class="muted">${L2('Οι διαδρομές είναι μόνο για προβολή: τις βλέπεις στον χάρτη, offline, με «πόσο μένει» και «εκτός διαδρομής». Η πλοήγηση γίνεται στην εφαρμογή χαρτών σου.','Routes are view-only: you see them on the map, offline, with distance left and off-route warning. Navigate in your map app.')}</div>`}
+/* Αραίωμα γραμμής (Douglas-Peucker) ώστε να μείνουν έως max σημεία, χωρίς να αλλάξει το σχήμα */
+function simplify(P,max){if(P.length<=max)return P;const c=Math.cos(P[0][0]*Math.PI/180),X=P.map(p=>p[1]*111320*c),Y=P.map(p=>p[0]*111320);let R=P;
+ for(let tol=2;tol<1e6;tol*=2){const keep=new Uint8Array(P.length),S=[[0,P.length-1]];keep[0]=keep[P.length-1]=1;
+  while(S.length){const[a,b]=S.pop(),dx=X[b]-X[a],dy=Y[b]-Y[a],l2=dx*dx+dy*dy;let m=0,mi=-1;
+   for(let i=a+1;i<b;i++){const u=l2?Math.max(0,Math.min(1,((X[i]-X[a])*dx+(Y[i]-Y[a])*dy)/l2)):0,d=Math.hypot(X[i]-X[a]-u*dx,Y[i]-Y[a]-u*dy);if(d>m){m=d;mi=i}}
+   if(m>tol){keep[mi]=1;S.push([a,mi],[mi,b])}}
+  R=P.filter((_,i)=>keep[i]);if(R.length<=max)break}return R}
+async function mRoutes(){T('🛣️ '+L2('Διαδρομές','Routes'));const R=(await DB.all('routes').catch(()=>[])).sort((a,b)=>b.t-a.t),act=LS.g('ract',null);
+ M.innerHTML=`<button class="big grn" style="font-size:1em" onclick="LS.s('mroute',1);go('map')">🧭 ${L2('Νέα διαδρομή Α→Β','New route A→B')}<small>${L2('δύο σημεία στον χάρτη, άσφαλτος ή χώμα, αποθήκευση για offline','two points on the map, paved or dirt, saved for offline')}</small></button><label class="big org" style="font-size:1em;cursor:pointer;display:block">📥 ${L2('Φόρτωσε GPX','Load GPX')}<small>${L2('Εφαρμογές διαδρομών, συσκευές GPS','Route apps, GPS units')}, ${L2('φίλοι','friends')}</small><input type="file" accept=".gpx,application/gpx+xml,application/xml,text/xml" style="display:none" onchange="rImport(this.files[0])"></label>`+
+ (R.length?R.map(r=>`<button class="row" onclick="go('map/r/${r.id}')"><span class="e">${r.id===act?'✅':'🛣️'}</span><span style="flex:1"><b>${esc(r.n)}</b><small>${f1(r.km)} km${r.up?' · ↗ '+f0(r.up)+' m':''}${r.id===act?' · '+L2('φαίνεται στον χάρτη','shown on the map'):''}</small></span></button>`).join(''):`<div class="note">${L2('Καμία διαδρομή ακόμα. Φτιάξε μία Α→Β ή φόρτωσε ένα GPX.','No routes yet. Make an A→B route or load a GPX.')}</div>`)+
+ `<div class="muted">${L2('Οι αποθηκευμένες διαδρομές φαίνονται στον χάρτη χωρίς σήμα, με «πόσο μένει» και «εκτός διαδρομής». Φωνητικές οδηγίες στροφή-στροφή δεν υπάρχουν· γι’ αυτές άνοιξε την εφαρμογή χαρτών σου.','Saved routes show on the map without signal, with distance left and off-route warning. There is no turn-by-turn voice; for that, open your map app.')}</div>`}
 async function rImport(f){if(!f)return;try{const g=parseGpx(await f.text());if(g.pts.length<2&&!g.wps.length)throw 0;let P=g.pts.length>=2?g.pts:g.wps.map(w=>[w.lat,w.lon,null]);P=simplify(P,6000);
  const s=rStats(P),r={id:'r'+Date.now(),n:g.n||f.name.replace(/\.gpx$/i,''),pts:P,wps:g.wps,km:s.km,up:s.up,dn:s.dn,t:Date.now()};await DB.put('routes',r);LS.s('ract',r.id);go('map/r/'+r.id)}catch(e){alert('Το GPX δεν διαβάστηκε.')}}
 async function mRoute(id){const r=await DB.get('routes',id);if(!r)return go('map/routes');T('🛣️ '+r.n);const act=LS.g('ract',null)===id;
  const els=r.pts.filter(p=>p[2]!=null).map(p=>p[2]);let prof='';if(els.length>10){const mn=Math.min(...els),mx=Math.max(...els),st=Math.max(1,Math.floor(els.length/300)),E=els.filter((_,i)=>i%st===0);
   prof=`<div class="box"><b>Υψομετρικό</b><svg viewBox="0 0 300 80" style="width:100%;background:#141312;border-radius:10px;margin-top:6px"><polyline fill="none" stroke="#d97757" stroke-width="2" points="${E.map((e,i)=>`${(i/(E.length-1)*296+2).toFixed(1)},${(76-(e-mn)/Math.max(1,mx-mn)*70).toFixed(1)}`).join(' ')}"/><text x="4" y="12" font-size="10" fill="#a8a29e">${f0(mx)} m</text><text x="4" y="78" font-size="10" fill="#a8a29e">${f0(mn)} m</text></svg></div>`}
- M.innerHTML=`<div class="res"><div class="v">${f1(r.km)} km</div><div class="muted">${r.up?`↗ ${f0(r.up)} m · ↘ ${f0(r.dn)} m · `:''}${r.pts.length} σημεία${r.wps&&r.wps.length?' · '+r.wps.length+' waypoints':''}</div></div>${prof}
+ M.innerHTML=`<div class="res"><div class="v">${f1(r.km)} km</div><div class="muted">${r.up?`↗ ${f0(r.up)} m · ↘ ${f0(r.dn)} m · `:''}${r.plan&&r.plan.sec?'≈ '+rpTime(r.plan.sec)+' · ':''}${r.pts.length} σημεία${r.wps&&r.wps.length?' · '+r.wps.length+' waypoints':''}</div></div>${prof}
  <button class="big org" onclick="LS.s('ract','${id}');LS.s('mfit',1);go('map')">🗺️ ${act?L2('Δείξε στον χάρτη','Show on the map'):L2('Δείξε στον χάρτη','Show on the map')}</button>
  <div class="tools"><button class="btn" onclick="const f=LS.g('fu',{});f.trip=${Math.round(r.km)};LS.s('fu',f);go('t/fuel')">⛽ ${L2('Φτάνει το καύσιμο;','Enough fuel?')}</button><button class="btn" onclick="rGpx('${id}')">📤 GPX</button><button class="btn" onclick="rRen('${id}')">✏️ ${L2('Όνομα','Name')}</button>${act?`<button class="btn" onclick="LS.s('ract',null);mRoute('${id}')">⏹ ${L2('Κρύψε από τον χάρτη','Hide from the map')}</button>`:''}<button class="btn r" onclick="rDel('${id}')">🗑</button></div>
  ${r.wps&&r.wps.length?`<h3>Waypoints</h3>${r.wps.map(w=>`<div class="wp"><b>${esc(w.n)}</b><button class="btn" onclick="mGoTo(${w.lat},${w.lon},'${esc(w.n.replace(/'/g,''))}')">➡️</button></div>`).join('')}`:''}`}
@@ -204,8 +213,10 @@ async function mDrawRoute(){MP.rtL.clearLayers();RC=null;const id=LS.g('ract',nu
  L.marker(ll[0],{icon:mapIcon('🟢','#262422',24),interactive:false}).addTo(MP.rtL);L.marker(ll[ll.length-1],{icon:mapIcon('🏁','#262422',26),interactive:false}).addTo(MP.rtL);(r.wps||[]).forEach(w=>L.marker([w.lat,w.lon],{icon:mapIcon('📍','#262422',24)}).bindPopup(esc(w.n)).addTo(MP.rtL));
  const cum=[0];for(let i=1;i<r.pts.length;i++)cum.push(cum[i-1]+dist({lat:r.pts[i-1][0],lon:r.pts[i-1][1]},{lat:r.pts[i][0],lon:r.pts[i][1]}));RC={r,cum,ll};
  if(LS.g('mfit',0)){LS.s('mfit',0);MP.map.fitBounds(L.latLngBounds(ll).pad(.1))}}
-function mRouteBar(){const b=$('#mrb');if(!b)return;if(MP.plan||!RC||!pos){b.innerHTML='';return}let bi=0,bd=1e12;const P=RC.r.pts,st=Math.max(1,Math.floor(P.length/1500));
- for(let i=0;i<P.length;i+=st){const d=dist(pos,{lat:P[i][0],lon:P[i][1]});if(d<bd){bd=d;bi=i}}const left=RC.cum[RC.cum.length-1]-RC.cum[bi],off=bd>150;
+function mRouteBar(){const b=$('#mrb');if(!b)return;if(MP.plan||!RC||!pos){b.innerHTML='';return}/* απόσταση από το κοντινότερο τμήμα της γραμμής, όχι από σημείο: σε ευθεία τα σημεία απέχουν πολύ */
+ let bd=1e12,done=0;const P=RC.r.pts,ky=111320,kx=ky*Math.cos(pos.lat*Math.PI/180),px=pos.lon*kx,py=pos.lat*ky;
+ for(let i=1;i<P.length;i++){const ax=P[i-1][1]*kx,ay=P[i-1][0]*ky,dx=P[i][1]*kx-ax,dy=P[i][0]*ky-ay,l2=dx*dx+dy*dy,u=l2?Math.max(0,Math.min(1,((px-ax)*dx+(py-ay)*dy)/l2)):0,d=Math.hypot(px-ax-u*dx,py-ay-u*dy);if(d<bd){bd=d;done=RC.cum[i-1]+u*(RC.cum[i]-RC.cum[i-1])}}
+ const left=RC.cum[RC.cum.length-1]-done,off=bd>150;
  b.innerHTML=`<div style="display:inline-block;background:${off?'#4a1c18':'#1f1e1dee'};border:1px solid ${off?'var(--red)':'var(--line)'};border-radius:12px;padding:5px 10px;font-size:.85em"><b>🏁 ${fmD(left)}</b> ${L2('μέχρι το τέλος','to the end')}${off?` · <b>⚠️ ${fmD(bd)} ${L2('εκτός διαδρομής','off route')}</b>`:''}</div>`}
 
 /* ---------- Offline περιοχές ορεινού χάρτη ----------

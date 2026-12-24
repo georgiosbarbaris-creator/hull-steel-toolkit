@@ -45,7 +45,7 @@ function eqCardHTML(k,print){const t=eqT(k);
  ${t.who?`<div class="box"><b>🙋 ${L2('Για ποιον είναι','Who it suits')}</b><div style="margin-top:6px">${t.who}</div></div>`:''}
  ${t.buy&&t.buy.length?`<div class="box"><b>🛒 ${L2('Τι κοιτάς όταν αγοράζεις','What to check when buying')}</b>${eqList(t.buy)}</div>`:''}
  ${t.err&&t.err.length?`<div class="note"><b>⚠️ ${L2('Συνηθισμένα λάθη','Common mistakes')}</b>${eqList(t.err)}</div>`:''}
- ${t.tip?`<div class="tip">💡 ${t.tip}</div>`:''}`}
+ ${t.tip?`<div class="tip">💡 ${t.tip}</div>`:''}${typeof AIDSRC==='function'?AIDSRC(k.id):''}`}
 function eqCard(id){const k=EQK(id);if(!k)return eqHome();const t=eqT(k);T((k.e||'🧰')+' '+t.n);
  const c=EQC().find(x=>x.order.includes(id)),i=c?c.order.indexOf(id):-1,nx=c&&c.order[i+1]?EQK(c.order[i+1]):null;
  M.innerHTML=(c?`<div class="muted">${c.e} ${esc(eqT(c).n)} · ${i+1}/${c.order.length}</div>`:'')+eqCardHTML(k)+

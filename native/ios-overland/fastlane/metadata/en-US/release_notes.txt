@@ -1,0 +1,13 @@
+The biggest update so far:
+
+- A to B routes on the map
+- Offline maps by area, with trails, contours, water, fuel and workshops
+- Camper stops and campsites across Europe
+- "Is this a good tent spot?" check
+- 400+ real 4x4s with climb angle, side slope and water crossing
+- Weather forecast saved on your phone, and a barometer that tells you if the weather is changing
+- Country cards, emergency numbers and emergency phrases in 16 languages
+- Emergency card for each traveller
+- New clothing guide: merino, layers and cold nights
+- Medical sources under every first aid guide
+- Fixes: GPX import and the off-route warning

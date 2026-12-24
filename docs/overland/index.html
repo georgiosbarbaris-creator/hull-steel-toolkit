@@ -90,6 +90,7 @@ html.night header,html.night main,html.night nav{filter:grayscale(1) sepia(1) sa
 <div id="ov" onclick="ovOff()"><div id="ovt"></div></div>
 <script src="calc/grade/data.js"></script>
 <script src="data.js"></script>
+<script src="vehicles3.js"></script>
 <script src="walk-guide.js"></script>
 <script>
 /* ===== Overland’s Habit, Created by George Barbaris ===== */
@@ -106,6 +107,8 @@ function back(){const r=location.hash.slice(1),ret=LS.g('vret','');
  if(r.startsWith('veh/'))return go(ret||'veh');
  if(r==='veh'&&ret){LS.s('vret','');return go(ret)}
  history.length>1?history.back():go('home')}
+/* πάτημα στην οθόνη φωτός / μεγάλης φράσης: κλείνει */
+function ovOff(){const o=$('#ov');if(typeof moStop==='function'&&o.dataset.mo)moStop();o.style.display='none';o.style.background='';try{window.speechSynthesis&&speechSynthesis.cancel()}catch(e){}}
 function vehGo(r){LS.s('vret',location.hash.slice(1)||'home');go(r)}
 const n=v=>{const x=parseFloat(String(v).replace(',','.'));return isNaN(x)?0:x};
 const f1=x=>(Math.round(x*10)/10).toLocaleString(LOC),f0=x=>Math.round(x).toLocaleString(LOC);
@@ -113,12 +116,22 @@ const vib=p=>{try{navigator.vibrate&&navigator.vibrate(p)}catch(e){}};
 const SUN_SVG=`<svg viewBox="0 0 120 72"><g fill="#d97757">${[1,2,3,4,5,6,7,8,9,10,11].map(k=>{const a=Math.PI+Math.PI*k/12,r1=32,r2=k%2?44:52,w=k%2?.05:.07,cx=60,cy=60;return`<polygon points="${cx+r1*Math.cos(a-w)},${cy+r1*Math.sin(a-w)} ${cx+r2*Math.cos(a)},${cy+r2*Math.sin(a)} ${cx+r1*Math.cos(a+w)},${cy+r1*Math.sin(a+w)}"/>`}).join('')}<path d="M34 60 A26 26 0 0 1 86 60 Z"/></g><rect x="6" y="60" width="108" height="3" fill="#f5f0e8"/></svg>`;
 
 /* ===================== ΟΧΗΜΑ ===================== */
-const VDB=(typeof VEH!=='undefined'?VEH:[]).filter(v=>v.geo&&v.geo.clr);
+/* Βάση: vehicles3.js, μόνο 4x4 με low range. Ό,τι δεν έχει πηγή συμπληρώνεται από την κατηγορία και φαίνεται με ≈ */
+const VDB=(typeof VEH3!=='undefined'?VEH3:[]).map(([mk,m,yr,q,src,c])=>{const g=k=>+q[k]||0;return{id:'x'+(mk+m+yr).toLowerCase().replace(/[^a-z0-9]+/g,'-'),mk,m,yr,name:mk+' '+m+(yr?' ('+yr.replace(/-$/,'–')+')':''),cls:VEHCLS[c]||VEHCLS.W,src,low:g(0),curb:g(1),gvw:g(2),geo:{clr:g(3),app:g(4),brk:g(5),dep:g(6),wade:g(7),track:g(8),h:g(9),wb:g(10),side:g(11),s:src}}});
+const VEK=['clr','app','dep','brk','wade','side','grd'];
+/* στοιχείο της βάσης: {x: τιμή, a: 1 αν είναι εκτίμηση} */
+function vdQ(d,k){const g=d.geo;if(k==='side'&&!g.side&&g.track&&g.h)return{x:sideLim({track:g.track,h:g.h}),a:1};return g[k]?{x:g[k],a:0}:{x:d.cls[k],a:1}}
+/* στοιχείο του δικού σου οχήματος · σε παλιές εγγραφές λείπει η ανηφόρα, βάζουμε συντηρητικά 30° */
+const vEst=(v,k)=>!!(v&&v.est&&v.est.includes(k));
+const vGrd=v=>v&&v.grd?{x:+v.grd,a:vEst(v,'grd')}:{x:30,a:1};
+const vWad=v=>v&&v.wade?{x:+v.wade,a:vEst(v,'wade')}:{x:500,a:1};
+const vSid=v=>({x:sideLimL(v),a:!(v&&v.side)||vEst(v,'side')});
+const vA=(q,u)=>(q.a?'≈ ':'')+q.x+(u||'');
 function vehs(){return LS.g('vehs',[])}
 function veh(){const L=vehs(),id=LS.g('vact',null);return L.find(v=>v.id===id)||L[0]||null}
 const VF=[['name','Όνομα (π.χ. «Το Cruiser»)','text'],['model','Μοντέλο','text'],['curb','Απόβαρο (kg)','number'],['gvw','Μέγιστο μικτό GVM (kg)','number'],['roof','Όριο σχάρας εν κινήσει (kg)','number'],
- ['clr','Απόσταση από το έδαφος (mm)','number'],['app','Γωνία προσέγγισης (°)','number'],['dep','Γωνία απομάκρυνσης (°)','number'],['brk','Γωνία ράμπας / breakover (°)','number'],['wade','Βάθος νερού κατασκευαστή (mm)','number'],
- ['side','Όριο πλευρικής κλίσης κατασκευαστή (°)','number'],['track','Μετατρόχιο (m)','number'],['h','Ύψος οχήματος (m)','number'],['wb','Μεταξόνιο (mm)','number'],
+ ['clr','Απόσταση από το έδαφος (mm)','number'],['app','Γωνία προσέγγισης (°)','number'],['dep','Γωνία απομάκρυνσης (°)','number'],['brk','Γωνία ράμπας / breakover (°)','number'],['grd',L2('Μέγιστη ανηφόρα (°)','Steepest climb (°)'),'number'],['wade','Βάθος νερού κατασκευαστή (mm)','number'],
+ ['side','Όριο πλευρικής κλίσης κατασκευαστή (°)','number'],['low',L2('Σχέση low range','Low range ratio'),'number'],['track','Μετατρόχιο (m)','number'],['h','Ύψος οχήματος (m)','number'],['wb','Μεταξόνιο (mm)','number'],
  ['tyre','Ελαστικά (π.χ. 265/70R16)','text'],['pf','Πίεση δρόμου εμπρός (psi)','number'],['pr','Πίεση δρόμου πίσω (psi)','number'],
  ['tank','Ρεζερβουάρ (L)','number'],['fuel','Καύσιμο (diesel / βενζίνη)','text'],['cr','Κατανάλωση δρόμου (L/100km)','number'],['co','Κατανάλωση εκτός δρόμου (L/100km)','number'],
  ['lock','Μπλοκέ / LSD (π.χ. κεντρικό + πίσω)','text'],['winch','Εργάτης, ονομαστική έλξη (kg)','number'],['snork','Snorkel (ναι/όχι)','text']];
@@ -126,21 +139,37 @@ function sideLim(v){if(!v)return 30;if(v.side)return +v.side;if(v.track&&v.h){co
 function vehPage(){T('🚙 Το όχημά μου');const L=vehs(),a=veh();
  M.innerHTML=(L.length?L.map(v=>`<div class="vcard" style="${a&&a.id===v.id?'':'opacity:.7;background:var(--card);border-color:var(--line)'}"><span class="e">🚙</span><div style="flex:1"><b>${esc(v.name||v.model)}</b><small class="muted">${esc(v.model||'')}</small></div>
  ${a&&a.id===v.id?'<span class="btn g">✓ Ενεργό</span>':`<button class="btn" onclick="LS.s('vact','${v.id}');vehPage()">Ενεργό</button>`}<button class="btn" onclick="go('veh/${v.id}')">✏️</button></div>`).join(''):'<div class="note">Πρόσθεσε το αυτοκίνητό σου. Όλα τα εργαλεία (κλισιόμετρο, νερό, ανάκτηση, πίεση, καύσιμο) παίρνουν τα στοιχεία από εδώ.</div>')+
- `<h3>➕ Πρόσθεσε όχημα</h3><label>Από τη βάση (${VDB.length} μοντέλα με γεωμετρία)</label><select id="vdb"><option value="">διάλεξε…</option>${VDB.map(v=>`<option value="${v.id}">${esc(v.name)}</option>`).join('')}</select>
+ `<h3>➕ Πρόσθεσε όχημα</h3>${vPick('vdb')}
  <div class="tools"><button class="btn p" onclick="vehAdd($('#vdb').value)">➕ Πρόσθεσε από βάση</button><button class="btn" onclick="vehAdd('')">✍️ Κενό, γράφω μόνος μου</button></div>
- <div class="muted">Η βάση είναι κοινή με την εφαρμογή <a href="#t/c_grade" style="color:var(--yel)">Off-Road Gradeability</a>. Έλεγξε πάντα τα νούμερα με το εγχειρίδιο του αυτοκινήτου σου, οι βελτιώσεις (lift, ελαστικά) τα αλλάζουν.</div>`}
+ <button class="row" onclick="go('vehdb')"><span class="e">📋</span><span><b>${L2('Όλα τα οχήματα σε πίνακα','All vehicles in a table')}</b><small>${L2('ανηφόρα, πλαϊνή κλίση, νερό','climb, side slope, water')}</small></span></button>
+ <div class="muted">${VEST()}</div>`;vShow('vdb')}
+const VEST=()=>L2('≈ σημαίνει εκτίμηση από την κατηγορία του οχήματος, επειδή δεν βρέθηκε στοιχείο με πηγή. Έλεγξε πάντα με το εγχειρίδιό σου: lift, ελαστικά και φορτίο τα αλλάζουν όλα.','≈ means an estimate from the type of vehicle, because no sourced figure was found. Always check your manual: lift, tyres and load change everything.');
+/* Επιλογή από τη βάση: αναζήτηση, μάρκες, προεπισκόπηση */
+function vOpts(q){const w=q?q.toLowerCase().split(/\s+/).filter(Boolean):[],by={};let c=0;VDB.forEach(d=>{const t=d.name.toLowerCase();if(w.every(x=>t.includes(x))){(by[d.mk]=by[d.mk]||[]).push(d);c++}});
+ return{c,h:Object.entries(by).map(([m,L])=>`<optgroup label="${esc(m)}">${L.map(d=>`<option value="${d.id}">${esc(d.name)}</option>`).join('')}</optgroup>`).join(''),first:(Object.values(by)[0]||[])[0]}}
+function vPick(id){return`<input id="${id}q" type="search" autocomplete="off" placeholder="🔎 ${L2('Ψάξε σε','Search')} ${VDB.length} ${L2('οχήματα με low range (π.χ. Patrol Y60)','vehicles with low range (e.g. Patrol Y60)')}" oninput="vFind('${id}')"><select id="${id}" onchange="vShow('${id}')"><option value="">${L2('Μοντέλο από τη βάση…','Model from the database…')}</option>${vOpts('').h}</select><div id="${id}p"></div>`}
+function vFind(id){const q=$('#'+id+'q').value.trim(),r=vOpts(q),e=$('#'+id);e.innerHTML=`<option value="">${r.c?r.c+' '+L2('αποτελέσματα, διάλεξε…','results, choose…'):L2('Δεν βρέθηκε. Πάτα «γράφω μόνος μου».','Not found. Tap «I will fill it in».')}</option>`+r.h;if(q&&r.c===1)e.value=r.first.id;vShow(id)}
+const vCard=d=>`<div class="kv box" style="margin:6px 0"><span>⛰️ ${L2('Ανηφόρα έως','Climb up to')}</span><b>${vA(vdQ(d,'grd'),'°')}</b><span>📐 ${L2('Πλαϊνή κλίση έως','Side slope up to')}</span><b>${vA(vdQ(d,'side'),'°')}</b><span>🌊 ${L2('Πέρασμα νερού έως','Water crossing up to')}</span><b>${vA({x:vdQ(d,'wade').x/10,a:vdQ(d,'wade').a},' cm')}</b><span>${L2('Προσέγγιση / απομάκρυνση','Approach / departure')}</span><b>${vA(vdQ(d,'app'),'°')} / ${vA(vdQ(d,'dep'),'°')}</b><span>${L2('Από το έδαφος','Ground clearance')}</span><b>${vA(vdQ(d,'clr'),' mm')}</b></div>`;
+function vShow(id){const e=$('#'+id+'p'),d=VDB.find(x=>x.id===$('#'+id).value);if(e)e.innerHTML=d?vCard(d):''}
+/* Πίνακας όλων */
+function vehDbPage(){T('📋 '+L2('Οχήματα με low range','Vehicles with low range'));M.innerHTML=`<input id="vtq" type="search" autocomplete="off" placeholder="🔎 ${L2('Μάρκα ή μοντέλο','Make or model')}" oninput="vehTab()"><div class="muted">${VEST()}</div><div id="vtb"></div>
+ <div class="note">${L2('Η ανηφόρα είναι σε στεγνό, σκληρό έδαφος με low range και σωστά λάστιχα. Σε λάσπη, χαλίκι ή βρεγμένο βράχο είναι πολύ μικρότερη. Τα όρια δεν είναι στόχος: μείνε αρκετά κάτω από αυτά.','The climb is on dry, firm ground in low range with proper tyres. On mud, loose gravel or wet rock it is much lower. Limits are not a target: stay well below them.')}</div>`;vehTab()}
+function vehTab(){const w=$('#vtq').value.toLowerCase().split(/\s+/).filter(Boolean),R=VDB.filter(d=>w.every(x=>d.name.toLowerCase().includes(x)));let mk='';
+ $('#vtb').innerHTML=`<table class="t"><tr><th>${R.length} ${L2('οχήματα','vehicles')}</th><th>⛰️</th><th>📐</th><th>🌊</th></tr>${R.map(d=>{const h=d.mk!==mk?`<tr><td colspan="4" style="color:var(--org);font-weight:700">${esc(mk=d.mk)}</td></tr>`:'';return h+`<tr onclick="vehTabAdd('${d.id}')"><td>${esc(d.m)}<br><small class="muted">${esc(d.yr)}</small></td><td style="white-space:nowrap">${vA(vdQ(d,'grd'),'°')}</td><td style="white-space:nowrap">${vA(vdQ(d,'side'),'°')}</td><td style="white-space:nowrap">${vA({x:vdQ(d,'wade').x/10,a:vdQ(d,'wade').a},' cm')}</td></tr>`}).join('')}</table>`}
+function vehTabAdd(id){const d=VDB.find(x=>x.id===id);if(d&&confirm(L2('Να προστεθεί στα οχήματά μου; ','Add to my vehicles? ')+d.name))vehAdd(id)}
 function vehAdd(dbid,stay){const d=VDB.find(x=>x.id===dbid),g=d?d.geo:{},id='v'+Date.now();
- const v={id,name:d?'':'Το αυτοκίνητό μου',model:d?d.name:'',curb:d&&d.curb||'',gvw:d&&d.gvw||'',roof:'',clr:g.clr||'',app:g.app||'',dep:g.dep||'',brk:g.brk||'',wade:g.wade||'',side:g.side||'',track:g.track||'',h:g.h||'',wb:g.wb||'',tyre:'',pf:'',pr:'',tank:'',fuel:'diesel',cr:'',co:'',lock:'',winch:'',snork:'όχι',src:g.s||''};
+ const est=d?VEK.filter(k=>!g[k]&&!(k==='side'&&g.track&&g.h)):[],q=k=>d&&est.includes(k)?d.cls[k]:g[k]||'';
+ const v={id,name:d?'':'Το αυτοκίνητό μου',model:d?d.name:'',curb:d&&d.curb||'',gvw:d&&d.gvw||'',roof:'',clr:q('clr'),app:q('app'),dep:q('dep'),brk:q('brk'),wade:q('wade'),side:q('side'),grd:q('grd'),low:d&&d.low||'',est,track:g.track||'',h:g.h||'',wb:g.wb||'',tyre:'',pf:'',pr:'',tank:'',fuel:'diesel',cr:'',co:'',lock:'',winch:'',snork:'όχι',src:g.s||''};
  const L=vehs();L.push(v);LS.s('vehs',L);LS.s('vact',id);if(!stay)go('veh/'+id)}
 function vehEdit(id){const v=vehs().find(x=>x.id===id);if(!v)return vehPage();T('✏️ '+(v.name||v.model||'Όχημα'));
- M.innerHTML=(v.src?`<div class="muted">Πηγή γεωμετρίας: ${esc(v.src)}</div>`:'')+VF.map(([k,l,t])=>`<label>${l}</label><input id="vf_${k}" type="${t}" ${t==='number'?'inputmode="decimal" step="any"':''} value="${esc((k==='pf'||k==='pr')&&v[k]!==''&&v[k]!=null?Math.round(v[k]*PSI):v[k])}">`).join('')+
+ M.innerHTML=(v.src?`<div class="muted">Πηγή γεωμετρίας: ${esc(v.src)}</div>`:'')+(v.est&&v.est.length?`<div class="note">${VEST()}</div>`:'')+VF.map(([k,l,t])=>`<label>${l}${vEst(v,k)?` <b style="color:var(--yel)">≈ ${L2('εκτίμηση','estimate')}</b>`:''}</label><input id="vf_${k}" type="${t}" ${t==='number'?'inputmode="decimal" step="any"':''} value="${esc((k==='pf'||k==='pr')&&v[k]!==''&&v[k]!=null?Math.round(v[k]*PSI):v[k])}">`).join('')+
  `<div class="note">Όριο πλευρικής κλίσης: αν δεν το ξέρεις, άφησέ το κενό. Η εφαρμογή το υπολογίζει από μετατρόχιο & ύψος με περιθώριο ασφαλείας 15° (τώρα: <b>${sideLim(v)}°</b>).</div>
  <button class="big org" onclick="vehSave('${id}')">💾 Αποθήκευση</button><button class="btn r" onclick="vehDel('${id}')">🗑 Διαγραφή οχήματος</button>`}
-function vehSave(id){const L=vehs(),v=L.find(x=>x.id===id);VF.forEach(([k,,t])=>{const e=$('#vf_'+k);if(e)v[k]=t==='number'?(e.value===''?'':(k==='pf'||k==='pr')?Math.round(n(e.value)/PSI*100)/100:n(e.value)):e.value.trim()});LS.s('vehs',L);const ret=LS.g('vret','');if(ret){LS.s('vret','');go(ret)}else go('veh')}
+function vehSave(id){const L=vehs(),v=L.find(x=>x.id===id);VF.forEach(([k,,t])=>{const e=$('#vf_'+k);if(e&&v.est&&v.est.includes(k)&&n(e.value)!==n(v[k]))v.est=v.est.filter(x=>x!==k);if(e)v[k]=t==='number'?(e.value===''?'':(k==='pf'||k==='pr')?Math.round(n(e.value)/PSI*100)/100:n(e.value)):e.value.trim()});LS.s('vehs',L);const ret=LS.g('vret','');if(ret){LS.s('vret','');go(ret)}else go('veh')}
 function vehDel(id){if(!confirm('Διαγραφή του οχήματος;'))return;LS.s('vehs',vehs().filter(x=>x.id!==id));if(LS.g('vact',null)===id)LS.s('vact',null);go('veh')}
 /* Επιλογή οχήματος μέσα σε κάθε εργαλείο, διαλέγεις εδώ, χωρίς να φύγεις */
 function vehBar(){const L=vehs(),a=veh();
- const dbSel=`<select id="vbdb"><option value="">${L2('Μοντέλο από τη βάση…','Model from the database…')}</option>${VDB.map(v=>`<option value="${v.id}">${esc(v.name)}</option>`).join('')}</select>`;
+ const dbSel=vPick('vbdb');
  const noDb=VDB.length?'':`<div class="note">${L2('Η βάση μοντέλων δεν φορτώθηκε (π.χ. πρώτο άνοιγμα χωρίς internet). Γράψε τα στοιχεία μόνος σου ή άνοιξε την εφαρμογή μία φορά με internet.','The model database did not load (e.g. first start without internet). Enter the figures yourself, or open the app once online.')}</div>`;
  if(!a)return `<div class="box"><b>🚙 ${L2('Διάλεξε το όχημά σου','Choose your vehicle')}</b><div class="muted">${L2('Το εργαλείο συγκρίνει με τις γωνίες, τα ύψη και τα όρια του οχήματος.','This tool compares against your vehicle\'s angles, heights and limits.')}</div>${noDb}${VDB.length?dbSel:''}
  <div class="tools">${VDB.length?`<button class="btn p" onclick="vehQuick($('#vbdb').value)">✅ ${L2('Αυτό','Use this')}</button>`:''}<button class="btn" onclick="vehManual()">✍️ ${L2('Γράφω τα στοιχεία','Enter figures')}</button></div></div>`;
@@ -184,7 +213,7 @@ let calc=()=>{};
 
 /* ---------- Κλισιόμετρο ---------- */
 const IN={on:false,p:0,r:0,mp:0,mr:0,last:0,raw:null,beep:0};
-function inLimits(){const v=veh();return{side:sideLimL(v),pitch:LS.g('plim',35)}}
+function inLimits(){const v=veh();return{side:sideLimL(v),pitch:LS.g('plim',null)||Math.min(35,(v&&+v.grd)||35)}}
 function carRear(){return `<svg viewBox="-80 -70 160 120"><line x1="-78" y1="40" x2="78" y2="40" stroke="#3d3935" stroke-width="2"/><g id="crr"><rect x="-46" y="-40" width="92" height="56" rx="10" fill="#3a2a20" stroke="#d97757" stroke-width="3"/><rect x="-36" y="-32" width="72" height="22" rx="4" fill="#141312"/><rect x="-60" y="10" width="20" height="30" rx="5" fill="#f5f0e8"/><rect x="40" y="10" width="20" height="30" rx="5" fill="#f5f0e8"/><rect x="-30" y="-52" width="60" height="10" rx="3" fill="#a8a29e"/></g></svg>`}
 function carSide(){return `<svg viewBox="-90 -70 180 120"><line x1="-88" y1="40" x2="88" y2="40" stroke="#3d3935" stroke-width="2"/><g id="crs"><path d="M-70 18 L-70 -8 L-40 -10 L-25 -38 L40 -38 L52 -10 L72 -6 L72 18 Z" fill="#3a2a20" stroke="#d97757" stroke-width="3"/><rect x="-18" y="-33" width="52" height="20" rx="3" fill="#141312"/><circle cx="-45" cy="24" r="16" fill="#f5f0e8"/><circle cx="48" cy="24" r="16" fill="#f5f0e8"/><text x="62" y="-14" font-size="14" fill="#a8a29e">▶</text></g></svg>`}
 function tIncl(){T('📐 Κλισιόμετρο');const L=inLimits(),v=veh();
@@ -276,7 +305,7 @@ function wnC(){const st=LS.g('wn',{b:1});Object.assign(st,{w:n($('#wnw').value),
 
 /* ---------- Πέρασμα νερού ---------- */
 function tWade(){T('🌊 Πέρασμα νερού');const v=veh()||{},st=LS.g('wd',{d:40,c:'0',b:'g',sn:(v.snork||'').startsWith('ν')?1:0});
- M.innerHTML=vehBar()+`${inp('wdd','Βάθος που μέτρησες στο βαθύτερο σημείο (cm)',st.d,'wdC()')}<div class="muted" style="margin-top:-6px">Βάθος οχήματος: <b>${v.wade?v.wade/10+' cm':'(πρόσθεσε όχημα)'}</b></div>
+ M.innerHTML=vehBar()+`${inp('wdd','Βάθος που μέτρησες στο βαθύτερο σημείο (cm)',st.d,'wdC()')}<div class="muted" style="margin-top:-6px">Βάθος οχήματος: <b>${v.id?vA({x:vWad(v).x/10,a:vWad(v).a},' cm'):'(πρόσθεσε όχημα)'}</b></div>
  <label>Ρεύμα</label>${seg('c',[['0','Ακίνητο'],['1','Αργό'],['2','Γρήγορο']],st.c,'wdS')}
  <label>Πάτος</label>${seg('b',[['g','Χαλίκι/πέτρα'],['s','Άμμος'],['m','Λάσπη'],['u','Δεν ξέρω']],st.b,'wdB')}
  <label>Snorkel</label>${seg('sn',[[0,'Όχι'],[1,'Ναι']],st.sn,'wdN')}<div id="wdo"></div>
@@ -287,19 +316,20 @@ function wdS(c){const st=LS.g('wd',{});st.c=c;LS.s('wd',st);tWade()}function wdB
 function wdC(){const st=LS.g('wd',{c:'0',b:'g',sn:0});st.d=n($('#wdd').value);LS.s('wd',st);const v=veh()||{},lim=(v.wade||500)/10,p=st.d/lim;
  let lv=p<=.5?0:p<=.8?1:p<=1?2:3;if(st.c==='2')lv=Math.max(lv,st.d>30?3:2);else if(st.c==='1'&&lv<3&&st.d>50)lv++;if(st.b==='m'||st.b==='u')lv=Math.min(3,lv+(lv>=1?1:0));
  const txt=[['ok','✅ Περνάς','Μέσα στα όρια. Σταθερά, χωρίς βιασύνη.'],['mid','🟡 Με προσοχή','Αργά, σταθερό κύμα, έλεγξε ξανά την έξοδο.'],['bad','🟠 Οριακά','Μόνο με snorkel και αφού το περπατήσεις όλο. Φρόντισε για recovery στην απέναντι όχθη.'],['bad','❌ Μην περάσεις','Πάνω από τα όρια, ή γρήγορο ρεύμα. Αν η μηχανή ρουφήξει νερό: ζημιά. Το ρεύμα σηκώνει αυτοκίνητα από τα 50–60 cm.']][lv];
- $('#wdo').innerHTML=`<div class="res"><div class="muted">${f0(p*100)}% του βάθους του οχήματος (${f0(lim)} cm)</div><div class="v ${txt[0]}" style="font-size:1.7em">${txt[1]}</div><div>${txt[2]}</div>${!st.sn&&p>.7?'<div class="muted" style="margin-top:6px">Χωρίς snorkel η εισαγωγή αέρα είναι χαμηλά, μην το ρισκάρεις.</div>':''}</div>`}
+ $('#wdo').innerHTML=`<div class="res"><div class="muted">${f0(p*100)}% του βάθους του οχήματος (${v.id&&!vWad(v).a?'':'≈ '}${f0(lim)} cm)</div><div class="v ${txt[0]}" style="font-size:1.7em">${txt[1]}</div><div>${txt[2]}</div>${!st.sn&&p>.7?'<div class="muted" style="margin-top:6px">Χωρίς snorkel η εισαγωγή αέρα είναι χαμηλά, μην το ρισκάρεις.</div>':''}</div>`}
 
 /* ---------- Θα περάσω; ---------- */
 function tPass(){T('🚧 Θα περάσω;');const v=veh();if(!v){M.innerHTML=vehBar();return}
- const st=LS.g('ps',{step:25,ra:25,cr:15,w:40,sd:20});
- M.innerHTML=vehBar()+`<div class="kv box"><span>Από το έδαφος</span><b>${v.clr||'—'} mm</b><span>Προσέγγιση / απομάκρυνση</span><b>${v.app||'—'}° / ${v.dep||'—'}°</b><span>Ράμπα (breakover)</span><b>${v.brk||'—'}°</b><span>Νερό</span><b>${v.wade||'—'} mm</b><span>Πλευρική</span><b>${sideLimL(v)}°</b></div>
- ${inp('pss','Ύψος σκαλιού / πέτρας που θα πατήσει ο τροχός (cm)',st.step,'psC()')}${inp('psr','Γωνία ράμπας στην είσοδο/έξοδο (°)',st.ra,'psC()')}${inp('psc','Γωνία «κορυφής» που θα περάσει κάτω από το σασί (°)',st.cr,'psC()')}${inp('psw','Βάθος νερού (cm)',st.w,'psC()')}${inp('psd','Πλευρική κλίση (°)',st.sd,'psC()')}
+ const st=Object.assign({step:25,ra:25,cr:15,w:40,sd:20,up:20},LS.g('ps',{}));
+ M.innerHTML=vehBar()+`<div class="kv box"><span>Από το έδαφος</span><b>${vPs(v,'clr',' mm')}</b><span>Προσέγγιση / απομάκρυνση</span><b>${vPs(v,'app','°')} / ${vPs(v,'dep','°')}</b><span>Ράμπα (breakover)</span><b>${vPs(v,'brk','°')}</b><span>${L2('Ανηφόρα έως','Climb up to')}</span><b>${vA(vGrd(v),'°')}</b><span>Νερό</span><b>${vA(vWad(v),' mm')}</b><span>Πλευρική</span><b>${vA(vSid(v),'°')}</b></div>
+ ${inp('pss','Ύψος σκαλιού / πέτρας που θα πατήσει ο τροχός (cm)',st.step,'psC()')}${inp('psr','Γωνία ράμπας στην είσοδο/έξοδο (°)',st.ra,'psC()')}${inp('psc','Γωνία «κορυφής» που θα περάσει κάτω από το σασί (°)',st.cr,'psC()')}${inp('psu',L2('Ανηφόρα που θα ανέβεις (°)','Climb ahead (°)'),st.up,'psC()')}${inp('psw','Βάθος νερού (cm)',st.w,'psC()')}${inp('psd','Πλευρική κλίση (°)',st.sd,'psC()')}
  <div id="pso"></div><div class="tip">Γωνίες μετράς με το <a href="#t/incl" style="color:var(--yel)">κλισιόμετρο</a> ακουμπώντας το κινητό στο έδαφος. Για «έχει η μηχανή δύναμη να ανέβει;» δες την <a href="#t/c_grade" style="color:var(--yel)">Off-Road Gradeability</a>.</div>`;psC()}
-function psC(){const v=veh(),st={step:n($('#pss').value),ra:n($('#psr').value),cr:n($('#psc').value),w:n($('#psw').value),sd:n($('#psd').value)};LS.s('ps',st);
- const r=(lbl,val,lim,u)=>{if(!lim)return`<tr><td>${lbl}</td><td colspan="2" class="muted">δεν υπάρχει στοιχείο</td></tr>`;const p=val/lim;return`<tr><td>${lbl}</td><td>${val}${u} / ${lim}${u}</td><td class="${p<=.8?'ok':p<=1?'mid':'bad'}">${p<=.8?'✅':p<=1?'🟡 οριακά':'❌'}</td></tr>`};
+const vPs=(v,k,u)=>v[k]?(vEst(v,k)?'≈ ':'')+v[k]+u:'—';
+function psC(){const v=veh(),st={up:n($('#psu').value),step:n($('#pss').value),ra:n($('#psr').value),cr:n($('#psc').value),w:n($('#psw').value),sd:n($('#psd').value)};LS.s('ps',st);
+ const r=(lbl,val,lim,u,ap)=>{if(!lim)return`<tr><td>${lbl}</td><td colspan="2" class="muted">δεν υπάρχει στοιχείο</td></tr>`;const p=val/lim;return`<tr><td>${lbl}</td><td>${val}${u} / ${ap?'≈ ':''}${lim}${u}</td><td class="${p<=.8?'ok':p<=1?'mid':'bad'}">${p<=.8?'✅':p<=1?'🟡 οριακά':'❌'}</td></tr>`};
  const stepLim=v.clr?Math.round(v.clr/10*0.9):0;
  $('#pso').innerHTML=`<div class="box"><table class="t"><tr><th>Έλεγχος</th><th>Εμπόδιο / όριο</th><th></th></tr>
- ${r('Σκαλί (έναντι ~90% απόστ. εδάφους)',st.step,stepLim,' cm')}${r('Ράμπα, μπροστά',st.ra,v.app,'°')}${r('Ράμπα, πίσω',st.ra,v.dep,'°')}${r('Κορυφή κάτω από σασί',st.cr,v.brk,'°')}${r('Νερό',st.w,v.wade?v.wade/10:0,' cm')}${r('Πλευρική κλίση',st.sd,sideLimL(v),'°')}</table>
+ ${r('Σκαλί (έναντι ~90% απόστ. εδάφους)',st.step,stepLim,' cm',vEst(v,'clr'))}${r('Ράμπα, μπροστά',st.ra,v.app,'°',vEst(v,'app'))}${r('Ράμπα, πίσω',st.ra,v.dep,'°',vEst(v,'dep'))}${r('Κορυφή κάτω από σασί',st.cr,v.brk,'°',vEst(v,'brk'))}${r(L2('Ανηφόρα (στεγνό, σκληρό έδαφος)','Climb (dry, firm ground)'),st.up,vGrd(v).x,'°',vGrd(v).a)}${r('Νερό',st.w,vWad(v).x/10,' cm',vWad(v).a)}${r('Πλευρική κλίση',st.sd,sideLimL(v),'°',vSid(v).a)}</table>
  <div class="muted">Τα όρια είναι στατικά, με άδειο αυτοκίνητο. Με φορτίο το αυτοκίνητο κάθεται χαμηλότερα. Όταν βλέπεις 🟡: spotter έξω από το αυτοκίνητο.</div></div>`}
 
 /* ---------- Βάρος & φορτίο ---------- */
@@ -449,9 +479,13 @@ function lsRead(id){const rd=LS.g('read',{});rd[id]=Date.now();LS.s('read',rd);l
 function sosPage(){T('🆘 SOS');startGeo();
  M.innerHTML=`<a class="big red" href="tel:112">📞 112<small>Ευρωπαϊκός αριθμός έκτακτης ανάγκης, δουλεύει χωρίς SIM</small></a>
  <div class="grid"><a class="big org" style="font-size:1.05em" href="tel:166">🚑 166<small>ΕΚΑΒ</small></a><a class="big org" style="font-size:1.05em" href="tel:199">🚒 199<small>Πυροσβεστική</small></a><a class="big blu" style="font-size:1.05em" href="tel:100">🚓 100<small>Αστυνομία</small></a><a class="big blu" style="font-size:1.05em" href="tel:108">⚓ 108<small>Λιμενικό</small></a></div>
+ <button class="row" onclick="go('ctry')"><span class="e">🌍</span><span><b>${L2('Τηλέφωνα ανάγκης ανά χώρα','Emergency numbers by country')}</b><small>${L2('112 σε όλη την ΕΕ · δες τι ισχύει αλλού','112 across the EU · see what works elsewhere')}</small></span></button>
  <div class="box"><b>📍 Η θέση μου</b><div id="gps" class="coord" style="margin-top:6px">Αναζήτηση δορυφόρων…</div><div class="tools" style="justify-content:center"><button class="btn r" onclick="sendPos()">✉️ SMS με τη θέση μου</button><button class="btn" onclick="copyPos()">📋 Αντιγραφή</button></div></div>
  <div class="tools"><button class="btn" onclick="go('t/morse')">📡 Morse / SOS με φως</button><button class="btn" onclick="go('t/compass')">🧭 Πυξίδα & γύρνα πίσω</button><button class="btn" onclick="go('t/radio')">📻 Ασύρματος</button></div>
- <h3>🩹 Πρώτες βοήθειες, τα βασικά</h3>${AID.map((a,i)=>`<button class="row" onclick="let d=this.nextElementSibling;d.style.display=d.style.display?'':'none'"><span class="e">${a[0]}</span><span><b>${a[1]}</b></span></button><div class="box" style="display:none;margin-top:-4px">${a[2].map(x=>`<div class="li">${x}</div>`).join('')}</div>`).join('')}
+ ${typeof icPage==='function'?`<button class="row" onclick="go('ice')"><span class="e">🪪</span><span><b>${L2('Καρτέλες ανάγκης','Emergency cards')}</b><small>${L2('αλλεργίες, φάρμακα, επαφή, για κάθε άτομο','allergies, medication, contact, for each person')}</small></span></button>`:''}
+ <button class="row" onclick="go('phr')"><span class="e">🗣️</span><span><b>${L2('Φράσεις ανάγκης σε 16 γλώσσες','Emergency phrases in 16 languages')}</b><small>${L2('δείξε την οθόνη, δουλεύει χωρίς internet','show the screen, works offline')}</small></span></button>
+ <h3>🔥 ${L2('Κίνδυνος πυρκαγιάς σήμερα','Fire danger today')}</h3><div class="tools"><a class="btn" href="https://civilprotection.gov.gr/arxeio-imerision-xartwn" target="_blank" rel="noopener">🇬🇷 ${L2('Ημερήσιος χάρτης Ελλάδας','Greek daily map')}</a><a class="btn" href="https://forest-fire.emergency.copernicus.eu/apps/effis.csv/" target="_blank" rel="noopener">🇪🇺 ${L2('Χάρτης Ευρώπης (EFFIS)','Europe map (EFFIS)')}</a></div><div class="muted">${L2('Θέλει internet. Δες τον πριν φύγεις και κάθε πρωί το καλοκαίρι. Σε υψηλό κίνδυνο: καμία φωτιά, και έλεγξε αν απαγορεύεται η είσοδος στο δάσος.','Needs internet. Check before you leave and every summer morning. In high danger: no fire at all, and check if forest access is banned.')}</div>
+ <h3>🩹 Πρώτες βοήθειες, τα βασικά</h3>${AID.map((a,i)=>`<button class="row" onclick="let d=this.nextElementSibling;d.style.display=d.style.display?'':'none'"><span class="e">${a[0]}</span><span><b>${a[1]}</b></span></button><div class="box" style="display:none;margin-top:-4px">${a[2].map(x=>`<div class="li">${x}</div>`).join('')}<div class="muted" style="margin-top:6px">📚 <a href="${AIDS[AIDK[i]][1]}" target="_blank" rel="noopener" data-nt style="color:var(--sand);text-decoration:underline">${AIDS[AIDK[i]][0]}</a></div></div>`).join('')}${AIDSRC(AIDK.concat('ana','sting','frost'))}
  <a class="row" href="https://georgiosbarbaris-creator.github.io/hull-steel-toolkit/survival/" target="_blank" rel="noopener"><span class="e">🎒</span><span><b>Επιβίωση 72+, πλήρης οδηγός</b><small>ΚΑΡΠΑ με μετρονόμο, σεισμός, πυρκαγιά, πλημμύρα, χρονόμετρα ζωής</small></span></a>
  <div class="muted">Οι οδηγίες δεν αντικαθιστούν εκπαίδευση πρώτων βοηθειών. Κάνε ένα σεμινάριο, αξίζει περισσότερο από κάθε εξοπλισμό.</div>`;upd()}
 /* upd() of the compass writes #gps when it exists */
@@ -459,13 +493,18 @@ function sosPage(){T('🆘 SOS');startGeo();
 /* ===================== ROUTER ===================== */
 function stopAll(){toolStop();calc=()=>{};if(typeof moOn!=='undefined'&&(moOn||moTorch))moStop();const cvOn=(typeof cvMe==='function'&&cvMe())||(typeof RT!=='undefined'&&RT.w!==null);if(!rec&&!cvOn&&!(typeof airOn==='function'&&airOn()))stopGeo();if(!rec&&!keepOn&&!cvOn)wake(0);
  if(orientOn){window.removeEventListener('deviceorientation',onOr,true);window.removeEventListener('deviceorientationabsolute',onOr,true);orientOn=false;hdg=null}}
-function render(r){document.body.classList.toggle('rl',r==='rally'||r==='drive');if(typeof airBanner==='function'){airBanner();if(airOn())startGeo()}const[a,b]=r.split('/');document.querySelectorAll('#nv button').forEach(x=>x.classList.toggle('on',x.dataset.r===(a==='t'||a==='veh'?'tools':a==='list'?'trip':a==='gear'?'learn':a)||(a==='home'&&x.dataset.r==='home')));
- if(a==='veh'){if(b)vehEdit(b);else vehPage();return}if(a==='t')return tool(b);if(a==='tools')return tools();if(a==='trip')return trip();if(a==='list')return list(b);if(a==='learn')return learn(b);if(a==='gear')return gear(b);if(a==='sos')return sosPage();if(a==='map')return mapPage(b,r.split('/').slice(2).join('/'));if(a==='convoy')return convoy(b,r.split('/').slice(2).join('/'));if(a==='rally')return rally(b);if(a==='plan')return planPage();if(a==='drive')return drive();if(a==='after')return afterPage();if(a==='garage')return garPage();if(a==='maint')return maintPage();if(a==='log')return logPage(b);if(a==='backup')return backupPage();home()}
+function render(r){document.body.classList.toggle('rl',r==='rally'||r==='drive');if(typeof airBanner==='function'){airBanner();if(airOn())startGeo()}const[a,b]=r.split('/');document.querySelectorAll('#nv button').forEach(x=>x.classList.toggle('on',x.dataset.r===(a==='t'||a==='veh'||a==='vehdb'?'tools':a==='list'?'trip':a==='gear'?'learn':a)||(a==='home'&&x.dataset.r==='home')));
+ if(a==='veh'){if(b)vehEdit(b);else vehPage();return}if(a==='vehdb')return vehDbPage();if(a==='camper')return csPage(b);if(a==='ctry')return ctPage(b);if(a==='phr')return phPage(b);if(a==='ice'&&typeof icPage==='function')return icPage(b);if(a==='t')return tool(b);if(a==='tools')return tools();if(a==='trip')return trip();if(a==='list')return list(b);if(a==='learn')return learn(b);if(a==='gear')return gear(b);if(a==='sos')return sosPage();if(a==='map')return mapPage(b,r.split('/').slice(2).join('/'));if(a==='convoy')return convoy(b,r.split('/').slice(2).join('/'));if(a==='rally')return rally(b);if(a==='plan')return planPage();if(a==='drive')return drive();if(a==='after')return afterPage();if(a==='garage')return garPage();if(a==='maint')return maintPage();if(a==='log')return logPage(b);if(a==='backup')return backupPage();home()}
 window.addEventListener('hashchange',()=>{stopAll();render(location.hash.slice(1)||'home');window.scrollTo(0,0)});
 </script>
 <script src="lib/leaflet.js"></script>
 <script src="port.js"></script>
 <script src="map.js"></script>
+<script src="route.js"></script>
+<script src="omap.js"></script>
+<script src="country-data.js"></script>
+<script src="camper-index.js"></script>
+<script src="camper.js"></script>
 <script src="huts.js"></script>
 <script src="plan.js"></script>
 <script src="pnr.js"></script>
@@ -481,11 +520,16 @@ window.addEventListener('hashchange',()=>{stopAll();render(location.hash.slice(1
 <script src="academy.js"></script>
 <script src="knots.js"></script>
 <script src="equip-data.js"></script>
+<script src="equip-wear.js"></script>
 <script src="equip.js"></script>
 <script src="articles.js"></script>
 <script src="legal.js"></script>
 <script src="gps.js"></script>
 <script src="baro.js"></script>
+<script src="weather.js"></script>
+<script src="phrases-data.js"></script>
+<script src="travel.js"></script>
+<script src="ice.js"></script>
 <script>if(typeof EQD!=="undefined"&&EQD.wiz)EQW=EQD.wiz</script>
 <script>
 render(location.hash.slice(1)||'home');if(keepOn)wake(1);

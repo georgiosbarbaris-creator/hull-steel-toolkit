@@ -1,4 +1,4 @@
-Overland's Habit is a complete toolbox for anyone who travels and camps with a 4x4 or SUV, from a first weekend on a gravel road to a multi-week expedition. Everything is inside the app and works without internet. One price, no subscription, no ads, no account.
+Overland's Habit is a complete toolbox for anyone who travels and camps with a 4x4 or SUV, from a first weekend on a gravel road to a multi-week expedition. The tools, the academy and the maps you save work without internet. One price, no subscription, no ads, no account.
 
 PRECISION GPS
 Position straight from the phone's GPS receiver with a Kalman filter, accuracy in metres, barometric + GPS altitude, climb and descent, speed and course, averaged waypoint marking, "go to" with bearing and ETA. Coordinates in degrees-minutes, decimal, DMS, UTM, MGRS and the Greek grid (GGRS87).
@@ -14,16 +14,22 @@ IN THE FIELD
 Inclinometer with your vehicle's limits, "Will I make it?" for steps, ramps and water, water crossing check, compass and track back, sun and light left for camp, barometer, convoy radio rules, Morse with light and sound, knots, red night screen.
 
 PLANNING
-My vehicle (90+ models with geometry), payload and GVM, fuel range, water, battery, fridge and solar, pre-trip walk-round, Point of No Return, trip plan to leave with someone at home, garage and maintenance, trip diary.
+My vehicle (400+ real 4x4s with low range: geometry, climb angle, side slope and water crossing, approximate values marked), payload and GVM, fuel range, water, battery, fridge and solar, pre-trip walk-round, Point of No Return, trip plan to leave with someone at home, garage and maintenance, trip diary.
 
 MAP AND CONVOY
-Map with your position, waypoints, GPX routes and off-route warning, about 250 huts and camper stops in Greece, live convoy with end-to-end encrypted positions and messages.
+A to B routes, offline maps you download by area, with trails, contours, water, fuel, dump stations and workshops. Camper stops and campsites across Europe that open in your maps app. "Is this a good tent spot?" check for slope, water and wind. Your position, waypoints, GPX routes and off-route warning, live convoy with end-to-end encrypted positions and messages.
+
+WEATHER
+Forecast for up to 6 places, saved on the phone: wind, humidity, temperature and pressure. The barometer keeps a record while the app is open and tells you if the weather is changing.
+
+ABROAD
+Country cards with vignettes, limits, wild camping and emergency numbers, emergency phrases in 16 languages, and an emergency card for each traveller.
 
 ACADEMY
 178 illustrated lessons from beginner to expert: driving on sand, mud, snow and rock, recovery, wild camping, cooking, safety, gear lists and long articles. In English and Greek.
 
 Your data stays only on your phone.
 
-Off-road driving, recovery and camping are dangerous. The app gives general information and indicative numbers; always check your vehicle's manual and drive within your ability.
+Off-road driving, recovery and camping are dangerous. The app gives general information and indicative numbers; always check your vehicle's manual and the local law, and drive within your ability. New routes, forecasts and map downloads need internet. Map data: OpenStreetMap contributors. Weather: MET Norway.
 
 Created by George Barbaris - Adventure is a Habit.
