@@ -202,6 +202,7 @@
 		},
 		_transitionEnd: function(e) {
 			L.Util.requestAnimFrame(function() {
+				if (!this._map || !this._glMap) return; /* Overland's Habit: ο χάρτης έκλεισε στο μεταξύ */
 				var zoom = this._map.getZoom();
 				var center = this._map.getCenter();
 				var offset = this._map.latLngToContainerPoint(this._map.getBounds().getNorthWest());

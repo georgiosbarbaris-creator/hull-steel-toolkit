@@ -74,6 +74,10 @@ canvas{width:100%;background:#141312;border-radius:12px;border:1px solid var(--l
 table.t{width:100%;border-collapse:collapse;font-size:.9em}table.t td,table.t th{padding:7px 5px;border-bottom:1px solid var(--line);text-align:left}table.t th{color:var(--mut);font-weight:600}
 .wst{display:flex;gap:4px}.wst button{border:1px solid var(--line);background:#141312;color:var(--mut);border-radius:8px;padding:6px 8px;font-weight:800;font-size:.85em}
 .wst button.k.on{background:var(--grn);color:#fff;border-color:var(--grn)}.wst button.d.on{background:var(--red);color:#fff;border-color:var(--red)}.wst button.n.on{background:#555;color:#fff}
+body.mfull{overflow:hidden}body.mfull #mwrap{position:fixed!important;inset:0;z-index:40;background:#141312;--mt:env(safe-area-inset-top)}body.mfull.sa #mwrap{--mt:max(env(safe-area-inset-top),54px)}body.mfull #map{height:100%!important;border:0!important;border-radius:0!important}
+body.mfull #mpos{top:calc(var(--mt) + 8px)!important;left:calc(env(safe-area-inset-left) + 8px)!important}body.mfull #mbtns{top:calc(var(--mt) + 8px)!important;right:calc(env(safe-area-inset-right) + 8px)!important}body.mfull #mrb{top:calc(var(--mt) + 62px)!important}body.mfull #mbar{bottom:calc(env(safe-area-inset-bottom) + 16px)!important;left:calc(env(safe-area-inset-left) + 8px)!important;right:calc(env(safe-area-inset-right) + 8px)!important}
+#mtst{display:none;position:absolute;left:8px;right:62px;top:calc(var(--mt,0px) + 106px);z-index:510;background:#1f1e1dee;border:1px solid var(--line);border-radius:12px;padding:8px 12px;font-size:.85em}
+html.night body.mfull main{filter:none}html.night body.mfull #mwrap{filter:grayscale(1) sepia(1) saturate(12) hue-rotate(-50deg) brightness(.55)}
 html.night header,html.night main,html.night nav{filter:grayscale(1) sepia(1) saturate(12) hue-rotate(-50deg) brightness(.55)}html.night,html.night body{background:#000}
 @media print{header,#nv,nav,button,.big,input{display:none!important}body{background:#fff!important;color:#000!important}.box,.tip,.note,.kv{background:#fff!important;color:#000!important;border:1px solid #999!important;break-inside:avoid}.muted{color:#444!important}h1,h2,h3,b{color:#000!important}}
 </style></head><body>
@@ -530,6 +534,7 @@ window.addEventListener('hashchange',()=>{stopAll();render(location.hash.slice(1
 <script src="phrases-data.js"></script>
 <script src="travel.js"></script>
 <script src="ice.js"></script>
+<script src="nav.js"></script>
 <script>if(typeof EQD!=="undefined"&&EQD.wiz)EQW=EQD.wiz</script>
 <script>
 render(location.hash.slice(1)||'home');if(keepOn)wake(1);

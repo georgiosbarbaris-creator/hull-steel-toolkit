@@ -35,7 +35,7 @@ function phBody(p){
  if(p==='camp')return hT([['t/sun','🌇',L2('Ήλιος','Sun')],['t/night','🌙',L2('Οθόνη νύχτας','Night screen')],['t/knots','🪢','Κόμποι'],['t/power','🔋',L2('Ρεύμα','Power')],['t/wx','🌡️',L2('Βαρόμετρο','Barometer')],['t/morse','📡','Morse']])+
   logRow()+
   hR('map/huts','🛖',L2('Καταφύγια & camper stops Ελλάδας','Huts & camper stops of Greece'),L2('καταφύγια, στέγαστρα, camper, κάμπινγκ, πηγές · offline','huts, shelters, camper, campsites, springs · offline'))+
-  hR('camper','🚐',L2('Camper stops & κάμπινγκ Ευρώπης','Camper stops & campsites of Europe'),L2('ανά χώρα, ανοίγουν στο Google Maps · offline λίστα','by country, open in Google Maps · offline list'))+
+  hR('camper','🚐',L2('Camper stops & κάμπινγκ','Camper stops & campsites'),L2('ανά χώρα, ανοίγουν στο Google Maps · offline λίστα','by country, open in Google Maps · offline list'))+
   hR('map/tent','⛺',L2('Κάνει εδώ για σκηνή;','Is this a good tent spot?'),L2('κλίση, ρέματα, άνεμος για το σημείο που είσαι','slope, streams, wind for where you are'))+
   hR('learn/c1011_campsite','🏕️',L2('Πού στήνω: επιλογή θέσης','Where to pitch: choosing a site'),L2('μάθημα Ακαδημίας','Academy lesson'))+
   hR('learn/c1011_fire','🔥',L2('Φωτιά με ασφάλεια','Fire, safely'),L2('μάθημα Ακαδημίας','Academy lesson'))+

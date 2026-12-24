@@ -1,4 +1,4 @@
-/* ===== Overland’s Habit · 🚐 Camper stops & κάμπινγκ Ευρώπης + ⛺ «Κάνει εδώ για σκηνή;» (Created by George Barbaris) =====
+/* ===== Overland’s Habit · 🚐 Camper stops & κάμπινγκ + ⛺ «Κάνει εδώ για σκηνή;» (Created by George Barbaris) =====
    Δεδομένα: camper/<χώρα>.txt από το OpenStreetMap (ODbL), μέσα στην εφαρμογή, δουλεύουν χωρίς internet. Ανανέωση: tools/camper_fetch.py + camper_build.js.
    Γραμμή: lat,lon,είδος(0 camper stop · 1 κάμπινγκ · 2 λιτός χώρος σκηνής),σημαίες,όνομα
    Σημαίες: 1 χρέωση · 2 δωρεάν · 4 σκηνές · 8 πόσιμο νερό · 16 WC · 32 ντους · 64 ρεύμα · 128 άδειασμα λυμάτων */
@@ -14,7 +14,7 @@ const csG=x=>`https://www.google.com/maps/search/?api=1&query=${x.lat},${x.lon}`
 const csIc=x=>CSF.filter(f=>x.f&f[0]).map(f=>f[1]).join(' ');
 const csRef=()=>pos||LS.g('lastfix',null);
 function csNear(){const r=csRef();if(!r)return'';let b='',bd=1e12;for(const c in CSI){const x=CSI[c].b;if(r.lat>=x[0]&&r.lat<=x[2]&&r.lon>=x[1]&&r.lon<=x[3]){const d=(x[2]-x[0])*(x[3]-x[1]);if(d<bd){bd=d;b=c}}}return b}
-async function csPage(cc){T('🚐 '+L2('Camper stops Ευρώπης','Camper stops of Europe'));startGeo();CSX.cc=(cc||LS.g('cscc','')||csNear()||'GR').toUpperCase();if(!CSI[CSX.cc])CSX.cc='GR';CSX.lim=100;CSX.k=LS.g('csk','0');
+async function csPage(cc){T('🚐 '+L2('Camper stops & κάμπινγκ','Camper stops & campsites'));startGeo();CSX.cc=(cc||LS.g('cscc','')||csNear()||'GR').toUpperCase();if(!CSI[CSX.cc])CSX.cc='GR';CSX.lim=100;CSX.k=LS.g('csk','0');
  const N=Object.values(CSI).reduce((s,x)=>s+x.n,0),L=Object.keys(CSI).sort((a,b)=>csCN(a).localeCompare(csCN(b),LOC));
  M.innerHTML=`<div class="muted">${f0(N)} ${L2('σημεία σε','places in')} ${L.length} ${L2('χώρες, μέσα στο κινητό. Πάτα ένα σημείο και ανοίγει στο Google Maps.','countries, stored on the phone. Tap a place to open it in Google Maps.')}</div>
  <select id="cscc" onchange="LS.s('cscc',this.value);csPage(this.value)">${L.map(c=>`<option value="${c}" ${c===CSX.cc?'selected':''}>${csFlag(c)} ${esc(csCN(c))} (${f0(CSI[c].n)})</option>`).join('')}</select>
