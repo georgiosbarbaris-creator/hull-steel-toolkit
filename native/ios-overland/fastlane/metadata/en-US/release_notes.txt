@@ -1,6 +1,8 @@
 The biggest update so far:
 
 - A to B routes and "Start": a driving view with the next turn, voice and arrival time
+- Build your own route: as many via points as you like, "More dirt", colours for paved and dirt, elevation profile, search by name
+- Road closed ahead? One tap finds another way
 - Record your route in the mountains, save it and share it as GPX
 - Full-screen map
 - Plotter under the compass, on a live map, with back to start

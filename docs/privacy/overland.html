@@ -20,7 +20,8 @@
 <ul>
 <li><b>Map tiles</b> (OpenTopoMap / OpenStreetMap): your device downloads the map images of the area you are viewing, like any map website.</li>
 <li><b>Offline maps and trails</b> (OpenFreeMap) and <b>terrain shape</b> (AWS Terrain Tiles): your device downloads the map pieces of the area you view or choose to save. They are stored on the device and you can delete them.</li>
-<li><b>A to B route</b> (Valhalla, hosted by FOSSGIS e.V.): the points of the route you ask for and your road preference (paved, tracks, shortest) are sent to calculate the road.</li>
+<li><b>A to B route</b> (Valhalla, hosted by FOSSGIS e.V.): the points of the route you ask for and your road preference (paved, tracks, shortest, on foot) are sent to calculate the road, and the route line is sent back once to read which parts are dirt.</li>
+<li><b>Place search</b> (OpenStreetMap Nominatim): only when you press search, the name you typed and the map area on screen are sent to return matching places.</li>
 <li><b>Weather forecast</b> (MET Norway): the coordinates of the place, rounded, are sent to return the forecast, which is then saved on the device.</li>
 <li><b>Nearby places</b> (OpenStreetMap Overpass): the coordinates of the area are sent anonymously to return points such as fuel, water or campsites.</li>
 <li><b>Elevation</b> (Open-Meteo): coordinates of a planned route may be sent to return its elevation profile.</li>
@@ -45,7 +46,8 @@
 <ul>
 <li><b>Πλακίδια χάρτη</b> (OpenTopoMap / OpenStreetMap): η συσκευή κατεβάζει τις εικόνες της περιοχής που βλέπετε, όπως κάθε ιστότοπος χαρτών.</li>
 <li><b>Χάρτες εκτός σύνδεσης και μονοπάτια</b> (OpenFreeMap) και <b>ανάγλυφο</b> (AWS Terrain Tiles): η συσκευή κατεβάζει τα κομμάτια χάρτη της περιοχής που βλέπετε ή που επιλέγετε να αποθηκεύσετε. Μένουν στη συσκευή και τα διαγράφετε όποτε θέλετε.</li>
-<li><b>Διαδρομή Α→Β</b> (Valhalla, από την FOSSGIS e.V.): στέλνονται τα σημεία της διαδρομής που ζητάτε και η προτίμηση δρόμου (άσφαλτος, χωματόδρομοι, συντομότερη), για να υπολογιστεί ο δρόμος.</li>
+<li><b>Διαδρομή Α→Β</b> (Valhalla, από την FOSSGIS e.V.): στέλνονται τα σημεία της διαδρομής που ζητάτε και η προτίμηση δρόμου (άσφαλτος, χωματόδρομοι, συντομότερη, πεζός), για να υπολογιστεί ο δρόμος, και μία φορά η γραμμή της διαδρομής, για να φανεί ποια κομμάτια είναι χώμα.</li>
+<li><b>Αναζήτηση με όνομα</b> (OpenStreetMap Nominatim): μόνο όταν πατάτε αναζήτηση, στέλνονται το όνομα που γράψατε και η περιοχή του χάρτη στην οθόνη, για να βρεθούν τα μέρη.</li>
 <li><b>Πρόγνωση καιρού</b> (MET Norway): στέλνονται οι συντεταγμένες του τόπου, στρογγυλεμένες, και η πρόγνωση αποθηκεύεται στη συσκευή.</li>
 <li><b>Κοντινά σημεία</b> (OpenStreetMap Overpass): οι συντεταγμένες της περιοχής στέλνονται ανώνυμα.</li>
 <li><b>Υψόμετρο διαδρομής</b> (Open-Meteo): συντεταγμένες μιας σχεδιασμένης διαδρομής για το υψομετρικό προφίλ.</li>

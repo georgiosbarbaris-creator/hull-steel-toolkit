@@ -3,8 +3,8 @@ Overland's Habit 1.1 - notes for review
 No account or login is needed. Everything is in the app after accepting the terms on first launch.
 
 What is new and where to find it:
-- A to B routes: Map tab > "A to B" > tap start and destination.
-- Driving view: after a route is found, tap "Start". The map turns with your heading and shows the next turn, with optional voice. Voice stops when you leave the screen.
+- A to B routes: Map tab > "A to B" > tap start and destination, or use the search button. "Go through" adds via points, "More dirt" prefers unpaved roads.
+- Driving view: after a route is found, tap "Start". The map turns with your heading and shows the next turn, with optional voice. Voice stops when you leave the screen. The road closed button asks for another route.
 - Record a route: Map tab > "Record". It records only while the app is open on screen, and the track is saved on the phone.
 - Plotter: Tools > Compass & GPS. It draws the current track on a map under the compass and records only while the app is open.
 - Ham radio: Tools > Ham radio. Reference tables, calculators and a log saved on the phone. The app does not transmit or receive radio.
@@ -18,4 +18,4 @@ Location is used only while the app is in use. There is no background location.
 
 Medical information: the short first aid guides are general information. Every guide shows links to its sources (Resuscitation Council UK, NHS, WHO, British Red Cross, St John Ambulance) directly under the text: SOS tab > First aid, and the related Academy lessons. The app does not diagnose, treat or measure any health data.
 
-Map data: OpenStreetMap contributors (OpenFreeMap, OpenTopoMap). Routing: Valhalla by FOSSGIS. Weather: MET Norway.
+Map data: OpenStreetMap contributors (OpenFreeMap, OpenTopoMap). Routing: Valhalla by FOSSGIS. Place search: Nominatim. Weather: MET Norway.
