@@ -8,7 +8,7 @@ The biggest update so far:
 - "Is this a good tent spot?" check
 - 400+ real 4x4s with climb angle, side slope and water crossing
 - Weather forecast saved on your phone, and a barometer that tells you if the weather is changing
-- Country cards, emergency numbers and emergency phrases in 16 languages
+- Cards for 51 countries with what to watch for in each, emergency numbers and emergency phrases in 16 languages
 - Emergency card for each traveller
 - New clothing guide: merino, layers and cold nights
 - Medical sources under every first aid guide

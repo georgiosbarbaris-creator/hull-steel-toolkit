@@ -9,6 +9,7 @@ function ctPage(b){const L=Object.keys(CTD).sort((x,y)=>ctN(x).localeCompare(ctN
  M.innerHTML=`<select onchange="go('ctry/'+this.value)">${L.map(z=>`<option value="${z}" ${z===c?'selected':''}>${csFlag(z)} ${esc(ctN(z))}</option>`).join('')}</select>
  <h3>📞 ${L2('Έκτακτη ανάγκη','Emergency')}</h3>${ctSOS(x.e)}
  <h3>🏕️ ${L2('Ελεύθερη κατασκήνωση','Wild camping')}</h3><div class="box"><b class="${['ok','mid','bad'][x.w[0]]}">${['🟢 '+L2('Επιτρέπεται με όρους','Allowed with conditions'),'🟡 '+L2('Διαφέρει ανά περιοχή','Varies by area'),'🔴 '+L2('Απαγορεύεται','Banned')][x.w[0]]}</b><div style="margin-top:4px">${L2(x.w[1],x.w[2])}</div></div>
+ ${ctTips(c)}
  <h3>🚙 ${L2('Στον δρόμο','On the road')}</h3>${x.lhd?`<div class="warn">⬅️ ${L2('Εδώ οδηγείς αριστερά.','You drive on the left here.')}</div>`:''}${x.s||x.a!=null||x.v?`<div class="box kv">${x.s?kv(L2('Πόλη','Town'),k(x.s[0]))+kv(L2('Εκτός πόλης','Outside towns'),k(x.s[1]))+kv(L2('Αυτοκινητόδρομος','Motorway'),k(x.s[2])):''}${kv(L2('Αλκοόλ, όριο','Alcohol limit'),x.a==null?'':x.a?x.a.toLocaleString(LOC)+' ‰':'0 ‰')}${kv(L2('Αυτοκινητόδρομοι','Motorways'),V[x.v]||'')}</div>`:`<div class="muted">${L2('Δεν βρέθηκαν όρια με πηγή. Ακολούθησε τις πινακίδες.','No sourced limits found. Follow the signs.')}</div>`}
  ${x.n?`<div class="note">${L2(x.n[0],x.n[1])}</div>`:''}
  ${x.u?`<a class="row" href="${x.u}" target="_blank" rel="noopener"><span class="e">🎫</span><span><b>${L2('Επίσημη σελίδα βινιέτας','Official vignette page')}</b><small>${esc(x.u.replace('https://',''))}</small></span></a>`:''}
