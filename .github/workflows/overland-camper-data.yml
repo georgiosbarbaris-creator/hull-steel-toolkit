@@ -1,4 +1,4 @@
-# Overland’s Habit: ανανέωση της λίστας camper stops / χώρων για σκηνή (Ευρώπη) από το OpenStreetMap.
+# Overland’s Habit: ανανέωση της λίστας camper stops / χώρων για σκηνή (Ευρώπη, ΗΠΑ, Καναδάς, Αυστραλία) από το OpenStreetMap.
 # Βγάζει μόνο τα ακατέργαστα αρχεία σαν artifact. Η εφαρμογή παίρνει το docs/overland/camper/ και camper-index.js (tools/camper_build.js).
 name: Overland camper data
 on:
@@ -15,7 +15,7 @@ jobs:
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
-      - run: python3 tools/camper_fetch.py out ${{ inputs.countries || 'IE,MC' }}
+      - run: python3 tools/camper_fetch.py out ${{ inputs.countries || 'US,CA,AU' }}
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: camper-tsv, path: out, retention-days: 5 }

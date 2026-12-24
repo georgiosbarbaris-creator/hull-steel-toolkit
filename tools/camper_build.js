@@ -8,14 +8,17 @@ const IN = path.resolve(process.argv[2] || ''), DATE = process.argv[3] || new Da
 const APP = path.resolve(__dirname, '../docs/overland'), OUT = path.join(APP, 'camper');
 const yes = v => !!v && !/^(no|none|0|false)$/i.test(v);
 const isYes = v => /^(yes|only|designated|true)$/i.test(v || '');
-const idx = {}; let total = 0; const rows = {}, bad = [];
+// όρια ανά χώρα: κρατάμε την κύρια επικράτεια, όχι υπερπόντια εδάφη [νότος, βορράς, δύση, ανατολή]
+const BOX = { US: [18.8, 72, -180, -66], CA: [41, 84, -142, -52], AU: [-44, -9, 112, 154] }, EU = [27, 82, -32, 52];
+// όσες χώρες δεν υπάρχουν στον φάκελο εισόδου μένουν όπως είναι
+const idx = (() => { try { return JSON.parse(fs.readFileSync(path.join(APP, 'camper-index.js'), 'utf8').match(/const CSI=(\{.*\});/)[1]); } catch (e) { return {}; } })(); let total = 0; const rows = {}, bad = [];
 for (const f of fs.readdirSync(IN).filter(f => /^[A-Z]{2}\.tsv$/.test(f)).sort()) {
   const cc = f.slice(0, 2), L = fs.readFileSync(path.join(IN, f), 'utf8').split('\n').filter(Boolean), H = (L.shift() || '').split('\t').map(h => h.replace(/^@/, ''));
   if (!H.includes('lat') || !H.includes('tourism')) { bad.push(cc + ': κεφαλίδα'); continue; }
-  const out = [], seen = new Map();
+  const out = [], seen = new Map(), B = BOX[cc] || EU;
   for (const l of L) {
     const c = l.split('\t'), o = {}; H.forEach((h, i) => { o[h] = (c[i] || '').trim().replace(/^"([\s\S]*)"$/, (m, t) => t.replace(/""/g, '"')); });
-    const la = +o.lat, lo = +o.lon; if (!o.lat || !o.lon || !(la > 27 && la < 82 && lo > -32 && lo < 52)) continue;   // μόνο Ευρώπη, όχι υπερπόντια εδάφη
+    const la = +o.lat, lo = +o.lon; if (!o.lat || !o.lon || !(la > B[0] && la < B[1] && lo > B[2] && lo < B[3])) continue;
     if (/^(private|no|military)$/i.test(o.access) || /^only$/i.test(o.permanent_camping) || isYes(o.group_only) || isYes(o.scout)) continue;
     const basic = isYes(o.backcountry) || /^basic$/i.test(o.camp_site), kind = o.tourism === 'caravan_site' ? 0 : basic ? 2 : 1;
     if (kind === 1 && /^no$/i.test(o.caravans) && /^no$/i.test(o.motorhome) && /^no$/i.test(o.tents)) continue;
@@ -38,5 +41,5 @@ for (const f of fs.readdirSync(IN).filter(f => /^[A-Z]{2}\.tsv$/.test(f)).sort()
 if (!total) { console.error('Κανένα σημείο', bad); process.exit(1); }
 fs.mkdirSync(OUT, { recursive: true });
 for (const cc in rows) fs.writeFileSync(path.join(OUT, cc + '.txt'), rows[cc].map(r => r.join(',')).join('\n') + '\n');
-fs.writeFileSync(path.join(APP, 'camper-index.js'), `/* Camper stops και κάμπινγκ Ευρώπης: πλήθος και όρια ανά χώρα. Δεδομένα © OpenStreetMap contributors, ODbL. Φτιάχνεται από tools/camper_build.js */\nconst CSD_T=${JSON.stringify(DATE)};\nconst CSI=${JSON.stringify(idx)};\n`);
+fs.writeFileSync(path.join(APP, 'camper-index.js'), `/* Camper stops και κάμπινγκ: πλήθος και όρια ανά χώρα. Δεδομένα © OpenStreetMap contributors, ODbL. Φτιάχνεται από tools/camper_build.js */\nconst CSD_T=${JSON.stringify(DATE)};\nconst CSI=${JSON.stringify(Object.fromEntries(Object.entries(idx).sort()))};\n`);
 console.log(total, 'σημεία,', Object.keys(rows).length, 'χώρες', bad.length ? 'ΠΡΟΣΟΧΗ ' + bad.join(' · ') : ''); console.log(Object.entries(idx).map(([k, v]) => k + ':' + v.n).join(' '));
