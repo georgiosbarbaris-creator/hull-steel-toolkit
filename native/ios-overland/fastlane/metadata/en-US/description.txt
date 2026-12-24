@@ -11,7 +11,7 @@ PRO CALCULATORS
 - Tilt & Roof: side-slope limit with weight on the roof
 
 IN THE FIELD
-Inclinometer with your vehicle's limits, "Will I make it?" for steps, ramps and water, water crossing check, compass and track back, sun and light left for camp, barometer, convoy radio rules, Morse with light and sound, knots, red night screen.
+Inclinometer with your vehicle's limits, "Will I make it?" for steps, ramps and water, water crossing check, compass with a plotter on a live map and track back, sun and light left for camp, barometer, convoy radio rules, Morse with light and sound, knots, red night screen.
 
 PLANNING
 My vehicle (400+ real 4x4s with low range: geometry, climb angle, side slope and water crossing, approximate values marked), payload and GVM, fuel range, water, battery, fridge and solar, pre-trip walk-round, Point of No Return, trip plan to leave with someone at home, garage and maintenance, trip diary.
@@ -21,6 +21,9 @@ A to B routes with a driving view, next turn and voice. Record your track with t
 
 WEATHER
 Forecast for up to 6 places, saved on the phone: wind, humidity, temperature and pressure. The barometer keeps a record while the app is open and tells you if the weather is changing.
+
+HAM RADIO
+QTH locator from the GPS, terrain check between two stations, antenna length, calling and emergency frequencies, call sign abroad, Q codes and a QSO log with ADIF export.
 
 ABROAD
 Country cards with vignettes, limits, wild camping and emergency numbers, emergency phrases in 16 languages, and an emergency card for each traveller.

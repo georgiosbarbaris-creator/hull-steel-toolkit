@@ -31,7 +31,7 @@ function phBody(p){
   hR('map','🗺️',L2('Χάρτης «Πού είμαι»','Map «Where am I»'),L2('θέση, υψόμετρο, στίγματα · εφαρμογή χαρτών','position, altitude, pins · map app'))+
   hR('convoy','🚐','Κομβόι, ζωντανά',(typeof cvMe==='function'&&cvMe())?'🟢 ενεργό · κωδικός '+cvMe().code:'όλα τα αυτοκίνητα στον χάρτη, συναγερμός αν χαθεί κάποιος, SOS')+
   hR('rally','🏁','Ράλι, Tripmaster & Roadbook',(typeof RL==='function'&&RL().run?'🟢 μετράει · ':'')+'Total/Partial, regularity, CAP, roadbook με κουτιά')+
-  hR('t/radio','📻','Ασύρματοι & κομβόι','PMR446, κανόνες ασυρμάτου');
+  hR('t/radio','📻','Ασύρματοι & κομβόι','PMR446, κανόνες ασυρμάτου')+hR('t/ham','🎙️',L2('Ραδιοερασιτέχνες','Ham radio'),L2('locator, «με πιάνει;», συχνότητες, QSO','locator, line of sight, frequencies, QSO log'));
  if(p==='camp')return hT([['t/sun','🌇',L2('Ήλιος','Sun')],['t/night','🌙',L2('Οθόνη νύχτας','Night screen')],['t/knots','🪢','Κόμποι'],['t/power','🔋',L2('Ρεύμα','Power')],['t/wx','🌡️',L2('Βαρόμετρο','Barometer')],['t/morse','📡','Morse']])+
   logRow()+
   hR('map/huts','🛖',L2('Καταφύγια & camper stops Ελλάδας','Huts & camper stops of Greece'),L2('καταφύγια, στέγαστρα, camper, κάμπινγκ, πηγές · offline','huts, shelters, camper, campsites, springs · offline'))+
