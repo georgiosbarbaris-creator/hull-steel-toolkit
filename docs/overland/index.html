@@ -111,7 +111,7 @@ function back(){const r=location.hash.slice(1),ret=LS.g('vret','');
 function ovOff(){const o=$('#ov');if(typeof moStop==='function'&&o.dataset.mo)moStop();o.style.display='none';o.style.background='';try{window.speechSynthesis&&speechSynthesis.cancel()}catch(e){}}
 function vehGo(r){LS.s('vret',location.hash.slice(1)||'home');go(r)}
 const n=v=>{const x=parseFloat(String(v).replace(',','.'));return isNaN(x)?0:x};
-const f1=x=>(Math.round(x*10)/10).toLocaleString(LOC),f0=x=>Math.round(x).toLocaleString(LOC);
+const f1=x=>(Math.round(x*10)/10).toLocaleString(LOC),f0=x=>(Math.round(x)||0).toLocaleString(LOC);
 const vib=p=>{try{navigator.vibrate&&navigator.vibrate(p)}catch(e){}};
 const SUN_SVG=`<svg viewBox="0 0 120 72"><g fill="#d97757">${[1,2,3,4,5,6,7,8,9,10,11].map(k=>{const a=Math.PI+Math.PI*k/12,r1=32,r2=k%2?44:52,w=k%2?.05:.07,cx=60,cy=60;return`<polygon points="${cx+r1*Math.cos(a-w)},${cy+r1*Math.sin(a-w)} ${cx+r2*Math.cos(a)},${cy+r2*Math.sin(a)} ${cx+r1*Math.cos(a+w)},${cy+r1*Math.sin(a+w)}"/>`}).join('')}<path d="M34 60 A26 26 0 0 1 86 60 Z"/></g><rect x="6" y="60" width="108" height="3" fill="#f5f0e8"/></svg>`;
 

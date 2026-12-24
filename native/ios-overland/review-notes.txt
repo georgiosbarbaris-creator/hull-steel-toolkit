@@ -1,0 +1,17 @@
+Overland's Habit 1.1 - notes for review
+
+No account or login is needed. Everything is in the app after accepting the terms on first launch.
+
+What is new and where to find it:
+- A to B routes: Map tab > "A to B" > tap start and destination.
+- Offline maps with trails: Map tab > download button (top right) > download the area on screen. Trail map: boot button.
+- Camper stops and campsites in Europe: Home > Camp > Camper stops, or the camper button on the map.
+- Tent spot check: long press on the map > tent button.
+- Weather forecast and barometer: Tools > Weather & altitude. The barometer records only while the app is open.
+- Country cards, emergency phrases, emergency card: SOS tab.
+
+Location is used only while the app is in use. There is no background location.
+
+Medical information: the short first aid guides are general information. Every guide shows links to its sources (Resuscitation Council UK, NHS, WHO, British Red Cross, St John Ambulance) directly under the text: SOS tab > First aid, and the related Academy lessons. The app does not diagnose, treat or measure any health data.
+
+Map data: OpenStreetMap contributors (OpenFreeMap, OpenTopoMap). Routing: Valhalla by FOSSGIS. Weather: MET Norway.
