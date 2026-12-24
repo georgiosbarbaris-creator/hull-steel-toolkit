@@ -3,6 +3,8 @@
 name: Overland camper data
 on:
   workflow_dispatch:
+    inputs:
+      countries: { description: 'Χώρες με κόμμα, κενό = όσες έλειψαν την τελευταία φορά', default: '' }
   push:
     paths: ['tools/camper_fetch.py']
 permissions:
@@ -13,7 +15,7 @@ jobs:
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
-      - run: python3 tools/camper_fetch.py out
+      - run: python3 tools/camper_fetch.py out ${{ inputs.countries || 'IE,MC' }}
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: camper-tsv, path: out, retention-days: 5 }

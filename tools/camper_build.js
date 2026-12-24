@@ -14,8 +14,8 @@ for (const f of fs.readdirSync(IN).filter(f => /^[A-Z]{2}\.tsv$/.test(f)).sort()
   if (!H.includes('lat') || !H.includes('tourism')) { bad.push(cc + ': κεφαλίδα'); continue; }
   const out = [], seen = new Map();
   for (const l of L) {
-    const c = l.split('\t'), o = {}; H.forEach((h, i) => { o[h] = (c[i] || '').trim(); });
-    const la = +o.lat, lo = +o.lon; if (!o.lat || !o.lon || !(Math.abs(la) <= 90 && Math.abs(lo) <= 180)) continue;
+    const c = l.split('\t'), o = {}; H.forEach((h, i) => { o[h] = (c[i] || '').trim().replace(/^"([\s\S]*)"$/, (m, t) => t.replace(/""/g, '"')); });
+    const la = +o.lat, lo = +o.lon; if (!o.lat || !o.lon || !(la > 27 && la < 82 && lo > -32 && lo < 52)) continue;   // μόνο Ευρώπη, όχι υπερπόντια εδάφη
     if (/^(private|no|military)$/i.test(o.access) || /^only$/i.test(o.permanent_camping) || isYes(o.group_only) || isYes(o.scout)) continue;
     const basic = isYes(o.backcountry) || /^basic$/i.test(o.camp_site), kind = o.tourism === 'caravan_site' ? 0 : basic ? 2 : 1;
     if (kind === 1 && /^no$/i.test(o.caravans) && /^no$/i.test(o.motorhome) && /^no$/i.test(o.tents)) continue;

@@ -1,0 +1,100 @@
+50.1230,6.1045,1,0,Camping Trois Frontières
+50.1182,6.0007,1,253,Camping Troisvierges
+50.0935,6.1255,1,0,Campingplatz Tintesmühle
+50.0906,6.0271,1,184,Camping Woltzdal
+50.0539,6.0234,1,48,Camping officiel de Clervaux
+50.0536,6.0379,1,0,Reiler Weier
+50.0426,6.1321,1,0,Camping Vallée de l'Our
+50.0177,6.1348,1,0,Euro Parcs Kohnenhof
+50.0074,6.1482,1,0,Vieux Moulin
+50.0031,6.1464,0,4,Vallée de l'Our
+49.9998,5.9922,1,52,Val d'Or
+49.9877,6.0000,1,125,Camping Saint-Willibrord
+49.9865,6.1673,1,0,Alte Mühle
+49.9788,6.1666,1,4,Camping du Barrage
+49.9734,5.9316,1,0,Camping KAUL
+49.9718,5.9344,0,130,Camping Kaul
+49.9690,5.9394,1,0,Wiltz International Scout Centre / Camp Castors
+49.9676,5.9434,1,0,Wiltz International Scout Centre / Camp 19 (Renards - Fox - 
+49.9665,5.9446,1,0,Marmottes
+49.9655,5.9533,1,0,
+49.9652,5.9417,1,0,Camp 9 Lièvre - Rabbit - Hase
+49.9591,5.9267,1,0,Scout camp Aigles
+49.9554,6.0284,1,117,Camping Kautenbach
+49.9498,6.1964,1,4,Camping du Lac
+49.9457,5.8000,0,64,Um Bierg
+49.9330,5.7901,1,0,Saint Hubert
+49.9315,6.2160,0,193,Camperpark Um Deich - Vianden
+49.9290,6.2223,1,0,Camping de l'Our
+49.9272,6.2217,1,128,Camping du Moulin
+49.9253,6.0076,1,124,Camping Berkel
+49.9253,6.0450,1,4,Camping du Nord
+49.9209,6.0361,1,0,Camping Dirbach
+49.9160,6.1798,1,0,Camping - Beter Uit Walsdorf
+49.9143,6.0015,1,0,Camping Toodlermillen
+49.9132,6.0860,1,116,Camping du Moulin
+49.9117,5.8746,0,193,Aire de camping-car Camping Liefrange
+49.9108,5.8747,1,252,Camping Liefrange
+49.9084,5.9457,1,0,
+49.9074,6.0726,1,0,Camping Panorama
+49.9065,5.9409,1,0,Camping "im Aal"
+49.9059,5.9652,1,0,Camping Le Moulin
+49.9058,5.9585,1,0,Camping Bissen
+49.8882,6.0964,1,0,Camping Um Willspull
+49.8857,5.8086,0,194,
+49.8793,5.9947,1,132,De Reenert
+49.8783,5.9947,0,241,Camperhafen Fuussekaul
+49.8776,5.9904,1,253,Camping Fuussekaul
+49.8761,6.2863,1,5,Campingplatz Sauer-Our
+49.8734,6.1887,1,253,Camping Bleesbruck
+49.8733,6.2911,1,0,Camping du Rivage
+49.8732,6.2203,1,1,Um Wirt
+49.8707,6.2684,1,0,Camping de la Sûre
+49.8693,6.2655,1,113,Camping Reisdorf
+49.8669,6.1735,1,4,Camping Op der Sauer
+49.8668,6.1657,1,132,Camping de la Sûre
+49.8662,6.1650,0,113,Camping de la Sûre - Diekirch
+49.8540,6.3189,0,0,Janneke
+49.8520,6.1368,1,0,Camping Gritt
+49.8506,6.3469,1,0,
+49.8504,6.3213,1,124,Wies-Neu
+49.8462,6.0811,1,252,Camping Ettelbruck
+49.8448,6.1015,0,193,Aire camping-cars Ettelbruck
+49.8427,6.2873,1,0,Camping Beau Site
+49.8405,6.3330,1,197,Camping-Altschmiede
+49.8393,6.2867,1,253,Camping Park Beaufort
+49.8384,6.2238,1,253,Camping Neumuhle
+49.8319,6.3301,1,0,LetzCamp Nature Break
+49.8266,6.3423,0,193,Quick Stop Martbusch
+49.8260,6.3427,1,252,Martbusch
+49.8215,6.4751,0,129,Minden Beach Camping
+49.8185,6.3497,1,252,Belle-Vue 2000
+49.8170,6.2795,1,60,Camping Relax
+49.8163,6.4086,1,0,Camping Officiel Wollefsschlucht
+49.8119,6.4309,1,65,Campingpark Freibad Echternacherbrück
+49.8097,5.7836,1,44,Camping Héiltzerstee
+49.8079,6.5047,1,160,Camping Rosport
+49.7997,6.1995,1,252,Auf Kengert
+49.7910,6.3075,0,1,
+49.7864,6.5112,1,0,Campingplatz "Zum Sauertal"
+49.7839,6.1658,1,252,Nommerlayen
+49.7829,6.2127,1,252,Camping Birkelt
+49.7799,6.3308,1,129,La Pinede
+49.7781,6.3385,1,0,Garden-Parc
+49.7689,5.8950,0,128,Aire de stationnement pour campingcar Redange/Attert
+49.7421,6.0902,1,252,Camping Krounebierg
+49.7230,6.0710,1,0,
+49.7162,6.5049,1,0,Camping Schützwiese
+49.7050,6.2518,0,194,Emplacements pour camping cars Junglinster
+49.7017,6.4758,1,2,Camping du Parc
+49.7005,5.9738,1,0,Camping an der Hô
+49.6925,5.9869,1,0,
+49.6824,6.4491,1,4,Camping de la Route du Vin
+49.6706,5.9425,0,194,Aire camping-car Koerich
+49.5718,6.1073,1,244,Kockelscheuer
+49.5697,6.1590,1,252,Camping Bon Accueil Alzingen
+49.5390,6.3621,0,193,Campcar-Parkplaz Remich
+49.5091,6.3651,0,193,Sportboothafen Schwebsange Wohnmobilstellplatz
+49.4850,5.9854,1,5,Camping Gaalgebierg
+49.4715,6.0784,0,66,Dudelange Caravaning
+49.4618,6.0183,0,0,Rumelange

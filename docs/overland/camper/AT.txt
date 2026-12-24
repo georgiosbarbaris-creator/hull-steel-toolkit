@@ -1,0 +1,732 @@
+48.9717,15.1539,1,4,Haarstubencamping Reingers
+48.9317,15.2634,2,0,
+48.8883,15.3998,0,201,Wohnmobilstellplatz Karlstein/Thaya
+48.8692,15.6062,0,65,Wohnmobilabstellplatz Drosendorf-Zissersdorf
+48.8684,15.6069,1,0,NAPURING
+48.8622,15.1128,0,194,Welcome Caravan
+48.8556,15.2930,1,117,Campingplatz Thaya
+48.8539,15.8494,1,125,Zeltplatz Waldbad
+48.8458,15.7272,1,0,Seecamping Langau
+48.8454,15.8597,0,65,Wohnmobilstellplatz Nationalpark Thayatal
+48.8443,15.7211,1,117,Seecamping Langau
+48.8111,15.2895,1,69,Campingplatz-Thayatal
+48.7958,15.0770,0,2,Wohnmobilstellplatz Schrems Moorbad
+48.7922,15.0683,0,2,Wohnmobilstellplatz Kulturhaus in Schrems
+48.7905,15.6637,1,5,Camping Edlersee Geras
+48.7889,15.9678,1,53,Waldcamping Hubertus
+48.7639,15.9562,0,193,Stellplatz Znaimerstraße
+48.7587,14.9929,0,194,Stellplatz Sole-Felsen-Bad Gmünd
+48.7581,14.9927,1,44,Campingplatz Sole-Felsen-Bad
+48.7449,15.8944,0,64,Wohnmobilstellplätze Weingut Studeny
+48.7372,15.9608,0,64,Weinbau & Buschenschank Kruspel Stellplatz
+48.7273,16.5795,0,2,Reisemobilstellplatz Burgruine Falkenstein
+48.7247,16.1258,0,193,Wohnmobilstellplatz Hadres
+48.7246,15.0215,0,112,Camping Waldenstein
+48.7204,15.5290,1,5,Waldcamp Messern
+48.6984,16.0044,0,66,WEINGARTEN.rocks Wohnmobilstellplatz
+48.6974,13.8681,1,245,Böhmerwaldcamp
+48.6940,16.8751,0,0,
+48.6921,15.3254,0,0,
+48.6780,13.8624,1,0,Wohnmobilstellplatz am Golfplatz Böhmerwald
+48.6725,15.6610,0,193,Wohnmobilstellplatz Festgelände Horn
+48.6697,13.9128,1,0,Campingmöglichkeit beim Naturflussbad
+48.6652,16.6117,1,253,Veltlinerlandcamping Poysdorf
+48.6646,14.8176,1,0,Campingplatz St. Martin
+48.6621,15.1542,0,197,Campingplatz Wirtshaus zur Minidampfbahn
+48.6458,16.7937,0,0,Weinbauernhof Wiesinger Wohnmobilstellplatz
+48.6456,16.4540,1,53,Campingplatz Loosdorf
+48.6455,15.8172,0,193,Wohnmobilstellplatz Eggenburg
+48.6346,14.9251,1,0,Camping am Biobauernhof - Familie Binder
+48.6124,15.8636,0,17,Winzerhof Krottendorfer Wohnmobilstellplatz
+48.6120,16.4186,0,0,Wohnmobil-Stellplatz Wenzersdorf
+48.6055,15.1717,0,210,Wohnmobilstellplatz Kampparkplatz
+48.5969,15.3207,1,52,Camping Ottenstein
+48.5951,15.3878,1,5,Seecamp Dobra
+48.5914,15.3930,1,5,Camping Ruine Dobra
+48.5911,15.4520,1,4,Jugend-Gruppenlagerplatz
+48.5905,15.3194,1,12,Campingplatz Lichtenfels
+48.5896,15.4539,1,85,Seecamping Krumau
+48.5880,16.4911,0,0,Wohnmobil-Stellplatz Asparn/Zaya
+48.5860,16.6456,0,17,Wohnmobilstellplatz Wilfersdorf
+48.5795,14.0385,1,0,Campingplatz Haslach
+48.5793,15.8136,0,193,Amethystwelt Maissau
+48.5770,16.3990,0,1,Wohnmobil-Stellplatz am Buschberg
+48.5766,16.5748,0,2,Wohnmobilstellplatz Mistelbach
+48.5751,16.3671,0,1,Klement Sport und Tennisplatz
+48.5620,16.0678,0,193,Wohnmobilstellplatz Hollabrunn
+48.5589,16.3677,0,1,Parkplatz Oberleis
+48.5562,16.4030,0,0,Wohnmobilstellplatz Niederleis - Hubertusweg
+48.5425,14.9369,1,44,Waldviertel Camping
+48.5353,14.8025,0,177,Wohnmobilhafen Liebenau
+48.5251,14.0168,1,0,Camping Mühlviertelblick
+48.5214,16.3596,0,1,Wohnmobilstellplatz Ernstbrunn Sportplatz
+48.5182,14.2870,0,2,
+48.5143,14.5104,1,5,Campingplatz Freistadt
+48.5140,14.4019,0,68,Camping KräuterWirt
+48.5127,13.7230,1,5,Camping an der Donau
+48.5055,15.2288,1,108,Kinderbauernhof Camping
+48.4910,14.9567,0,241,Stellplatz Arbesbach
+48.4841,13.7607,1,0,
+48.4807,16.6761,0,66,Wohnmobilstellplatz Museumsdorf Niedersulz
+48.4603,13.4312,0,193,Baumgartner Camping am Inn
+48.4518,15.2171,0,65,Mohnmobilstellplatz Armschlag
+48.4516,15.0029,1,4,Zeltplatz Goldenes Herz
+48.4505,15.5519,1,4,Campingplatz Senftenberg
+48.4487,13.8643,1,245,
+48.4402,16.7999,0,66,Wohnmobilstellplatz Ebenthal
+48.4325,13.8707,1,125,Camping Pumberger
+48.4239,15.2276,0,65,Mobilstellplatz Ottenschlag
+48.4237,13.8672,1,8,Camping Schlögen
+48.4191,13.9868,1,4,Kaiserhof
+48.4184,15.6617,1,4,Camping Weingut Ettenauer
+48.4047,14.8404,0,209,Wohnmobilstellplätze Königswiesen
+48.4035,15.5924,1,4,ÖAMTC Donaupark Camping
+48.4027,13.7457,1,0,IKUNA Camping Resort
+48.3961,15.5862,0,193,Teichstellplätze Mautern
+48.3938,16.2191,0,130,Wohnmobilpark Weg zum Hallenbad Stockerau
+48.3908,15.5167,1,253,Campingplatz Rossatz
+48.3898,15.5914,0,65,Weingut Hutter Wohnmobilstellplatz
+48.3874,15.5175,0,193,Wohnmobilcamping Artner
+48.3834,16.2046,0,2,Alte Au Stockerau
+48.3727,14.5161,0,1,Wohnmobilstellplatz Hagenberg
+48.3616,16.5374,0,241,Camping - Pillichsdorf-Tennis
+48.3478,15.9043,1,253,Camping Zwentendorf an der Donau
+48.3435,16.8408,1,253,MarchCamping Zwerndorf
+48.3388,13.4756,1,1,Stumergut Öko-camp
+48.3364,14.1616,1,4,Camping Hofmühle
+48.3352,14.1613,0,197,Hofmühle
+48.3352,16.2992,0,130,Wohnmobilstellplatz am Bahnhof Kritzendorf
+48.3315,16.0706,1,189,Donaupark Camping Tulln
+48.3297,14.0743,1,45,Camping Puchner
+48.3237,14.7164,1,0,Campingplatz Rechberg
+48.3201,14.2949,1,4,EKRV Donau Linz Camping Zeltplatz
+48.3192,14.3297,1,4,Zeltplatz Pleschinger See
+48.3156,14.1630,1,0,Camping Kaltenböck
+48.3146,13.3226,1,4,Panorama Camping Obernberg
+48.3142,15.2058,1,20,Campingplatz Mandlgupf
+48.3109,16.3284,1,253,Donaupark Camping Klosterneuburg
+48.3105,14.2421,1,0,Zeltplatz für Wasserwanderer
+48.3055,14.3743,1,225,Mountaincamp Pfenningberg
+48.3051,15.0577,1,1,Zeltplatz
+48.2981,15.4050,0,193,Wohnmobilstellplatz Aggsbach Markt
+48.2843,14.9592,0,193,Waldhausen Wohnmobil-Stellplatz
+48.2833,14.5947,1,5,Biohof Mascherbauer
+48.2780,15.7068,0,194,Stellplatz Herzogenburg
+48.2541,15.3705,1,245,Wachau Camping Schönbühel
+48.2487,14.4200,1,60,Zeltplatz Ausee
+48.2467,13.0513,1,0,Durchreiseplatz
+48.2445,14.4177,0,209,Camping Ausee für Mobilheime und Caravans
+48.2425,15.3402,1,125,Donau Camping Emmersdorf
+48.2353,14.3797,1,52,Campingplatz Pichlingersee
+48.2328,15.3278,1,253,Campingplatz Melk
+48.2322,12.9974,1,61,Camping Putscher
+48.2300,15.3303,0,193,Wohnmobilstellplatz Melk
+48.2286,16.0128,1,248,Dauercamping Camping 4 you
+48.2281,14.5776,1,245,Camping Au an der Donau
+48.2248,15.6595,1,133,Camping am See
+48.2246,14.8525,1,125,Donau Camping Grein
+48.2232,15.9126,1,125,Campingplatz Finsterhof
+48.2150,16.2499,1,253,MICAMPA Wien Wienerwald
+48.2130,15.1930,1,0,Naturfreunde Pöchlarn
+48.2129,15.1376,1,0,Campingplatz Marbach
+48.2121,13.7977,1,0,Camping Tirolerhof
+48.2116,16.2536,0,1,Wohnmobilabstellplatz MICAMPA Wienerwald
+48.2101,16.4468,1,53,MICAMPA Wien Donau
+48.2048,16.4889,1,125,Naturistenpark Lobau Camping
+48.1960,14.9778,1,13,Camping Krenn
+48.1945,15.0509,2,8,
+48.1863,14.1125,0,194,Wohnmobilstellplatz Marchtrenkt
+48.1799,14.8256,0,210,Ardagger Markt
+48.1683,13.6213,1,0,Lagerplatz
+48.1649,14.3887,0,49,Stellplatz Pension Weinbauer
+48.1513,12.8219,1,117,Campingplatz Burgblick
+48.1508,16.9443,0,1,Jon Fosse Stellplatz - Donauparkplatz
+48.1362,16.3160,0,249,Reisemobil-Stellplatz Wien
+48.1281,14.4343,0,0,
+48.1236,13.5242,1,5,Campingplatz Badesee Pramet
+48.1056,16.8644,1,125,Camping Peiritsch
+48.1051,16.1340,1,253,Camping Wienerwald
+48.0815,14.0704,1,1,Camping@Unternhub
+48.0719,12.9549,1,0,Camping Seewirt
+48.0598,14.4320,1,52,Camping am Fluss
+48.0584,12.9047,1,0,Camping am Holzöstersee
+48.0554,15.1286,1,253,Aktiv Camp Purgstall
+48.0424,15.6038,1,253,Terrassen Camping Traisen
+48.0417,15.7534,1,0,Auwerk
+48.0414,15.7218,1,0,Campingplatz Rainfeld
+48.0404,15.7571,1,0,Campingplatz Gölsental
+48.0286,16.7971,0,1,Camping Harrachpark
+48.0244,15.4321,0,194,Wohnmobilstellplatz Kirchberg an der Pielach
+48.0239,12.8930,1,0,Campingplatz Höllerersee
+48.0199,14.4129,1,0,Camping Aktiv-Park Garsten
+48.0198,15.9429,1,53,Paradise Garden
+48.0113,13.6539,0,194,Wohnmobil Stellplatz Vöcklabruck
+48.0079,17.1109,0,194,Wohnmobilstellplatz Deutsch Jahrndorf
+47.9975,13.0955,1,4,Campingplatz der Gemeinde Perwang
+47.9974,13.1118,1,0,
+47.9967,14.7620,0,66,Wohnmobilstellplatz Basilika Sonntagberg
+47.9908,14.0202,1,253,Almtal Camping Pettenbach
+47.9898,13.1303,1,0,Campingparadies am Mattsee
+47.9791,15.7301,1,4,Camping Kleinzell
+47.9722,13.0791,1,0,Campingplatz Wimmer
+47.9453,14.7990,0,2,Wohnmobilstellplatz Waidhofen an der Ybbs Schwellödgasse
+47.9439,14.8302,0,113,Campingplatz Steinmühl
+47.9425,13.0693,1,4,Strandcamping Oitner
+47.9375,15.4953,1,0,Camping Gravogl-Fertner
+47.9340,16.1462,1,69,Seecamping Masai Mara
+47.9325,14.5931,1,0,Camping Unterbuchschachner
+47.9309,16.8361,0,65,Wohnmobilstellplatz Neusiedl
+47.9302,13.3111,1,0,Camping Moosmühle
+47.9281,13.2981,1,1,Camping Fischhof
+47.9271,13.2108,1,0,Seecamp Wallersee
+47.9269,15.4748,1,53,Camping & Restaurant Spittelberg
+47.9244,15.0822,0,66,Wohnmobilstellplatz Kartause
+47.9177,13.8199,0,1,Wohnmobilstellplätze Götschhof
+47.9172,16.7666,1,0,
+47.9158,13.9732,1,124,Schatzlmühle
+47.9145,13.5289,1,4,Camping Wimroither Mühle
+47.9138,17.0895,1,0,Nova Rock Camping
+47.9113,13.5314,1,0,Seglercamping Häuplhof
+47.9113,13.7871,0,1,Toscanapark
+47.9113,16.7067,1,205,Storchencamp Purbach
+47.9103,13.3139,1,4,Camping Maier
+47.9028,13.7700,1,4,Camping Traunsee
+47.9023,13.1432,1,252,Camping Seekirchen
+47.8995,13.1674,1,253,Camping Fenninger Spitz
+47.8993,13.3017,1,0,Steiningerhof (nur Dauercamper)
+47.8928,16.6308,1,189,Campingplatz Sonnenwaldbad
+47.8914,15.9548,1,253,Kohlhofmühl
+47.8881,14.5419,1,0,Campingplatz Aschatal
+47.8816,13.5284,1,0,Seecamping Wiesinger
+47.8797,13.5269,1,68,Seecamping Gruber
+47.8673,16.3912,1,64,Mobilheimplatz Neufeldersee
+47.8670,13.7783,1,4,Strandcamping Traunkirchen
+47.8669,13.3072,1,252,Camp MondSeeLand
+47.8667,13.7662,1,0,Camping Maurerhäusl am Salzkammergut
+47.8662,16.3881,1,4,Tagescampingplatz
+47.8623,15.0358,1,253,Ötscherlandcamping
+47.8590,13.5265,1,0,Camping Bruckbacher
+47.8569,16.8308,0,65,Wohnmobilstellplatz Podersdorf am See
+47.8565,13.0221,0,241,Wohnmobil Stellplatz Kerathhof
+47.8524,16.8242,1,125,Strandcamping Podersdorf am See
+47.8507,14.1460,1,4,Camping Schön
+47.8504,16.8307,0,193,Weingut Sloboda Wohnmobilstellplatz
+47.8498,16.8393,0,193,Weingut Schaller vom See Wohnmobilstellplatz
+47.8490,16.8212,1,0,
+47.8454,16.9285,1,253,Camping-Paula
+47.8447,16.6893,1,0,Campingplatz Oggau
+47.8402,13.5453,1,53,Camping Seefeld
+47.8369,13.5456,1,253,Camping Grabner
+47.8356,13.0604,0,241,Reisemobilstellplatz Salzburg
+47.8345,13.9495,1,2,JUFA Hotel Almtal Bosch Ladepunkt
+47.8303,13.3646,1,44,AustriaCamp Mondsee
+47.8284,13.0519,1,0,Panorama Camping Stadtblick
+47.8267,13.0622,1,252,Camping Nord-Sam
+47.8263,16.0542,1,237,Zeltplatz Hohe Wand Blick-Camp
+47.8189,13.3635,1,5,Seecamp Nussbaumer
+47.8184,15.5327,1,0,Camping Gippelblick
+47.8171,16.2382,0,66,Camping Stellplatz Wiener Neustadt
+47.8156,13.1594,1,0,Camping Huberbauer
+47.8128,13.7775,0,193,Stellplatz Trauneck - Ebensee
+47.8096,13.7898,0,129,Stellplatz Freizeitanlage Rindbach
+47.8069,14.9406,0,253,Krenn Camping-Stellplatz
+47.8050,13.4312,1,0,Camping Seestern
+47.8009,13.4826,1,252,Inselcamping Unterach/Attersee
+47.8004,16.6928,1,53,Storchencamp Rust
+47.7980,13.5344,1,124,Zeltplatz
+47.7978,13.5360,1,236,Europacamp (Großgruppen)
+47.7945,15.9224,1,0,Camping Schneebergblick
+47.7934,16.9142,1,52,Zicksee
+47.7894,16.9163,1,0,Mobilheimpl. St.Andrä/Zicksee
+47.7893,15.2809,1,124,Campingplatz Erlaufsee
+47.7809,13.0914,1,45,Camping Schloss Aigen
+47.7762,14.1685,1,0,Camping Obermayr Elisabethsee
+47.7752,17.0146,1,197,Campingplatz Pusztasee Andau
+47.7685,14.7734,0,209,Stellplatz Wentsteinhammer
+47.7624,16.7950,0,241,Strommer Wohnmobilstellplatz
+47.7603,16.7974,0,105,Wohnmobilstellplatz Galumbo
+47.7563,14.3998,1,1,Biwakplatz Steyrsteg
+47.7549,16.6967,0,65,CamÖ
+47.7498,14.5126,1,1,Biwakplatz Weißwasser
+47.7428,13.4336,1,52,Seeterrassencamping Ried
+47.7418,13.4086,1,0,Camping Primusbauer
+47.7413,13.4064,1,52,Seecamping Primus
+47.7403,13.4123,1,0,Seegut Eisl - Camping Bio Hof
+47.7392,13.4010,1,252,Paradiescamping Wolfgangsee Birkenstrand
+47.7391,13.4033,1,0,Lindenstrand
+47.7387,13.4089,1,0,
+47.7363,13.4325,1,0,Camping Wolfgangblick
+47.7349,13.4281,1,0,Campingpark Eisl
+47.7321,13.4645,1,0,Seecamping Appesbach
+47.7297,13.4364,1,1,Campingplatz Weidingerbauer
+47.7296,13.4790,1,4,Berau
+47.7248,13.4376,1,1,Camping Schönblick
+47.7237,13.4397,1,4,
+47.7228,13.4397,1,33,Camping Seewinkl
+47.7168,15.8052,1,253,Park 'n' Camp
+47.7148,13.6249,0,65,Wohnmobilstellplatz Kaiservilla
+47.7125,14.8157,1,0,Campingplatz Palfau
+47.7042,13.0697,1,133,CAMPING SÜDLICH VON SALZBURG
+47.7019,14.1585,0,129,Wohnmobil-Stellplatz Hinterstoder
+47.6927,14.6202,0,204,Heurigenstube Fam. Angerer
+47.6909,14.3264,1,4,Campingplatz Pyhrn-Priel
+47.6907,15.8280,1,53,Campen und Zelten beim Flackl-Wirt
+47.6906,14.2959,1,125,Camping Seebauer
+47.6902,14.7814,1,0,Campingplatz Eschau
+47.6873,14.7749,1,0,Campingplatz Saggraben
+47.6841,13.0949,0,16,
+47.6826,14.1187,1,252,Camping Resort Hinterstoder
+47.6732,14.7392,1,0,Camping Weiberlauf
+47.6718,15.7464,0,1,Wohnmobilstellplatz Prein an der Rax
+47.6669,15.5719,0,65,Wohnmobilstellplätze Neuberg an der Mürz
+47.6656,14.9875,1,5,Camping Wildalpen
+47.6651,15.0172,1,116,Camping Nachbagauer
+47.6628,14.9885,1,0,Wildwasserzentrum Wildalpen
+47.6539,12.4147,1,245,Euro-Camp Wilder Kaiser
+47.6518,14.7646,1,252,Camping Mooswirt
+47.6493,12.3141,1,252,Seespitz
+47.6481,12.3154,1,253,Camping Seespitz Walchsee
+47.6477,12.3389,1,53,Camping Seemühle
+47.6454,15.6312,0,65,Wohnmobilstellplätze Kapellen
+47.6385,13.9022,1,0,See Camping Grundlsee
+47.6382,13.9038,1,76,Camping Gössl
+47.6377,12.3245,1,53,Ferienpark Terrassencamping Süd-See
+47.6373,13.6140,0,0,Wohnmobil-Stellplatz Mörtlmühle
+47.6284,13.7744,1,205,Camping Temel
+47.6275,14.3154,0,129,Wohnmobil-Stellplatz Wurzeralm
+47.6220,13.7526,0,81,Caravanpark Ausseerland
+47.6167,13.8126,1,0,
+47.6162,13.9472,2,0,
+47.6066,15.6676,0,73,Stellplatz Mürzzuschlag
+47.6018,13.1428,1,0,Torrener Hof
+47.6018,14.7438,0,0,The Campus Alps
+47.5973,13.1648,1,252,Camping Martina
+47.5959,16.3824,2,53,Waldquelle Zeltlagerplatz
+47.5955,13.1727,0,193,Wohnmobilpark Aqua Salza
+47.5895,14.6281,1,124,Forstgarten
+47.5892,12.1161,1,125,Campingplatz Hiasenhof
+47.5885,12.0379,0,0,
+47.5878,12.1176,1,253,Campingplatz Rueppenhof
+47.5872,12.1680,0,81,Wohnmobilstellplatz Parkplatz Kufstein Arena
+47.5867,13.3226,1,0,Campingplatz Erweiterungsfläche
+47.5861,13.3240,1,132,Vitalcamping Oberwötzlhof
+47.5845,12.5842,1,125,Camping Steinplatte
+47.5794,16.0138,1,0,Wexl Camp
+47.5764,10.4330,1,4,Camping Jungholz
+47.5750,12.7079,1,0,Falkensteiner Camping Grubhof
+47.5655,12.1256,1,53,Campingplatz Hager
+47.5651,14.2335,0,2,Sportzentrum Liezen Wohnmobilstellplatz
+47.5636,16.4388,1,125,Holiday-Fun-Camping
+47.5590,13.6793,0,1,Wohnmobilstellplatz Obertraun
+47.5555,13.9219,1,1,Camping & Pension Grimmingsicht
+47.5540,15.3134,1,52,Camping Rosskogler
+47.5526,12.1585,1,53,Campingplatz Maier Schwoich
+47.5526,13.6468,1,196,Camping Klausner-Höll
+47.5494,13.6774,0,193,Wohnmobilstellplätze Freibad Winkl/Obertraun
+47.5493,13.6763,1,0,Camping am See
+47.5488,13.9924,1,0,Camping Auszeit
+47.5434,14.8884,0,66,Wohnmobilstellplatz Eisenerz
+47.5278,12.7418,1,124,OEAV Campingplatz "Ferienwiese"
+47.5260,15.4967,1,128,Camping Winkelmayer Hof
+47.5240,12.2482,1,0,Kaiser.Camp
+47.5190,16.0071,1,60,Camping Enzian
+47.5160,16.1980,0,66,Stellplatz Krumbach
+47.5135,16.0298,0,1,Panorama-Stellplätze Erlebnisalm Mönichkirchen
+47.5111,12.4090,1,53,Michelnhof
+47.5101,10.5552,1,52,Comfortcamp Grän im Tannheimertal
+47.5099,14.0974,1,252,"Im Dörfl anno 1873"
+47.5087,9.9778,1,4,Camping Hochlitten
+47.5086,12.1888,1,53,Camping Franzlhof
+47.5084,10.4952,1,252,Campingplatz Alpenwelt Tannheimer Tal
+47.5073,15.0766,1,4,
+47.5064,15.0756,1,109,Camping - Freizeitsee - ZENZ
+47.5047,9.7137,1,4,Seecamping Bregenz
+47.5045,9.7135,1,4,Camping Mexiko
+47.5027,9.7074,1,236,Camping Weiß
+47.4990,11.7053,1,52,Alpen Caravan Park Achensee
+47.4974,9.6316,1,4,Salzmann Camping
+47.4877,10.8409,1,116,Campingplatz Sennalpe - Plannsee
+47.4873,12.6112,1,53,Camping Maurerhäusl
+47.4863,14.5463,1,253,Camping am See
+47.4848,14.9916,0,66,Stellplatz Vordernberg
+47.4814,9.8462,1,188,Camping Bregenzerache
+47.4744,10.7861,1,116,Campingplatz Seespitz - Plansee
+47.4733,14.9875,0,65,
+47.4703,10.6885,1,52,Campingplatz Segelflugverein Ausserfern
+47.4689,11.7138,1,253,Achensee Camping Schwarzenau
+47.4682,12.5544,1,53,Tirol Camp
+47.4680,15.3491,1,125,Glückliche Freizeit FKK Camping
+47.4674,16.6407,1,4,Camping Sonnenland
+47.4673,12.1404,1,53,Camping Schlossberg Itter
+47.4614,11.9076,1,181,Camping Seehof
+47.4614,13.9640,1,0,Pürcherhof
+47.4606,11.9050,1,53,Camping Seeblick Toni
+47.4600,12.3621,1,53,Bruggerhof
+47.4568,11.8802,1,253,Campingplatz Stadlerhof
+47.4558,10.7591,1,52,Camping Heiterwanger See Fischer am See
+47.4541,13.9293,1,117,Zirting
+47.4517,12.8328,0,193,Stellplatz am Steinernen Meer
+47.4512,9.9352,1,49,Camping Feurstein
+47.4500,10.7481,1,245,Camping Sunnawirt
+47.4498,12.8310,0,65,Obergründbichlgut
+47.4457,12.2586,1,253,Campingwelt Brixen
+47.4413,10.6691,1,4,Lechcamping Spirkenhof
+47.4369,12.7697,0,197,Camperplatzl
+47.4363,15.9705,1,0,Wechselland Camping
+47.4329,11.7348,1,253,Seecamping Wimmer
+47.4320,12.2025,1,53,Panoramacamping Westendorf
+47.4307,12.1499,1,253,Reiterhof Camping
+47.4288,13.5826,1,253,Camping Dachstein
+47.4273,10.9400,1,52,5-Sterne-Camping Zugspitz Resort
+47.4245,13.6232,1,0,Campingplatz Ramsau Beach
+47.4226,13.2506,2,49,Oberwinklgut Stellplatz
+47.4211,11.7405,1,253,Karwendel Camping
+47.4179,9.9865,1,112,Campingplatz beim Schettereggerhof
+47.4175,12.8775,1,0,Theurerhof
+47.4169,12.8773,0,225,Theurerhof
+47.4136,10.0411,1,0,Bilgeri Camping
+47.4105,10.9244,1,52,Camping Dr.Lauth
+47.4082,12.8742,0,193,Fritzhof Almdorf Stellplatz
+47.4066,10.8700,1,52,Camping Lermoos
+47.4057,9.7245,0,201,Wohnmobilstellplatz Dornbirn - Mathis
+47.4056,11.8067,1,53,Camping Inntal
+47.4053,9.8722,1,53,Gastgarten Tanna
+47.4046,13.6708,1,2,
+47.4027,10.8878,1,52,Happy Camp Lermoos
+47.4024,16.2647,1,0,Paradies 49, mein Freiraum
+47.4014,11.7749,0,145,Stellplatz am Gasthof Rieder
+47.3993,9.7572,1,116,Camping Dornbirn
+47.3986,13.6942,1,217,Camping Zirngast
+47.3976,11.1799,1,52,Austria Parks Camping Leutasch - Seefeld
+47.3944,13.6972,0,1,Bike Camping Schladming
+47.3898,13.5952,1,252,Reiteralm Camping
+47.3876,13.4027,0,49,Ennspark coworking Stellplatz
+47.3873,13.6819,1,245,Campbert
+47.3871,13.4613,1,0,Tauerncamping Lerchenhof-Radstadt
+47.3847,11.2612,0,65,Karwendelcamp Scharnitz Motorhome
+47.3845,11.2624,1,245,Karwendelcamp Scharnitz
+47.3807,9.8888,1,124,Campingplatz Bezau
+47.3752,10.8924,1,188,Alpencamp Marienberg
+47.3705,13.4299,0,209,Wohnmobilstellplatz Kellerbauer
+47.3672,10.5464,1,53,Lechtal Camping Vorderhornbach
+47.3650,12.7629,1,53,Campingplatz Glemmerhof
+47.3628,10.1945,1,52,Camping Jochum
+47.3605,15.0657,1,133,Camping-Club Hinterberg
+47.3592,11.8510,1,53,Natürlich Hell Camping & Aparthotel
+47.3565,10.1878,1,0,Alpencamping Haller
+47.3538,13.3952,0,65,Wohnmobilstellplatz Alter Jagdhof
+47.3521,15.5084,0,16,Camping Holzmeister
+47.3495,10.1790,1,133,Camping Zwerwald
+47.3470,13.1922,1,0,Camping Wieshof
+47.3417,10.8160,1,53,Romantik Camping Fernsteinsee
+47.3416,13.1966,1,253,Landhaus Camping Kastenhof
+47.3398,16.2191,1,189,Thermencamp
+47.3394,12.8104,1,108,Seecamp
+47.3377,11.8584,1,0,
+47.3346,15.3706,0,1,Stellplatz Bärenschütz
+47.3317,11.1104,0,73,Wohnmobil Stellplatz Landgasthof Ropferhof
+47.3252,13.1657,1,0,Sonnenterrassen Camping St. Veit
+47.3220,11.6835,1,53,Camping Wohnmobilstellplatz Plankenhof
+47.3197,13.3931,0,0,Nachtstellplatz Hinterrohrgut
+47.3158,9.9998,1,124,Camping Austria
+47.3154,10.4985,1,252,Lechtal-Camping Rudi
+47.3141,11.0358,1,252,Gerhardhof Camping
+47.3117,10.1326,1,4,Campingplatz Vorderboden
+47.3105,10.8549,1,52,Camping Rossbach
+47.3063,11.6499,1,188,Alpencamping Mark
+47.3017,12.8153,1,253,Panorama Camp
+47.3009,12.9454,1,0,Oberhasenberghof
+47.2970,11.8753,1,53,Camping Hochzillertal
+47.2970,13.0307,1,124,Camping Biohof Unteregg
+47.2866,11.5727,1,52,Schloss Camping Aschach
+47.2850,11.4966,1,252,Schwimmbad-Camping Hall
+47.2838,13.3138,1,0,Stockhambauer
+47.2829,15.5559,0,242,Stellplatz Harrer Hill
+47.2819,12.8143,1,125,Sportcamp Woferlgut
+47.2786,15.9722,1,181,Campingplatz Hartberg
+47.2748,10.9873,1,52,Eichenwald
+47.2737,15.6949,0,1,Campingplatz Anger
+47.2736,12.4201,1,4,Camping Maria
+47.2651,11.9017,1,253,Camping Aufenfeld
+47.2649,12.7469,1,5,Camping zur Mühle
+47.2643,11.3259,1,52,Kranebitterhof
+47.2601,11.2552,1,52,Campingplatz Farmcamping Branger Alm
+47.2596,11.5058,1,253,Campingplatz Judenstein
+47.2591,9.5834,1,52,Waldcamping Feldkirch
+47.2535,11.3268,1,60,Camping Stigger Innsbruck - Völs
+47.2515,11.3110,1,33,FKK-Camping Liga Völs
+47.2509,14.4835,1,0,Camping Fritz
+47.2462,12.1183,0,129,Caravan Stellplatz Königsleiten
+47.2432,12.2111,1,61,Alpen Camping Aigner
+47.2421,12.2111,1,5,Camping Viktoria
+47.2396,10.7460,1,53,Aktiv Camping Imst
+47.2391,12.2411,0,1,Panoramastellplatz Friedburg
+47.2371,11.3376,1,52,Camping Natterersee
+47.2331,15.8063,1,124,Camping Steinmann
+47.2287,11.8864,1,53,Campingdorf Hofer
+47.2283,10.7425,1,252,Campingpark FiNK
+47.2268,12.0553,1,125,Alpencamping Gerlos
+47.2266,15.9070,0,113,Stellplatz Kaindorf
+47.2240,12.8271,1,125,Lampenhäusl Camping
+47.2205,9.7224,0,65,Stellplatz Düns
+47.2189,14.7509,1,0,Camping Blau
+47.2182,12.1747,1,37,Camping/Wohnmobilstellplatz Hotel Krimmlerfälle
+47.2182,14.7553,1,0,Camping Blau
+47.2175,14.7596,1,0,Camping Rot
+47.2167,14.7643,1,0,Camping Gelb
+47.2161,14.7676,1,0,Camping Violett
+47.2160,9.8533,1,116,Camping Grosswalsertal
+47.2160,14.7696,1,0,Camping Grün
+47.2150,14.7533,1,0,
+47.2142,14.7780,1,5,Schitterhof CAMPING WEISS
+47.2012,14.2918,1,0,
+47.2009,14.7654,1,4,Dorfer
+47.1979,14.4411,1,0,Campingplatz Unzmarkt-Frauenburg
+47.1978,9.8735,2,1,
+47.1975,12.9775,1,124,Nationalpark Camping Andrelwirt
+47.1946,14.8037,1,37,Campingplatz Murinsel
+47.1945,12.4770,0,1,
+47.1890,16.4086,0,2,Stellplatz Naturpark Eisenberg
+47.1819,9.6823,1,252,Alpencamping Nenzing
+47.1796,14.2154,1,0,Camping Bella Austria
+47.1755,11.8703,1,53,Camping Mayrhofen
+47.1694,9.8073,1,16,Camping Sonnenberg
+47.1633,14.7367,1,4,50plus Campingpark Fisching
+47.1620,16.0224,1,253,Thermenlandcamping Bad Waltersdorf
+47.1606,11.3542,1,125,Sonnencamping Stubai
+47.1593,15.5463,1,252,Camping Wellwelt Kumberg
+47.1588,13.7872,1,217,Naturcamping Peterbauernhof
+47.1572,14.0759,1,5,Wiesn-Relax-Camping
+47.1478,10.3460,1,52,Arlberg-Panoramacamping
+47.1472,9.9029,1,253,Camping Hotel Traube
+47.1467,9.8168,1,0,Auhof Camping
+47.1463,9.7589,0,57,Bikers Camping Area Einhorn
+47.1462,16.0991,1,116,Camping Schloss Burgau
+47.1445,10.3355,1,53,Austria Parks Arlberg
+47.1442,13.1184,1,0,Bertahof – Camping
+47.1430,10.7461,1,252,Mountain Camp
+47.1426,10.5610,1,52,Camping Riffler
+47.1425,9.7793,1,4,Heidi's Camping
+47.1423,13.6653,1,253,Camping Mauterndorf
+47.1419,9.9277,1,0,Walch's Camping
+47.1403,13.8046,1,0,Waldcamping
+47.1375,15.5680,1,253,FKK Freie Menschen Graz Camping
+47.1344,10.9333,1,253,Ötztal Camping Umhausen
+47.1344,15.5583,1,0,
+47.1343,13.1296,1,0,Camping Erlengrund
+47.1336,14.3625,1,69,Raddörfl Teufenbach
+47.1331,13.1361,1,5,Sommer und Winterstellplatz Bad Gastein
+47.1324,16.2225,1,37,Campingplatz Rauchwart
+47.1310,10.0971,1,252,Alpencamping Klösterle
+47.1304,10.0537,1,124,Arlberg Camping
+47.1289,13.1342,1,0,Pub Gastein
+47.1230,9.9975,1,64,Camping Erne
+47.1100,9.7411,0,193,AlpinSpot Brand
+47.1097,11.3086,1,252,Camping Stubai
+47.1073,14.1391,1,252,Olachgut
+47.1038,15.8211,1,253,Wohnmobilstellplatz Siniwelt
+47.0968,13.6367,1,4,Campingplatz St. Michael
+47.0911,9.8800,1,252,Camping Montlantis
+47.0887,13.9894,1,0,da Bräuhauser
+47.0803,10.6597,1,252,Aktiv Camping Prutz
+47.0757,11.7593,1,53,Campingplatz Kaseler
+47.0749,11.4040,1,49,Zentralalpen-Stellplatz Trins im Gschnitztal
+47.0731,10.9623,1,124,Camping Ötztal Längenfeld
+47.0687,9.9173,1,0,Aktivcamping Montafon
+47.0685,11.2525,1,52,Camping Edelweiss
+47.0638,14.8773,1,0,
+47.0570,15.0598,0,0,
+47.0564,16.0622,1,253,Camping Fürstenfeld
+47.0557,10.6573,1,60,Camping Dreiländereck
+47.0529,10.7498,1,52,Camping Kaunertal
+47.0528,15.0636,1,0,
+47.0374,10.9767,1,252,Ötztaler Naturcamping
+47.0369,12.8390,1,253,Nationalpark Camping Großglockner
+47.0369,14.4868,1,0,Camping am Badesee
+47.0326,13.5946,1,0,Camping Ramsbacher
+47.0321,10.7461,1,0,Alpin Camping Kaunertal
+47.0296,9.9573,1,252,Waldcamping Badmunt
+47.0258,13.4028,0,49,Gmünder Hütte
+47.0250,15.3951,0,241,Reisemobil-Stellplatz Graz
+47.0226,12.8615,1,0,Möllfluss Camping
+47.0216,14.9548,1,0,Hirschegg Camping
+47.0190,12.6361,1,253,Nationalpark Camping Kals
+47.0171,12.3416,1,53,Camping Bergkristall
+46.9978,12.4419,1,53,Campingplatz Virgental
+46.9977,10.0126,1,252,NOVA Camping
+46.9958,15.9389,1,5,Camping Resort Riegersburg
+46.9953,12.5395,1,53,Camping Edengarten
+46.9861,13.1684,1,253,HOCHoben camp & explore
+46.9855,15.4284,1,252,FKK Camping Platz Schwarzlsee
+46.9842,15.4291,1,252,Camping Platz Schwarzlsee
+46.9815,16.0914,0,0,Wohnmobil- und Wohnwagenstellplatz
+46.9784,12.8859,1,5,Camping Zirknitzer
+46.9781,10.1271,1,5,Haus Zeinissee Camping
+46.9605,14.7937,0,129,Wohnmobilstellplatz Sportplatz Bad Sankt Leonhard
+46.9576,11.0119,1,52,Camping Sölden
+46.9545,10.5129,1,188,Camping Via Claudiasee Pfunds
+46.9496,13.5112,1,125,Maltatal
+46.9456,16.1347,1,125,Campingplatz Jennersdorf
+46.9353,13.5211,1,125,Camping Zechner
+46.9321,13.1363,1,5,Alpencamping Raggaschlucht
+46.9303,15.0061,1,5,Fichtenhof Hebalm Camping
+46.9302,13.6314,1,52,Helio-Carinthia naturistenpark
+46.9276,15.2149,0,65,Stellplatz Greisdorf
+46.9264,13.2035,1,1,Aktiv-Sport-Erlebnis-Camp Pristavec
+46.9207,15.4356,1,0,Campingplatz Wundschuher See
+46.9085,12.9116,1,0,Camping Lindlerhof
+46.8924,13.5241,0,112,Stellplatz Karli
+46.8894,13.0441,0,241,Wohnmobilstellplatz Molltal
+46.8859,10.5063,0,64,Stellplatz Brennerhof
+46.8759,15.9352,1,48,Camping im Thermenland
+46.8758,10.5076,0,1,Wohnmobilstellplatz Nauders Talstation
+46.8737,15.8988,1,192,Genuss-Camping Bad Gleichenberg
+46.8704,12.6789,1,53,Camping Adventurepark Osttirol
+46.8702,13.3208,1,0,Campanula Camping
+46.8528,15.2456,0,208,Wohnmobilstellplatz Toni Peter
+46.8513,15.7471,0,130,Wohnmobilstellplatz Naturschwimmbad Jagerberg
+46.8507,10.5041,1,52,Alpencamping Nauders
+46.8477,13.3569,1,0,Camping am Sternsee
+46.8424,14.8314,0,194,Wohnmobilstellplatz Wolfsberg
+46.8384,13.3671,1,1,Möll-Camping
+46.8295,13.3479,1,4,Drau Camping
+46.8247,13.5308,1,5,Gold Camping Seeboden
+46.8225,12.7715,1,125,Comfort Camping Falken
+46.8158,13.5204,1,253,Seecamping Winkler
+46.8127,12.7644,1,253,Dolomiten Camping Amlacherhof
+46.8066,12.8022,1,53,Camping Seewiese
+46.8021,14.4175,1,5,Bergschusterhof
+46.7979,15.4230,1,8,Naturparkcamping Sausalerland
+46.7965,13.5977,1,37,Terassencamping Pesenthein
+46.7898,13.6303,1,4,Camping Gauglerhof
+46.7891,15.5300,1,117,Zum Steinernen Wehr
+46.7880,13.6131,1,4,Camping Neubauer
+46.7874,15.9438,1,248,Camping Stone Valley
+46.7839,13.4882,1,37,Camping Draufluss
+46.7795,13.9524,1,0,Camping Hobitsch
+46.7781,15.5303,1,192,Campingplatz Leibnitz
+46.7743,13.6533,1,253,Schwimmbad Camping Mössler
+46.7737,15.5116,1,253,Camping Sulmsee
+46.7719,13.6509,1,252,Camping Burgstaller
+46.7687,13.6485,1,253,Seecamping Mössler
+46.7680,13.6472,1,252,Camping Brunner
+46.7626,15.2048,1,1,Camping Bad Schwanberg
+46.7618,13.2430,1,252,Camping Bergfriede
+46.7618,13.3202,1,4,Seecamping Kleblach-Lind
+46.7617,15.9689,1,0,Camping in Klöch
+46.7520,15.3606,1,4,Weinland Camping
+46.7479,13.1640,1,0,Camping Reiter
+46.7465,13.1937,1,124,Fliegercamp Oberes Drautal
+46.7456,12.4627,1,53,Camping Lienzer Dolomiten
+46.7443,13.0438,1,0,Ponderosa
+46.7409,12.9716,1,0,Natur- & Familiencamping Marktgemeinde Oberdrauburg
+46.7409,13.5773,1,0,Camping Camping
+46.7400,13.1323,1,252,Camping Berggruß
+46.7385,13.7680,1,4,Camping Altseewirth
+46.7384,15.7464,1,117,Camping Sixt an der Wassermühle
+46.7375,13.7703,1,72,Camping Glinzner
+46.7370,13.7693,1,12,Camping Bodner
+46.7304,13.0786,1,0,Campingplatz Dellach Drau
+46.7254,15.4257,1,4,Winzerhof Camping Strablegg
+46.7233,15.2923,1,5,Sulmtal-Camp
+46.7203,15.5690,0,193,WoMo Stellplatz Motorikpark Gamlitz
+46.7190,13.2625,1,253,Seecamping Müller
+46.7184,15.8025,1,101,Camping Röcksee
+46.7178,15.7982,1,101,MurAuen Camping Gosdorf
+46.7158,15.6755,1,249,Oliver kocht Camping
+46.7156,12.9683,0,209,Wohnmobilplatz Gailberghöhe
+46.7130,13.2957,1,245,Knaller
+46.7121,15.5714,1,244,Campingplatz Obstgut Ledinegg
+46.7095,14.0756,1,0,
+46.7086,12.5926,1,5,Camping Obertilliach
+46.7055,14.1447,1,109,Camping Seewirt
+46.7043,15.7726,0,241,Reisemobilstellplatz Mureck
+46.7036,12.7413,1,124,Lesachtal Camping, Maria Luggau
+46.7035,13.4145,1,4,Terrassencamping Ronacher
+46.6993,14.1447,1,0,Camping Maltschacher See
+46.6960,15.9906,1,0,
+46.6957,14.0044,1,0,Seecamping Nagele
+46.6952,14.0049,1,0,
+46.6952,14.0093,1,0,See-Areal Steindorf
+46.6947,13.9971,1,124,Seecamping Hoffmann (lake.bike Basecamp)
+46.6935,12.8125,1,5,Panorama Camping Lesachtal
+46.6932,13.9908,1,188,Camping Morgenfurt
+46.6931,15.2525,1,53,Ölspur Camping
+46.6902,12.7975,0,121,hepi Lodge Camping
+46.6892,14.0326,1,0,Prefelnighof
+46.6877,14.0195,1,44,Camping Kalkgruber
+46.6876,15.9752,1,0,Campingplatz Radkersburg
+46.6841,15.4705,0,81,Wohnmobilstellplatz Weinbau Grill
+46.6839,15.0356,0,181,Stellplatz Stausee Soboth
+46.6835,13.9991,1,5,Ideal Camping Lampele (lake.bike Basecamp)
+46.6825,13.2480,1,4,Camping - Alpendorf
+46.6784,13.9710,1,52,Camping Blasge
+46.6778,12.9973,2,1,
+46.6777,12.9976,2,0,Chalets & Glamping Nassfeld
+46.6710,14.1987,1,0,
+46.6708,15.4392,1,0,ROUTE 69
+46.6697,12.9908,1,53,Alpencamp Kärnten(Kötschach-Mauthen)
+46.6697,12.9909,1,5,
+46.6658,13.9757,1,52,Wellness und Seecamping Parth (lake.bike Basecamp)
+46.6648,13.9744,1,0,Terrassencamping Ossiacher See
+46.6634,13.9725,1,0,EuroParcs Ossiacher See
+46.6630,13.9735,1,0,Gebetsroither Caravans & MobileHomes
+46.6628,13.9715,1,180,Kölbl
+46.6594,13.0979,1,0,Camping Leifling
+46.6591,15.4292,1,4,Muster Camping am Hof Rapotz
+46.6586,14.1666,1,0,Camping Moosburg
+46.6569,13.8869,1,0,
+46.6567,13.8928,1,252,campingbeach
+46.6553,13.1480,1,0,Campingplatz Alpenferienpark Reisach / Reiskofel
+46.6551,13.9393,1,72,Seecamping Plörz
+46.6546,13.9370,1,188,Seecamping Mentl
+46.6539,13.9316,1,0,Seecamping Berghof
+46.6483,14.9333,1,125,Campingplatz Lavamünd
+46.6338,14.6914,1,117,Stausee camping
+46.6334,14.1588,0,1,RAST-PARKPLATZ Pörtschach am Wörthersee
+46.6326,13.8578,1,248,Camping Seehof
+46.6323,13.3935,1,0,EuroParcs Hermagor - Nassfeld
+46.6298,13.4539,1,0,Camping Max
+46.6196,14.0552,0,113,APOS Golf Stellplatz für Wohnmobile
+46.6182,14.3068,0,201,Am Messeparkplatz
+46.6180,14.1059,1,253,EuroParcs Wörthersee
+46.6180,14.2575,1,124,Campingplatz Klagenfurt am Wörthersee
+46.6153,13.8072,1,245,Camping Gerli
+46.6085,14.5861,1,0,Camping Nord
+46.6083,13.5862,1,0,Camping Alpenfreude
+46.6081,13.5901,1,0,Camping am Bauernhof
+46.6073,14.0499,0,193,Rast-Stellplatz Velden Am Wörthersee
+46.6067,13.5903,1,0,Camping Alpenfreude
+46.6062,13.9082,0,49,Parkplatz Silbersee Ranch
+46.5999,14.5828,1,252,Ferienzentrum Süd
+46.5966,13.8932,1,1,Wohnzimmer Swinger Club Camping
+46.5927,14.5837,1,0,ÖTB Campingplatz
+46.5912,14.1680,1,4,Strandcamping Nord
+46.5902,13.9139,1,4,Wiesencamping Marhof
+46.5900,14.0208,1,81,Camping-Stellplatz Roseggerhof
+46.5876,14.1363,1,0,Camping Hafnersee
+46.5875,14.1507,1,0,Camping West
+46.5870,14.5665,1,0,
+46.5870,14.5844,1,124,Panoramacamping
+46.5859,14.2287,1,12,Campingplatz Reautschnighof
+46.5859,14.5685,1,0,Camping Breznik
+46.5858,14.5796,1,4,Ferienparadies Ilsenhof
+46.5849,14.1707,1,0,Strandcamping Süd
+46.5833,14.6244,1,253,FKK Camping Rutar Lido
+46.5831,14.1665,1,253,FKK Camping Turkwiese
+46.5831,14.2285,1,252,Camping Reichmann
+46.5816,14.1497,1,0,Camping Schwingshakl
+46.5798,14.1490,1,52,FKK-Camping Müllerhof
+46.5797,14.1539,1,52,FKK-Großcamping Sabotnik
+46.5750,13.9345,1,253,Camping Arneitz
+46.5738,13.9335,1,253,Anderwald
+46.5737,14.6231,1,0,Sonnencamp Gösselsdorf
+46.5725,13.9328,1,53,Strandcamping Gruber
+46.5707,13.9057,1,0,Familien-Erlebnis-Camping Poglitsch
+46.5701,13.9518,1,0,Ferien am Walde
+46.5571,14.7494,1,117,Campingplatz Pirkdorfer See
+46.5490,13.6997,0,65,Rast-Stellplatz Arnoldstein im Dreiländereck
+46.5437,14.3877,1,1,Camping Rosental Rož
+46.5394,14.0524,0,113,Stellplatz für Camper & Wohnwaagen Gästehaus Lanthaler
+46.5288,14.1724,1,253,Naturcamping Juritz
+46.5242,14.2970,0,193,Ferlach-WOMO-Stellplatz

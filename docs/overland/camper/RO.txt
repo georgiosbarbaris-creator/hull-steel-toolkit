@@ -1,0 +1,531 @@
+47.9555,24.4188,1,0,
+47.9478,23.6984,1,108,Poieni
+47.8638,22.7941,1,0,Kentaur Centru de Recreere
+47.8382,24.0531,1,0,Camping Bradova - Bârsana
+47.8300,24.2167,1,0,Dacii Liberi
+47.7791,23.9312,1,0,Camping Green Place
+47.7770,23.8846,1,52,Camping Stefanos Maramureș
+47.7746,23.9586,1,0,
+47.7685,23.9192,1,0,Hotelul de Bumbac
+47.7565,26.2255,1,60,Camping Dragomirna Suceava
+47.7460,23.8933,1,252,Babou Maramureș
+47.7043,23.4485,1,0,
+47.6724,22.4534,1,0,
+47.6715,22.4555,1,0,Camping Antonyo
+47.6714,22.4575,1,0,Camping Strand Termal
+47.6477,24.6690,1,0,Borșa Tourism
+47.6450,25.7771,1,0,
+47.6359,25.9081,1,0,Campinng Căprioara
+47.6339,24.6621,1,0,Camping Pietrosu Rodnei
+47.6200,24.6495,1,0,
+47.6148,24.0144,1,0,Camping Băile Valea nustiucum
+47.6083,24.6490,2,6,
+47.6030,25.8524,1,4,Pensiunea & camping Cristiana
+47.6016,24.6490,1,0,
+47.6014,24.6489,2,0,
+47.5968,25.8543,1,0,Butucea
+47.5966,23.7603,1,0,
+47.5921,24.8003,1,0,
+47.5858,24.4750,2,2,La Jgheaburi
+47.5838,23.5660,1,109,Camping Noroc
+47.5770,24.5301,2,0,
+47.5737,24.6416,2,6,
+47.5720,24.7931,1,2,
+47.5595,24.6572,2,6,
+47.5552,24.6696,2,6,
+47.5433,25.0043,1,0,
+47.5432,25.0076,1,0,Official campground in Pasul Rotunda
+47.5357,25.4159,1,252,de Vuurplaats
+47.5266,24.8919,1,2,
+47.5141,25.2278,1,0,
+47.5051,25.8728,2,6,Camping Area Voronet
+47.4958,25.2588,1,124,Camping Vladimir
+47.4923,25.8833,1,0,Tabăra Camp-Cristia Voroneț
+47.4721,22.5628,1,0,Camping Lotus Tăşnad
+47.4718,22.5663,1,52,Camping Ștrand Tășnad
+47.4283,26.2981,1,0,Știbina
+47.3549,22.0953,1,1,Strand 66 Camping Area
+47.3516,25.3501,1,1,Free camp site near Vatra Dornei
+47.3480,25.3486,1,0,Camping Autoturist
+47.3289,25.1188,1,4,Camping 125
+47.3055,25.3712,1,0,Grădina Bucovinei
+47.2527,23.9542,1,0,
+47.2307,27.5880,1,0,ENPI Dorobanț - CS ENPI Baza Sportivă
+47.2171,24.8944,1,0,Valea Bârgăului
+47.2087,25.2009,2,0,
+47.1710,26.3977,1,0,
+47.1702,26.0133,1,0,Camping Petru Vodă
+47.1675,24.9368,1,0,
+47.1660,24.9009,1,0,Camping Colibita
+47.1644,23.8434,1,0,Transilvania camping
+47.1637,24.8829,1,0,Colibița
+47.1584,22.4273,1,0,Tabara Cristia
+47.1457,27.5994,1,0,Teleconstruc
+47.1373,25.1754,2,0,
+47.1282,26.0000,0,0,
+47.1213,25.3148,1,0,
+47.1196,25.1099,1,0,Curmătura Tihu
+47.1193,23.9676,1,1,Camping Zwaluwnest
+47.1121,25.2136,2,0,
+47.0955,25.2670,2,0,
+47.0881,27.6479,1,0,camping
+47.0770,25.1704,1,0,
+47.0684,21.9404,1,0,Camping Robinson Country Club
+47.0565,25.9381,1,252,Relax Camping
+47.0309,24.9125,2,0,Loc de campare
+47.0041,25.9101,1,0,Ursulețul
+47.0030,25.9109,1,0,Leon
+47.0003,21.9897,1,0,Campare Stefan
+46.9985,25.9174,1,0,Camping La Andrei
+46.9974,21.9971,1,0,
+46.9865,21.9861,1,0,Camping Carmena
+46.9784,26.1086,1,0,La Doichița -
+46.9780,25.5691,1,0,Camping Eti
+46.9777,25.5696,1,0,Camping Hóvirág
+46.9771,22.5073,1,1,Pensiunea Cascada Crișului
+46.9771,25.5718,1,0,Camping Irimescu
+46.9710,22.5112,2,6,
+46.9619,25.9494,2,5,Campare Piatra Lată
+46.9613,25.4899,1,0,
+46.9577,22.2645,1,0,
+46.9543,25.9875,1,0,Izvoru Muntelui
+46.9538,22.5173,1,0,
+46.9522,22.5199,2,2,Poiana Ciunta
+46.9513,22.5292,1,253,Green Resort
+46.9507,22.5264,1,125,LaRulote
+46.9470,22.6770,1,0,
+46.9453,22.5397,1,1,Căbănuțe Daniela
+46.9396,22.5453,2,1,Platou Camping
+46.9395,26.1131,1,0,
+46.9351,25.0832,1,0,Camping Fain
+46.9331,22.5478,1,0,Zenovia
+46.9278,26.3509,1,56,Strand . strada Schitul
+46.9257,25.8881,1,0,Camping Bistra
+46.9159,25.3509,1,1,Cabanas
+46.9062,22.6487,1,4,Valea Iadului Base Camp
+46.8427,22.3863,1,0,La Busuri
+46.7925,25.7933,0,0,Grand Parking Lacu Rosu
+46.7907,24.1587,1,0,
+46.7880,22.8420,1,0,Deja View
+46.7796,25.7532,1,53,Camping Lacu Roșu
+46.7687,25.2283,2,0,Tabăra Școlară de la Lăpușna
+46.7570,25.0585,1,0,Tabără AZȘ
+46.7468,23.5377,1,52,Colina
+46.7459,23.3640,1,0,Loc de Campare din Lacul Gilău
+46.7339,22.3455,1,113,Camping Turul
+46.7326,25.6499,1,0,
+46.7293,25.6445,1,0,Camping Varalja
+46.7062,23.2176,1,0,
+46.6886,25.7808,2,0,Teren camping
+46.6873,23.5495,1,0,Camp Virtus
+46.6836,25.8246,1,2,
+46.6828,25.4082,1,0,Medina Camping
+46.6790,25.2162,2,0,Campsite
+46.6714,23.5568,1,52,Moara de Vânt
+46.6686,25.0082,1,4,Nomad Camp
+46.6677,25.0067,0,84,Mustang Camping
+46.6620,23.1035,1,0,Cabana Moților
+46.6567,23.8139,0,0,Tabăra Naturală din Crairât
+46.6471,22.8627,1,2,
+46.6382,22.8200,1,0,camping IC Ponor-Padiș
+46.6310,22.8040,1,0,
+46.6291,22.3817,1,61,Camping Valhalla
+46.6155,26.9050,1,0,
+46.6111,23.4297,1,0,
+46.6085,25.1006,1,61,Camping Stâna de Vale
+46.6084,25.0775,1,0,Nemeth Resort
+46.6076,22.9126,1,0,Black Sheep Camp
+46.5975,25.0780,1,0,Camping Perla Lacului
+46.5972,25.0792,1,0,Örökzöld Camping
+46.5948,22.7323,2,0,Loc campare PADIȘ
+46.5923,24.8177,1,0,Popasul Turistic Lovasfogadó
+46.5910,25.0728,1,0,Vasskert Camping
+46.5902,22.5850,1,0,Tabara ABC
+46.5834,22.3578,1,0,Filigorie Hinchiris
+46.5795,22.7029,2,2,
+46.5720,23.6672,1,0,Camping cheile-turzii.com
+46.5628,23.7965,1,0,La Foișor
+46.5604,23.6928,1,125,Camping Cheile Turzii
+46.5566,26.1088,1,0,
+46.5426,23.7657,1,0,Camping De oude walnoot - Turda
+46.5407,23.2993,1,0,
+46.5329,22.7819,1,0,Casa de Piatră
+46.5296,25.9629,1,0,EKE Vándortábor
+46.5122,26.4917,1,0,Poiana Runcu
+46.4853,24.3784,1,0,Camping stichting Timulazu
+46.4781,22.7535,1,0,Camping Arieseni
+46.4735,25.4034,1,0,
+46.4713,23.5828,1,5,Camping Gyopár
+46.4674,23.5767,1,5,Albamont
+46.4572,22.7990,1,4,Loc de campare
+46.4567,22.8071,1,48,Camping la Danut
+46.4359,26.3929,1,0,Camping La Gradina
+46.4250,25.3866,1,0,Camping
+46.4210,23.5445,1,0,
+46.4010,26.4816,1,0,Camping Trotuș Valley
+46.3930,22.9682,1,0,Casa Ursului
+46.3743,23.5838,1,0,Camping Cheile Trascăului
+46.3587,22.8633,1,0,Camping Mărtești
+46.3515,26.2427,1,0,uz
+46.3404,21.3045,1,0,Ștrandul Termal Curtici
+46.3368,25.5473,1,0,Perla Vlahitei
+46.3237,27.0494,1,0,Siret
+46.3115,22.1447,1,0,
+46.3093,23.7408,1,1,Camping Deni
+46.2751,23.1950,1,0,PICNIC
+46.2597,21.9457,1,0,
+46.2576,23.0933,1,0,Pension Camping Detonata
+46.2347,25.5226,1,0,
+46.2335,24.8025,2,60,
+46.2288,22.9762,1,0,
+46.2235,24.7971,1,65,Camping Aquaris
+46.2231,24.7964,0,65,
+46.2167,24.6634,1,0,Camping Transylvanian
+46.2098,24.3250,1,0,Camping Doua Lumi (Blăjel)
+46.1888,26.4165,1,0,Camping Slănic-Moldova
+46.1866,22.4957,1,0,Camping Ciungani
+46.1855,26.4156,1,0,DREN CAMPING
+46.1768,26.8392,1,0,Zonă iarbă verde
+46.1612,24.6622,1,0,La Bubu în Transilvania
+46.1611,24.6621,1,0,La Bubu in Transilvania
+46.1591,24.4652,0,0,Dreikugelhaus
+46.1573,25.8722,1,16,Tusnad Glamping
+46.1531,26.0911,1,0,
+46.1484,24.9957,1,109,Camping Zori
+46.1463,26.1003,1,0,
+46.1436,25.8550,1,4,Camping Univers
+46.1394,24.7893,1,0,Camping Curtea Larga
+46.1335,21.5988,1,68,Camping Route Roemenie
+46.1310,25.8973,1,5,
+46.1222,25.9012,1,0,
+46.1145,23.4865,1,0,Transylvania Velo Camp
+46.0976,24.4798,1,0,La curtea
+46.0777,23.6240,1,0,
+46.0367,23.1783,1,0,camping Cheile Cibului
+46.0353,25.4906,1,0,Loc de cort
+46.0232,25.4624,1,0,Loc de campare
+45.9330,23.1619,1,0,Căsuțe
+45.9300,26.5974,1,0,Cabana Dorina Lepsa
+45.9297,26.6018,1,2,
+45.9144,23.2795,1,17,Camping Aurel Vlaicu
+45.9142,22.2868,1,0,Căsuțele de la Groși
+45.9108,24.0725,1,0,parking over night and fishing spot (small fee)
+45.9032,26.2093,1,0,
+45.8893,22.8927,1,0,Camping La Cetate
+45.8882,22.8618,1,0,Cabana Căprioara
+45.8796,23.4631,2,0,
+45.8730,24.0637,1,0,Casa julia
+45.8663,23.7286,1,64,Poarta Oilor
+45.8618,23.5809,1,4,Cabana Carolina
+45.8564,22.9554,1,0,Camping Tranzit Deva
+45.8416,26.2156,1,0,Camping Valea Zânelor
+45.8364,26.4687,1,0,
+45.8306,24.9944,1,0,Laguna Albastră (Camping)
+45.8279,24.9477,1,0,Fântânița Crăiesei
+45.8231,22.3630,1,0,Zona campare
+45.8138,23.3214,2,0,
+45.8109,24.1820,0,1,
+45.8074,22.3282,1,0,Carul cu stele
+45.8051,23.6211,1,181,Camping & Glamping Amonte
+45.7971,24.6846,1,0,Pescuit la buni
+45.7944,23.8906,1,64,Sălișteanca
+45.7902,23.8923,1,0,
+45.7891,24.1081,1,252,Sibiu City Camping
+45.7855,23.6780,0,0,Teren Fotbal&Tenis&Baschet
+45.7839,24.5665,1,125,De oude Wilg
+45.7818,23.3194,2,0,
+45.7726,22.4512,1,0,Tabăra Școlară Poieni Strâmbu
+45.7703,21.2664,1,197,Camping Internațional
+45.7649,23.9138,1,0,Sibiel Camper
+45.7557,21.9537,1,0,Lotus Mellow
+45.7551,21.2244,0,0,
+45.7525,22.1363,1,5,
+45.7425,24.4245,1,0,Moo Moo Retreat Camping
+45.7319,24.5829,1,1,Casa Dușe
+45.7315,24.3779,1,0,Palatul Brukenthal
+45.7247,25.2234,1,0,Mc stramba
+45.7242,25.2227,1,0,MC Stramba Camping & BBQ
+45.7213,25.6717,1,0,KOA lac sporturi nautice camping
+45.7203,24.3367,1,0,wild camping and fishing spot
+45.7145,25.6840,1,0,Camping Honigberg
+45.7065,24.1052,1,132,Camping Ananas
+45.6993,24.5708,1,0,La Jupânu' si jupâneasa
+45.6970,24.6088,1,60,
+45.6966,24.5719,1,0,Cârțișoara
+45.6942,22.8715,1,0,Camping Pruni
+45.6937,22.8568,1,0,Camping Tătăuș
+45.6882,22.8601,1,1,Camping Aventura
+45.6855,22.8714,1,1,Camping Mădălina Cinciș
+45.6743,23.1671,1,0,Camping Sargetia-Costesti
+45.6737,23.1677,1,0,
+45.6714,20.9910,1,0,
+45.6676,22.6972,1,6,Tabăra Baptistă
+45.6591,24.2605,1,0,Camping Rotarii
+45.6588,23.6218,1,0,Nice flat spot for wild camping
+45.6467,21.5955,1,0,Camping Veverița Buziaș
+45.6336,22.5596,1,0,Loc temporar campare
+45.6254,22.5376,1,0,
+45.6152,25.3839,1,0,Forest Glamping
+45.6102,24.6896,2,2,Lacul Podragu
+45.6054,24.7875,2,0,Fereastra Mică
+45.6040,24.5290,1,0,
+45.6025,24.6649,1,0,
+45.6025,25.2605,1,0,
+45.6023,24.7102,2,0,Corabia
+45.6020,24.7047,1,0,
+45.6009,24.6597,1,0,
+45.6000,24.6286,2,0,Capra
+45.5989,24.6822,1,0,
+45.5984,24.4155,1,1,
+45.5967,24.6633,2,2,
+45.5966,24.6067,2,2,Șaua Paltinului
+45.5960,24.8405,2,2,
+45.5935,24.8791,2,2,Curmătura Zărnei
+45.5867,23.8367,1,0,
+45.5867,24.5495,2,0,
+45.5838,24.5336,1,0,
+45.5828,24.4345,2,2,Șaua Suru
+45.5827,24.9364,2,0,Curmătura Brătilei
+45.5826,24.4003,2,2,Șaua Sărata
+45.5819,24.5472,2,2,Izvorul Negoiului
+45.5816,24.5739,2,14,Călțun
+45.5796,25.2513,1,0,
+45.5792,24.4816,2,2,Lacul Avrig
+45.5789,25.3443,1,0,Alpin Ranch
+45.5724,25.4520,1,4,Camping La Gigi
+45.5714,28.0077,1,0,
+45.5697,24.6113,1,4,Conacul Ursului
+45.5680,25.9874,1,0,Urlătoarea
+45.5662,25.9823,1,0,Urlatoare
+45.5653,25.2077,1,0,
+45.5647,24.2379,1,0,Camping Lotrioara
+45.5622,25.1995,1,12,Camping
+45.5497,25.2552,1,14,Cabana Curmătura
+45.5471,25.5084,1,5,Camping Pensiunea Cheile Rasnoavei
+45.5420,25.5269,2,0,Camping
+45.5378,25.2940,2,4,
+45.5313,22.8486,1,0,Retezat Base Camp
+45.5301,23.9666,2,0,
+45.5292,25.3703,1,52,Vampire Camping
+45.5248,26.4540,1,0,Green camp
+45.5179,25.3567,1,0,Good for camping
+45.5134,22.7723,1,116,Camping Zamolxe
+45.5112,23.6557,1,0,Wild camping
+45.5078,26.2426,1,0,Yabba Dabba Doo
+45.5017,23.0958,1,5,Camping Baleia
+45.4971,26.6207,1,0,Complex Turistic Meledic
+45.4964,22.9527,1,4,
+45.4916,22.8463,1,0,Balta Roșie
+45.4893,22.8280,1,0,Retezat Retreat Camping
+45.4821,22.9204,1,0,Camping Countryside Retezat
+45.4704,26.0509,1,0,
+45.4653,25.4544,1,0,
+45.4625,25.4343,1,0,
+45.4606,24.9609,1,0,
+45.4574,25.2553,1,0,
+45.4565,26.6157,1,0,Campare
+45.4549,24.6320,1,0,Gura Oticu
+45.4543,25.9364,1,124,Moș Martin
+45.4442,25.0433,1,37,Camping Voina
+45.4419,22.7257,1,0,
+45.4408,25.0461,1,0,
+45.4400,25.4186,1,0,
+45.4345,22.8934,1,4,Popasul Cârnic
+45.4247,25.9708,1,0,Banca
+45.4221,25.4097,1,0,
+45.4153,23.0349,1,0,Campare Baleia
+45.4132,29.2826,1,0,Pensiunea Vital
+45.4078,24.6590,1,0,Vidraru
+45.4072,22.8801,2,6,Campare lângă Cabana Pietrele
+45.4072,23.8255,1,0,stână
+45.4053,25.1885,1,1,Panorama
+45.4012,25.5386,1,0,
+45.4004,22.5370,1,0,Camping Scorila
+45.3954,21.2235,1,133,Casa Ferch
+45.3952,21.2237,0,0,
+45.3929,25.5396,1,52,Aviator
+45.3742,23.0719,1,0,
+45.3725,23.0120,1,0,
+45.3704,22.9397,2,6,Stâna de Râu
+45.3697,23.7929,1,0,loc de 2 corturi
+45.3667,24.0118,2,0,
+45.3650,22.6667,2,0,
+45.3634,23.8482,1,0,Huluzu
+45.3581,22.8756,2,30,Campare Bucura
+45.3545,26.3417,1,53,Arca Rafting Camp
+45.3534,25.4209,1,0,free campsite
+45.3521,24.6395,1,0,
+45.3507,23.6112,2,0,
+45.3500,24.6331,1,52,Camping Dracula
+45.3474,24.2103,1,0,Balta Cu Tei
+45.3471,26.7101,1,48,Camping La Hangar
+45.3448,22.8247,2,4,Campare Zănoaga
+45.3445,26.3510,1,0,Vibe Camp
+45.3436,24.6350,1,0,
+45.3402,22.8940,2,0,Campare Poiana Pelegii
+45.3377,22.9480,2,0,
+45.3316,25.4280,1,0,Camping Zănoaga
+45.3314,26.5100,1,101,
+45.3299,24.9552,1,0,Poiana Ciucas
+45.3298,22.8992,1,0,
+45.3202,22.9042,2,6,
+45.3140,22.8640,2,4,Campare Drăcșanu
+45.3127,22.3548,1,0,traseu offroad
+45.3025,22.6119,1,0,
+45.2996,22.4993,2,0,
+45.2955,22.8668,1,0,
+45.2890,25.3330,1,0,loc de 6 corturi
+45.2874,25.7300,0,0,
+45.2801,24.3102,1,4,Cazare Turnu
+45.2799,25.4017,1,0,Tabara Cerbul
+45.2771,22.6811,1,0,
+45.2771,25.6126,1,0,rmf.dr - df v.obielei + campare pna
+45.2760,25.7270,1,0,De Inchiriat
+45.2698,26.0128,1,177,Ferma Vietii
+45.2696,26.0111,1,0,
+45.2625,22.8712,1,0,
+45.2616,22.8663,1,0,Camping Valea Iarului
+45.2601,24.3227,1,1,Camping Camelot
+45.2578,22.7176,2,6,Lacul Scărișoara
+45.2563,28.1798,1,0,
+45.2557,22.2940,1,0,Camping Silvia
+45.2541,25.4136,1,0,Tabăra Căprioara
+45.2474,24.3777,1,0,La 3 Stejari
+45.2474,26.6817,1,0,Tina Neagră
+45.2253,22.1451,1,0,Trei Ape
+45.2220,22.6390,2,6,Râul Șes
+45.2217,22.1165,2,0,
+45.2200,22.1090,2,0,
+45.2162,27.9171,1,0,Camping Rebis
+45.2151,27.9232,1,0,Camping donaris
+45.2150,22.1419,1,0,3 Ape
+45.2133,24.2267,1,0,Camping
+45.2099,22.6117,2,6,
+45.2086,24.2483,1,0,Teren de Camping
+45.2066,24.2271,1,0,
+45.2006,22.0119,1,0,
+45.1951,28.8490,0,192,NOMAD CAMPING TULCEA DANUBE DELTA
+45.1927,28.9537,1,0,Campo Euro Club
+45.1920,24.1150,1,0,Platou Brâul de Aur Bărbătești
+45.1907,22.0089,1,0,Camping place
+45.1907,24.0766,1,0,Buila Base Camp
+45.1906,28.8030,1,0,Camping Danubius
+45.1880,28.8145,1,0,Camping Tulcea -
+45.1878,22.0069,1,0,
+45.1875,24.1127,1,0,Camping point
+45.1811,28.2623,2,0,
+45.1801,21.9458,1,0,
+45.1801,23.7839,1,69,
+45.1785,23.6327,1,1,Texas Glamping
+45.1759,24.0033,1,0,Camping
+45.1746,29.3577,1,33,
+45.1682,24.0488,1,0,Wild camp
+45.1682,28.4815,1,0,
+45.1594,28.3061,1,20,
+45.1575,24.6740,0,0,Parcare rulotă
+45.1484,25.9810,1,0,Poiana Vărbilău
+45.1455,29.6067,1,0,
+45.1403,23.9801,1,0,Trei Stejari
+45.1272,22.6833,1,0,
+45.1113,24.5202,1,0,Camping Burluși
+45.1069,21.8690,1,0,
+45.0962,29.0762,1,5,Camping Pelican
+45.0955,24.6539,1,49,Arges
+45.0849,29.0824,1,4,La copac
+45.0806,26.3923,1,0,Glamping & Camping Orange Valley
+45.0734,24.1907,1,0,Ștrandul Salus
+45.0719,29.2279,1,0,Cormoran
+45.0467,29.5119,1,0,
+45.0458,29.5240,1,0,místo pro stan
+45.0438,29.1551,1,5,Camping Salcia
+45.0432,29.1536,1,0,La Tavi
+45.0413,29.1566,1,68,Camping Lac Murighiol
+45.0405,29.2081,1,0,Murighiol
+45.0404,29.1562,1,253,Camping Dan Pescarul
+45.0401,29.1571,1,4,Mini Camping Andra
+45.0398,29.1829,1,0,
+45.0381,29.1808,1,0,Pelikan
+45.0377,29.1664,1,4,Camping Delta
+45.0363,29.1664,1,0,Camping La Doi Sturioni
+45.0339,29.1709,1,0,Rulotistii Muntelui
+45.0290,25.9492,1,0,Camping COLINA FARM
+45.0219,29.1308,1,0,Camping La Serghei Delta Dunării
+45.0170,29.2710,1,0,
+45.0013,22.4845,1,0,Glamping
+44.9968,24.6174,1,0,Traffic Camping
+44.9963,22.5270,1,0,
+44.9717,22.4916,1,0,
+44.9436,28.8576,1,0,Zorile albe
+44.9338,25.4615,1,0,
+44.9235,22.4464,1,5,
+44.9234,21.7790,1,1,
+44.9204,24.8269,1,0,
+44.9181,22.4402,1,5,7 Izvoare
+44.9181,25.6306,1,0,Loc de cort
+44.8930,29.6043,1,5,Green Dolphin Camping (Delfinul)
+44.8692,22.3884,1,5,Camping Hercules
+44.8683,22.4089,2,61,Camping Montana
+44.8432,21.7735,1,2,
+44.7612,28.8857,0,4,Zonă de campare și parking rulote
+44.6889,29.0048,1,0,Complex Touristic Eden
+44.6872,29.0020,1,0,Camping area free
+44.6862,22.3693,1,253,Cazanele Dunarii
+44.6788,22.3320,0,0,Danubia
+44.6605,22.1059,1,4,MY Kemp
+44.6375,21.9669,1,0,Drencona Inn
+44.4332,28.7623,0,0,
+44.4291,28.7660,0,1,
+44.4284,28.7649,2,0,
+44.3931,28.6436,1,0,Tabăra Tineret
+44.3764,25.9672,1,20,Camping București Belvedere
+44.3665,28.7014,1,4,Teepee
+44.3655,28.7008,1,0,
+44.3649,28.7012,1,5,Malul Mării
+44.3240,28.6341,1,0,Camping Bya
+44.3162,28.6310,1,0,Camping La Mal Pirivoli
+44.3132,28.6315,1,0,DM
+44.2879,28.6189,1,0,Hanul Piraților
+44.2845,28.6199,1,113,Camping S
+44.2832,28.6174,1,0,
+44.2744,28.6197,1,1,Camping Holiday GPM Mamaia Nord
+44.2642,28.6191,1,0,Tabăra Turist
+44.2489,27.9451,1,0,Eurovelo 6 Camping Rasova
+44.2276,26.9336,1,0,Cazare Camping Mostiștea
+44.2245,26.9335,0,0,Ben Beach - Teren pentru campare
+44.1625,26.6152,1,0,Padurea Mitreni
+44.1293,27.4787,1,0,Loc de cort
+44.0758,24.3284,2,0,Zona de picnic
+44.0729,28.6352,1,0,Meduza
+44.0704,28.6351,1,0,Grand Corona
+44.0703,28.6343,1,0,Camping
+44.0585,28.6233,1,0,Șincai ( desființat - camparea interzisă de primărie)
+44.0484,28.6023,1,0,Camping Otilia
+44.0245,28.6533,1,0,Cosmos
+44.0149,28.6607,1,0,Campare rulote neamenajat
+43.9868,28.6411,1,0,Oneus Camping
+43.9677,28.6454,1,0,Beach Please Camping
+43.9590,28.6380,1,1,Camping KRAUS
+43.9477,26.0796,2,4,
+43.8622,28.5995,1,4,Neptun
+43.8593,28.5989,1,69,Popas Zodiac
+43.8589,23.2760,1,0,Camping Rast
+43.8294,28.5839,1,0,Camping MHT
+43.7923,24.0461,1,125,Home & Garden
+43.7906,28.5776,1,0,Camping Hacienda
+43.7906,28.5788,0,1,
+43.7879,28.5801,1,1,Camping 2 Mai
+43.7558,28.5729,1,0,La Rulote
+43.7552,28.5693,1,1,Marina Park Camping
+43.7550,28.5732,1,1,Oz
+43.7537,28.5671,1,0,Camping Sophia
+43.7521,28.5730,1,0,Camping Tanti Elena
+43.7512,28.5711,1,1,Camping La Mariana
+43.7512,28.5742,1,0,Camping Rascalla
+43.7509,28.5756,1,0,La Căsuțe
+43.7506,28.5742,1,0,Camping Arakis
+43.7502,28.5742,1,0,Goa Canabis
+43.7487,28.5757,1,61,Sandalandia
+43.7474,28.5699,1,0,Camping Cezar
+43.7473,28.5698,1,0,Misha & Bogdan
+43.7468,28.5705,0,16,Cortina Gate
+43.7425,25.2409,1,5,Edelweiss glamping and camping

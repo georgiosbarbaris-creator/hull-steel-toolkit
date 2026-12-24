@@ -1,0 +1,5 @@
+43.9590,12.4624,1,252,Centro Vacanze San Marino
+43.9408,12.4422,0,2,
+43.9351,12.4442,0,65,San Marino Parking Via Napoleone Bonaparte
+43.9229,12.4522,1,70,Camping Ex Tiro a Volo
+43.9221,12.4519,0,2,Tiro

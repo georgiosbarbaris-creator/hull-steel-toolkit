@@ -1,0 +1,1159 @@
+50.9994,14.4669,1,4,Regenboog
+50.9754,14.5070,1,124,Camp Valdek
+50.9264,15.2450,1,1,Autokemp u koupaliště
+50.9264,15.2467,1,1,Singltrek Centrum
+50.9248,15.0307,1,4,Camping Harta
+50.9154,15.2045,1,0,Ludvikov Horses & Holiday
+50.9138,14.4881,2,49,Luční Bar (Camp)
+50.9138,15.0872,0,0,
+50.9002,15.1420,1,0,
+50.8953,14.5318,2,0,
+50.8755,15.1895,1,108,Autokempink Hejnice
+50.8738,14.3196,1,117,Kemp Mezní Louka
+50.8710,14.4535,1,0,Tábořiště Výsluní
+50.8654,14.5562,1,0,Pod Jedlovou
+50.8652,14.5869,1,5,
+50.8646,14.8278,1,52,JIRÁNEK
+50.8638,14.8258,1,52,Kristýna
+50.8549,14.3463,1,4,
+50.8432,14.3922,2,241,Autokemp Jetřichovice
+50.8408,15.0715,1,0,Ekokemp
+50.8376,14.3561,1,125,U Ferdinanda
+50.8099,14.2568,1,0,převis
+50.8029,14.0456,1,252,Autokemp Pod Císařem
+50.8027,14.6705,1,0,
+50.8014,14.3678,1,4,Minikemp Pod kaštany
+50.8009,14.0518,1,0,
+50.8000,14.3322,1,52,Rosalka
+50.8000,14.3447,1,0,Autokemp Aljaška
+50.7995,14.3388,1,252,Autokemp Česká brána
+50.7975,14.3488,1,0,Camp Pod Lesem
+50.7966,14.0843,0,193,Stellplatz Sněžník
+50.7941,14.3467,1,0,Kemp Vyhlídka
+50.7881,14.0257,1,0,Camping Tisá
+50.7859,14.0130,1,5,Country House Tisá
+50.7836,15.0434,1,4,Autokemp Liberec
+50.7820,15.4218,1,52,Camping Jiskra
+50.7741,14.2095,1,0,Kemp Děčín s.r.o. & Cyklostop
+50.7732,14.7639,1,0,
+50.7549,14.6223,1,0,
+50.7467,14.5960,1,0,Koupaliště Sloup v Čechách
+50.7418,15.2823,1,0,
+50.7416,15.2826,0,1,
+50.7390,14.2998,1,0,
+50.7367,15.6074,1,245,Base camp Medvědín
+50.7317,14.1930,1,61,Hotel a kemp Formule
+50.7223,14.4024,1,4,Camp Slunce Žandov
+50.7098,15.4238,1,124,Autokemp Zátiší
+50.7045,14.8447,1,1,Rekreační centrum Hamr na Jezeře
+50.7032,14.8607,1,0,
+50.7026,14.9397,1,0,Camping 2000
+50.6965,14.8911,0,0,Jadran
+50.6825,13.9332,1,0,Chatová osada a autokemp Chabařovice
+50.6813,14.4803,1,21,
+50.6795,14.6529,1,0,
+50.6794,14.5789,1,60,U Kerama
+50.6768,15.9688,1,0,Camping Kralovec
+50.6754,14.1224,1,124,Marina Kemp Valtirov
+50.6571,13.9673,2,2,
+50.6527,16.1480,1,0,
+50.6519,13.9346,1,2,Tábořiště Milada
+50.6516,14.6293,2,20,Nouzové tábořiště Brennský mlýn
+50.6434,14.4257,1,0,
+50.6422,14.7362,2,5,Joe’s Oasis
+50.6398,13.7543,1,0,EuroCamp
+50.6389,15.1906,0,1,Ostrov-Malá Skála
+50.6383,15.1907,1,0,Ostrov
+50.6379,16.3467,1,1,BCB Koupálo Janovičky
+50.6353,15.2925,2,0,Paraplíčko
+50.6307,14.7159,1,0,Vodácké tábořiště Boreček
+50.6257,16.2314,1,0,
+50.6247,14.4660,1,0,Maringotky
+50.6242,15.6406,1,0,Vrchlabi
+50.6231,14.4827,1,0,Jachta Holany
+50.6223,14.4824,1,0,Aero
+50.6214,14.4793,1,0,Kemp Milčany
+50.6212,13.6846,1,76,Autocamp Osek
+50.6211,14.0757,1,188,Cyklokemp Loděnice
+50.6193,16.1132,0,209,Karavan Park
+50.6183,14.4865,1,0,
+50.6180,15.6007,0,0,Autocamping Vejsplachy
+50.6177,16.1112,1,60,Meiers
+50.6161,16.1085,1,0,Ubytování U Stránských
+50.6160,16.2289,1,124,Camping - Aktief
+50.6135,15.6976,0,0,Autocamp Slunečná Čistá v Krkonoších
+50.6101,15.6019,0,192,motorhome stopover
+50.6092,15.6007,1,0,Holiday Park Vrchlabí - Liščí farma
+50.6072,14.6673,2,2,Klika
+50.6061,14.9348,1,0,Buškova jeskyně
+50.6027,14.4163,2,2,Srdce starý party
+50.6027,15.1827,2,5,Zrcadlová koza
+50.6024,14.4284,2,2,Triangl
+50.6023,15.1717,1,5,Kemp Dolánky
+50.6020,14.6639,2,2,Sráz
+50.6011,16.1503,1,253,Autokemp Bučnice
+50.6001,14.6649,2,2,Hliněná záplata
+50.5986,14.4519,2,2,Jezevec
+50.5984,14.4566,2,2,Galathea
+50.5976,14.5095,2,2,čp7
+50.5976,14.6725,2,2,Sýček
+50.5970,14.4524,2,2,Rožec
+50.5963,14.6401,1,0,Kemp Srdíčko
+50.5954,16.3964,1,252,Camping Šonov
+50.5953,14.4341,2,2,Náhoda
+50.5946,14.4453,2,2,Keyway
+50.5945,14.5094,2,2,Kemp v Dolském údolí
+50.5943,14.6501,1,0,Kemp Andrea
+50.5943,16.1603,1,0,penzion Metuje
+50.5942,14.6499,1,0,Family kemp
+50.5921,16.1669,1,124,Camp Kamenec
+50.5917,14.6527,0,0,Camp Borný
+50.5915,14.0210,0,0,Caravan Club Ústí nad Labem
+50.5908,14.6236,1,4,Kemp Sluníčko
+50.5907,14.4565,2,2,Orion
+50.5905,14.6534,1,4,Camp Borný
+50.5904,14.4317,2,2,Kačabača
+50.5903,14.4520,2,2,Swamp
+50.5902,15.6618,1,0,Camping Papillon
+50.5876,14.6570,1,0,Rekreační středisko Arnika
+50.5870,14.4375,2,0,Přespávací převis
+50.5869,14.4332,2,2,Kancelář
+50.5866,14.4374,2,2,U ptáčka
+50.5863,14.4336,2,2,Myšárna - Wakan
+50.5863,14.6585,1,0,Karolínka
+50.5859,14.4409,2,2,Lasička
+50.5857,14.6595,1,0,
+50.5854,14.4507,2,2,Vyomink
+50.5854,14.6604,1,0,Kemp Březňák
+50.5851,14.4643,2,2,Heřmánek
+50.5850,14.6616,1,0,Preciosa
+50.5844,14.4390,2,2,Krkavec
+50.5841,14.4319,2,2,Junák
+50.5836,14.3294,1,252,Kemp Úštěk u jezera Chmelař
+50.5836,14.4466,2,2,Netopýr
+50.5836,15.8531,1,0,Peklo-Pension
+50.5828,16.1752,0,192,Caravanparking Adršpach
+50.5824,14.4419,2,2,Náhoda
+50.5813,14.4704,2,2,Pod Starou husí cestou
+50.5802,14.4377,2,2,Sosna
+50.5799,14.4620,2,2,Kodiak
+50.5798,14.4402,2,2,Staré sedlo
+50.5798,14.4536,2,2,Krápník
+50.5793,14.4528,2,2,Tisícák
+50.5781,14.4606,2,2,Blizzard
+50.5779,14.4372,2,2,2
+50.5775,14.4632,2,2,Rocky
+50.5770,14.4541,2,2,Vlčí doupě
+50.5767,14.4436,2,2,ARTG
+50.5753,13.3324,1,0,
+50.5746,14.4500,2,2,Malá skála
+50.5746,14.6613,1,0,Autokemp Klůček
+50.5745,14.4399,2,2,Devítka
+50.5734,14.4454,2,2,Strážce lesa
+50.5729,14.4420,2,2,Tarzan
+50.5711,14.4608,2,2,Mamuťák
+50.5704,14.6680,1,0,Chatová Osada Bílý Kámen
+50.5703,14.4768,2,2,Brloh
+50.5692,13.4338,2,5,
+50.5687,14.5938,2,2,Skalka u Doks
+50.5673,15.0846,0,1,Příšovice - Malý písečák
+50.5672,14.4585,2,2,R7D
+50.5663,14.4627,2,2,Novej (Soví kemp)
+50.5643,14.4766,2,2,Trojka
+50.5584,15.1874,1,117,Autocamp Sedmihorky
+50.5579,14.0349,1,0,
+50.5494,15.1422,1,5,Kemp Sedmihorky
+50.5473,14.9341,1,0,
+50.5471,14.9342,0,0,
+50.5462,15.5910,1,0,Bukovina buiten
+50.5453,15.8668,1,0,Dolce Vita
+50.5429,16.2872,1,0,
+50.5425,14.0216,1,0,Jordán
+50.5422,14.0223,1,0,
+50.5399,13.7604,1,0,Kemp Kyselka
+50.5399,13.7608,0,0,Kemp Kyselka
+50.5399,15.6264,1,0,Autokemp "Na koupališti"
+50.5382,14.0600,1,0,
+50.5374,14.5549,1,0,Autokemp Nedamov
+50.5322,14.9410,1,0,
+50.5314,14.1388,1,197,Camp Slavoj Litomerice
+50.5285,15.0790,1,4,Autokemp Příhrazy
+50.5278,15.2808,1,0,Palda - rekreační středisko
+50.5268,14.1907,1,4,Kemp WAKE&FUN
+50.5267,16.3722,1,0,Camping U Potoka
+50.5259,14.6924,2,2,Gomorka
+50.5255,13.6215,1,4,Kemp - tábořiště Matylda
+50.5242,15.2104,1,0,
+50.5238,16.3522,1,132,Vakantiehuis en Camping Bozanov
+50.5237,14.7761,1,108,Kemp Vrchbělá
+50.5224,14.6916,2,2,Sodomka
+50.5217,14.6855,2,2,Borůvkáč
+50.5208,15.1830,1,4,Čertoryje
+50.5201,14.0661,1,5,Kemp Píšťany
+50.5119,15.7504,1,0,
+50.5113,13.4575,1,0,
+50.5107,15.1767,2,4,El Torro
+50.5102,15.2309,1,4,Svitačka
+50.5097,15.0748,1,0,Camp Branžež - Křineč
+50.5085,15.0751,1,0,Kemp Nebe.cz
+50.5079,15.0719,1,0,Duo Camp
+50.5076,14.5101,2,2,Čon Wambli Tanka
+50.5076,15.9992,1,0,Radeč
+50.5075,14.5038,2,2,Pod Pustou věží
+50.5071,14.5000,2,2,Kapka
+50.5064,14.5094,2,16,Kyseliňák
+50.5063,14.5002,2,2,Pařezák
+50.5058,14.2218,0,132,Karavan kemp Nučničky
+50.5057,14.2214,1,0,
+50.5042,14.5135,2,2,Marty
+50.5032,14.5309,2,0,Poradní skála
+50.5032,15.6751,1,0,
+50.5030,15.0769,1,0,Komárov (Peklo)
+50.5023,15.0801,1,0,Chatová osada Lemberk
+50.5005,15.7770,1,0,Rekreační zařízení Svatá Kateřina
+50.4986,14.5341,2,2,Andělský
+50.4982,16.1848,1,0,Autokemo Velky drevic
+50.4964,13.3365,1,0,Tábořiště Druhý mlýn
+50.4953,14.5739,2,2,U Amálky
+50.4933,14.5392,2,18,Tribuna
+50.4932,15.3237,1,0,Rustic Camp
+50.4931,15.3252,1,0,Český ráj
+50.4928,14.5319,2,2,Vajíčko
+50.4919,14.5369,2,2,Pod Branou 2
+50.4910,14.5345,2,2,U svině
+50.4904,15.0764,0,0,Tábořiště & autokemp Drhleny
+50.4901,13.9232,2,0,
+50.4900,15.6087,1,0,Kemp Pecka
+50.4892,14.5397,2,2,Kohout
+50.4863,15.9809,1,252,Camping Tom
+50.4847,15.3818,1,0,Ranč na Kamenci
+50.4834,15.6909,1,245,Autokemp Mostek
+50.4803,14.5946,1,0,Osada Bílé skály
+50.4783,14.5385,2,2,Kapelník
+50.4749,15.3102,1,0,
+50.4746,15.3046,1,0,Eden
+50.4741,15.1689,1,0,Koupaliště Kemp Sobotka
+50.4741,15.3128,1,60,Chatový Tábor Jinolice
+50.4723,14.7046,2,2,Srub Bílá skála
+50.4695,13.4233,1,0,Kamencové jezero
+50.4685,15.7559,1,0,Tábořiště Nemojov – louka Indiana
+50.4653,16.1024,1,0,Autokemp Brodský
+50.4643,15.9336,1,0,Autokemp Nesytá
+50.4619,14.5573,2,2,Noční můra
+50.4617,14.5357,2,2,Umrlčí rokle
+50.4611,14.5552,2,2,Kamenná maštal
+50.4607,13.0851,1,0,
+50.4597,14.6044,2,2,Beer camp
+50.4579,14.6035,2,2,Partyzánka 2
+50.4576,14.6047,2,2,U Vodoucha
+50.4565,14.5718,2,2,Trun
+50.4556,14.5979,2,2,Boudecká 1
+50.4553,16.1044,1,4,Tábořiště Špinka
+50.4542,14.6033,2,2,Ztracený svět
+50.4518,15.9344,1,0,Letní tábor Běluň
+50.4517,14.5233,2,2,Dančí skála
+50.4503,14.1566,1,0,
+50.4499,14.6045,2,2,Soví hrad
+50.4483,14.5855,2,2,
+50.4476,14.5906,2,2,Dakota
+50.4464,14.5773,1,0,Tábořiště u splávku
+50.4445,14.9138,1,0,Autocamp Kosmonosy
+50.4442,15.3382,1,0,Kemp Rumcajs
+50.4415,15.4770,1,0,
+50.4414,15.3581,0,0,Lukáš
+50.4403,14.6268,1,0,Rekreační středisko Sever
+50.4380,14.5873,1,125,Autokemp Kokořín
+50.4354,14.6477,0,4,Autokemp Mšeno
+50.4332,15.7929,1,4,SAFARI KEMP
+50.4324,13.2593,1,5,Autokemp Prunéřov
+50.4320,14.1502,1,4,U jezu
+50.4301,14.2613,1,124,KK Roudnice nad Labem
+50.4292,14.5889,2,2,Touha
+50.4285,14.2654,1,4,Cyklo Kamp Sport Hotel "BK"
+50.4246,14.4602,1,61,Kemp Želízy
+50.4246,15.8772,1,0,Minicamp Pension Doctor
+50.4224,16.0944,1,0,Pozemek U mlýna
+50.4169,16.1824,0,4,Autokemp Náchod
+50.4126,14.4547,1,0,Camp Zahrada
+50.4125,14.4531,1,0,Camp SK Liběchov
+50.4109,14.5651,1,0,tábořiště
+50.4104,14.5703,0,68,Kemp Harasov
+50.4064,13.7775,1,0,Sklenik
+50.4011,16.9961,1,0,Kemp a koupaliště Červenka
+50.4001,15.6774,0,0,Autokemp Na Vyhlídce
+50.3965,16.0631,1,188,Autocamping Rozkoš
+50.3942,15.7526,1,0,Letní dětský tábor Doubravice
+50.3870,15.6377,1,52,Kemp Alegro
+50.3868,15.7577,1,0,Sportovně turistické zařízení Lanžov
+50.3862,15.6371,1,52,Kemp Rychta
+50.3846,12.9416,0,82,
+50.3833,15.6407,1,0,Stanování Dachovy
+50.3829,13.1773,1,125,Autokemp U jezu
+50.3787,14.2853,1,0,Trampská osada Praotce Čecha
+50.3779,15.6399,1,52,Autokemp U Věže
+50.3731,15.2143,0,0,Řáholec
+50.3703,13.3032,1,52,Autokemp Hradec u Kadaně
+50.3697,13.3883,2,2,
+50.3695,13.1094,1,44,Tábořiště U Včelky
+50.3671,16.0512,1,252,Wakesurf Rozkoš
+50.3644,16.0599,0,0,Stellplatz Rozkoš
+50.3629,12.8997,0,64,parkoviště chaty Havlovka
+50.3599,14.4756,1,253,Autokemp Mělník
+50.3595,12.7185,1,0,Kemp Ceník
+50.3547,13.3977,0,0,
+50.3540,17.1655,1,4,Cyklokemp Černý Potok
+50.3531,13.3935,0,192,
+50.3531,13.3936,1,0,Autokemp Vikletice
+50.3503,13.9593,1,0,Kemp Peruc
+50.3497,15.7522,1,0,Autokemp Velký Vřešťov
+50.3491,13.3851,1,0,
+50.3488,13.4027,1,0,
+50.3482,13.4105,1,0,Kemp Piraňa
+50.3302,15.6276,1,124,Kemp Milovice u Hořic
+50.3298,14.4336,1,4,
+50.3176,13.0270,1,0,Tábořiště Ve Mlýně
+50.3152,12.6117,1,0,
+50.3143,14.0698,1,0,
+50.3120,12.6959,2,4,Kemp Zoo Lesík
+50.3087,13.0190,1,0,Vodácký kemp Vojkovice
+50.3016,17.1580,1,61,Kemp u Základny
+50.3005,12.9625,0,192,Papirna
+50.2998,16.3673,1,236,Camping Destne-Zakoutí
+50.2914,14.3705,1,1,JezeroVojkovice
+50.2800,14.3206,1,124,Autokemp Obora
+50.2704,17.7160,1,60,Autocamp
+50.2701,17.7156,0,73,Kemp Osoblaha
+50.2700,16.1297,0,0,
+50.2698,16.1297,1,1,Broumar
+50.2698,16.1299,1,0,
+50.2692,12.9934,1,84,Na Špici
+50.2689,15.6063,1,0,Kemp Lodín
+50.2682,15.6075,1,0,
+50.2677,12.7835,1,0,Autokemp Nová Role
+50.2659,13.0009,1,0,Autocamp Ontario
+50.2649,12.8998,1,68,Sasanka
+50.2645,14.5419,1,0,Camping Mlékojedy
+50.2496,16.4956,1,117,Černá Voda
+50.2441,12.9918,1,0,Tábořiště Dubina
+50.2429,14.4003,1,0,U Jordánu
+50.2386,17.7077,1,4,Rekreační areál Bohušov
+50.2381,12.9297,1,5,tábořiště Hubertus
+50.2315,12.8621,1,0,Klub vodáků Karlovy Vary
+50.2314,12.8616,1,5,
+50.2311,12.2047,0,113,Kemp Pod Rozhlednou
+50.2310,12.2046,1,113,
+50.2310,12.2047,1,117,Kemp Pod Rozhlednou
+50.2263,12.8371,0,65,Stellplatz Hipodrom Holoubek
+50.2247,17.1733,1,109,Autocamping Bobrovník, Lipová-lázně
+50.2241,12.8341,0,65,Stellplatz Hipodrom Holoubek
+50.2049,12.8953,1,0,Camp Varry
+50.2047,15.8932,1,249,Kemp Stříbrný rybník
+50.2033,15.8961,0,0,
+50.2017,14.6559,1,0,
+50.1957,12.7669,1,0,Vodácké tábořiště Loket
+50.1953,12.8626,1,4,Camping Březová
+50.1918,13.9037,1,0,Červená stráň
+50.1872,15.9484,1,0,Tábor J. A. Komenského
+50.1871,12.6777,1,0,Kemp Baron
+50.1822,12.6383,1,0,Tábořiště Dronte
+50.1759,14.8961,0,0,Autokemp Ostrá
+50.1729,13.8411,1,4,Camping Bucek
+50.1685,13.6839,0,252,Kemp Starý Sad
+50.1645,14.4856,1,0,
+50.1589,16.0882,1,0,Kemp Písák
+50.1548,14.9800,1,0,
+50.1527,14.4496,1,0,Triocamp
+50.1523,14.4500,0,0,TRIOCAMP
+50.1513,15.4670,1,0,Kemp Koupaliště Chlumec nad Cidlinou
+50.1507,16.0642,1,0,Vodácké tábořiště
+50.1368,14.9176,0,0,
+50.1353,12.5791,1,0,U Šabiny
+50.1348,15.1360,1,0,A.T.C. Autokemp Golf
+50.1335,14.5418,1,0,Stellplatz Praha
+50.1333,15.3862,0,0,
+50.1251,12.5283,1,0,Dronte
+50.1235,15.1588,1,0,
+50.1220,12.5255,1,0,u Piráta
+50.1214,17.3581,1,0,Autokempink Dolina
+50.1195,16.7993,1,52,Sportovní areál Dolní Morava
+50.1186,16.2288,1,0,Kostelec
+50.1179,12.4075,1,0,Retro-Camp Tršnice
+50.1172,14.4272,1,4,Camp Herzog
+50.1172,14.4319,0,0,Camp Dana
+50.1171,14.4247,1,0,Camp Sokol Troja
+50.1171,14.4275,1,0,Camp Fremunt
+50.1171,14.4287,1,0,Autocamp Petrakova
+50.1171,14.4289,1,0,Autocamp Hajek
+50.1169,14.4278,1,113,Autocamp Trojská
+50.1158,16.2157,1,197,Autokemp Orlice
+50.1138,14.4260,1,53,River Camping Prague
+50.1137,14.4241,1,60,HG Sport, s.r.o.
+50.1128,12.4006,1,0,Tršnice
+50.1114,12.3364,1,245,Camping Amerika
+50.1097,13.2904,1,125,Osada Šárka
+50.1080,13.5108,1,17,Tábor Eldorádo
+50.1029,15.7173,0,192,Marina Kemp Stéblová
+50.0991,15.7138,0,0,
+50.0990,14.3361,1,0,Džbán
+50.0965,15.7159,0,0,
+50.0958,13.7549,1,0,Kemp Tyršovo koupaliště
+50.0931,16.4454,1,0,Taboriste pod stan pro vodaky
+50.0930,13.4988,1,1,Račí hrad
+50.0922,14.4730,1,4,Camp Zizkov
+50.0908,12.2824,1,0,Camping Bříza
+50.0894,13.4775,1,0,
+50.0890,13.4755,1,0,Mesto Jesenice - Provozovna Autokemp
+50.0888,13.5328,1,1,Soseň
+50.0888,14.5839,1,125,Sokol Praha
+50.0883,14.0927,1,0,
+50.0881,15.9738,1,1,Autocamping Hluboký
+50.0879,13.1463,1,0,
+50.0878,16.5632,1,44,U Kapličky
+50.0864,16.4769,1,12,Autocamping Pod Černým lesem
+50.0862,12.3791,0,0,Kemp
+50.0847,12.3237,1,4,Camping Podhoří
+50.0834,12.4686,1,0,Autokemp Rybářská Bašta
+50.0812,12.8252,1,4,
+50.0809,15.6569,1,0,Resort Čochtan, kemp Lázně Bohdaneč
+50.0807,16.5641,1,197,ATC Šlechtův palouk
+50.0807,16.5645,0,197,ATC Šlechtův palouk
+50.0801,16.3569,1,1,Camp Eldorado
+50.0796,16.5568,1,0,Zátiší
+50.0776,16.5610,1,0,Petrův palouk
+50.0753,16.3121,1,0,Kemp Western Vochtánka
+50.0721,12.4740,1,1,Camping Baldi
+50.0664,14.3463,1,0,
+50.0663,12.4302,1,252,Autokemp Dřenice
+50.0620,16.7850,1,0,Letní dětský tábor Na Dračí Skále
+50.0616,14.4140,1,125,Caravan Park Yacht Club Císarská Louka
+50.0604,14.8478,1,0,
+50.0600,13.3167,1,0,Plot
+50.0599,14.8480,1,0,Podviňák
+50.0580,16.7727,1,0,Dětský tábor
+50.0555,15.5339,1,0,Autocamp Semín
+50.0553,14.4133,1,108,Praguecamp
+50.0543,15.5867,1,0,Autokemp Buňkov
+50.0541,12.4484,1,0,Kemp Stebnice
+50.0528,15.2531,1,6,
+50.0509,12.4113,1,0,Vaclav
+50.0482,15.6231,1,4,Oaza
+50.0479,15.6117,1,20,Naháč
+50.0479,15.6155,1,20,U Třpytky
+50.0469,15.7777,1,0,Autokemp Cihelna Pardubice
+50.0465,15.7790,1,1,
+50.0461,13.8912,1,0,Dětský tábor
+50.0448,13.9122,1,0,Kemp Riviera
+50.0445,15.6191,1,4,Marin klub
+50.0439,14.2842,1,5,Familiy Camp Drusus
+50.0403,13.8758,1,4,U Kolečka
+50.0359,15.3484,1,0,Marina Týnec
+50.0355,15.3464,1,5,
+50.0324,14.4036,0,4,Intercamp Kotva
+50.0293,13.8661,1,28,Tábořiště mezi mosty
+50.0275,17.0371,1,0,Mlýn
+50.0267,13.9192,1,44,Tábořiště U Jezu
+50.0201,13.8346,1,125,Kemp Branov
+50.0192,14.3565,1,253,Camp Slivenec
+50.0191,17.2926,1,0,Tábořiště Karlov
+50.0186,13.8588,1,52,Višňová U Přívozu
+50.0175,13.8524,1,52,Kemp Višňová I
+50.0173,13.8585,1,52,Kemp Višňová Hájek
+50.0168,13.8551,1,52,Kemp Višňová II
+50.0124,14.5121,1,0,Prager
+50.0121,16.5075,1,0,LTD Ráj
+50.0114,14.1506,1,0,Valek
+50.0107,14.1504,0,69,
+50.0055,13.5546,2,4,Camp Tišina
+50.0051,13.9723,1,30,Tábořiště
+50.0004,16.8957,1,52,Kemp Aloisov
+49.9985,13.6389,1,1,Machův Mlýn
+49.9961,15.5244,1,5,U Žabáka
+49.9920,13.5860,1,0,
+49.9857,14.0699,0,0,Autokemp Plešivec
+49.9854,16.4065,1,4,Cakle
+49.9831,13.4708,1,0,Sport-kemp
+49.9814,14.7802,1,0,
+49.9763,14.8270,0,0,
+49.9720,13.7661,1,0,Kemp Ahoj
+49.9701,16.7509,0,0,Štíty
+49.9698,14.0745,0,0,Autocamp Na Hrázi
+49.9690,14.0755,1,0,Autocamp Na Hrázi
+49.9689,13.6969,1,0,Liteň
+49.9667,13.7484,1,0,Tábořiště Šlovice
+49.9653,17.0324,1,0,Autokemping Krásné
+49.9643,15.3031,1,1,Autocamp Transit
+49.9619,13.7001,1,29,Pohoda
+49.9597,13.6928,1,5,U Varských
+49.9588,13.6963,1,0,Pod Mostem
+49.9587,12.8507,1,0,Betlem
+49.9553,17.9001,0,0,Ubytovna a camp Slunecnice
+49.9549,12.7030,0,68,TJ Lokomotiva
+49.9545,15.2602,1,4,Barbora Kemp
+49.9525,12.6685,1,0,Camping La Provence
+49.9514,14.4750,1,0,Oase
+49.9505,14.4747,1,0,
+49.9503,13.9579,2,0,
+49.9445,13.6140,1,60,U Mloka
+49.9442,12.7272,1,4,Kemp Stanowitz
+49.9413,13.3746,1,0,Rekreační středisko Máj
+49.9411,12.6914,1,0,
+49.9394,13.6232,1,0,U Potůčků
+49.9394,14.1326,1,4,Camp Srbsko
+49.9364,15.6481,1,69,Autokempink Konopáč
+49.9337,14.1712,1,0,Autokemp Karlštejn
+49.9327,14.3725,1,124,Matyáš
+49.9324,14.3723,0,0,
+49.9304,14.3726,1,4,Lávka Park Skochovice
+49.9303,14.3726,1,0,
+49.9241,13.5785,1,0,Na Rybárně
+49.9239,14.2733,1,0,
+49.9226,15.2430,1,4,Autokemp Malešov
+49.9214,14.2117,0,0,
+49.9209,14.2103,1,0,Autocamp Ostrov - Zadní Třebáň
+49.9208,16.5801,1,0,Lanwood - rekreační centrum
+49.9179,16.5878,1,0,Auotokemp Knoflík
+49.9176,14.2307,1,1,Kemp Řevnice
+49.9160,12.7764,2,0,
+49.9121,13.7346,1,0,Tábor Lhotka
+49.9117,13.5318,0,0,
+49.9106,13.5331,1,0,Kobylka
+49.9075,16.0252,0,69,Camping Na Venkově
+49.9055,17.5775,1,36,Minikemp Harta
+49.9051,17.5650,1,4,VEŘEJNÉ TÁBOŘIŠTĚ LESKOVEC NAD MORAVICÍ
+49.9012,13.9637,0,2,
+49.9003,16.9281,1,0,Pískáč Postřelmov
+49.8973,17.5138,1,0,
+49.8969,18.1693,1,52,Camping Hlucin
+49.8947,13.5884,1,0,Skautský tábor
+49.8939,18.3142,1,1,Sdružení naturistů Ostrava
+49.8922,14.3597,2,0,
+49.8914,14.2356,2,0,převis Babka
+49.8908,15.2104,1,5,
+49.8908,18.1447,1,0,KEMP SILVERADO
+49.8873,12.9711,1,0,La Rocca
+49.8869,14.2261,2,0,tábořiště
+49.8843,14.2353,1,0,
+49.8843,14.7446,1,0,Kemp u BOŘKA
+49.8836,14.8214,1,0,Vaníček
+49.8830,14.8200,1,0,Klub Lávka Chocerady
+49.8818,14.7289,1,0,Vodacké tábořiště
+49.8810,14.9065,1,0,Sázavský ostrov
+49.8809,14.9084,0,0,
+49.8806,14.7298,1,0,
+49.8797,14.2389,1,0,Světluška
+49.8778,14.9001,1,0,Pod Vrbou
+49.8775,12.8107,2,29,Tábořiště na Kosím potoce
+49.8774,13.5675,0,241,Stellplatz Němčovice
+49.8771,14.4246,1,0,Kemp Pikovice
+49.8728,12.9839,1,1,
+49.8727,14.8822,1,124,U hrocha
+49.8709,14.5323,1,0,NA KANADĚ
+49.8703,14.5336,1,0,Sekwoj
+49.8700,14.8037,1,0,Ostende
+49.8680,16.3234,1,252,Autokemp Primátor
+49.8678,15.6222,1,0,Autokemp Kraskov
+49.8677,15.6210,1,0,
+49.8671,14.1838,2,2,Carcaio
+49.8666,18.2630,0,5,Camp Landek Park
+49.8666,18.2635,1,52,Camp Landek Park
+49.8641,14.1822,2,2,Bílá skála
+49.8617,14.1815,2,2,Vrahův kemp
+49.8608,18.0305,1,0,Letní tábor
+49.8599,14.1712,2,2,Casablanca
+49.8578,13.5224,1,0,Planá
+49.8567,14.7012,0,64,
+49.8531,14.5909,1,0,
+49.8513,13.0159,2,8,
+49.8509,14.5921,1,0,
+49.8507,12.8429,1,0,Tábor Kořen
+49.8491,14.9488,1,0,
+49.8455,14.1865,2,2,Lesná
+49.8450,14.9490,1,0,
+49.8436,14.1891,2,2,Na Mechu
+49.8436,17.8836,1,68,Kemp Kajlovec
+49.8428,15.6476,1,4,AK Seč Pláž, recepce
+49.8416,15.6466,1,1,Autokemp Seč Pláž
+49.8415,15.6462,0,65,
+49.8395,16.5591,1,0,
+49.8392,12.8387,2,2,
+49.8392,15.6633,1,0,Autokemp U Letadla - recepce
+49.8384,15.6621,1,1,U Letadla
+49.8365,13.7094,1,0,Letní stanový tábor Lhota pod Radčem
+49.8347,15.6693,1,1,Dětský tábor Jiskra
+49.8340,14.1740,2,2,New Michilimackinac
+49.8322,14.5951,1,60,Vodácké tábořiště
+49.8315,14.1758,2,2,Zlaté dno
+49.8310,16.9226,1,0,Tábořiště Tydra
+49.8307,14.1994,2,2,Swamp
+49.8283,14.2024,2,2,Starý smrk
+49.8270,14.1824,2,2,Vlachovka
+49.8259,17.9977,1,0,Letní tábor
+49.8219,14.9311,1,0,
+49.8218,13.5275,1,0,U Přívozu
+49.8207,12.7538,1,4,Camping Karolina
+49.8197,15.6542,1,20,Yachtclub Pardubice
+49.8169,15.3559,1,0,Kemp Zbýšov
+49.8158,16.1411,2,0,Zahrádky
+49.8157,16.1403,2,2,Srub na Volnosti
+49.8142,13.5271,1,0,Nadryby Valentovský mlýn
+49.8141,14.9363,1,4,Tábořiště u Karla
+49.8106,17.7551,1,0,Autocamp Podhradí
+49.8099,14.4265,1,0,Camp Rabyne
+49.8041,16.9397,1,0,Vila Háj
+49.8030,16.4670,1,5,Kemp Opatovec
+49.8022,14.4231,1,0,Autokemp Slapy Skalice
+49.8007,17.0400,1,0,
+49.7985,13.4747,1,16,U Dolanského mostu
+49.7980,14.0642,2,8,Seník u pramene Brdlavky
+49.7974,14.4205,1,205,Autocamp Ždáň
+49.7953,13.1375,1,253,Autokemp Radost
+49.7952,13.1360,1,253,Camping Terasy
+49.7949,12.7366,2,92,
+49.7943,13.1380,1,0,Camp Kosatka
+49.7933,12.8815,1,1,bezKempu - Selanka
+49.7930,14.9815,1,4,Tábořiště Vranice (YMCA)
+49.7916,13.1690,1,4,Transkemp Hracholusky
+49.7910,13.6499,1,5,Autokemp Veselý Habr
+49.7909,17.6359,1,0,Autokemp Budišov n.B.
+49.7903,14.9542,1,0,Vodácké tábořiště
+49.7902,13.1613,0,0,
+49.7895,13.7678,1,0,Svatý Štěpán
+49.7882,13.6454,1,0,Intercamp Habr
+49.7856,15.0205,1,0,
+49.7816,16.9552,1,4,
+49.7793,13.4091,1,0,
+49.7778,15.0321,1,0,Pod mostem
+49.7776,13.3923,1,124,Ostende
+49.7759,15.0305,1,49,U kouzelníka
+49.7749,12.6591,2,30,
+49.7740,16.0259,1,37,Camp Krouna
+49.7699,12.9158,2,0,
+49.7652,13.0575,0,0,
+49.7618,13.9981,2,0,Anamo
+49.7618,15.8027,1,5,U Jouzy
+49.7590,14.4241,0,0,Stará Živohošť
+49.7556,16.9749,1,0,Vodácké tábořiště Tydra
+49.7544,14.2065,1,0,
+49.7534,13.5112,1,117,Diana Autokemp Ejpovice
+49.7532,14.4159,1,4,Tábořiště Nová Živohošť
+49.7517,18.5000,1,0,Kemp Rostislav Rypien
+49.7512,16.4656,0,66,
+49.7507,14.4204,1,0,rekreační zařízení Komár
+49.7477,17.3058,1,5,Autokemp Šternberk
+49.7441,16.1558,1,0,
+49.7385,15.1286,1,113,Kemp Horka II
+49.7382,12.4958,2,0,Rendezvous
+49.7382,15.1303,0,0,Kemp Horka II
+49.7381,14.3596,1,0,
+49.7379,14.3590,1,0,RS Častoboř
+49.7373,14.3600,1,0,RS STROS
+49.7353,14.3607,1,0,RS Tatran
+49.7317,13.8437,2,0,
+49.7302,13.0484,1,5,Bauernhof U Štěpána
+49.7268,15.1725,1,0,RS Avia Vlastějovice
+49.7266,18.4558,2,0,Zdeněk Hrabec
+49.7252,14.3506,1,0,Oboz
+49.7230,18.4493,1,1,Kemp Lučina
+49.7214,18.4700,1,4,Kemp Domaslavice
+49.7212,12.4494,2,14,Nocoviště Stoupa
+49.7210,17.7288,1,0,Spálovský mlýn
+49.7210,18.4727,1,0,
+49.7208,12.9988,2,78,Tábořiště u Pekelského mlýnu
+49.7206,15.1808,1,13,MEXICANA
+49.7199,15.1953,1,0,Kovací Hamr
+49.7194,17.7329,1,0,u Maria skály
+49.7179,13.8012,2,8,Luxusní seník
+49.7177,14.3305,1,252,Kemp Cholín
+49.7176,12.6861,2,6,Pláž Labuť
+49.7156,13.3569,0,194,
+49.7117,16.1694,2,1,Lucký Vrch
+49.7099,13.8027,2,8,
+49.7089,15.2123,1,0,
+49.7063,13.8754,1,0,Bivak
+49.7056,12.5023,2,29,
+49.7049,13.7920,2,6,Broková střelnice
+49.7045,12.8695,2,72,
+49.7042,17.0684,1,252,Kemp IN LIFE Litovel
+49.7031,12.8867,1,5,Tábořiště Výrov
+49.7023,13.8727,2,8,
+49.6914,17.8375,0,128,Stellplatz
+49.6881,15.3090,1,0,Sluneční zátoka
+49.6850,15.3779,1,0,kemp Žebrakov
+49.6834,15.2983,1,0,Letní dětský tábor Zlatá zátoka
+49.6789,13.9679,1,0,Dětský areál Pepa
+49.6780,13.8278,2,0,Seník pod Březovým vrchem
+49.6773,15.8459,1,5,Moře u rybníka Řeka
+49.6762,14.2914,1,4,Chatky Zrůbek
+49.6754,14.0057,0,0,Minicamp
+49.6748,13.7659,2,0,Seník Zadní Záběhlá
+49.6715,15.3165,1,124,Stvořidla
+49.6713,17.1756,1,0,Hynkov
+49.6702,17.1371,1,0,
+49.6688,15.8578,1,0,Rekreační středisko Štíří důl
+49.6671,16.0873,1,0,
+49.6670,13.8102,2,0,Seníky Na Rovinách
+49.6643,18.3127,0,69,Autokemp Olešná
+49.6641,14.2573,1,0,Autokemp Roviště
+49.6624,18.3067,0,65,Chatová osada Olešná
+49.6536,13.7772,2,8,Seník U Studánky
+49.6494,13.7410,2,0,Seník U Kamenné hradby
+49.6491,18.3836,0,69,Baška
+49.6451,12.7790,1,5,Stellplatz Čertův mlýn
+49.6442,14.5444,1,0,FKK Camping v Klokocove
+49.6425,17.2087,1,0,Vodácký kemp
+49.6402,15.0203,2,0,Valcha
+49.6400,13.7392,2,0,U Břízkovce
+49.6378,14.6312,0,64,
+49.6372,18.1510,0,68,Autocamp RICCO
+49.6356,12.5696,2,2,Seník Diana
+49.6356,16.7107,1,0,Tělovýchovná jednota Jevíčko, z.s.
+49.6354,12.6843,1,61,Tábořiště Včelnice
+49.6349,16.3953,1,0,Rekreační středisko Svojanov
+49.6345,12.7555,1,0,Rekreacni stredisko Sycherak
+49.6338,13.7793,2,0,
+49.6326,15.9090,1,60,Velké Dářko
+49.6323,13.7347,2,0,Seník na Kuřkovské mýti
+49.6318,15.9064,1,0,Kemp pod hrází
+49.6309,12.7604,1,4,Sycherák
+49.6248,13.8439,1,0,
+49.6245,13.8139,1,0,Koukalka
+49.6189,17.3188,0,1,STPL Olomouc
+49.6182,12.8557,2,0,U Vidic
+49.6182,16.0508,1,0,Tábořiště Medlov
+49.6155,13.7935,1,0,Kemp Brdy Věšín
+49.6130,13.5526,2,2,Pod Frňákovníkem
+49.6104,13.8865,0,197,Camp Dlouhá Míle
+49.6083,16.0418,1,0,Autokemp Sykovec
+49.6079,17.2435,0,253,Krásná Morava
+49.6070,13.9903,2,0,Džbánek
+49.6033,18.5171,0,192,Caravan Club FM - tábořiště Morávka
+49.6028,18.5138,0,69,Camp Pod kaštany
+49.6014,14.1881,0,0,Kemp Popelíky
+49.6001,18.3647,0,69,Autokemp Beskydy
+49.5940,18.0949,1,0,Rekreační středisko U Kateřiny
+49.5913,15.9201,1,0,Autokempink Pilák
+49.5868,15.9281,0,0,Autokemp Pilák
+49.5863,14.1578,1,0,Tábořiště Lavičky, s.r.o.
+49.5852,18.5318,1,0,Rekreacni areal Moravka
+49.5819,14.6804,1,0,Táborová osada Miličín
+49.5809,14.1716,2,4,Kemp Trhovky
+49.5768,13.6997,1,0,Tábor Nové Mitrovice
+49.5655,13.7777,2,0,
+49.5566,17.4814,2,85,Plocha pro stanování, kempování a bivakování
+49.5556,18.7347,1,0,
+49.5543,15.8776,1,5,kemp Koupaliště Sázava
+49.5524,18.2032,0,197,Autokemp Frenštát p. R.
+49.5501,14.0933,1,0,
+49.5497,15.4334,1,0,Autokemp Kachlička
+49.5442,16.2052,1,20,Rekreační středisko Domanínský rybník
+49.5442,16.2930,0,0,Autokemp na kopci
+49.5441,16.2950,1,4,Na kopci
+49.5417,17.7432,1,4,Autocamping
+49.5412,14.5026,1,0,Kemp Kroužky nad Moníncem
+49.5365,18.2358,0,0,Liščí mlýn
+49.5346,16.1404,1,0,
+49.5330,14.1909,1,0,Tvrz Holesice
+49.5323,18.0690,1,0,Autocamp Mořkov
+49.5295,14.1728,1,0,kemp Radava
+49.5295,18.6393,1,0,tábořiště Salajka
+49.5261,18.3229,1,0,Opuštěný Tábor Mír
+49.5246,14.1607,1,0,Kemp Velký výr
+49.5218,13.4465,1,0,Středisko Letiny
+49.5201,18.2271,0,0,Stellplatz Pustevny
+49.5162,14.0189,1,52,Camping Pliskovice
+49.5154,17.6280,2,0,
+49.5110,18.6963,1,0,
+49.5067,12.9070,1,0,Delta Podhájí autokemp
+49.4860,13.5346,1,0,Kemp Nový rybník
+49.4857,13.5323,0,0,Nový Rybník
+49.4853,16.7519,0,0,
+49.4849,16.7518,1,0,
+49.4839,16.1427,1,0,MARACAIBO
+49.4824,16.7559,0,0,autocamp Suchý
+49.4808,17.5174,1,0,Resort Radslavice
+49.4771,16.1701,1,0,Srubová osada
+49.4766,16.1696,1,0,Kemp II
+49.4765,16.1671,1,0,Kemp I
+49.4752,16.1668,1,0,Chatky Tee-Pee
+49.4750,16.1671,1,0,Dětský tábor
+49.4687,18.5153,1,0,
+49.4679,17.0416,1,0,Autokemp Přehrada
+49.4676,14.3638,1,108,kemp Vášův mlýn
+49.4675,16.4205,1,0,Dětský tábor Brumov
+49.4672,18.1628,1,0,Camping Rožnov
+49.4653,14.1070,1,0,Jurtcamp
+49.4646,18.1617,1,0,
+49.4611,17.0117,1,0,Camping Žralok
+49.4469,15.6007,0,0,ATC Pávov
+49.4461,16.1424,1,0,Kemp Moravec
+49.4426,18.2639,1,0,Kemp pod Pustevnami
+49.4423,15.5926,1,0,
+49.4382,18.2645,1,0,Areál Zavadilka
+49.4374,14.1292,1,132,Kemp Vážka
+49.4347,14.6663,1,0,Malý Jordán
+49.4331,13.9164,1,0,
+49.4315,13.6880,1,0,
+49.4307,14.0830,1,0,LDT Smetanova Lhota
+49.4296,14.1975,1,4,Zvíkov Village Kemp
+49.4280,18.2252,1,52,Kemp Solanec
+49.4250,14.2039,1,0,Kemp Ivanek
+49.4228,16.7355,1,0,Relaxa
+49.4214,18.0324,1,0,Dolinky Tábořiště
+49.4209,18.3133,1,0,Kemp Horni Becva
+49.4203,14.1939,1,0,Kemp Štědronín
+49.4198,15.3620,1,0,Kemp Vyskytná
+49.4194,16.3692,1,124,Rekreační středisko Prudká
+49.4176,18.0172,1,0,Kemp Ranč Bystřička
+49.4163,13.1252,1,0,Úžlebec
+49.4128,16.8081,0,68,Baldovec
+49.4126,14.6472,1,0,
+49.4125,16.8079,1,1,ATC Baldovec
+49.4111,18.1124,1,0,Turistická základna Mraveniště
+49.4088,13.8164,1,0,Tábor Vrbno, z. ú.
+49.4087,14.6296,1,0,
+49.4033,13.0567,1,188,Autokemp Hájovna Kdyně
+49.4023,13.2665,1,0,Autocamping Klatovy
+49.4019,12.8554,1,229,Autokemp Babylon
+49.3995,13.8379,1,0,Chatová osada Lažánky
+49.3938,17.6256,2,4,Táborová základna TOM Pawnee
+49.3876,14.5597,1,0,Rekreační areál Pension Pionýrák Bartoň
+49.3861,14.5577,1,0,Základna Bečice
+49.3835,14.5416,1,0,
+49.3831,13.8605,1,0,skautské tábořiště
+49.3811,14.5366,1,0,
+49.3779,13.8661,1,0,skautské tábořiště
+49.3765,17.6967,1,0,Tábořiště Svatý Hostýn
+49.3729,14.6843,1,0,Tábořiště Soukeník
+49.3727,16.1029,1,0,Rekreační středisko DRAK Křižanov
+49.3715,18.3075,1,0,Areal Leskova
+49.3662,18.3150,1,4,Kemp Machůzky
+49.3635,13.8648,1,0,Kvítek
+49.3606,15.7008,1,0,LDT Radost
+49.3596,13.4964,1,0,relax areal
+49.3523,17.9548,1,4,Bike fishing camp Semetin
+49.3501,13.9720,1,52,Kemp Luhy
+49.3495,13.9669,1,52,ATC Milavy
+49.3490,13.9695,1,52,Autokemp Milavy Čapková
+49.3476,14.5133,1,117,Camping Na Staré Papírnĕ
+49.3374,17.6944,1,0,
+49.3368,16.7654,1,0,Tyršova Osada
+49.3326,16.7629,1,252,Camp Olšovec Jedovnice
+49.3250,13.4914,0,0,Valcha
+49.3226,17.7936,1,0,Patriot Camp Držková
+49.3188,13.6981,1,4,kemp Rosenauerův Mlýn
+49.3087,16.0311,1,0,RS Nesměř
+49.3053,14.4921,1,0,Říhovky
+49.3033,18.0793,1,0,U Splavu
+49.3019,16.4150,1,0,Areál Šárka
+49.3013,14.7057,1,0,Autocamp Pohoda
+49.3008,14.7116,1,0,Dětský tábor Orion
+49.2975,16.8477,1,0,
+49.2970,13.7543,1,0,Kemp Hoštice
+49.2956,13.3210,1,0,Eurocamp Běšiny
+49.2952,14.3332,1,69,Tábořiště Atos
+49.2931,16.7514,1,1,Kemp Křtiny
+49.2929,15.0613,1,0,
+49.2884,17.4128,1,0,Loděnice VM Hradisko
+49.2882,16.4553,1,1,Camp Oása Chudčice
+49.2874,13.4605,1,0,
+49.2855,14.3367,1,0,Rekreační zařízení
+49.2854,13.1451,1,69,Autokemp Nýrsko
+49.2795,14.6105,1,0,kemp
+49.2772,14.1186,1,0,Na Soutoku
+49.2763,16.4526,1,0,Camping Hana
+49.2744,16.8206,2,0,T.O Virginia
+49.2723,13.8260,1,0,
+49.2720,13.8279,1,0,Otavský ráj - kemp Katovice
+49.2682,17.8415,0,0,
+49.2677,13.5996,1,0,Tábořiště Čepice
+49.2672,17.8401,1,0,Kemp Desna
+49.2657,13.9981,1,0,Kemp u Jezu
+49.2652,13.9969,1,0,kemp Otava
+49.2631,16.4620,1,0,
+49.2628,13.9453,1,0,vodácký kemp Slaník
+49.2608,15.9415,1,0,Tábor u Malého Boru
+49.2569,13.8867,1,125,Autokemp Podskalí
+49.2568,13.5668,1,0,Dobršín
+49.2568,16.4766,0,1,Obora
+49.2548,14.4206,1,0,Prima
+49.2548,14.4206,1,12,Camping Koloděje
+49.2537,15.3051,1,125,Chadimův mlýn
+49.2525,14.7135,1,0,
+49.2471,14.3259,1,0,Rekreační středisko Nová Louka
+49.2458,13.5451,1,0,Kemp Sušice
+49.2441,15.2044,1,45,Panistávka
+49.2354,14.3907,1,0,
+49.2347,14.3910,0,0,
+49.2310,14.7191,1,124,Kravánky
+49.2292,14.7201,1,0,Kemp Fousek
+49.2291,15.3831,1,1,Chatová osada SK Telč
+49.2291,16.5066,0,0,
+49.2287,15.3850,1,125,Camp Velkopařezitý
+49.2258,18.0754,1,5,veřejné tábořiště Pulčín
+49.2224,13.5153,1,117,Chatová Osada Luh
+49.2195,17.2893,1,0,Grunt Galatík
+49.2191,13.4354,0,0,Jitka Rudová - autokemp - Biofarma Vojetice
+49.2167,15.8594,1,117,Kemp Poušov
+49.2134,13.6230,1,0,ubytování
+49.2104,16.4084,1,0,Kemp Oáza
+49.2096,15.3714,1,0,Veřejné tábořiště Lhotka
+49.2094,15.6558,1,0,Vidlák
+49.2081,15.3846,1,108,Penzion & camp Javořice
+49.2068,16.4161,1,0,Alpa
+49.2024,15.3719,1,1,
+49.1948,15.4485,1,52,U Roštěnky
+49.1933,16.4486,1,0,
+49.1904,14.4480,1,0,Autokemp
+49.1902,14.2204,1,0,U Šerifa
+49.1883,14.7020,1,0,Tábořiště Ostrov
+49.1863,14.2292,2,0,Camp Lišák
+49.1846,16.0392,1,60,Autokemp Borovinka
+49.1827,13.4947,1,125,Annín Tree Park Camp
+49.1824,13.4971,1,0,Autokemp Annín 2
+49.1821,18.0418,1,0,
+49.1808,13.4993,1,4,Autokempink Nové Městečko
+49.1799,16.5881,0,193,Stellplatz Brno
+49.1764,13.5045,1,4,Autocamping Annín 1
+49.1756,13.5056,0,0,
+49.1742,16.1625,2,0,Zlatá podkova
+49.1707,14.7323,1,0,Kemp Krkavec
+49.1698,16.1665,2,0,Údolí Klondike
+49.1698,16.9499,1,2,
+49.1676,16.1721,2,0,
+49.1625,16.0851,1,0,Wilsonka
+49.1585,16.2351,2,0,
+49.1577,17.5119,1,4,rekreační středisko Pahrbek
+49.1575,14.7670,1,0,Tábořiště Hamr
+49.1562,16.1666,2,0,
+49.1549,13.5124,1,4,ATC Radešov
+49.1524,13.5127,1,0,Kemp Yukon
+49.1490,15.0652,1,0,Autocamp Jindřiš
+49.1490,15.2075,1,0,Autokemp Komorník
+49.1489,15.0658,1,0,
+49.1480,16.2421,2,0,
+49.1473,14.1275,1,4,Pražák
+49.1472,14.1270,0,0,Pražák
+49.1470,14.7159,0,1,
+49.1461,14.7175,1,252,Měruše
+49.1442,15.1250,1,121,U Kapličky
+49.1433,13.2471,1,188,Autocamp Železná Ruda
+49.1420,14.8026,1,0,Letní tábor Karštejn
+49.1416,13.5124,1,124,Klášterský Mlýn
+49.1413,15.1168,1,124,Chatový tábor Malý Ratmírov
+49.1400,17.2904,1,112,Táborová Základna Pod Širokým Dubem
+49.1386,14.4736,0,0,Camping Kostelec
+49.1381,13.7040,1,0,Autokemp Rohanov
+49.1350,18.0451,1,0,Rekreační středisko Královec
+49.1347,15.1930,1,124,Autokemp Komorník
+49.1335,17.5056,1,4,Skleníky Spytihněv
+49.1330,15.1927,1,4,
+49.1303,15.3279,1,0,
+49.1269,13.3285,2,6,Hůrka u Prášil
+49.1238,17.7840,1,101,Autocamp Luhačovice
+49.1216,13.4897,1,0,Pavlova Louka
+49.1186,17.3801,1,0,kemp Velehrad
+49.1177,13.6715,1,0,Adolf Žižka - Kemp Úbislav
+49.1164,17.1860,1,4,Autokemp Koryčany
+49.1087,13.3827,1,124,Veřejné tábořiště Prášily
+49.1062,17.1050,1,0,táborová základna Haluzická hájenka
+49.0957,15.2384,0,0,Kemp Zvůle
+49.0955,15.2325,1,0,Chata Zvule
+49.0952,15.2393,1,0,Kemp Zvůle
+49.0944,13.8135,1,0,zámek Skalice
+49.0942,13.7381,1,0,Kemp a penzion Kateřinský mlýn
+49.0896,14.8554,1,0,Baterie
+49.0805,17.3020,1,0,skautský tábor
+49.0797,17.3166,0,0,Kemp Smraďavka
+49.0794,17.3171,1,0,Kemp Smraďavka
+49.0758,15.2614,2,5,
+49.0754,14.0447,1,0,Autokemp Žíchovec
+49.0733,14.4111,1,252,Křivonoska
+49.0679,14.9300,1,52,Autokemp U Skalníků
+49.0644,13.3953,2,6,Poledník
+49.0641,15.2558,1,0,
+49.0636,16.0942,1,0,KEMP Rouchovany
+49.0634,14.7598,1,0,Lužnice
+49.0596,14.8551,1,0,Kemp Mláka
+49.0587,13.7643,1,0,Kemp Vodník
+49.0583,13.5112,0,69,Antýgl
+49.0575,13.5115,1,125,Antýgl
+49.0563,14.6647,1,0,
+49.0461,13.7782,1,60,Hájná hora
+49.0413,15.3606,1,0,
+49.0411,17.8001,1,1,Eurocamping Bojkovice
+49.0375,14.1854,1,117,Autocamp Podroužek
+49.0353,15.1423,0,0,
+49.0351,15.1419,1,0,Osika
+49.0327,14.4013,1,0,Autokemp Hoch
+49.0327,14.4018,1,0,Bezdrev
+49.0322,14.4064,1,0,Bezdrev
+49.0283,16.2459,1,0,kemp Vémyslice
+49.0265,14.0770,1,0,Dětský tábor
+49.0241,13.4909,2,6,Modrava
+49.0240,13.4892,2,16,Nouzové nocoviště
+49.0213,15.2847,1,0,
+49.0146,14.4518,1,125,Kemp České Vrbné
+49.0138,17.4416,1,4,Kemp Slovácký dvůr
+49.0134,15.2513,1,13,Cyklocamp
+49.0053,15.4400,1,68,Letni Den
+48.9931,14.7679,0,125,Autokemp Třeboň
+48.9927,16.1911,1,0,
+48.9923,16.5180,1,4,Splav Cvrčovice
+48.9899,15.9796,1,0,
+48.9851,14.9613,1,52,Autokemp Světlíková Staňkov
+48.9846,14.7765,1,20,Sportcentrum Doubí
+48.9835,14.9715,2,32,TZ Vlčice
+48.9815,14.9585,1,52,Plecháč
+48.9802,14.9578,1,52,Kemp Za humny
+48.9789,14.9588,1,252,Autocamp OASA
+48.9785,14.9562,1,52,Kemp U Tomášků
+48.9755,14.9552,1,0,Autokemp U Kosů
+48.9722,13.6751,1,28,Zahrádky
+48.9718,14.9421,1,0,Autocamp U Čerta
+48.9715,13.6759,0,0,
+48.9713,13.5974,2,6,Bučina, nouzové nocoviště
+48.9700,13.9376,1,21,Sektor 4
+48.9689,13.9374,1,21,Sektor 3
+48.9684,13.9372,1,0,Křišťanovický rybník
+48.9682,13.9365,1,0,
+48.9681,13.9370,1,61,Sektor 1
+48.9680,13.9362,1,61,Sektor 2
+48.9678,14.4603,0,128,Camping Motel
+48.9658,14.9381,1,0,kemp Březák
+48.9653,14.8661,1,0,Kemp Majdalena
+48.9652,14.9465,1,0,Chatový areál Atlas
+48.9641,14.9376,1,125,Camping Sever
+48.9612,16.1348,1,0,Přehrada
+48.9609,14.9495,1,0,kemp Kapřík
+48.9607,14.9485,1,0,kemp Veronika
+48.9599,14.9421,1,0,kemp Hejtman - jih
+48.9591,17.8764,0,0,Camp Starý Hrozenkov
+48.9589,13.8268,1,4,Camp Idina pila
+48.9588,17.8856,0,0,Kemp Starý Hrozenkov
+48.9579,13.9400,1,0,Blanický Mlýn
+48.9558,17.5544,1,0,Babí Hora
+48.9556,13.7523,1,125,TJ Vltava
+48.9552,13.7530,0,217,TJ Vltava
+48.9545,14.8777,1,0,Chatky na jihu
+48.9542,17.3738,1,4,Kemp Baťův kanál
+48.9541,14.8788,1,0,Kosky
+48.9474,13.7864,1,1,Kemp Pod Boubínem
+48.9467,16.7338,1,0,Camp & Chatky Formanka
+48.9397,15.7223,1,0,Camp Bítov
+48.9342,17.1050,1,0,Kemp Josef
+48.9280,16.1061,0,0,
+48.9267,13.7912,1,0,Lenora
+48.9256,15.9387,1,0,ATC Mexico
+48.9237,15.8215,1,0,
+48.9203,16.0258,1,0,Country
+48.9201,16.0269,1,0,Camping Country
+48.9179,14.4302,1,0,Boršov - Poslední Štace
+48.9139,15.8151,1,53,Camping Vranovská pláž
+48.9128,15.6907,1,0,Rekreační středisko Dřevotvárka
+48.9096,17.3171,1,0,U Veličky
+48.9093,13.7414,1,0,
+48.9089,17.3113,1,124,Autokempink Strážnice
+48.9076,15.8720,1,5,
+48.9066,14.8891,1,0,vodácká základna Suchdol nad Lužnicí
+48.9061,13.8249,2,29,Tábořiště Soumarský Most
+48.9059,16.0606,0,64,
+48.9030,14.8982,1,0,Autocamp U Pískovny
+48.9028,16.6511,0,193,Free Star autokemp
+48.9016,16.5749,0,193,Autokemp Merkur Pasohlávky
+48.9006,13.7114,2,22,Nouzové nocoviště Strážný
+48.9006,14.9375,1,0,U Pavlisů
+48.9006,15.6078,1,132,CampVelo
+48.9001,16.5479,1,0,Yacht Club
+48.8984,16.5670,1,5,Autokemp Merkur Pasohlávky
+48.8968,15.8109,1,4,Camp Drops
+48.8949,14.9173,1,52,Camp Paris
+48.8925,14.7675,1,0,Sever
+48.8913,14.3603,1,4,Dívčí kámen
+48.8912,14.8886,1,0,Kemp Tušť
+48.8872,16.6553,1,52,Autokemp U Vody
+48.8870,14.4378,1,68,Autokemp Štilec
+48.8867,14.4350,1,4,
+48.8864,14.3653,1,0,U Kelta
+48.8821,14.6211,1,0,Dětský tábor
+48.8798,16.5368,1,0,AutoKemp Erika
+48.8796,16.5386,1,253,Autokemp Adéla
+48.8796,16.6779,1,1,Kemp YachtClub Dyje
+48.8787,14.9665,1,0,Turistická základna Tokániště
+48.8783,15.8734,1,5,Kemp u Švestků
+48.8737,16.7254,1,1,Kemp Mars
+48.8727,17.6195,1,0,
+48.8708,16.7267,1,53,Unicamp
+48.8704,14.4949,1,77,Tábořiště Hamr
+48.8607,17.3846,1,0,Autokemp Lučina
+48.8599,14.2137,1,132,Camping Chvalšiny, spol. s r.o.
+48.8569,16.5788,0,201,Stellplatz Pálava
+48.8566,16.7310,1,0,Pálava
+48.8566,16.9096,0,192,Stellplatz Velké Bílovice
+48.8545,16.0406,1,0,vodácký camp Stará Vodárna
+48.8543,14.3725,1,0,Zlatá Koruna
+48.8525,14.3721,1,0,U Kučerů
+48.8406,14.3756,0,0,
+48.8392,14.3753,0,117,Camping Paradijs
+48.8353,16.6409,1,4,tábořiště Klentnice
+48.8344,16.5048,0,0,Kemp Novosedly
+48.8295,13.8008,2,6,Nové údolí
+48.8191,14.2673,0,192,Caravan Camp Petráškův Dvůr
+48.8191,14.3288,1,125,Kemp Krumlov
+48.8162,14.3091,0,193,
+48.8153,14.2850,0,0,
+48.8153,16.7744,1,93,Paliště Nejdek
+48.8151,14.2852,1,0,Camping Fox
+48.8147,16.6338,1,0,Camping Mikulov
+48.8121,16.1721,1,28,Tábořiště Krhovice
+48.8096,16.0095,1,60,Camp Havraníky
+48.8078,16.4947,1,20,Jáňův dvůr
+48.8068,16.8028,1,253,Hippoclub Lednice
+48.8023,16.7887,0,0,
+48.8020,14.5635,1,0,Dětský tábor
+48.8019,16.8010,0,1,
+48.7977,14.3097,0,0,
+48.7973,14.3078,1,45,Kemp Nové Spolí
+48.7939,14.3038,1,125,Kemp Vltavan
+48.7865,14.7709,2,6,nouzové nocoviště
+48.7859,16.8262,1,0,Autokemp Apollo
+48.7856,16.0180,1,1,SK Tatran Šatov, z.s.
+48.7815,14.0916,1,4,
+48.7796,13.8849,2,6,Pod Plešným jezerem
+48.7795,14.8089,2,0,
+48.7753,14.0150,0,1,
+48.7734,14.0156,1,253,U Kukačků
+48.7679,16.2692,1,0,Tábořiště Hrádek
+48.7665,14.7895,1,5,Autocamp Veveří
+48.7606,14.0249,0,117,Caravan Camping Horní Planá
+48.7524,14.5464,1,0,Tábor
+48.7513,14.3221,1,5,Na Pískárně
+48.7506,14.0438,1,4,Jenisov
+48.7500,14.0533,1,45,Karlovy Dvory 2
+48.7488,14.3250,1,5,Kemp Viking
+48.7468,14.1152,1,5,Camping Olšina
+48.7437,16.3802,1,0,Tábořiště Hevlín
+48.7417,14.0865,1,0,
+48.7384,14.1045,1,0,
+48.7378,14.1043,1,13,Autokemp Na terasách
+48.7375,14.5022,1,0,
+48.7373,14.5039,1,0,Koupaliště Kaplice
+48.7369,14.3295,1,5,Kemp Vltava
+48.7343,14.0974,1,5,Camp Jestřábí
+48.7295,14.0884,1,4,Villa Bohemia
+48.7173,16.8624,2,20,Františkův Rybník
+48.7164,14.3432,1,0,U Fíka
+48.7159,14.3443,0,128,Kemp Jednička
+48.7141,14.3437,0,0,
+48.7128,14.3435,1,1,Kanak - kemp Branná
+48.6757,14.1659,1,0,Camp Vřesná
+48.6613,14.3663,1,0,U Nojdy
+48.6573,14.1693,0,0,
+48.6559,14.1702,1,252,Frymburk
+48.6546,14.1706,1,4,
+48.6537,14.3638,1,1,Minikemp Rožmberk
+48.6385,14.2243,0,237,Camping Panorama
+48.6384,14.2101,1,245,Camping Lipno Modřín
+48.6344,14.5701,1,0,Rodinná farma
+48.6297,14.3712,0,0,Autokemp U Tygra
+48.6291,14.3699,1,0,
+48.6244,14.3054,1,5,Kemp Pod Hrází
