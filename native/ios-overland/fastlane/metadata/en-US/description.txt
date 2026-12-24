@@ -17,7 +17,7 @@ PLANNING
 My vehicle (400+ real 4x4s with low range: geometry, climb angle, side slope and water crossing, approximate values marked), payload and GVM, fuel range, water, battery, fridge and solar, pre-trip walk-round, Point of No Return, trip plan to leave with someone at home, garage and maintenance, trip diary.
 
 MAP AND CONVOY
-A to B routes, offline maps you download by area, with trails, contours, water, fuel, dump stations and workshops. Camper stops and campsites across Europe that open in your maps app. "Is this a good tent spot?" check for slope, water and wind. Your position, waypoints, GPX routes and off-route warning, live convoy with end-to-end encrypted positions and messages.
+A to B routes, offline maps you download by area, with trails, contours, water, fuel, dump stations and workshops. Camper stops and campsites across Europe (65,000 places) that open in your maps app. "Is this a good tent spot?" check for slope, water and wind. Your position, waypoints, GPX routes and off-route warning, live convoy with end-to-end encrypted positions and messages.
 
 WEATHER
 Forecast for up to 6 places, saved on the phone: wind, humidity, temperature and pressure. The barometer keeps a record while the app is open and tells you if the weather is changing.

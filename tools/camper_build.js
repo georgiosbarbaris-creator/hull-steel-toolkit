@@ -23,7 +23,7 @@ for (const f of fs.readdirSync(IN).filter(f => /^[A-Z]{2}\.tsv$/.test(f)).sort()
     if (/^no$/i.test(o.fee)) fl |= 2; else if (yes(o.fee)) fl |= 1;
     if (yes(o.tents)) fl |= 4; if (yes(o.drinking_water)) fl |= 8; if (yes(o.toilets)) fl |= 16;
     if (yes(o.shower)) fl |= 32; if (yes(o.power_supply)) fl |= 64; if (yes(o.sanitary_dump_station)) fl |= 128;
-    const n = (o['name:en'] && !/[A-Za-zΑ-Ωα-ωÀ-ž]/.test(o.name) ? o['name:en'] : o.name || o['name:en'] || '').replace(/[\u0000-\u001f<>]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 60);
+    const n = (o['name:en'] && !/[A-Za-zΑ-Ωα-ωÀ-ž]/.test(o.name) ? o['name:en'] : o.name || o['name:en'] || '').replace(/[\u0000-\u001f<>]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 60).replace(/^[^\p{L}\p{N}]+$/u, '');
     // διπλό: ίδιο είδος και όνομα σε ~200 μ. (σημείο + περίγραμμα του ίδιου χώρου)
     const k = kind + '|' + n.toLowerCase() + '|', g = (a, b) => k + Math.round(a * 500) + ',' + Math.round(b * 500); let dup = null;
     for (const da of [-1, 0, 1]) for (const db of [-1, 0, 1]) { const x = seen.get(g(la + da / 500, lo + db / 500)); if (x) dup = x; }

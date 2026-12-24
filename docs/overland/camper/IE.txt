@@ -1,0 +1,396 @@
+55.2934,-7.2668,0,0,
+55.2903,-7.1338,0,0,
+55.2872,-7.1680,0,0,
+55.2761,-7.4290,1,0,Binnion Bay Caravan & Camping Facility
+55.2481,-7.6958,0,0,Eelburn Caravan Park
+55.2333,-7.7946,0,0,
+55.2326,-7.7929,1,0,
+55.2242,-7.7976,1,0,
+55.2240,-7.8147,1,0,
+55.2160,-6.9489,0,0,
+55.2157,-6.9562,0,0,
+55.2093,-7.8196,0,0,The Singing Pub
+55.2079,-7.6276,0,0,Portsalon Camping
+55.2038,-7.6319,0,0,
+55.1912,-7.0462,1,0,Moville Boutique Hostel Campground
+55.1836,-7.6108,0,192,Knockalla Caravan & Camping
+55.1672,-8.0044,1,0,Corcreggan Mill
+55.1660,-7.4831,0,0,
+55.1457,-8.1733,0,130,Maghroarty pier
+55.1384,-7.6714,0,4,Mulroy Bay Resort
+55.1229,-7.1947,0,0,Quigley's Point
+55.1202,-7.9032,0,48,Wild Atlantic Camp
+55.1172,-7.4539,0,0,
+55.0305,-8.2701,1,124,Sleepy Hollow
+54.9788,-8.4976,0,64,Arranmore Holiday Village
+54.9496,-8.3579,0,248,Dungloe Caravan Park
+54.9496,-8.3579,0,0,
+54.8227,-7.5552,1,124,Keeloges campsite
+54.8094,-8.4941,1,5,Tramore Beach Caravan and Camping Park
+54.6356,-8.6469,0,0,
+54.6356,-8.6267,1,52,Derrylahan Hostel
+54.6352,-8.6463,1,1,Sliabh Liag Camping
+54.6219,-8.4528,1,52,Killybegs Holiday Park
+54.5720,-8.2067,0,0,Manor House Park
+54.5654,-8.2117,1,77,Boortree Rossnowlagh Touring & Camping Park
+54.5645,-8.2110,0,0,
+54.5606,-8.2104,0,0,
+54.5548,-8.2055,0,0,
+54.5523,-8.2095,0,0,
+54.4965,-8.1718,1,44,Lakeside Caravan & Camping
+54.3516,-8.6690,2,4,
+54.3076,-8.5705,1,76,Rosses Point Caravan & Camping Park
+54.2852,-8.9630,0,0,Easkey Camping Site
+54.2800,-9.3696,1,30,Healy's Bar
+54.2719,-8.6060,1,0,Strandhill Caravan & Camping Park
+54.2180,-9.9794,1,1,Geraghtys Farmyard Pods
+54.2090,-9.1018,1,32,Atlantic Caravan Park
+54.1665,-8.0624,1,0,
+54.1576,-7.9449,1,0,
+54.1333,-9.1588,1,68,Belleek Park Caravan and Camping
+54.1224,-8.4606,0,0,Common Shore
+54.0821,-9.7305,2,6,Tarsaghaun Cottage
+54.0623,-8.3005,0,0,Lough Arrow Touring Caravan Park
+54.0513,-6.1926,0,129,Carlingford Marina Motorhome Aire Site
+54.0498,-9.6086,2,6,Altnabrocky Shelter
+54.0113,-9.9910,0,73,Lavelle's
+54.0090,-10.0214,1,0,Seal Caves
+54.0042,-9.6203,2,6,Lough Avoher Shelter
+54.0011,-7.4506,1,4,Wildflower Glamping
+53.9990,-9.5746,2,6,North of Bothy
+53.9980,-8.0713,1,0,Drumhierny Woodland Hideaway
+53.9954,-8.0801,0,0,Battlebridge Caravan & Camping Park
+53.9884,-6.2443,0,0,Gyles Quay Caravan and Camping Park
+53.9781,-8.2217,1,0,Lough Keel Scout center
+53.9753,-10.0759,1,5,Keel Camping
+53.9288,-9.9315,0,0,Safe Night Ireland
+53.9071,-9.1822,0,100,Carrowkeel Camping Park
+53.8995,-7.8549,0,1,Lough Rynn Caravan park
+53.8979,-9.7868,1,60,Mulranny Glamping
+53.8758,-9.1702,1,0,Mayo Glamping
+53.8660,-8.6026,0,0,
+53.8496,-9.3123,0,196,Lough Lannagh Holiday Village
+53.8470,-9.3051,0,0,
+53.8312,-7.9197,0,192,Rooskey Caravan Park
+53.8204,-7.1234,1,20,Lough Ramor Caravan & Camping Park
+53.8156,-7.3504,1,0,
+53.8066,-9.5400,1,0,Westport House Camping Site
+53.8062,-9.5376,0,0,Westport House Caravan Site
+53.7992,-9.2154,0,0,Carra Caravan Park
+53.7957,-7.0492,0,53,Lough Ramor Caravan and Camping Park
+53.7891,-6.2419,0,0,
+53.7889,-6.2387,0,0,
+53.7869,-8.9201,0,0,
+53.7740,-9.7739,0,0,
+53.7708,-6.2447,0,0,Port Oriel
+53.7456,-7.1223,0,0,Loughcrew Megalithic Centre Camping & Motorhome Stop
+53.7245,-6.5965,0,0,
+53.7017,-6.2529,0,0,
+53.7011,-6.2473,0,0,Lynch's Caravan Park
+53.6987,-6.2483,0,0,
+53.6702,-7.6884,1,5,Ardagh Camping
+53.6481,-7.3860,0,0,Lough Derravaragh Holiday Park
+53.6053,-9.9032,1,0,Connemara Caravan & Camping Park
+53.6052,-9.9831,0,21,Renvyle Beach Caravan & Camping Park
+53.5825,-7.6595,2,0,
+53.5820,-7.5383,1,0,Harbour Camping
+53.5777,-8.0673,1,4,Gailey Bay Caravan & Camping Park
+53.5689,-6.4609,1,0,
+53.5579,-9.3836,1,0,
+53.5394,-9.2721,1,0,Cong Caravan & Camping Park
+53.5392,-9.2710,1,0,Cong Camping Caravan & Glamping Park
+53.5348,-7.4674,1,0,
+53.5303,-6.0898,0,0,
+53.5259,-6.0867,0,0,North Beach Caravan Park
+53.5236,-10.1338,1,124,Clifden eco Beach Camping & Caravanning Park
+53.5175,-6.1013,0,0,
+53.5083,-6.1238,0,0,Porter's Field
+53.5033,-6.1154,0,0,McGrath's Field
+53.5018,-10.0192,1,253,Clifden Campsite and Caravan Park
+53.5009,-6.1173,0,0,Doyle's Caravan Park
+53.4939,-7.1569,1,4,Cunningham's Pub (The Hideout)
+53.4912,-6.0983,0,0,Lynder's Caravan Park
+53.4801,-6.1236,0,0,Beach View Park
+53.4800,-6.1153,0,0,
+53.4763,-6.1244,0,0,Corballis Caravan Park
+53.4746,-6.1259,0,0,Old Donabate Tennis Club field
+53.4694,-6.1297,0,0,
+53.4651,-7.3746,0,0,Lough Ennell C. & C. Park
+53.4614,-6.2276,0,0,
+53.4486,-7.8914,1,117,Lough Ree East Caravan and Camping
+53.4178,-10.1593,0,0,
+53.3826,-9.9538,1,53,Gurteen Bay Caravan Park
+53.3057,-6.4158,1,4,Camac Valley Tourist Caravan & Camping Park
+53.2595,-9.1057,0,0,Bayview Holiday Park
+53.2580,-9.1035,0,0,O'Hallorans Caravan Park
+53.2566,-9.1054,0,221,Salthill Caravan Park
+53.2556,-9.3052,0,197,
+53.1252,-9.6623,1,4,Aran Islands Camping & Glamping
+53.1238,-9.2846,0,0,Fanore Caravan Park
+53.1038,-7.9039,0,0,Woodland Villas
+53.0994,-7.5057,2,6,
+53.0896,-6.3569,1,0,Wild camping spot (legal)
+53.0872,-8.9462,1,0,Kitty's Camping
+53.0840,-8.2205,0,193,
+53.0688,-6.2217,1,5,Roundwood Caravan & Camping Park
+53.0648,-9.5199,1,4,Rua Camping
+53.0517,-6.2778,1,52,Wicklow Way Camping
+53.0398,-8.7318,1,0,Crann Og Eco Farm
+53.0210,-6.6170,0,73,Moat Farm Camping
+53.0170,-9.4014,1,117,Nagle's Camping & Caravan Park
+53.0166,-9.3812,1,124,Riverside Camping
+53.0166,-9.3780,1,52,Aille River Hostel Campsite
+53.0138,-6.9270,0,0,Forest Farm Caravan and Camping
+53.0126,-6.2948,1,0,Glendalough Glamping
+53.0077,-7.3703,1,0,Laois Caravan & Camping Park
+53.0073,-6.3447,0,1,Stellplatz Glendalough
+52.9977,-6.0672,1,1,Knockrobin Glamping
+52.9742,-6.2171,0,0,Clissmann Horse Caravans
+52.9570,-7.8396,0,65,Streamstown Caravan and Camping Park
+52.9561,-6.0122,0,64,Silver Strand Caravan Park
+52.9522,-6.0157,1,0,Wolohan's Silver Strand
+52.9460,-9.0652,1,1,Corofin Camping
+52.9377,-6.2275,1,0,
+52.9372,-9.4063,0,0,
+52.9359,-9.3421,0,0,
+52.9305,-9.3421,0,0,
+52.9271,-8.4184,1,0,Lakeside Holiday Park
+52.9259,-8.2746,1,0,
+52.9231,-9.3476,0,0,Ocean View Park
+52.9043,-6.0395,0,0,Jack's Hole Beach Resort
+52.9035,-6.1282,0,0,Johnson's Caravan & Camping Park
+52.9006,-6.0530,0,0,
+52.9005,-6.0422,0,0,Potters Point
+52.8943,-6.0589,0,0,Millrace Holiday Park
+52.8931,-6.0596,0,0,Cara Park
+52.8924,-6.0537,0,0,Staunton's Caravan Park
+52.8921,-6.0594,0,0,O'Driscoll's Caravan Site
+52.8906,-6.0608,0,0,
+52.8891,-6.1418,0,5,River Valley Caravan Park
+52.8852,-6.0603,0,0,The Dunes Resort
+52.8808,-6.0818,0,0,Hillview Caravan Park
+52.8772,-6.0738,0,0,Brittas Bay Park
+52.8689,-6.0716,1,0,Ardinary Park
+52.8683,-6.0704,0,0,Ardinary Park
+52.8679,-9.4263,0,0,White Strand
+52.8575,-6.0949,0,0,
+52.8573,-6.2176,0,0,
+52.8567,-9.4024,0,0,
+52.8519,-8.4788,1,0,Killaloe Camping
+52.8516,-9.4267,0,0,
+52.8513,-9.4015,1,69,Eco Camping Glamping
+52.8511,-9.4382,0,0,
+52.8484,-6.5441,1,0,Raven's Rest
+52.8377,-9.4278,0,0,
+52.8144,-9.4604,0,0,
+52.8079,-6.1348,0,0,
+52.8075,-9.4537,0,0,
+52.7661,-6.1536,0,0,
+52.7656,-6.1506,0,0,Gleeson's Holiday Park
+52.7578,-6.1452,0,0,Clogga Caravan Park
+52.7350,-9.5341,1,180,Strand Camping
+52.7285,-9.5265,0,0,
+52.7179,-6.1744,0,0,
+52.7136,-6.1931,0,0,Ahare Park
+52.7132,-6.1693,0,0,
+52.7100,-6.1727,0,0,
+52.7083,-6.1787,0,0,
+52.6817,-9.6424,0,0,
+52.6809,-6.2139,0,0,Warren Park
+52.6803,-6.2992,0,130,
+52.6784,-6.2247,0,0,Prospect Holiday and Leisure Park
+52.6752,-9.6560,0,0,
+52.6743,-9.6472,0,0,
+52.6714,-6.2258,0,0,Tara Meadows Holiday Home Park
+52.6707,-6.2132,0,0,Tara Cove Mobiles
+52.6684,-6.2135,0,0,
+52.6673,-6.2347,0,0,
+52.6637,-6.9853,2,0,Slí Dhubh picnic and wild camping area
+52.6458,-6.2307,1,0,
+52.6446,-6.2323,0,0,Ballintray Holiday Park
+52.6439,-6.2351,0,0,Courtown Caravan Park
+52.6411,-6.2300,0,0,Ireton's Caravan Park
+52.6401,-7.2306,1,253,Tree Grove Caravan and Camping Park
+52.6395,-6.2369,0,0,Redmond Caravan Park
+52.6360,-6.2720,0,0,
+52.6355,-9.4953,0,1,
+52.6340,-6.2323,0,0,O'Loughlins Holiday Park
+52.6304,-9.5977,1,4,Pure Space
+52.6294,-6.2373,0,0,Ardamine Holiday Park
+52.6283,-9.1966,1,4,Shannon Estuary Glamping
+52.6248,-6.2352,0,0,Parklands Holiday Park
+52.6218,-6.2337,0,0,
+52.6195,-9.6400,1,76,Green Acres Caravan & Camping Park
+52.6191,-9.4714,0,0,Aylevarroo Caravan Park
+52.6097,-8.8434,1,0,
+52.6083,-6.3013,0,0,Ballycanew Holiday Park
+52.6051,-6.2448,0,0,
+52.6033,-9.7236,0,0,
+52.6025,-6.2960,0,0,
+52.5926,-8.8789,1,0,Curraghchase Caravan and Camping
+52.5637,-6.2002,0,0,Cahore Holiday and Leisure Park
+52.5633,-6.1960,0,0,Cahore Point Mobile Home Park
+52.5629,-7.1944,1,0,Nore Valley Park
+52.5559,-6.2144,0,0,O'Loughlins Caravan Park
+52.5555,-6.2228,0,0,
+52.5386,-6.9576,1,0,
+52.5383,-8.7917,1,4,Adare Camping and Caravan Site
+52.5377,-6.9590,2,0,
+52.5370,-7.2264,1,0,Malzard's Motorhome Parking
+52.5361,-6.9672,1,0,Brandon Hill Camping
+52.5232,-9.6695,0,0,Pierce's Caravan Park
+52.5203,-7.8968,1,4,O'Brien's Holiday Lodge and Campsite
+52.5177,-6.2381,0,1,Morriscastle Strand Holiday Park
+52.5165,-9.6761,0,0,
+52.5157,-9.6694,0,0,
+52.5145,-6.2544,0,0,Oatfields
+52.5139,-6.2498,0,0,
+52.5139,-6.2429,0,0,
+52.5115,-6.2453,0,0,
+52.5091,-9.6787,0,0,
+52.5086,-9.6616,0,0,McEnery's
+52.5074,-9.6738,0,0,
+52.5061,-7.1296,1,1,Butterfly Valley Glamping
+52.5060,-9.6541,0,0,Parklands
+52.4996,-9.6734,0,0,
+52.4908,-6.2649,0,0,
+52.4763,-6.2847,0,0,
+52.4697,-6.3106,0,0,
+52.4539,-6.4016,1,0,
+52.4489,-6.3450,0,1,S&E Farrell Holiday Parks Blackwater
+52.4455,-6.3439,0,0,Abhainn Dubh Mobile Home Park
+52.4332,-6.9227,2,0,Riverhollow Wild Camping
+52.4311,-6.3293,0,0,Keatings Caravan Park
+52.4207,-8.1881,1,197,Glen of Aherlow Caravan & Camping Park
+52.4158,-8.2114,1,53,Ballinacourty House Caravan And Camping Park
+52.4017,-6.3615,1,52,Curracloe Caravan and Camping Park
+52.3987,-6.3670,0,0,
+52.3968,-6.3932,0,0,
+52.3908,-6.3717,0,0,
+52.3907,-6.3794,0,0,
+52.3905,-9.8321,0,0,Casey's Caravan park
+52.3886,-9.8256,0,0,
+52.3869,-6.3747,0,0,
+52.3837,-9.8296,0,0,
+52.3834,-6.3766,1,1,
+52.3833,-6.4501,0,129,Stellplatz Castlebridge
+52.3830,-6.3694,0,0,
+52.3800,-9.8288,0,0,
+52.3790,-7.8407,1,116,The Apple Farm
+52.3456,-9.8284,0,0,
+52.3456,-6.4519,1,252,Ferrybank Caravan & Camping
+52.3410,-9.8274,0,0,Sir Roger's Campsite
+52.3375,-9.8298,0,0,
+52.3315,-8.1836,1,0,Kings Yard
+52.3287,-7.6231,0,0,Powers The Pot
+52.3069,-9.8403,0,0,
+52.2892,-6.3940,0,0,
+52.2825,-10.0303,1,4,Sandy Bay 2 Caravan & Camping Park
+52.2814,-7.9897,0,0,Parson's Green
+52.2806,-10.0282,0,0,
+52.2792,-10.0277,0,0,Sandy bay
+52.2786,-6.3901,0,0,
+52.2724,-7.5052,1,0,Crottys Lake Wild Camping
+52.2700,-10.0281,0,0,
+52.2640,-7.6203,1,0,Nire Valley Glamping
+52.2615,-9.7049,1,117,Woodlands Park
+52.2506,-6.7685,1,252,Roches Campervan and Camping
+52.2469,-9.9885,0,0,
+52.2448,-6.3806,1,1,International Outdoor Activity Centre
+52.2446,-9.9854,0,0,Anchor Caravan Park
+52.2431,-9.9791,0,0,The Warren Caravan & Camping Park
+52.2386,-9.9728,0,0,Green Acres Caravan Park
+52.2344,-10.1814,1,53,O'Connor's Campsite
+52.2332,-9.9247,0,0,
+52.2320,-9.9300,0,0,
+52.2300,-9.9388,0,0,
+52.2182,-6.9185,0,69,Duncannon Beach Holiday Park
+52.2170,-6.7804,1,4,Bridge House Bannow Bay
+52.2098,-6.7886,0,0,Bannow Bay Seaside Farm Motorhome Parking
+52.2064,-6.3569,0,4,St. Margaret's Beach Caravan and Camping Park
+52.2018,-6.8464,0,0,Ocean Island Caravan & Camping Park
+52.1992,-6.3612,0,0,
+52.1862,-7.5323,1,0,Comeragh Pods
+52.1858,-7.8494,1,0,
+52.1834,-6.8349,0,192,The Norman View Motorhome Park
+52.1755,-6.5894,0,128,Kilmore Quay Holiday Park
+52.1734,-10.3560,1,37,Campail Teach an Aragail
+52.1703,-9.5486,1,0,Gateway Glamping
+52.1648,-7.1378,0,0,Fitzmaurice Caravan Park
+52.1503,-7.0007,0,0,Dunmore East Caravan Park
+52.1478,-10.2882,1,52,Rainbow Hostel Dingle
+52.1469,-7.1734,0,64,Newtown Cove Caravan Park
+52.1434,-9.9806,1,252,Inch Beach Campsite
+52.1410,-8.2811,1,0,Fermoy Camping
+52.1362,-7.3054,0,0,
+52.1335,-7.6073,1,252,The Getaway
+52.1324,-10.3662,0,1,
+52.1005,-9.7576,0,0,
+52.0968,-7.5475,0,0,Casey's Caravan & Camping Park
+52.0929,-7.5475,0,0,Clonea Park
+52.0886,-7.8504,1,0,Blackwater Eco Pods
+52.0877,-7.5673,0,69,Bayview Caravan and Camping Park
+52.0863,-7.5678,0,0,
+52.0846,-7.6213,0,128,
+52.0738,-9.8822,0,0,The Kerry Bog Village Museum
+52.0712,-9.5819,1,245,Beech Grove Camping & Caravan Park
+52.0711,-9.5854,1,4,Fossa Caravan & Camping Park
+52.0590,-9.9315,1,253,Glenross Caravan & Camping Park
+52.0572,-9.9567,0,0,
+52.0556,-9.9455,1,0,Connor's Caravan Park
+52.0550,-9.4737,1,253,Fleming's White Bridge Caravan and Camping Park
+52.0508,-9.9438,1,0,Falveys Caravan & Mobile Home Park
+52.0469,-9.4534,0,0,Donoghue's White Villa Farm Caravan Park
+52.0436,-9.4987,1,0,Flesk Camping
+52.0261,-9.6971,1,52,Cronin's Yard Camping
+52.0101,-8.3431,1,0,
+51.9949,-9.8577,1,52,Climbers Inn Camping
+51.9568,-7.7213,0,0,Ardmore Seaview Motorhome Park
+51.9480,-8.5453,0,0,Blarney Caravan Camping Park
+51.9427,-10.2443,1,252,Mannix Point Camping and Caravan Park
+51.9302,-8.3898,1,0,
+51.9255,-7.8847,0,0,
+51.9242,-7.8726,0,0,
+51.9226,-10.2971,1,52,Valentia Island Caravan & Camping
+51.9149,-7.9178,1,0,Clonvilla caravan site
+51.9122,-8.2400,1,5,Jasmine Villa Caravan and Camping
+51.9105,-7.9243,0,0,
+51.8848,-7.8693,1,0,Knockadoon Camp Grounds
+51.8612,-8.1746,0,0,Saleen Creek Motorhome Aire
+51.8522,-10.1729,0,0,
+51.8469,-8.3084,0,144,Five Foot Way Camper Van Facility
+51.8377,-9.9006,0,0,Goosey Island Motorhome Park
+51.8270,-9.7307,1,52,Beara Camping
+51.8235,-10.2728,0,0,
+51.7590,-10.0824,0,0,Glenbeg Caravan Park
+51.7582,-10.0931,0,0,Wavecrest Caravan & Camping Park
+51.7581,-10.0978,0,0,Ocean Bellow
+51.7571,-10.1183,0,0,
+51.7554,-9.7613,1,245,Creveen Lodge Caravan and Camping Park
+51.7439,-8.3092,0,0,Roberts Cove Holiday Park
+51.7429,-9.6179,1,0,Coomarkane Visitor Centre
+51.7367,-9.5599,1,108,O'Sheas Caravan & Camping Park
+51.7361,-9.5623,1,52,Glengarriff Caravan and Camping Park
+51.7352,-9.5667,0,0,
+51.7285,-8.5175,1,22,Motofeirme
+51.7185,-9.4534,1,69,Eagle Point Camping
+51.6938,-9.7251,1,252,Hungry Hill Lodge
+51.6933,-9.9538,1,0,Eyeries Motorhome Park
+51.6799,-9.4607,0,193,
+51.6742,-9.4733,0,0,
+51.6741,-8.6873,0,0,Forest Rest Park
+51.6689,-9.2597,1,4,Top of the rock Camping, Pod park and walking Centre
+51.6539,-9.8620,1,125,Berehaven Golf Club Camping
+51.6536,-8.5938,1,69,Garrettstown House Holiday Park
+51.6393,-9.8282,1,0,Wild Atlantic Glamping
+51.6343,-8.8011,1,1,Sextons Caravan and Camping Park
+51.6341,-10.0617,1,5,Allihies Camping
+51.6337,-9.6023,1,52,Goats Path Pod Park
+51.6231,-8.8760,1,252,Desert House Caravan & Camping Park
+51.5966,-9.5706,1,4,Dunbeacon Camping and Glamping
+51.5790,-8.9043,1,53,Mountain Forge Escape
+51.5669,-9.0965,1,5,The Meadow
+51.5418,-9.2598,1,69,Hideaway Camping & Caravan Park
+51.4966,-9.7052,1,68,Goleen Harbour
+51.4650,-9.7553,0,0,Barley Cove Holiday Park
+51.4349,-9.5045,1,0,Chléire Haven
