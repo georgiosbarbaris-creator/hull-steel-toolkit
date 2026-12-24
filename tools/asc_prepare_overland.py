@@ -23,6 +23,17 @@ def call(m, u, b=None, ok=()):
             return None
         raise SystemExit(f"HTTP {e.code} {m} {u} {msg}")
 
+# σε ποιες χώρες πουλιέται (μόνο διάβασμα)
+av = call("GET", f"/v1/apps/{APP}/appAvailabilityV2", ok=(404,))
+if av and av.get("data"):
+    on, off, u = [], [], f"/v2/appAvailabilities/{av['data']['id']}/territoryAvailabilities?include=territory&limit=200"
+    while u:
+        j = call("GET", u)
+        for x in j["data"]:
+            (on if x["attributes"]["available"] else off).append((x["relationships"]["territory"]["data"]["id"], x["attributes"].get("contentStatuses")))
+        u = (j.get("links", {}).get("next") or "").replace("https://api.appstoreconnect.apple.com", "")
+    print("ΧΩΡΕΣ ναι:", len(on), "όχι:", off, "νέες αυτόματα:", av["data"]["attributes"].get("availableInNewTerritories"))
+    print("ΕΛΕΓΧΟΣ:", [x for x in on if x[0] in ("USA", "AUS", "IND", "CAN", "NZL", "CHN", "GRC")])
 vs = call("GET", f"/v1/apps/{APP}/appStoreVersions?filter[platform]=IOS&limit=10")["data"]
 for v in vs:
     print("VERSION", v["attributes"]["versionString"], v["attributes"]["appStoreState"])
