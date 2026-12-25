@@ -19,7 +19,7 @@
 	<key>UIViewControllerBasedStatusBarAppearance</key><true/>
 	<key>UISupportedInterfaceOrientations</key><array><string>UIInterfaceOrientationPortrait</string><string>UIInterfaceOrientationLandscapeLeft</string><string>UIInterfaceOrientationLandscapeRight</string></array>
 	<key>UISupportedInterfaceOrientations~ipad</key><array><string>UIInterfaceOrientationPortrait</string><string>UIInterfaceOrientationPortraitUpsideDown</string><string>UIInterfaceOrientationLandscapeLeft</string><string>UIInterfaceOrientationLandscapeRight</string></array>
-	<key>NSLocationWhenInUseUsageDescription</key><string>Για το GPS Ακριβείας, τον χάρτη, την πυξίδα, την καταγραφή διαδρομής, το κομβόι και το SOS. Η θέση μένει στο κινητό σου.</string>
+	<key>NSLocationWhenInUseUsageDescription</key><string>Για το GPS Ακριβείας, τον χάρτη, την πυξίδα, την καταγραφή διαδρομής, τη διαδρομή Α→Β, τον καιρό, το κομβόι και το SOS. Η θέση μένει στο κινητό σου, εκτός αν ζητήσεις διαδρομή, καιρό, κοντινά σημεία ή κομβόι.</string>
 	<key>NSCameraUsageDescription</key><string>Για φωτογραφίες στο ημερολόγιο ταξιδιού, στο γκαράζ και στα σημεία σου.</string>
 	<key>NSMicrophoneUsageDescription</key><string>Για φωνητικές σημειώσεις στο ημερολόγιο ταξιδιού.</string>
 	<key>NSPhotoLibraryUsageDescription</key><string>Για να διαλέξεις φωτογραφίες για το ημερολόγιο και το γκαράζ.</string>

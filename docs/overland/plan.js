@@ -126,9 +126,9 @@ async function bkMake(){const b=await bkCollect(),d=new Date(),z=x=>String(x).pa
 function bkLoad(f){if(!f)return;const r=new FileReader();r.onload=async()=>{let b;try{b=JSON.parse(r.result)}catch(e){return alert(L2('Το αρχείο δεν διαβάζεται.','The file cannot be read.'))}
  if(!b||b.app!=='overlands-habit-backup'||!b.ls)return alert(L2('Δεν είναι backup του Overland’s Habit.','This is not an Overland’s Habit backup.'));
  if(!confirm(L2(`Επαναφορά του backup της ${new Date(b.date).toLocaleString(LOC)};\nΤα τωρινά δεδομένα της εφαρμογής θα αντικατασταθούν.`,`Restore the backup of ${new Date(b.date).toLocaleString(LOC)}?\nThe app's current data will be replaced.`)))return;
- const lang=localStorage.getItem('ov_lang');const old=[];for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k&&k.startsWith('ov_'))old.push(k)}old.forEach(k=>localStorage.removeItem(k));
+ const lang=localStorage.getItem('ov_lang');const oma=localStorage.getItem('ov_oma');/* οι offline χάρτες μένουν στο κινητό που τους κατέβασε */const old=[];for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k&&k.startsWith('ov_'))old.push(k)}old.forEach(k=>localStorage.removeItem(k));
  try{Object.entries(b.ls).forEach(([k,v])=>{if(k.startsWith('ov_'))localStorage.setItem(k,v)})}catch(e){alert(L2('Δεν χώρεσαν όλα τα δεδομένα.','Not all data fitted.'))}
- if(lang)localStorage.setItem('ov_lang',lang);
+ if(lang)localStorage.setItem('ov_lang',lang);if(oma)localStorage.setItem('ov_oma',oma);else localStorage.removeItem('ov_oma');
  if(typeof DB!=='undefined')for(const s of BK_STORES){const arr=(b.idb&&b.idb[s])||[];try{await DB.tx(s,'readwrite',st=>st.clear());if(arr.length)await DB.putMany(s,arr)}catch(e){}}
  if(b.ph&&b.ph.length&&typeof LDB!=='undefined'){try{await LDB.tx('readwrite',st=>st.clear());for(const p of b.ph)await LDB.put(p)}catch(e){}}
  alert(L2('✅ Η επαναφορά έγινε. Η εφαρμογή ξαναφορτώνει.','✅ Restore complete. The app will reload.'));location.hash='home';location.reload()};r.readAsText(f)}

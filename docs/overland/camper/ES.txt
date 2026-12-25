@@ -1,0 +1,3273 @@
+43.7350,-7.8744,0,2,
+43.7337,-7.8744,0,0,Área de Autocaravanas de Cariño
+43.7154,-7.6235,0,2,
+43.7092,-7.5567,0,2,
+43.6949,-7.4482,1,0,Camping A Camposa
+43.6937,-7.4377,0,0,
+43.6860,-7.8582,0,0,
+43.6682,-7.5990,1,244,Camping Viveiro
+43.6679,-7.5993,0,193,Área de Autocaravanas de Viveiro
+43.6677,-7.5996,0,2,Avenida Martín Ledesma - Viveiro
+43.6559,-7.3596,0,128,
+43.6266,-5.8107,1,0,Camping El Molino
+43.6138,-8.1513,0,0,
+43.6125,-8.1487,1,252,Valdoviño
+43.6123,-8.1526,1,49,Camping A Lagoa
+43.6031,-8.1367,0,0,Camper Park A Frouxeira
+43.6030,-5.7737,1,0,Camping El Peñoso
+43.6029,-8.1370,0,0,A Frouxeira Camping Park
+43.5983,-8.1882,1,0,Camping Fontesín
+43.5877,-7.2826,1,53,Camping San Rafael
+43.5848,-5.7719,0,130,Área autocaravanas de La Fuente de los Ángeles (Candás)
+43.5841,-5.7564,1,252,Camping Perlora
+43.5798,-7.2736,0,0,Atalaia Camper Park
+43.5773,-7.2553,1,52,Camping de Llas
+43.5764,-5.7449,1,128,Camping Buenavista
+43.5762,-6.0034,1,0,Camping Bahínas
+43.5747,-6.2228,1,116,Camping San Pedro
+43.5713,-6.0018,1,0,Camping Las Gaviotas
+43.5702,-5.9587,0,130,Área autocaravanas de El Agüil (Salinas)
+43.5683,-6.1536,0,2,Aparcamiento del dique de Cudillero
+43.5661,-6.9460,0,129,Área de Autocaravanas de Tapia de Casariego
+43.5651,-7.6438,0,194,Área de Autocaravanas de Ourol
+43.5638,-7.2578,0,130,Área de Autocaravanas de Foz
+43.5638,-6.9531,1,53,Camping Playa de Tapia
+43.5635,-7.2425,0,2,Área de Barreiros
+43.5619,-7.2078,1,253,A Gaivota Camping
+43.5609,-6.7339,0,128,Área de autocaravanas de Ortigueira (Faro de San Agustín))
+43.5606,-6.6507,1,0,Camping El Ancla
+43.5599,-7.2114,0,192,CotoCamper
+43.5598,-6.1766,0,130,Aparcamiento del Restaurante Casa Fernando II
+43.5595,-6.6705,0,0,Aparcamiento día y noche sin servicios. Frejulfe
+43.5572,-6.1909,1,53,Los Pradones
+43.5562,-6.8625,1,0,A Grandella
+43.5556,-6.1438,1,0,L'Amuravela
+43.5555,-6.1683,0,0,
+43.5551,-7.1993,1,5,Camping Benquerencia
+43.5546,-6.1667,0,194,Área autocaravanas Avia-Cudillero
+43.5544,-7.1113,1,253,Rinlo Costa Camping
+43.5536,-7.1670,1,101,A Nosa Casa
+43.5536,-6.1295,1,0,WeCamp Cudillero
+43.5527,-6.1962,1,253,Camping Yolimar
+43.5513,-6.5531,1,253,Camping Playa de Taurán
+43.5512,-5.9138,0,130,Área de Autocaravanas Avilés
+43.5511,-6.9969,1,53,Camping Playa Penarronda
+43.5508,-5.6382,1,0,Camping Gijón
+43.5492,-6.5239,1,0,Los Cantiles
+43.5488,-6.3839,1,117,La Regalina
+43.5470,-5.6365,0,0,
+43.5464,-7.1594,1,0,Campamento Xuvenil A Devesa
+43.5463,-6.7458,0,2,Área autocaravanas de Jarrio (Coaña)
+43.5461,-6.6006,1,117,Camping Playa de Otur
+43.5458,-6.9947,1,245,Camping Vegamar
+43.5453,-6.7199,0,130,Área de Autocaravanas de Navia
+43.5450,-5.6953,0,0,Área autocaravanas Playa de L'Arbeyal (Gijón)
+43.5449,-6.7204,0,0,
+43.5444,-5.8831,0,138,Área de autocaravanas Overo
+43.5431,-5.5295,1,0,Camping Playa España
+43.5398,-7.0606,0,130,Área de autocaravanas del Eroski
+43.5396,-6.9934,1,117,La Viña
+43.5394,-8.2941,1,180,Camping As Cabazas
+43.5383,-7.0845,1,196,Camping Ribadeo
+43.5382,-6.5370,0,128,Área de autocaravanas de Luarca
+43.5372,-7.9391,0,130,
+43.5313,-8.0734,0,0,Área de Autocaravanas de San Sadurniño
+43.5289,-5.3835,1,0,Camping Neri
+43.5282,-5.3844,1,0,Camping La Ensenada
+43.5277,-5.3830,1,0,Camping Fin de Siglo
+43.5211,-8.1105,1,0,Pedroso
+43.5164,-5.2709,0,0,
+43.5127,-5.5974,1,4,Camping Deva
+43.5097,-5.3379,1,0,Camping Villaviciosa
+43.5052,-3.5968,1,0,Camping Cabo de Ajo
+43.5032,-3.5757,1,124,Camping Playa la Arena
+43.5018,-3.5419,1,0,Camping Playa de Isla
+43.5017,-8.3154,0,0,
+43.4991,-6.4365,0,130,Área de autocaravanas de Trevías
+43.4974,-3.5764,1,124,Camping Punta Marina
+43.4966,-5.2636,1,0,Costa Verde
+43.4956,-7.1396,0,245,Área Granxa Casecha
+43.4945,-3.6164,1,0,Camping Playa de Ajo
+43.4941,-3.6124,1,185,La Vaca Pinta
+43.4933,-8.2401,0,128,Area de Autocaravanas ZONA FERRO
+43.4919,-7.6279,0,130,Área de Autocaravanas de Muras
+43.4909,-3.6160,1,1,Camping Arenas
+43.4906,-3.5340,1,0,Camping Suaces
+43.4901,-3.5407,1,252,Camping Playa Joyel
+43.4889,-3.5309,1,0,Camping Playa de Ris
+43.4879,-3.7930,1,157,Camping Cabo Mayor
+43.4876,-5.4357,0,130,Área de Aparcamiento y Servicios para Autocaravanas de Villa
+43.4869,-3.5316,1,0,Camping Argos
+43.4846,-5.2605,0,130,Area Autocaravanas de Colunga
+43.4839,-3.5398,1,0,Camping Los Molinos
+43.4817,-6.7024,1,69,Camping La Cascada
+43.4778,-7.7959,1,0,Área Recreativa de Vilarbó
+43.4750,-5.1354,1,52,Camping Playa de Vega
+43.4750,-3.5133,1,0,
+43.4741,-3.8744,1,4,Camping Virgen del Mar
+43.4725,-5.1831,1,0,Camping Arenal de Moris
+43.4722,-3.8029,0,130,Autocaravanas Parque de Las Llamas Santander
+43.4714,-3.9185,1,0,Camping de La Arnía
+43.4701,-3.5606,1,0,Camping El Pradón
+43.4683,-5.0903,0,2,
+43.4674,-3.8991,1,0,Bungalows Costa San Juan
+43.4669,-5.0890,1,0,Camping Los Sauces
+43.4668,-7.0519,0,130,Áreas de Autocaravanas en A Veiga/Vegadeo
+43.4660,-3.6105,1,0,Camping Los Molinos de Bareyo
+43.4638,-3.7240,1,188,Camping Derby Loredo
+43.4638,-3.5310,0,129,Área de autocaravanas de Arnuero
+43.4627,-3.4650,0,0,El Paraíso de Berria
+43.4627,-3.4588,1,0,Camping Playa de Berria
+43.4613,-5.0885,1,0,Camping Ribadesella
+43.4602,-5.0541,0,130,Área autocaravanas de Ribadesella
+43.4561,-3.7278,1,0,Camping Latas (norte)
+43.4554,-3.7176,1,0,Camping El Arbolado
+43.4548,-3.7276,1,0,Camping Latas (sur)
+43.4534,-4.9669,1,124,Camping Palacio de Garaña
+43.4511,-7.8545,0,130,Área de Autocaravanas das Pontes de García Rodríguez
+43.4466,-3.7281,0,217,Area Autocaravanas Somo Parque
+43.4462,-3.7273,1,0,Camping Somo Parque
+43.4446,-8.3017,1,124,Cámping O Parral
+43.4435,-3.8374,0,2,Aparcamiento para autocaravanas
+43.4423,-7.0981,0,0,Área de Autocaravanas da Ría de Abres
+43.4371,-4.0258,1,0,Camping Hermanos García
+43.4356,-4.8193,1,4,Playa de Troenzo
+43.4351,-4.8232,1,0,Los Sorraos
+43.4349,-4.0172,0,0,
+43.4333,-4.8141,1,0,Camping María Elena
+43.4321,-4.0432,1,0,Camping Suances
+43.4282,-2.8044,0,129,
+43.4277,-7.3699,0,2,
+43.4275,-3.8051,0,0,
+43.4271,-5.0764,1,0,
+43.4257,-8.2193,1,117,O Raso
+43.4250,-4.7885,1,0,Las Conchas
+43.4239,-4.7679,0,129,Área de Llanes
+43.4235,-2.7257,0,65,Parking de la Pérgola Bermeo
+43.4231,-2.7345,0,130,
+43.4209,-6.8127,0,0,Área de Autocaravanas de Boal
+43.4208,-6.8144,0,130,Área de autocaravanas Llaviada Caserio Llaviada
+43.4185,-4.7459,1,0,Entre Playas
+43.4184,-2.9368,1,245,Camping Arrien
+43.4137,-3.4477,1,128,Camping Laredo
+43.4135,-7.1420,1,117,Camping Amaido
+43.4126,-7.1511,0,0,Área de San Tirso de Abres
+43.4108,-3.4529,1,252,Camping Playa del Regatón
+43.4089,-7.1457,0,2,Parking Piñeiro
+43.4075,-2.9639,0,0,Aparcamiento de Caravanas de Barrika
+43.4073,-3.4305,1,0,Camping Carlos V
+43.4070,-5.8108,0,130,Aparcamiento autocaravanas de Lugones (Siero)
+43.4044,-3.6250,0,130,
+43.4044,-3.3089,1,0,Camping Playa Arenillas
+43.4043,-6.2549,0,128,Área Municipal de Autocaravanas de Salas
+43.4040,-6.5416,0,130,Área autocaravanas de Tineo
+43.4035,-3.6292,0,130,
+43.4004,-3.4447,1,0,Camping Apolo
+43.3997,-4.6513,1,125,Camping La Paz Playa de Vidiago
+43.3986,-3.3255,1,4,Camping Oriñón
+43.3983,-2.6966,1,117,Portuondo
+43.3976,-4.7007,1,0,Río Purón
+43.3974,-5.7028,0,128,Área autocaravanas de Noreña
+43.3964,-8.0762,0,0,Eumenatura
+43.3963,-8.2074,1,0,Camping Ber-Door
+43.3951,-2.6786,1,117,Arketa kanping
+43.3950,-4.7722,1,0,Serendipia
+43.3944,-3.3595,0,0,Caravan parking
+43.3938,-4.1130,1,0,Camping Santillana
+43.3922,-4.1017,0,225,Santillana del Mar
+43.3921,-1.7945,1,53,Camping Faro de Higuer
+43.3918,-4.5086,1,0,Camping Las Arenas
+43.3917,-5.6679,0,130,Aparcamiento Autocaravanas en Calle Asturias (Siero)
+43.3914,-4.5758,1,252,Las Hortensias
+43.3905,-4.3322,1,0,
+43.3901,-4.5783,1,0,Camping Playa de la Franca
+43.3897,-2.9857,1,117,Camping Sopelana
+43.3895,-4.3326,1,0,Camping Oyambre Beach
+43.3895,-4.1060,0,17,Area Autocaravanas Santillana del Mar - Calle de Jesús Otero
+43.3895,-3.2406,1,0,Camping de Castro Urdiales
+43.3889,-4.2108,0,193,Área de autocaravanas Las Hazas
+43.3881,-4.3868,1,124,El Rosal
+43.3877,-4.2838,1,117,Comillas
+43.3877,-4.2701,0,241,Área de autocaravanas Comillas-Ruiloba
+43.3873,-4.2108,0,0,Área de Autocaravanas el Jardín de Cóbreces
+43.3871,-3.2351,0,208,Castro Park - Parking de autocaravanas
+43.3867,-4.1024,0,1,
+43.3860,-5.1841,1,252,Camping Sella
+43.3855,-8.0533,1,117,Camping Fragadeume
+43.3851,-4.3383,1,20,Camping Caravaning Oyambre
+43.3850,-4.3334,1,49,Camping Rodero
+43.3835,-8.2919,1,125,Camping Velo Mar
+43.3832,-6.0746,0,130,Área autocaravanas de Grado
+43.3829,-5.8236,0,128,Area Autocaravanas La Corredoria
+43.3823,-4.2464,1,245,Camping El Helguero
+43.3820,-8.2893,1,0,Camping San Pedro
+43.3820,-4.0807,1,0,Camping Altamira
+43.3818,-5.1792,0,0,
+43.3805,-4.5548,0,136,Área autocaravanas de El Peral (Casa Junco)
+43.3771,-8.4295,0,2,
+43.3756,-8.2130,1,49,Camping Rocamar
+43.3754,-4.5631,1,0,El Mirador de Llavandes
+43.3737,-2.9898,0,0,Sopelana
+43.3731,-8.1883,0,146,Área de Servizo de Miño
+43.3722,-4.4666,1,0,Camping Royal 2
+43.3718,-8.4447,0,130,Área de Autocaravanas do Portiño
+43.3695,-8.3878,0,1,Marina Coruña
+43.3691,-8.2155,1,52,Camping Perbes
+43.3688,-3.4896,1,0,Finca El Mazo
+43.3668,-5.5307,0,193,
+43.3663,-1.8055,1,116,Jaizkibel
+43.3649,-8.2099,1,52,Camping Dos Playas
+43.3604,-7.1157,0,130,Área de Autocaravanas do Parque de Empresas Artesanais de Pa
+43.3598,-7.1071,0,130,Áreas de Autocaravanas Taramundi (Núcleo urbano)
+43.3594,-4.0896,0,130,Área de autocaravanas Puente San Miguel
+43.3585,-3.8186,0,134,Área de autocaravanas de Cabárceno
+43.3584,-2.5075,0,1,Lekeitio
+43.3557,-7.1894,0,130,Área de Autocaravanas da Pontenova
+43.3555,-5.5165,0,128,Área autocaravanas de Nava
+43.3549,-8.2127,1,229,Camping Praia de Miño
+43.3548,-8.2537,0,0,
+43.3542,-2.4848,1,112,Camping Endai
+43.3534,-5.1264,0,2,
+43.3529,-5.1249,0,0,Área de Autocaravanas
+43.3529,-5.1249,0,130,Área de autocaravanas Cangas de Onís El Llerau
+43.3527,-3.3237,0,0,Bidaivan Camper Park
+43.3517,-2.4938,1,117,Camping Leagi
+43.3483,-8.3366,1,0,Los Manzanos
+43.3470,-5.0839,1,0,Camping Covadonga
+43.3457,-2.6545,0,177,Área de autocaravanas de Gautegiz Arteaga
+43.3455,-5.3650,0,130,Área autocaravanas de Infiesto (Piloña)
+43.3448,-3.7413,0,130,
+43.3438,-4.0506,0,194,Aparcamiento para autocaravanas Torrelavega
+43.3432,-6.8510,0,130,Área de Autocaravanas de Illano
+43.3416,-8.2387,1,101,O Telleiro
+43.3413,-8.3585,1,117,Camping Bastiagueiro
+43.3413,-8.2409,1,101,Castro
+43.3412,-8.2341,1,101,Green Village
+43.3411,-8.2306,1,117,Aguiar
+43.3407,-8.2297,1,0,Martisol
+43.3396,-8.3546,0,130,Área de Autocaravanas Oleiros
+43.3396,-8.2301,1,0,Mariñana
+43.3367,-8.4071,0,136,Área de Autocaravanas de Elviña
+43.3362,-6.4074,0,2,Área autocaravanas de Tineo
+43.3353,-4.9734,0,0,
+43.3338,-4.9469,1,253,Camping Picos de Europa
+43.3222,-8.3438,0,18,
+43.3221,-4.2270,0,130,Área de autocaravanas Cabezón de la Sal
+43.3211,-8.5170,1,1,Cabañas del Alba
+43.3201,-2.4303,0,0,Ondarroa - Zaldupe
+43.3200,-4.3891,0,0,
+43.3198,-4.5942,0,138,Área autocaravanas de Panes (Peñamellera Baja)
+43.3190,-2.4121,0,1,Saturrarango autokarabana gunea
+43.3190,-1.8388,0,9,Parking Jaizubia
+43.3175,-2.4004,0,193,Galdona
+43.3173,-2.4024,1,253,Galdona
+43.3172,-2.4010,0,0,
+43.3169,-8.5938,0,130,Área de Autocaravanas de Caión-Xermaña
+43.3168,-2.4117,1,197,Saturraran
+43.3153,-5.0692,0,130,P3
+43.3149,-3.0705,0,2,
+43.3149,-1.8735,1,125,Camping Oliden
+43.3138,-8.5263,0,0,Área Pernocta Punta do Petón
+43.3137,-8.5305,1,117,Camping Balcobo
+43.3133,-2.3929,1,117,Santa Elena
+43.3120,-2.3823,0,0,Burumendi
+43.3115,-3.9352,0,128,Área de autocaravanas de Castañeda
+43.3108,-6.9861,0,130,Área de autocaravanas Villanueva de Oscos
+43.3098,-8.2443,1,0,Santa Marta
+43.3079,-2.0145,0,1,San Sebastian
+43.3079,-1.7588,1,0,Soroeta - Zona de Acampada Controlada
+43.3041,-2.0467,0,193,Igeldo Camping
+43.3041,-2.0457,1,1,Igeldo Camping
+43.3015,-4.8174,0,0,Aparcamiento de Autocaravanas
+43.3008,-4.2069,0,2,Área de Mazcuerras
+43.3006,-8.6546,1,0,Camping Os Delfíns
+43.2997,-4.8030,1,197,Camping Naranjo de Bulnes
+43.2980,-7.3430,0,130,Área de autocaravanas de Pastoriza
+43.2974,-2.0383,1,197,Camping Igara de San Sebastian
+43.2968,-1.9691,0,2,
+43.2959,-8.8112,1,117,Camping Sisargas
+43.2954,-8.6540,1,245,Camping Baldaio
+43.2934,-8.6232,1,0,Camping As Nevedas
+43.2930,-2.3291,1,253,Itxaspe
+43.2917,-5.9828,0,2,Parking autocaravanas Valles del Oso (Tuñón)
+43.2908,-8.6992,0,2,
+43.2896,-2.2489,1,117,Camping Zumaia
+43.2893,-1.5039,0,2,Área autocaravanas Dantxarinea
+43.2886,-8.3454,0,130,Área de Servizo Autocaravanas Rúa Samosteiro
+43.2876,-5.6509,0,0,Área de Autocaravanas
+43.2871,-2.3384,1,53,Camping Itziar
+43.2866,-2.1543,1,125,Camping Talaimendi
+43.2865,-5.6388,0,130,Área autocaravanas del Pozo Entrego (L' Entregu/El Entrego)
+43.2863,-2.1249,1,189,Orio kanpina
+43.2856,-2.8653,0,130,Zamudioko autokarabanen eremua
+43.2855,-8.2045,0,0,Área de Autocaravanas de Betanzos
+43.2851,-2.1321,0,0,Portuko aparkalekua
+43.2838,-8.2144,0,130,
+43.2815,-3.1638,0,240,Área de autocaravanas de Sopuerta (Vizcaya)
+43.2813,-5.8732,0,146,Área autocaravanas de Santa Eulalia (Morcín)
+43.2790,-1.6767,0,130,Área de autocaravanas de Bera
+43.2781,-5.6743,0,130,Área autocaravanas Ecomuseo de Samuño (Langreo)
+43.2776,-2.1720,0,130,Zarautz
+43.2744,-5.9943,0,2,Parking autocaravanas de Las Xanas (Villanueva)
+43.2733,-3.6002,0,128,Área de autocaravanas de Arredondo
+43.2715,-6.9579,0,130,Área autocaravanas de San Martín de Oscos
+43.2695,-1.9627,0,130,Hernaniko autokarabana gunea
+43.2683,-8.9560,0,192,Área de Autocaravanas de Corme Porto
+43.2681,-1.9016,0,146,Listorreta
+43.2651,-2.7933,0,130,Área de autocaravanas de Larrabetzu
+43.2636,-6.0044,0,42,Parking autocaravanas de Buyera (Santo Adriano)
+43.2621,-2.9606,0,65,Área de autocaravanas en Bilbao Hostel
+43.2614,-4.2628,0,253,Camping Csr Ruente
+43.2601,-2.9645,0,241,Kobeta autokarabanen parkea
+43.2596,-3.4845,1,4,Camping Ramales
+43.2575,-7.0184,0,130,Área de Autocaravanas de Santa Eulalia de Oscos
+43.2550,-5.5686,0,192,Área Autocaravanas
+43.2549,-5.5685,0,2,Área autocaravanas de Pola de Laviana
+43.2548,-6.8786,0,2,Parking de autocaravanas de Pesoz
+43.2547,-2.1306,1,125,Zingira
+43.2529,-5.8708,0,2,Parking de La Foz de Morcín
+43.2516,-5.7805,0,130,Área de Mieres del Camino
+43.2515,-6.0136,0,194,Área Autocaravanas de Proaza
+43.2506,-5.2001,0,194,Área de Autocaravanas de Sellaño (Ponga)
+43.2496,-8.6168,0,130,Área de Autocaravanas da Laracha
+43.2462,-8.8917,0,138,Área de Autocaravanas de Ponteceso
+43.2431,-4.9234,1,0,
+43.2414,-2.2607,0,130,Área de autocaravanas de Zestoa
+43.2397,-7.5555,0,194,Área de Cospeito
+43.2381,-4.5616,0,1,Aparcamiento La Picota
+43.2375,-3.7010,1,0,Camping Lunada
+43.2339,-4.7473,0,2,Parking Sotres
+43.2336,-4.3979,0,129,Área de autocaravanas del Valle del Nansa
+43.2333,-1.4987,0,0,Otxondo
+43.2322,-2.7373,0,192,Área de Autocaravanas Amorebieta-Exano Autokarabanen Eremua
+43.2258,-4.2897,1,180,Cabuérniga Camping
+43.2246,-3.3946,1,0,Camping San Zipriano
+43.2174,-3.4389,0,198,Parque de Caravanas de Lanestosa
+43.2165,-7.2972,0,130,Área de Autocaravanas de Meira
+43.2154,-6.8760,0,130,Área de Autocaravanas de Grandas de Salime
+43.2153,-5.4667,1,252,Camping Municipal de Sobrescobio
+43.2136,-4.8130,2,0,Emergency tent place
+43.2134,-4.9821,1,4,
+43.2077,-3.1305,0,130,Área de autocaravanas Zalla
+43.2046,-7.3956,0,194,Área de Autocaravanas de Castro de Rei
+43.2036,-3.9256,0,193,Área de autocaravanas de Ontaneda
+43.2010,-7.2029,0,0,Área de Autocaravanas da Ribeira de Piquín
+43.1996,-1.4802,0,2,
+43.1971,-3.2037,0,193,Autocaravanas Balmaseda
+43.1966,-1.8559,1,124,Iskibi Kanpina
+43.1949,-4.8280,2,0,Emergency spot for 1 tent
+43.1869,-1.8581,1,0,Telleri Kanpina
+43.1832,-8.3053,0,0,
+43.1817,-5.3422,0,128,Área autocaravanas de Campo de Caso
+43.1808,-5.3499,0,0,Área autocaravanas de Campo de Caso
+43.1807,-6.5498,0,130,Área de autocaravanas de Cangas del Narcea
+43.1804,-4.8338,2,4,
+43.1801,-1.4512,1,0,Baztan Camping
+43.1789,-4.8964,1,0,
+43.1786,-1.4879,0,128,Parque de Autocaravanas Arizkun-Ordoki
+43.1782,-7.8259,1,117,Camping El Mesón
+43.1773,-7.8794,0,2,Área de autocaravanas de Guitiriz
+43.1763,-4.8349,1,4,
+43.1722,-2.2618,0,146,Area de Autocaravanas Azpeitia
+43.1715,-1.6726,1,252,Camping Ariztigain
+43.1701,-6.0968,0,18,Parking autocaravanas Senda del Oso (Entrago)
+43.1595,-6.1010,0,138,Área de autocaravanas de La Plaza
+43.1573,-4.6549,1,5,La Isla
+43.1561,-4.6236,0,129,Autocaravanas Potes
+43.1558,-5.9727,0,138,Área autocaravanas de Bárzana (Quirós)
+43.1545,-4.6444,1,253,La Viorna
+43.1541,-4.6805,1,125,San Pelayo
+43.1538,-2.9762,0,130,
+43.1534,-4.6302,0,249,Vanventure Camper Park
+43.1530,-4.9174,0,209,
+43.1530,-4.9171,0,16,Posada de Valdeón
+43.1529,-5.8247,0,134,Área autocaravanas de Lena
+43.1526,-5.4088,1,0,Los Arrudos - Redes Aventura
+43.1467,-7.4918,0,0,Área de Autocaravanas de Castro de Ribeiras de Lea
+43.1405,-4.8115,1,0,Camping El Redondo
+43.1343,-2.0835,0,2,
+43.1318,-7.3515,0,0,Área de Autocaravanas de Pol
+43.1285,-2.5463,0,202,Elorrioko autokarabana gunea
+43.1284,-4.8826,1,124,El Cares
+43.1270,-7.0744,1,133,Camping A Fonsagrada
+43.1268,-4.0569,0,2,
+43.1262,-9.1830,0,2,
+43.1243,-2.4828,0,0,Asentzio
+43.1236,-1.9833,0,0,Autokarabana aparkalekua
+43.1213,-4.5682,1,0,Camping Liébana
+43.1183,-3.1306,0,194,Área de autocaravanas La Bárcena
+43.1157,-8.9286,1,0,Camping Costa da Morte
+43.1150,-1.2741,0,2,
+43.1149,-9.1606,1,52,Camping Praia de Leis
+43.1135,-9.0360,0,192,
+43.1135,-9.0295,0,138,Área de Autocaravanas de Vimianzo
+43.1048,-2.4226,0,138,Bergara - Labegaraieta
+43.1046,-9.1635,1,124,Camping O'Paraíso
+43.1032,-9.1695,1,252,Camping Lago Mar
+43.1011,-9.2134,0,2,
+43.0996,-2.7506,0,194,Área de autocaravanas Zeanuri
+43.0985,-9.2127,0,138,Área de Autocaravanas de Muxía
+43.0975,-7.6186,0,0,Área de Autocaravanas de Outeiro de Rei
+43.0945,-4.6435,1,0,Camping El Molino
+43.0932,-6.2557,0,0,
+43.0924,-6.2540,1,0,La Pomarada de Somiedo
+43.0850,-3.5575,0,66,Área de servicio de autocaravanas Las Cocinas
+43.0745,-2.3538,2,6,Kimu berri
+43.0720,-6.2018,1,124,Camping Lagos de Somiedo
+43.0683,-1.6128,0,2,Area Venta San Blas
+43.0654,-5.3888,0,1,
+43.0635,-5.3939,0,2,Fuentes de Invierno
+43.0551,-2.9982,0,130,Área de Amurrio
+43.0535,-8.4464,0,0,Área de Autocaravanas da Estación de Ordes-A Pontraga
+43.0491,-5.1839,0,193,Albergue La Parada
+43.0464,-2.2121,0,0,Beasain
+43.0440,-6.8692,0,130,Área de Autocaravanas de San Antolín de Ibias
+43.0430,-3.0004,0,130,Area de autocaravanas de Amurrio
+43.0417,-5.1173,0,0,Area de autocaravanas de Acebedo
+43.0389,-3.4881,1,0,Camping La Isla
+43.0381,-3.8940,0,130,Area Autocaravanas Corconte
+43.0368,-2.3375,0,0,Mirandaola
+43.0356,-3.9232,0,129,Pinar de Corconte
+43.0352,-2.0964,2,6,Larraitzeko akanpada libreko eremua
+43.0337,-3.9531,0,130,Área de autocaravanas de La Población
+43.0329,-9.1034,0,138,Área de Autocaravanas de Berdeogas
+43.0289,-5.2693,1,0,Camping Bar el Urogallo
+43.0275,-2.4051,0,130,San Martin autokarabana gunea
+43.0252,-7.3302,0,2,
+43.0244,-7.5599,0,154,Área de Autocaravanas da Milagrosa
+43.0209,-8.6577,0,0,Área de Autocaravanas de Val do Dubra
+43.0133,-6.6080,0,113,Área Camper FunsiQuín (Cangas del Narcea)
+43.0121,-4.2740,1,0,Complejo Puente Romano
+43.0089,-1.3185,0,0,
+43.0044,-7.5616,0,138,Área de Autocaravanas de Lugo
+43.0042,-3.7389,0,138,Área de Descanso Pedrosa
+43.0039,-5.2662,1,116,Las Nieves
+43.0035,-8.9637,1,252,Campamento Turístico Santa María de Brandoñas
+43.0014,-3.9433,1,0,Domade
+43.0005,-3.9440,1,0,Camping Playa de Arija
+43.0003,-1.8871,1,253,Aralar kanpina
+42.9977,-1.8956,0,0,
+42.9944,-1.3300,0,0,
+42.9928,-3.0128,0,0,Área de autocaravanas Lartundo
+42.9862,-3.0118,0,192,Urduñako autokarabanen gunea
+42.9788,-5.7719,0,0,
+42.9761,-4.9981,1,253,Camping de Riaño
+42.9760,-2.2928,0,192,Zegamako autokarabana gunea
+42.9755,-5.0034,0,0,Area de Autocaravanas de Riaño
+42.9725,-6.0031,0,0,
+42.9724,-4.9294,1,0,Lobo Camp
+42.9723,-1.3517,1,252,Camping Urrobi
+42.9655,-4.4962,0,128,Area de San Salvador de Cantamuda
+42.9565,-6.0931,0,1,Area de El Moriscal
+42.9479,-3.5691,1,0,Camping Villarcayo
+42.9461,-5.5538,1,0,
+42.9450,-9.2204,1,116,Cámping Ruta Finisterre
+42.9397,-6.3391,1,133,Laciana Natura
+42.9385,-1.6924,1,5,Izarpe Camping
+42.9369,-1.5037,0,0,
+42.9348,-3.4923,0,130,Área de autocaravanas de Medina de Pomar
+42.9346,-8.9908,0,194,Área de Autocaravanas da Picota (Mazaricos)
+42.9310,-8.1450,1,245,Camping Teiraboa Basecamp
+42.9217,-5.9614,1,0,Camping Rio Luna
+42.9206,-1.8253,0,129,Irurtzungo autokarabana gunea, Iturrizar
+42.9153,-9.2670,0,0,Área de Autocaravanas de San Roque
+42.9141,-8.3528,1,53,Camping Peregrino O Castiñeiro
+42.9140,-1.9741,0,193,Area de Itxesi
+42.9131,-8.3646,0,0,Área de Autocaravanas do Lameiro
+42.9127,-2.0808,1,0,Camping Etxarri
+42.9114,-9.2635,0,193,Área de Autocaravanas de Fisterra
+42.9113,-2.7153,0,2,
+42.9109,-8.0119,0,0,
+42.9067,-3.5080,1,0,Camping El Brezal
+42.9060,-1.0875,0,0,
+42.9055,-2.0663,0,130,Área autocaravanas Etxarri-Aranatz
+42.9009,-2.5353,0,2,Parque de Garaio Parking
+42.9008,-2.9813,0,0,
+42.9008,-0.8826,1,252,Asolaze kanpina
+42.9002,-1.0921,1,4,Osate Kanpina
+42.8980,-2.0356,1,252,Arbizu
+42.8946,-8.5331,0,129,Área de Autocaravanas dos Salgueiriños
+42.8944,-8.5246,0,249,Camper Park Amencer Santiago
+42.8943,-7.2561,0,130,Área de Autocaravanas de Baralla
+42.8929,-8.4820,0,0,Lavacolla Camper Park
+42.8929,-5.5353,1,0,Camping Las Hoces Vegacervera
+42.8913,-8.4753,1,37,Cámping San Marcos
+42.8892,-8.5235,1,117,Cámping As Cancelas
+42.8870,-2.3129,0,0,
+42.8838,-5.3946,1,0,Camping "Las Cuevas"
+42.8834,-7.7014,0,0,Área de Autocaravanas de Guntín
+42.8747,-5.8540,1,0,Club Nautico de León
+42.8736,-7.8575,0,0,Área de Autocaravanas de Palas de Rei
+42.8730,-4.5056,1,69,Camping Fuentes Carrionas
+42.8714,-4.5000,0,138,Área de autocaravanas Cervera de Pisuerga
+42.8711,-8.3127,0,2,Área de Autocaravanas de Touro
+42.8685,-5.3281,1,0,Camping El Soto
+42.8668,-2.6855,0,130,Área de Lakua
+42.8648,-8.6503,0,0,Área de Autocaravanas de Bertamiráns
+42.8601,-8.6485,0,2,
+42.8588,-0.9245,0,130,Area Autocaravanas Isaba
+42.8586,-5.4111,1,0,La Cota
+42.8585,-1.6234,1,245,Ezcaba
+42.8555,-1.0971,1,0,Murkuzuria
+42.8552,-5.6757,0,138,La Pola de Gordon Area de Autocaravanas
+42.8545,-5.6738,0,128,
+42.8543,-9.0718,1,1,Nidos de Carnota
+42.8542,-1.7474,1,0,Cabañas Campus Zuasti
+42.8534,-2.3852,0,2,Área de Agurain
+42.8529,-7.1518,0,130,Área de Autocaravanas de Becerreá
+42.8522,-2.1737,1,0,Urbasa
+42.8515,-5.6607,1,0,Bosque de Gordón
+42.8468,-8.5815,0,130,Área de Autocaravanas do Milladoiro
+42.8453,-5.4089,1,0,Santa Catalina
+42.8436,-2.5170,0,0,
+42.8416,-3.0678,1,109,Camping Angosto
+42.8410,-9.0959,0,130,Área de Autocaravanas de Carnota
+42.8403,-8.0335,0,0,Área de Autocaravanas do Liño
+42.8402,-1.6645,0,0,Área de Descanso de Caravanas
+42.8377,-0.3149,1,0,bivouac areas
+42.8372,-8.5832,0,0,Caracol Park
+42.8357,-8.5127,1,0,
+42.8350,-0.7118,1,0,Camping Selva de Oza
+42.8314,-2.7229,1,0,Camping Ibaia
+42.8295,-0.3219,1,0,bivouac area
+42.8275,-6.7459,1,0,Camping Valle de Ancares
+42.8221,-1.6483,0,1,Aparcamiento de Caravanas de Arrotxapea
+42.8209,-1.6565,0,193,Área de Autocaravanas de Pamplona
+42.8106,-7.1072,0,0,Área de Autocaravanas das Nogais
+42.8076,-1.5949,0,138,Área de autocaravanas público
+42.8074,-3.9290,1,1,Camping Cantabria
+42.8073,-7.6076,1,53,Santa Mariña
+42.8066,-7.6177,0,0,Área de Autocaravanas de Portomarín
+42.8051,0.7068,1,0,Camping Cauarca
+42.8038,-2.9846,0,0,Salinas de Añana
+42.8034,-3.3979,1,124,Camping Río Nela
+42.8028,-8.9297,0,192,Parque da praia de Broña
+42.7994,-5.1312,1,0,Reino de Vadinia
+42.7973,-8.8876,0,2,Área de Autocaravanas do Eroski de Noia
+42.7957,0.6984,1,0,Càmping Espalias
+42.7948,-2.8793,1,125,El Roble Verde
+42.7924,0.9071,1,0,Bivouac possible
+42.7912,-8.1662,0,130,Área de Autocaravanas de Vila de Cruces
+42.7901,-6.1599,0,128,Area Barrio de la Puente
+42.7895,-1.6970,0,2,Calle Arrobia
+42.7871,-7.8456,1,125,Camping Municipal de Monterroso
+42.7870,-0.9215,1,124,Camping Urrutea
+42.7870,-0.7299,1,0,Camping Borda Bisaltico
+42.7863,-4.8561,0,208,Area de autocaravanas de Guardo
+42.7858,-4.2572,0,138,Las Campas
+42.7851,-4.3007,1,125,Camping Monte Royal
+42.7846,-4.9752,0,128,Area de Autocaravanas de Puente Almuhey
+42.7809,-5.8020,0,128,Area de La Magdalena
+42.7770,-7.3951,1,117,Camping Vila de Sarria
+42.7769,-7.3907,1,0,A Leira 116
+42.7766,-1.3857,0,2,Parking Hotel Ekai
+42.7747,-2.2396,0,0,
+42.7726,-0.8281,1,0,Campamento Tebarray
+42.7720,-7.4102,0,2,Área de Autocaravanas de Sarria
+42.7712,-8.9386,1,252,Camping Punta Batuda
+42.7712,-2.1186,1,0,Camping Artaza-Urederra
+42.7701,-3.2891,1,0,Camping Ciudad de Frías
+42.7685,-3.8689,0,192,Parking de autocaravanas Museo del Petróleo
+42.7680,-0.3347,0,193,Área de autocaravanas El puente de Sallent
+42.7638,-8.9387,0,0,Portosín Camper Park
+42.7624,-9.0733,1,240,Camping San Francisco
+42.7623,-0.8286,0,0,
+42.7619,-8.2557,0,130,Área de Autocaravanas da Carixa
+42.7608,-9.0614,1,245,Cámping da Vouga
+42.7602,-3.2962,0,177,Área de camping-car de Frias
+42.7600,-8.5512,0,0,
+42.7597,-9.1083,0,0,Área de Autocaravanas do Ancoradoiro
+42.7569,-9.1108,1,53,Camping Ancoradoiro
+42.7561,0.6946,1,0,Càmping Era Lana
+42.7553,-1.9495,1,0,Camping de Riezu
+42.7553,-0.5138,0,2,canfranc-Estacion,Spanje
+42.7551,-0.3147,0,0,
+42.7522,-0.8299,1,0,Camping Valle de Ansó
+42.7505,0.6988,1,0,Càmping Forcanada
+42.7501,0.6965,1,52,Càmping Berdura Park
+42.7490,0.7002,1,52,Càmping Prado Verde
+42.7476,-8.5558,0,128,Área de Autocaravanas de Xirimbao
+42.7472,-0.5142,0,193,Aparcamiento autocaravanas de Canfranc
+42.7403,-0.7749,0,0,
+42.7364,0.7439,1,0,Verneda
+42.7362,0.7616,1,1,Camping Artigané
+42.7358,-3.4140,0,194,Área de Oña
+42.7356,-2.0831,0,0,Artabia
+42.7347,-0.3139,1,4,Camping Escarra
+42.7334,-8.9909,1,117,Camping Cabeiro
+42.7327,-8.6612,0,138,
+42.7322,-0.7540,1,117,Camping Valle de Hecho
+42.7289,-6.6032,1,0,Camping El Castro
+42.7242,-6.6614,1,5,Camping Rivera del Cúa
+42.7219,-0.2940,1,1,Camping Panticosa
+42.7201,-1.9400,1,252,Camping Aritzaleku
+42.7167,-3.0615,0,0,Área de Autocaravanas
+42.7160,-6.3984,1,0,Camping de Noceda
+42.7160,-0.6015,1,4,Camping Borda Juan Ramón
+42.7128,0.7978,0,0,Val d'Aran camper park
+42.7085,-7.0410,0,0,
+42.7075,-6.9233,0,0,Área de Autocaravanas de Valboa
+42.7047,-8.7064,0,138,Área de Autocaravanas da Praia Fluvial de Vilarello
+42.7023,-3.9883,0,130,Área de autocaravanas de Basconcillos del Tozo
+42.7003,0.8683,1,0,Càmping Era Ièrla
+42.6936,-2.9522,0,194,Miranda de Ebro - E.Leclerc
+42.6936,-0.1074,1,252,Camping San Nicolás de Bujaruelo
+42.6888,-9.0222,1,1,Camping Os Castros
+42.6885,-2.9548,0,130,Area Miranda de Ebro
+42.6794,-0.6181,0,2,
+42.6775,-0.1241,1,52,Camping Valle de Bujaruelo
+42.6723,-2.3440,0,201,Santikurutze Kanpezu
+42.6711,-1.8234,1,117,Camping El Real
+42.6701,1.2358,1,0,Càmping Bordes de Graus
+42.6698,-3.1771,0,0,Área de autocaravanas de Silanes
+42.6695,-0.5381,1,0,Campamento Cheso
+42.6682,0.5822,1,100,Camping de los Baños
+42.6681,-1.0027,0,130,Área de Salvatierra
+42.6625,-2.1924,0,138,Área de autocaravanas de Ancín-Antzin, Navarra
+42.6623,-3.2655,1,0,Camping Puerta Montes Obarenes
+42.6622,-3.0711,1,0,Camping Monumento al Pastor
+42.6617,-3.4930,0,193,Área de autocaravanas de Poza de la Sal
+42.6616,-0.5519,1,0,Albergue Juvenil Don Bosco
+42.6611,-2.2530,1,253,Camping Acedo
+42.6609,0.3694,1,5,Camping El Forcallo
+42.6600,-5.0395,0,194,Parking Autocaravanas
+42.6599,0.3676,1,0,Campamento de Virgen Blanca
+42.6594,-8.1074,0,138,Área de Autocaravanas de Lalín
+42.6588,-4.3096,0,0,La Dársena
+42.6582,-8.8845,1,0,
+42.6578,-0.8727,1,0,
+42.6574,-2.0157,1,253,Lizarra
+42.6549,-2.0450,0,0,Area de caravanas de Ayegui
+42.6544,-1.3038,0,0,
+42.6538,-9.0395,0,0,
+42.6524,-1.3025,1,117,Camping Iturbero
+42.6512,0.1405,1,128,Camping Pineta
+42.6511,-6.3201,0,154,Area de Autocaravanas Folgoso de la Ribera
+42.6492,-6.9017,1,116,Camping Valle do Seo
+42.6474,-3.0922,1,0,Camping El Desfiladero
+42.6472,-2.0599,1,0,Iratxe
+42.6455,-0.1076,1,0,Camping San Antón
+42.6433,-2.7116,0,0,
+42.6422,-8.8065,1,0,Camping Rianxo
+42.6419,-7.1352,1,4,Acampamento Caurel
+42.6418,-8.8968,0,0,
+42.6417,0.5662,1,4,Area de acampada la Senarta
+42.6409,-8.8833,1,117,Camping Barraña
+42.6404,-0.1087,1,252,Camping Ordesa
+42.6385,-6.7334,0,0,Área de Autocaravanas de Vilaboa
+42.6377,-3.1103,0,0,Aparcamiento de Autocaravanas
+42.6373,-9.0339,1,0,Camping Fraga Balada
+42.6360,1.1078,0,241,Prat del Salt àrea d'autocaravanes
+42.6348,-8.7600,1,253,Rio Ulla
+42.6328,-8.8530,0,128,
+42.6325,-0.1067,1,245,Camping Río Ara
+42.6306,-0.3256,0,2,
+42.6293,-5.2056,0,0,Area de autocaravanas de pago
+42.6286,0.2286,1,0,Camping Bielsa
+42.6272,0.5469,1,0,Camping Ixeia
+42.6270,-2.5049,0,201,Bernedoko autokarabana gunea
+42.6249,-1.8430,1,181,Camping Errota-El Molino
+42.6243,-6.6046,0,138,Area de Karting Cabanas
+42.6241,0.5425,1,253,Camping Aneto
+42.6240,-0.5442,1,117,Camping Solopuent
+42.6209,-8.9865,1,113,Camping Rural Ría de Arosa 2
+42.6207,-0.3059,1,244,Camping Gavin S.L.
+42.6165,-0.1542,1,52,Camping Viú
+42.6155,1.1234,1,0,Aigüestortes Càmping Resort
+42.6130,1.2469,1,0,Càmping Serra
+42.6123,-6.8047,0,0,
+42.6080,-5.5640,0,130,Aparcamiento de La Palomera
+42.6059,-7.7798,0,138,Área de Autocaravanas de Chantada
+42.6045,-5.5849,0,138,Área de Autocaravanas León
+42.6030,-8.6474,0,130,Área de Autocaravanas Caldas de Reis
+42.6003,-5.5559,0,128,Aparcamiento autocaravanas de La Granja
+42.5999,-6.7296,0,130,Aparcamiento de Autocaravanas de Cacabelos
+42.5968,-0.1314,1,0,Camping Oto
+42.5929,-2.0313,0,0,Área de Autocaravanas
+42.5928,1.1306,1,0,Càmping Nou Camping
+42.5915,1.1320,1,0,Càmping Vall d'Àneu
+42.5914,-9.0379,1,0,Camping Las Dunas
+42.5914,1.3268,1,0,Càmping Pica d'Estats
+42.5912,-1.2017,1,0,
+42.5910,-8.6563,0,0,Área de Autocaravanas de Portas
+42.5905,-5.5301,1,125,Camping Ciudad de León
+42.5902,-8.7646,0,130,Área de Autocaravanas de Vilagarcía de Arousa
+42.5900,-4.3330,0,130,
+42.5893,-8.9354,0,0,Cabío Camper by Apartadiño
+42.5892,1.2381,1,0,les Contioles
+42.5889,-4.3324,1,0,Camping Fuente los Caños
+42.5889,-2.0960,0,128,Área autocaravanas Arróniz
+42.5887,-7.6373,0,0,Área de Autocaravanas de Escairón
+42.5877,-8.9248,1,116,Camping Ría de Arousa
+42.5876,-5.8208,1,0,Camping de Carrizo de la Ribera
+42.5872,-2.7944,0,138,Bastidako autokarabana gunea
+42.5869,-2.9577,0,138,Area de servicios para autocaravanas
+42.5866,-5.8217,0,0,Área de autocaravanas de Carrizo
+42.5859,-1.7622,0,0,
+42.5857,-6.8057,1,0,Camping El Lago
+42.5851,-0.9857,1,116,Camping de Artieda
+42.5844,0.1701,1,0,
+42.5835,0.2054,1,0,San Marcial
+42.5829,1.0767,1,0,Càmping Voraparc
+42.5802,-8.9605,0,0,
+42.5800,-4.1739,0,130,Área de autocaravanas
+42.5793,1.0847,1,53,Càmping Solau
+42.5780,-2.8565,1,0,Camping de Haro
+42.5757,-0.5277,0,0,
+42.5741,1.0855,1,117,Càmping La Torre
+42.5725,1.0960,1,117,Càmping Sol i Neu
+42.5717,-7.1933,0,0,Área de Autocaravanas de Santa Eufemia
+42.5712,-2.8458,0,128,Area de autocaravanas municipal
+42.5697,-8.9711,1,117,Coroso
+42.5693,-7.3941,0,0,
+42.5691,1.1083,1,117,Càmping La Mola
+42.5689,1.2287,1,0,La Borda del Pubill
+42.5680,-0.5452,0,138,Área de Autocaravanas Jaca
+42.5676,-2.9230,0,128,Área autocaravanas de Cihuri
+42.5643,-0.5105,1,252,el arrebol
+42.5639,-0.5719,1,0,Camping Victoria
+42.5618,0.2525,1,0,Los Vives
+42.5612,-6.7453,1,117,Camping Bierzo
+42.5610,0.2530,0,1,
+42.5607,-6.0270,1,53,Camping Reino de León
+42.5594,0.4652,1,4,Camping la Borda D'Arnaldet
+42.5592,-2.7598,0,2,
+42.5590,-8.8336,1,0,
+42.5588,1.2292,1,0,Càmping Del Cardós
+42.5577,-0.3387,1,1,Camping Valle de Tena
+42.5547,-8.8338,1,117,O Terrón
+42.5534,-8.8352,1,0,
+42.5525,-8.8319,1,53,Arco Iris
+42.5525,-0.5522,1,176,Camping Aín Jaca
+42.5524,-8.8354,1,0,Camping Santos
+42.5524,-2.5812,0,2,
+42.5518,-8.8339,1,0,Playa Paisaxe I
+42.5514,-3.3291,0,130,Área de Briviesca
+42.5505,1.3177,1,5,Càmping Vall Ferrera
+42.5501,1.3199,0,2,Àrea d'autocaravanes
+42.5471,-8.8586,0,2,Área de Autocaravanas da Praia do Vao
+42.5458,-2.9145,0,136,
+42.5446,-5.5883,0,65,Area de León-Parking
+42.5444,-8.2997,0,138,Área de Autocaravanas da Madalena
+42.5429,-6.5866,0,138,Área de Autocaravanas Ponferrada
+42.5429,-6.5866,0,194,Área ecosanitaria de caravanas
+42.5406,-8.8761,1,0,
+42.5403,-6.7811,0,138,Área de Playa Fluvial - Toral de los Vados
+42.5396,-6.5207,0,138,Área de Autocaravanas Molinaseca
+42.5387,-8.8745,0,1,
+42.5386,-8.8695,1,252,El Edén
+42.5367,-7.7089,1,0,
+42.5356,-8.8684,0,193,O Agro de Con Cerrado
+42.5341,-8.8684,1,116,Camping Salinas
+42.5324,-2.9220,1,0,Camping de La Rioja
+42.5287,-8.6458,0,0,
+42.5280,-8.8127,0,0,Camper Cambados
+42.5276,-7.5119,0,138,Área de Autocaravanas de Monforte de Lemos
+42.5274,-0.3584,1,116,Camping Aurín Sabiñánigo
+42.5265,-1.6833,0,0,Area de Autocaravanas de Tafalla
+42.5257,-1.5640,0,194,Área autocaravanas San Martín de Unx
+42.5197,-2.3603,0,130,Área de autocaravanas de Viana
+42.5195,-2.9267,0,0,Area de autocaravanas Castañares de Rioja
+42.5186,-4.7411,0,194,Área de autocaravanas Saldaña
+42.5182,0.8466,1,0,Càmping Taüll
+42.5180,0.8466,0,0,
+42.5165,0.8559,0,2,Àrea d'autocaravanes
+42.5160,-4.7386,1,0,Camping Municipal El Soto
+42.5148,-2.6155,0,202,Area de autocaravanas Elciego
+42.5139,-4.0080,0,128,
+42.5137,-5.8692,1,4,Ruviejo
+42.5112,-5.7727,1,252,Camping Camino de Santiago
+42.5088,0.1243,1,0,Camping Valle Añisclo
+42.5055,-0.3558,0,1,Área de autocaravanas Pirenarium
+42.5034,0.8015,1,108,Càmping Boneta
+42.5030,-0.1226,1,117,Camping Ribera del Ara
+42.5030,1.2039,1,4,Càmping Aigües Braves
+42.4992,-0.1198,1,117,El Jabali Blanco
+42.4986,-5.8944,1,0,Camping El Antojano
+42.4976,-5.4213,0,130,
+42.4958,1.2152,1,0,Camping Llavorsí
+42.4947,-0.1160,0,128,Área de Autocaravanas Ordesa Pirinieos
+42.4913,-1.2138,0,1,
+42.4882,-7.9973,0,0,Área de Autocaravanas de Cotelas
+42.4875,0.8635,0,0,
+42.4838,-2.5667,1,0,Camping de Fuenmayor
+42.4834,-1.8241,0,0,
+42.4831,-8.8918,1,52,Camping Moreiras
+42.4826,-0.2792,1,0,Camping Oturia
+42.4823,-0.2795,0,0,
+42.4820,-6.2819,1,125,Green Garden Camping
+42.4814,-1.9648,0,0,
+42.4810,-1.6734,0,0,
+42.4808,-1.6745,1,4,Camping Olite
+42.4802,-1.6471,0,130,Olite / Erriberri
+42.4793,0.8701,0,0,Pàrquing pistes d'esquí
+42.4791,-2.4572,0,0,
+42.4746,-8.9238,1,181,Praia Paisaxe II
+42.4721,0.5998,1,0,Laspaúles
+42.4713,-2.4551,1,108,Camping La Playa
+42.4708,-7.2801,1,0,Xeocamping Montañas do Courel
+42.4683,-7.2872,0,138,Área de Autocaravanas da Pena da Mula
+42.4680,-8.9020,1,0,Camping Os Fieitás
+42.4672,-5.8812,1,0,Camping Municipal de Hospital de Orbigo
+42.4662,-8.9085,1,1,Camping Sol y Mar
+42.4652,-8.9102,1,69,Camping O Curro
+42.4637,1.7837,1,0,Zona d'acampada controlada
+42.4629,-8.9197,1,117,Camping O Espiño
+42.4627,-2.4180,0,0,Área de Autocaravanas de Logroño
+42.4598,-8.8940,1,116,Camping Muiñeira
+42.4593,-3.4580,1,0,camping Picon del Conde
+42.4573,-6.0540,0,0,
+42.4540,-8.9265,1,245,Siglo XXI
+42.4517,-6.0658,0,138,
+42.4511,-6.0646,0,0,Los Maragatos
+42.4481,0.7110,1,4,Càmping Alta Ribagorça
+42.4466,-2.9156,1,49,Camping Bañares
+42.4455,-6.2357,1,0,Camping El Carbayal
+42.4435,1.9078,1,0,Càmping Pirineus
+42.4434,0.0642,1,253,Camping la Gorga
+42.4416,-7.7920,0,0,Área de Autocaravanas da Peroxa
+42.4412,1.9399,1,0,Càmping Stel
+42.4390,1.1338,0,193,Àrea d'autocaravanes de Rialb
+42.4388,0.7007,1,0,Baliera
+42.4381,-8.6925,0,130,Área de autocaravanas A Seca
+42.4373,0.1358,1,0,Peña Montañesa
+42.4349,0.7439,1,132,Càmping del Remei
+42.4347,-0.1350,1,0,Montanesa
+42.4345,-5.8751,1,0,Camping de Veguellina
+42.4333,-8.6354,0,138,Área de Autocaravanas Pontevedra
+42.4314,0.0781,1,44,Camping Boltaña
+42.4307,-4.3641,1,0,
+42.4304,0.7397,1,0,Can Roig
+42.4299,-0.9973,1,4,Camping del Pigalo
+42.4272,1.4624,1,0,Camping Frontera-Park
+42.4260,0.9827,1,0,Càmping Vall Fosca
+42.4259,2.8676,0,2,La Jonquera
+42.4239,-8.0975,1,5,Camping e Pallozas do Arenteiro
+42.4237,-8.0980,0,0,Área de Autocaravanas do Arenteiro
+42.4234,-7.8879,0,0,Área de Autocaravanas de Vilamarín
+42.4226,0.1487,1,244,Camping Aínsa
+42.4218,-7.6028,0,64,Solpor Camperpark Experience
+42.4212,-8.8734,1,117,Camping Punta Faxilda
+42.4200,0.9808,0,130,Àrea de La Torre de Cabdella
+42.4190,1.1338,1,125,Càmping Noguera Pallaresa
+42.4189,0.1337,0,145,
+42.4183,-8.8736,1,125,Camping Preguntoiro
+42.4174,-8.8707,1,85,Camping Cachadelos
+42.4172,-4.3503,0,130,Osorno Los Chopos
+42.4167,-3.1934,0,192,Área de Autocaravanas Belorado
+42.4163,-8.8763,1,253,Monte Cabo
+42.4161,-2.5529,1,0,Camping Navarrete
+42.4158,-4.0420,0,2,
+42.4156,1.6737,1,0,Càmping El Cortal del Gral
+42.4142,-7.9499,0,0,Área de Autocaravanas de Amoeiro
+42.4134,-4.3625,0,130,Área de Autocaravanas de San Miguel de Los Santos - Osorno
+42.4108,0.3496,0,0,
+42.4105,-6.9752,0,0,Área de Autocaravanas
+42.4095,-8.8619,0,192,
+42.4091,-7.7220,0,138,Área de Autocaravanas de Luíntra
+42.4070,-0.6468,1,36,Moto Cámping Anzánigo
+42.4017,3.1503,1,172,Càmping Sant Miquel
+42.4015,-8.8518,1,69,Rias Baixas
+42.4011,-2.6271,0,128,Área de autocaravanas de Ventosa
+42.4008,-8.8258,1,245,Camping Baltar
+42.4005,-8.8506,1,0,Camping Montalbo
+42.4001,-4.0387,0,0,
+42.3994,-8.8536,1,0,Camping Montalbo Praia
+42.3983,2.1513,1,5,Zona d'acampada
+42.3930,-8.8451,1,68,Camping Paxariñas
+42.3928,-8.8323,1,125,Camping Playa Canelas
+42.3926,-1.7955,0,0,
+42.3917,-8.8355,0,0,Autocamper Sanxenxo
+42.3917,1.9165,1,0,Camping Queixans S.L.
+42.3900,-7.5888,1,4,Canón do Sil
+42.3890,-7.1143,0,138,Área de Autocaravanas do Aguillón
+42.3876,-0.9385,0,128,Area de Autocaravanas, Biel
+42.3862,0.2781,1,253,Ecocamping Rural Valle de La Fueva
+42.3828,0.2032,1,0,
+42.3825,-7.5708,0,0,Área de Autocaravanas Privada Casa Julio
+42.3804,1.1141,1,0,Camping Borda d'en Farreró
+42.3778,-1.4387,0,138,Área de Autocaravanas Carcastillo
+42.3770,-1.5474,0,138,Área de Autocaravanas Santacara
+42.3767,-8.9378,1,52,Camping Isla de Ons
+42.3766,0.1525,1,4,Camping 1º de Mayo
+42.3763,0.1559,1,0,
+42.3751,1.0758,1,0,Borda Castell
+42.3748,-7.4179,0,138,Área de Autocaravanas do Castro de Caldelas
+42.3736,1.6376,1,0,Càmping Pont d'Ardaix
+42.3733,1.7354,1,0,Càmping La Cerdanya
+42.3732,2.7532,1,0,Camping Maçanet de Cabrenys
+42.3731,1.3578,1,60,Buchaca
+42.3729,2.9131,1,0,L'Albera
+42.3724,1.1098,1,0,Càmping L'Orri del Pallars
+42.3718,3.1535,1,0,Càmping L'Ombra
+42.3715,-7.2973,0,138,Área de Autocaravanas de San Xoán de Río
+42.3713,1.7592,1,0,Camping Solana del Segre
+42.3711,2.2984,0,2,
+42.3707,-8.1213,0,0,Área de Autocaravanas de Leiro
+42.3706,1.8066,1,0,Camping Bellver
+42.3670,3.1547,0,2,
+42.3662,2.8372,0,0,
+42.3638,-8.9385,1,0,Campamento Xuvenil de Pereiró
+42.3617,3.1465,0,2,Regular Parking With Space For rV
+42.3598,-1.1283,0,138,Área de Uncastillo
+42.3590,1.0820,1,117,Càmping Beta
+42.3587,1.4652,0,193,Àrea d'autocaravanes de La Seu d'Urgell
+42.3587,1.6968,0,130,Àrea d'autocaravanes de Martinet
+42.3583,1.4665,0,193,Àrea d'autocaravanes La Seu d'Urgell
+42.3557,-3.6733,0,0,Área de Servicios para Autocaravanas
+42.3552,-3.6740,0,128,Area municipal de autocaravanas de Burgos
+42.3550,-0.7974,1,69,Camping Agüero
+42.3544,-5.7544,0,138,Área de Autocaravanas Calle El Molinon, Santa Maria del Para
+42.3517,-7.8945,0,0,Auria Camper Park
+42.3505,-3.6804,0,194,Área de Autocaravanas de Burgos
+42.3497,-3.8233,0,128,
+42.3492,-7.9051,0,0,
+42.3480,-7.9125,0,0,
+42.3474,1.4319,1,0,Càmping Gran Sol
+42.3448,-7.2633,1,0,Camping da Masía
+42.3424,3.1844,1,0,Càmping Port de la Vall
+42.3418,-3.6571,1,252,Camping Fuentes Blancas
+42.3394,0.9572,0,128,Àrea de serveis per a autocaravanes
+42.3390,3.0687,1,0,Vell Emporda
+42.3389,-8.6130,0,138,Área de Autocaravanas de Soutomaior
+42.3387,-4.6077,0,130,Carrión de los Condes
+42.3377,-7.9599,1,0,
+42.3377,-2.7624,0,162,Área de Baños de Río Tobía
+42.3353,-0.7436,1,69,Camping Armalygal
+42.3352,-4.6047,1,44,Camping El Edén
+42.3346,1.9318,0,2,Aparcament autocaravanes
+42.3345,3.1974,0,217,Càmping L'Arola
+42.3343,-2.8537,1,0,Camping Berceo
+42.3333,-1.8026,0,0,
+42.3333,2.3074,1,0,Càmping Conca de Ter
+42.3325,-8.0128,0,138,Área de Autocaravanas da Zona Termal de Barbantes (Cenlle)
+42.3316,2.8575,0,0,
+42.3309,3.1987,0,2,
+42.3307,-3.0082,0,192,Area de Autocaravanas y Camper de Ezcaray
+42.3270,0.9417,1,4,Càmping Senterada
+42.3263,3.2037,1,0,Càmping Port de la Selva
+42.3236,2.3907,1,0,Càmping Els Solans
+42.3230,2.1051,1,0,Càmping Can Fosses
+42.3206,-1.7314,0,0,
+42.3200,-0.6196,1,117,Camping Castillo de Loarre
+42.3200,-0.2535,1,1,Camping Valle de Nocito
+42.3180,-3.1884,1,0,La Trapera
+42.3146,2.7771,1,0,Càmping La Fradera
+42.3135,2.9279,0,2,Pont de Molins
+42.3131,-5.5716,1,65,Camping Palazuelo
+42.3130,-3.0145,1,0,camping Ezcay
+42.3123,2.3629,0,2,Aparcament per a caravanes
+42.3111,2.1773,1,0,Càmping Vall de Ribes
+42.3101,-8.6198,0,18,
+42.3090,-6.4645,1,0,
+42.3088,-8.6175,1,0,Camping Cesantes
+42.3084,0.5454,1,4,Camping Isabena + BungalowPark
+42.3069,2.2110,1,0,Càmping Pardines
+42.3068,2.7076,1,0,Càmping Bassegoda Park
+42.3061,-3.3757,1,252,Camping Puerta de la Demanda
+42.3057,3.0088,0,130,àrea de serveis per autocaravanaes de Peralada
+42.3053,2.9758,0,0,
+42.2985,-1.9058,0,0,Área de Autocaravanas de Azagra
+42.2965,-1.9583,0,128,
+42.2954,-5.9129,0,201,Área de la Bañeza
+42.2948,-1.2434,0,138,Área de Autocaravanas, Layana
+42.2945,-5.5382,1,0,Pico Verde
+42.2943,-5.9119,1,124,Camping Vía de la Plata
+42.2931,-3.8514,1,0,Camping Quinta de Cavia
+42.2926,3.2829,1,248,Càmping Cadaqués
+42.2920,-8.8192,1,69,Camping Francón
+42.2915,-4.1312,1,0,Camino de Santiago
+42.2904,-8.6112,0,2,Área de autocaravanas de Redondela
+42.2895,2.3649,1,0,Càmping Vall de Camprodon
+42.2887,-8.6116,0,130,Aparcadoiro de Autocaravanas de Redondela
+42.2878,-8.8419,1,253,Camping Os Carballos
+42.2875,-5.5133,0,0,
+42.2866,-8.8151,1,69,Camping Aldán
+42.2853,-8.1433,0,202,Área de Autocaravanas de Ribadavia
+42.2832,-8.8323,1,69,Camping Hío
+42.2817,-0.0750,1,253,Camping Mascún
+42.2816,-0.6749,1,53,La Banera
+42.2803,2.0231,0,194,Àrea gratuïta autocaravanes
+42.2800,0.1966,1,100,Meson de Ligüerre
+42.2767,-8.8333,0,241,Camping Car Area Playa Arneles
+42.2712,2.5239,1,0,La Soleia d'Oix
+42.2712,2.5949,0,25,Càmping Masia Sadernes
+42.2712,2.5953,1,0,Càmping Sadernes
+42.2702,-8.3546,1,181,Camping Maceira
+42.2695,-0.0798,1,124,Camping El Puente
+42.2689,-8.7522,1,69,Kampaoh Ría de Vigo
+42.2683,3.1573,0,81,Autocaravaningpark Roses
+42.2682,3.1522,1,5,Camping Rodas
+42.2669,0.3506,1,4,Chill Outdoor
+42.2667,3.1622,1,252,Joncar Mar
+42.2666,-8.7816,0,0,
+42.2666,3.1576,1,0,Càmping Salatà
+42.2651,3.1000,1,69,Camping Mas Nou
+42.2648,-4.4121,0,130,Area de San Telmo
+42.2630,-0.5495,0,130,Área de autocaravanas de Bolea
+42.2624,-1.7381,1,5,Camping Bardenas
+42.2622,2.3701,1,0,els Roures
+42.2621,-8.8123,1,0,
+42.2614,-8.8167,1,0,
+42.2609,-8.8101,1,68,Camping Liméns
+42.2598,-8.8115,1,68,Camping Cangas
+42.2593,0.9849,1,116,Camping Collegats
+42.2591,3.1134,0,0,"Wohnmobilparkplatz, Empuribrava
+42.2586,3.1154,0,2,Àrea gratuïta autocaravanes Empuriabrava
+42.2584,1.6171,0,2,
+42.2584,1.8482,1,12,Càmping Bastareny
+42.2564,-8.8333,1,0,Camping Nerga
+42.2551,-4.9648,0,138,San Fructuoso
+42.2542,3.1369,1,0,Castell Mar
+42.2535,3.1322,1,1,Rubina Resort
+42.2506,-7.0313,0,192,Área de Autocaravanas da Veiga
+42.2505,-7.1619,1,0,Camping Los Arces
+42.2489,2.3338,1,5,Camping Abadesses
+42.2487,2.0892,0,0,
+42.2486,1.6642,0,2,Font Terrers
+42.2481,1.8677,0,0,
+42.2472,-7.6753,0,0,Área de Autocaravanas de Baños de Molgas
+42.2461,2.5995,1,0,Càmping Montagut
+42.2456,-0.0696,1,0,Camping Expediciones (empresa de canyoning, camping cerrado)
+42.2433,2.5823,1,0,Can Banal-camping i allotjament
+42.2428,1.9221,1,0,Càmping L'Espelt
+42.2419,1.5281,1,117,Càmping Molí de Fórnols
+42.2408,3.2097,1,108,Camping Ampurdanes
+42.2405,2.4240,1,0,Camping Vall de Bianya
+42.2393,-5.6592,0,138,Área de Autocaravanas Laguna de Negrillos
+42.2388,0.9662,0,194,Àrea d'autocaravanes Camp de la Sala
+42.2371,-8.4595,0,202,Área de Autocaravanas de Mondariz
+42.2358,3.1210,1,0,Camping Laguna
+42.2357,2.2844,0,130,Àrea d'autocaravanes de Sant Joan de les Abadesses
+42.2352,2.1180,1,0,Molí Serradell
+42.2326,-8.3596,0,138,Área de Autocaravanas de Covelo
+42.2316,3.0246,0,0,Arno Starcevic
+42.2297,1.7854,1,0,Càmping Susèn
+42.2294,1.6627,1,0,Càmping Cadí Vacances
+42.2281,1.7589,1,0,Càmping Repòs del Pedraforca
+42.2279,2.1372,1,0,Càmping Pirinenc
+42.2266,1.7385,0,0,Càmping Associació Caravanista del Bages
+42.2252,-3.3041,0,0,Aula del Río - Parking de Autocaravanas
+42.2214,-8.9053,1,125,Camping das Illas Cíes
+42.2212,1.7533,1,0,Càmping Mirador al Pedraforca
+42.2205,-3.9990,0,242,Área Villaquirán
+42.2201,2.1738,1,0,Càmping Ripollès
+42.2166,1.8363,1,0,Càmping El Berguedà
+42.2160,-8.2833,1,0,Camping Cañiza
+42.2156,-4.4356,0,130,Area Parking de San Miguel Piña de Campos
+42.2156,1.3320,1,44,Càmping Organyà
+42.2149,2.9471,0,208,
+42.2147,1.3306,0,0,Aparcament d'autocaravanes Organyà
+42.2144,-8.0336,0,0,Área de Autocaravanas do Mundil
+42.2141,-2.2398,0,217,Área AC Arnedillo
+42.2133,-0.1743,1,124,Camping Cañones de Guara y Formiga
+42.2115,2.5060,0,130,Àrea d'autocaravanes Sant Joan les Fonts
+42.2098,2.7375,1,0,Can Coromines
+42.2070,1.7478,0,2,
+42.2058,-8.7759,1,69,Camping Playa samil
+42.2056,3.1053,1,0,Camping Nàutic Almatà
+42.2030,-8.6644,0,145,Área de Autocaravanas das Pedriñas
+42.2029,3.1072,0,0,Port Natura
+42.2027,2.1937,0,2,AC PUBLIC RIPOLL
+42.2017,-0.1292,1,4,Camping Guara Altaoja
+42.1998,0.3419,1,0,Camping Fuente de Regrustan
+42.1988,2.7041,0,130,
+42.1954,2.6891,1,0,Camping Besalú
+42.1935,-8.7957,1,196,Ondas de Canido
+42.1934,2.1956,0,0,
+42.1932,-1.6282,0,0,
+42.1910,-4.2880,0,130,Área de autocaravanas Astudillo
+42.1909,-1.5852,0,0,
+42.1900,2.5097,1,124,les Tries
+42.1893,3.1074,1,0,Camping La Gaviota
+42.1888,2.5855,1,0,Càmping Cugulera
+42.1886,3.0894,1,1,Camping Sènia Riu
+42.1884,-8.5159,1,0,A Freixa
+42.1873,-7.8087,0,2,Área de Autocaravanas de Allariz
+42.1871,3.1033,1,252,Las Palmeras
+42.1870,0.9222,1,0,Càmping Gaset
+42.1850,-7.8189,1,0,Camping Municipal Os Invernadeiros
+42.1823,2.7937,1,0,Camping Esponellà
+42.1821,2.1961,1,0,Càmping Solana del Ter
+42.1818,2.7949,1,0,Esponella
+42.1806,-3.7686,0,0,Área de Autocaravanas Pollogomez
+42.1802,3.1062,1,181,Camping L'Amfora
+42.1781,-1.1845,1,1,Bolaso
+42.1765,-8.1549,0,0,Área de Autocaravanas de Pontedeva
+42.1760,3.1079,1,0,Camping Aquarius
+42.1723,-1.5896,0,2,Área autocaravanas Sendaviva en Arguedas
+42.1714,-1.5900,0,209,
+42.1704,-8.8013,1,0,English in Summer
+42.1696,0.0217,0,1,
+42.1695,-5.2629,0,130,Área de Autocaravanas de Mayorga
+42.1672,3.0737,0,128,Àrea d'autocaravans
+42.1658,-1.6907,0,0,
+42.1654,-6.9010,0,130,Área de Autocaravanas de Porto
+42.1640,0.0157,1,0,Camping Alquézar
+42.1638,-0.0862,1,0,Zona de camping Casa Atuel
+42.1637,3.1080,1,253,Las Dunas Camping Bungalowpark
+42.1632,0.8906,0,194,Tremp
+42.1583,2.5176,1,1,La Fageda
+42.1574,2.0539,1,0,Càmping El Saiol
+42.1571,-7.6120,0,0,Área de Autocaravanas de Vilar de Barrio
+42.1566,-8.6219,0,130,Área de Autocaravanas do Porriño
+42.1541,0.0269,1,0,Camping Rio Vero
+42.1539,3.1105,1,5,La Ballena Alegre
+42.1511,2.5464,1,4,Camping Lava Ecològic
+42.1502,2.5865,1,0,Càmping Masia Can Patxet
+42.1477,-4.6936,0,130,Areas De Autocaravanas Paredes de Nava
+42.1469,2.5669,0,0,Area Municipal Santa Pau
+42.1468,-8.8135,0,208,Ledicia Camper Park
+42.1464,1.5945,1,0,Càmping Morunys
+42.1456,2.0000,1,0,Càmping Campalans
+42.1438,3.0734,1,0,BeSwing Festival
+42.1426,0.3135,1,0,Barasona
+42.1419,2.4644,1,53,Càmping Les Preses Natura
+42.1386,-3.0218,0,64,
+42.1386,1.3876,1,4,Càmping La Comella
+42.1375,-8.8099,1,4,Camping Playa América
+42.1369,-0.4201,1,205,Camping San Jorge
+42.1366,2.6785,1,0,Càmping La Vall de Campmajor
+42.1365,1.5928,0,193,Àrea d'autocaravanes de Sant Llorenç de Morunys
+42.1356,0.2259,0,138,El Grado
+42.1352,-0.4200,0,138,Área de Huesca
+42.1352,0.6180,0,0,
+42.1344,1.9339,0,128,
+42.1322,1.6660,0,249,Àrea d'autocaravanes de La Casa Nova de Valls
+42.1316,-8.7937,0,130,
+42.1314,2.0447,1,4,Camping Puigcercós
+42.1301,0.3100,1,0,Bellavista & Subenuix
+42.1299,-5.7301,0,138,San Adrian del Valle Área de Autocaravanas
+42.1282,-3.9716,0,130,Área de Santa María del Campo
+42.1271,1.8858,0,0,
+42.1269,1.7091,1,1,Aigua d'Ora
+42.1258,-6.6931,1,0,Campamento de Cáritas
+42.1253,-6.6929,1,0,Campamento Azemur
+42.1224,2.3181,1,181,Càmping de Vidrà
+42.1210,3.1354,1,108,Càmping L'Escala
+42.1206,2.4505,0,194,Àrea d'autocaravanes Vall d'en Bas
+42.1205,2.7454,1,1,El Llac
+42.1199,2.1026,0,2,
+42.1183,-6.6898,1,1,Camping Peña Gullón
+42.1176,-6.7146,1,117,Camping Los Robles
+42.1160,-8.8242,1,133,Camping Praia de Baiona
+42.1142,3.1261,0,130,Àrea de L'Escala
+42.1116,1.7990,1,0,Càmping Font Freda
+42.1114,2.6867,1,0,Fang Aventura
+42.1111,-8.8305,0,0,
+42.1110,0.4812,1,253,Camping Benabarre
+42.1107,3.1455,1,0,Càmping Maite
+42.1105,3.1659,1,252,Illa Mateua Camping Resort
+42.1099,-4.6432,0,138,Área de Santa Maria - Becerril de Campos
+42.1097,2.6619,0,0,
+42.1097,3.1620,1,0,Càmping Cala Montgó
+42.1088,-8.8839,1,1,Camping do Mar
+42.1081,3.1435,1,0,Riells
+42.1080,2.2082,0,130,Àrea d'autocaravanes de Motesquiu
+42.1076,-5.7376,0,193,Área de camping-car de Pobladura del Valle
+42.1048,3.1583,0,192,Càmping Punta Milà
+42.1046,3.1574,1,0,Càmping Punta Milà
+42.1038,-6.6605,1,0,Cabañas El Ruso
+42.1021,-6.6439,0,130,Área de Trefacio
+42.1013,-0.6974,1,0,Camping La Sotonera
+42.0966,-8.5576,0,138,Área de autocaravanas Salceda de Caselas
+42.0950,1.3485,1,0,Càmping Valldan
+42.0932,2.0073,1,0,Càmping Riera Merlès
+42.0927,-4.5271,0,130,Area de Santa Barbara - Husillos
+42.0916,1.8574,1,0,Berga Resort
+42.0874,-8.4138,0,0,
+42.0863,-8.8923,1,116,Camping Mougas
+42.0850,3.0574,0,0,
+42.0836,3.0581,0,128,Àrea Camper La Tallada d'Empordà
+42.0824,2.5115,1,1,Camping La Vall d'Hostoles
+42.0823,-4.2087,0,130,Área de Esteban - Quintana Del Puente
+42.0813,-2.6763,1,0,Camping Los Cameros
+42.0790,-8.5089,0,138,Área de A Canuda
+42.0773,1.3044,1,0,Càmping Oliana
+42.0770,1.8187,0,194,Àrea d'autocaravanes Avià
+42.0750,3.0980,0,0,Àrea Massís del Montgrí Camper Park
+42.0748,-2.3478,0,64,Aparcamiento Caravanas
+42.0746,-3.0520,1,60,Campamento La Ruta
+42.0705,2.7973,0,0,
+42.0699,1.8421,1,0,Càmping Serrat Roig
+42.0678,2.0697,1,0,
+42.0669,-5.7827,0,130,Área de autocaravanas de Morales de Rey
+42.0668,2.2845,0,128,Àrea d'autocaravanes de Sant Pere de Torelló
+42.0637,-7.4626,0,0,Área de Autocaravanas de Laza
+42.0635,-8.8920,1,133,Camping O Muiño
+42.0630,2.5505,1,0,Càmping Molí de Vilamala
+42.0618,-7.7195,0,0,Área de Autocaravanas de Xinzo de Limia
+42.0609,1.2764,0,192,
+42.0593,-3.5128,1,0,Camping Covarrubias
+42.0587,-1.6119,0,138,Área de Autocaravanas Tudela
+42.0575,3.1965,1,244,Càmping Estartit
+42.0556,2.5518,1,4,Càmping L'Alguer
+42.0538,-1.8617,0,0,
+42.0523,3.1905,1,37,Camping Rifort
+42.0519,3.1790,1,1,Càmping Castell Montgrí
+42.0509,-6.6263,0,129,Área de Autocaravanas de Puebla de Sanabria
+42.0501,2.2504,0,128,Àrea d'autocaravanes de Torelló
+42.0499,-6.6298,1,0,Camping Isla de Puebla
+42.0485,3.1847,1,77,L'Empordà
+42.0482,3.1785,1,0,Camping Ter
+42.0480,2.9553,0,128,
+42.0480,3.1915,1,0,La Sirena
+42.0432,3.1851,1,5,Les Medes
+42.0425,2.4049,0,1,Àrea autocaravanes
+42.0394,3.1917,1,52,El Molino
+42.0384,-1.6301,1,252,Camping Nature
+42.0384,3.1366,0,192,Autocaravaning La Granja
+42.0378,-0.8744,0,138,Área de Las Pedrosas
+42.0375,0.1232,0,138,Área de autocaravanas Barbastro
+42.0370,-4.3161,0,128,Torquemada Area Santa Cruz
+42.0338,-1.5323,0,0,Area de autocaravanas de Cabanillas
+42.0310,3.0298,1,0,Càmping Rural Montori
+42.0305,2.4650,1,0,Càmping Rupit
+42.0293,-3.7652,0,0,Las Palmeras
+42.0291,3.1696,0,0,Parking Caravaning Ter
+42.0283,2.3703,1,0,
+42.0273,1.8871,0,64,Àrea d'autocaravanes
+42.0270,-6.3387,0,130,Área de Autocaravanas de Mombuey
+42.0270,-3.7630,0,130,Área de autocaravanas de Lerma
+42.0244,1.3429,1,69,Càmping La Ribera Salada
+42.0176,2.2455,0,192,Àrea d'autocaravanes
+42.0129,3.1901,1,0,Càmping Delfin Verde
+42.0128,1.8781,1,0,Càmping Gironella
+42.0123,1.5177,1,21,Camping el Solsonès
+42.0103,1.6476,1,0,Forest Days Glamping
+42.0099,-4.5453,0,242,Área de Autocaravanas Suances
+42.0051,0.7664,1,0,Càmping la Vall d'Àger
+42.0045,2.0340,0,250,Àrea d'autocaravanes de Prats de Lluçanès
+42.0044,-1.9580,0,0,
+42.0044,0.8665,1,0,Ares Eco Resort
+42.0040,-4.5347,0,2,
+42.0022,1.9864,1,0,Càmping Vall de Merlès
+42.0020,3.1931,1,253,Càmping Playa Brava
+42.0000,-5.6722,0,130,Área de autocaravanas de Benavente
+41.9999,-6.4320,1,124,Camping Los Molinos
+41.9975,2.2768,0,130,
+41.9947,2.4158,0,217,Àrea d'autocaravanes de Tavertet
+41.9940,3.1887,1,0,Camping Neptuno
+41.9938,0.3891,0,128,Área de autocaravanas Peralta de la Sal
+41.9935,-1.6864,0,130,Área autocaravanas Cascante
+41.9930,-3.0220,1,5,Camping Arlanza
+41.9908,-6.4352,0,2,Área de Autocaravanas de Manzanal de Arriba
+41.9901,2.8016,0,130,
+41.9890,1.5118,0,2,
+41.9877,3.1837,1,0,Camping Cypsela
+41.9867,-5.9784,0,10,Área de Autocaravanas Santa Croya de Tera
+41.9848,2.7598,0,2,
+41.9847,2.0997,0,2,
+41.9839,2.8141,0,217,Area Autocaravanes Vayreda La Devesa
+41.9836,-7.5416,0,2,
+41.9831,-0.9927,0,130,Area Autocaravanas de Castejón de Valdejasa
+41.9828,-6.0275,1,0,Camping «la barca»
+41.9825,-7.2847,0,2,
+41.9822,-6.6754,0,130,Área de Autocaravanas de Pedralba de la Pradería
+41.9807,3.1993,1,101,Interpals Eco Resort
+41.9788,2.1017,1,0,Camping Lluçanes
+41.9768,-0.7531,1,0,Camping El Temple
+41.9767,2.4089,0,0,Mas la Riba
+41.9729,-1.4367,0,138,Área de Autocaravanas Buñuel
+41.9718,-7.9859,0,138,Área de Autocaravanas de Porto Quintela
+41.9673,3.1479,0,2,
+41.9643,3.0373,0,146,La Bisbal d'Emporda
+41.9628,-7.9833,1,0,O Corgo - Muíños
+41.9597,1.6039,1,0,Càmping La Ribera
+41.9584,-7.9694,0,0,Área de Autocaravanas de Muíños
+41.9581,-3.0128,0,0,
+41.9581,1.8909,1,0,Càmping Puig-reig
+41.9575,3.0547,0,146,
+41.9569,2.2476,0,128,
+41.9568,3.1596,1,0,Càmping Mas Patoxas
+41.9528,-2.9277,0,130,Área de Autocaravanas de Duruelo de la Sierra
+41.9498,2.3878,0,66,
+41.9471,-6.2854,0,2,Área de Autocaravanas de Villardeciervos
+41.9470,2.5605,1,0,Camping Osor Nature
+41.9465,-2.5902,1,0,Camping Entrerrobles
+41.9445,-4.5120,0,202,Área de Autocaravanas
+41.9436,1.7811,1,0,Càmping L'Hostalet
+41.9412,3.1992,1,116,Càmping Begur
+41.9396,2.8392,0,128,AC PUBLIC QUART
+41.9395,-6.4898,0,2,La Era
+41.9383,-2.9104,1,0,Campamento Juvenil Raso de la Nava
+41.9348,-4.2480,0,136,Área de Autocaravanas de Baltanás
+41.9348,2.2402,0,202,Àrea d'autocaravanes de Vic
+41.9346,2.4086,1,196,Camping Parc El Pont
+41.9326,-8.1211,0,0,Área de Autocaravanas de Entrimo
+41.9278,-2.8834,0,130,Área de autocaravanas de Covaleda
+41.9271,-2.7620,1,0,Camping Cobijo
+41.9249,-2.8757,1,0,Camping Refugio de Pescadores
+41.9238,2.8517,0,0,
+41.9216,2.3218,0,64,Parc de les Set Fonts
+41.9212,3.2015,1,5,Càmping Tamariu
+41.9206,1.1904,0,65,Àrea d'autocaravanes de Ponts
+41.9186,0.1893,0,138,Area de Autocaravanas de Monzón
+41.9127,-2.7599,0,0,Area de Autocaravanas de Vinuesa
+41.9119,3.1754,0,0,Caravaning Palafrugell
+41.9118,-2.7593,0,0,Área de autocaravanas Vinuesa
+41.9117,2.3845,1,0,Càmping Molí de Bojons
+41.9116,1.6808,0,130,Àrea d'autocaravanes
+41.9112,-4.7806,0,130,Área de San Martin - Ampudia
+41.9109,1.6947,0,0,Àrea d'autocaravanes de la Coromina
+41.9089,0.9659,1,5,Camping d'Alòs
+41.9072,0.5649,1,124,Camping Las Planas
+41.9067,2.7429,1,0,
+41.9061,0.3318,0,138,Área de Sierra Blanca
+41.9058,-1.4262,0,130,Aparcamiento Municipal de Autocaravanas
+41.9012,2.2883,1,0,Camping Santa Eugenia Park
+41.8993,3.1871,1,0,Càmping Kim's
+41.8987,-8.8474,1,117,Camping Santa Tecla
+41.8976,-1.7257,0,130,Área de Tarazona
+41.8953,3.1824,1,0,Camping La Siesta
+41.8933,3.1452,1,0,Camping Relax-Ge
+41.8925,1.0430,0,130,
+41.8909,3.1567,1,4,Relax Nat Càmping naturista
+41.8887,3.1786,1,253,Moby Dick
+41.8872,-5.7553,0,225,Area de Autocaravanas de Bretocino (Zamora)
+41.8871,-5.0443,0,130,Área de Autocaravanas de Medina de Rioseco
+41.8838,2.5079,1,0,
+41.8836,2.5081,0,218,Àrea d'autocaravanes de Sant Hilari Sacalm
+41.8825,-1.7804,0,194,Área de Autocaravanas Los Fayos
+41.8825,3.1400,1,4,Castell Park
+41.8819,2.8778,0,10,Àrea autocaravanes Cassà
+41.8787,-8.8623,0,0,
+41.8756,-4.5422,0,130,Área de autocaravanas Dueñas
+41.8728,0.8731,0,138,Àrea d'autocaravanes Camarasa
+41.8728,3.1528,1,4,Camping Benelux
+41.8702,-1.7254,0,138,Área de Autocaravanas Grisel
+41.8693,-0.7836,0,138,Area cámper de Zuera
+41.8685,2.4163,0,0,
+41.8671,-2.8980,1,0,Campamento Juvenil Sotolengo
+41.8654,1.9749,0,130,
+41.8654,2.2968,1,0,Camping La Vall
+41.8648,-6.4205,1,0,Sierra de La Culebra
+41.8637,3.1248,0,192,Autocaravaning Vilaroma
+41.8632,0.4282,0,10,Àrea de Autocarvanas La Colomina
+41.8625,3.1454,1,113,King's Camping
+41.8613,0.8313,1,4,Càmping La Noguera
+41.8607,2.4257,1,0,Càmping la Balma
+41.8596,2.2296,0,2,Parc Roqueta
+41.8589,-8.1058,0,0,Área de Autocaravanas
+41.8583,-8.1057,0,0,Camper Parking Os Baños
+41.8577,3.1148,0,48,EmpordArea
+41.8577,3.1374,1,117,Internacional Palamos
+41.8562,3.1352,0,241,Autocaravaning Palamós
+41.8546,-1.5734,1,0,EcoCamping Borja
+41.8513,3.1384,1,1,Camping Palamos
+41.8511,-5.6146,0,2,Parking de autocaravanas de Villafáfila
+41.8497,-4.4107,0,130,Área de Autocaravanas de Cevico de la Torre
+41.8496,3.0876,1,181,Camping Pla de la Torre
+41.8486,-3.3416,0,128,Area de Autocaravanas Huerta del Rey
+41.8481,3.0949,1,245,Euro-Camping
+41.8471,1.6396,1,0,Càmping Cal Paradís
+41.8464,-1.9322,0,2,
+41.8457,3.0936,1,53,Camping Costa Brava
+41.8452,2.3877,0,129,AC PUBLIC VILADRAU
+41.8452,2.5043,1,0,Càmping la Sureda
+41.8439,-3.1639,0,128,Área de Autocaravanas Cañón del Río Lobos
+41.8418,-2.7799,1,113,Camping Urbión
+41.8394,2.8117,0,194,Area d’autocaravanes de Caldes de Malavella
+41.8373,-1.7899,0,0,
+41.8363,-3.3484,0,0,Área de Autocaravanas
+41.8346,3.0873,1,245,Camping Treumal
+41.8343,3.0830,1,125,Camping Internacional de Calonge
+41.8331,-3.0528,0,0,Parque de autocaravanas
+41.8331,0.2190,0,200,Área de autocaravanas Binaced
+41.8320,3.0810,1,117,Camping Sènia Cala Gogo
+41.8281,2.9568,1,0,Càmping Ridaura
+41.8275,-1.7212,0,192,Área de autocaravanas de Trasmoz
+41.8264,-4.6512,0,0,
+41.8252,-1.5015,0,194,Area de Autocaravanas
+41.8213,2.8955,0,130,
+41.8212,0.7296,0,194,Area Castelló de Farfanya
+41.8198,-1.6933,1,0,Camping Moncayo
+41.8192,-1.4713,0,146,Area Autocaravanas Alberite de San Juan
+41.8176,2.4792,1,0,Càmping La Vall del Vidal
+41.8175,-2.7905,1,0,Camping El Concurso
+41.8175,-1.5207,0,130,Área de Ainza
+41.8162,-2.1734,0,66,CP Valdegeña
+41.8149,-1.4902,0,0,
+41.8146,3.0608,0,2,
+41.8141,2.5206,0,130,Area de Arbúcies
+41.8134,-2.4490,0,0,Área de Autocaravanas
+41.8127,3.0483,1,60,Camping Valldaro
+41.8103,2.9992,0,66,Àrea d'Autocaravanes Santa Cristina d'Aro
+41.8100,3.0429,1,0,Camping Riembau
+41.8097,3.0178,1,1,Càmping Mas Sant Josep
+41.8075,-5.7446,0,0,Area de autocaravanas gratuita
+41.8075,2.6853,1,0,Càmping Riudarenes
+41.8071,2.7453,0,130,AC PUBLIC SILS
+41.8064,2.2106,1,0,Càmping Puigsagordi
+41.8059,3.0631,1,4,Càmping Vall d'Or
+41.8058,-1.8045,1,0,
+41.8057,-4.5889,1,1,Camping de Cubillas
+41.8057,-1.8051,1,0,Campamento Juvenil Dehesa del Moncayo
+41.8046,3.0330,1,0,Càmping Castell d'Aro
+41.8034,3.0095,1,0,Càmping Santa Cristina
+41.7956,0.8101,0,2,
+41.7918,-0.1492,0,138,Área de autocaravanas Sariñena
+41.7915,2.2277,0,0,
+41.7906,3.0443,0,192,S'Agaró Àrea
+41.7895,1.9899,0,2,
+41.7889,2.4134,1,0,Càmping Nova Forest Montseny
+41.7871,2.7778,0,0,
+41.7868,3.0416,1,124,Càmping Sant Pol
+41.7828,2.7372,0,0,Àrea d'autocaravanes
+41.7808,1.2783,0,2,
+41.7801,3.0228,0,129,
+41.7797,1.9152,0,0,La Granja
+41.7727,-2.4851,0,192,E. Leclerc Soria
+41.7704,2.3907,1,0,Camping Masia Can Cervera
+41.7684,-1.4301,0,194,Área de Pozuelo de Aragón
+41.7670,-5.5012,0,194,Area de Autocaravanas Cañizo
+41.7651,2.2630,1,0,Camping l'Avenco
+41.7634,-6.0664,0,130,área de pernocta de Ferreruela de Tábara
+41.7602,-4.7011,0,138,Área de autocaravanas Cigales
+41.7593,2.3884,1,0,Les Piscines de Montseny
+41.7581,2.4300,1,0,Camping de Fontmartina
+41.7568,-2.4560,0,0,Aparcamiento de Autocaravanas
+41.7567,1.9082,0,194,Àrea d'autocaravanes de Navarcles
+41.7548,-0.2902,0,138,La Cartuja de Monegros
+41.7538,-2.4611,0,136,
+41.7532,2.4371,1,0,Camping Riera de Ciuret
+41.7473,2.5560,0,0,
+41.7457,-2.4841,1,1,Fuente de la Teja
+41.7438,2.2657,0,0,
+41.7390,-6.2777,0,138,Área de Autocaravanas los Cuatro Castros de Rabanales
+41.7390,1.8596,0,0,Camping Freixa
+41.7383,1.8589,1,0,Camping Freixa
+41.7372,1.9347,1,0,la Tatgera
+41.7352,2.9478,1,5,Càmping Pola
+41.7350,2.6046,1,0,Vila Village
+41.7349,1.5140,0,0,Àrea d'autocaravanes de Calaf
+41.7328,0.4468,0,2,Public Caravan Spot
+41.7315,2.8888,1,0,Càmping Tossa
+41.7298,-3.0470,1,252,Camping Cañón de Rio Lobos
+41.7292,-0.7923,0,129,Área de Rosales-Peñaflor
+41.7284,2.9118,1,0,Camping Turismar
+41.7251,1.8108,0,128,Zona d'autocaravanes del Congost
+41.7221,2.1706,1,0,Càmping L'Illa
+41.7211,2.5376,1,0,Camping Aqua Alba
+41.7201,2.9262,0,0,
+41.7124,2.9078,1,0,Càmping Cala Llevadó
+41.7083,2.8811,1,1,Càmping Canyelles
+41.7066,2.8439,1,5,Camping Lloret Blau
+41.7063,1.8007,1,0,Zona d'acampada de l'Oller del Mas
+41.7056,2.7180,0,2,
+41.7018,-3.6873,1,4,Camping Costajan
+41.6991,2.8266,1,0,Càmping Santa Elena - Ciutat
+41.6982,2.8207,1,124,Càmping Tucan
+41.6949,-6.3434,0,130,Área de Autocaravanas de Alcañices
+41.6941,2.7599,0,0,Caravaning Internacional Costa Brava
+41.6919,-3.9358,0,130,Área de Autocaravanas de Roa
+41.6919,2.3547,0,0,Aparcament d'autocaravanes de Cànoves
+41.6884,2.7970,1,0,Camping Las Mimosas
+41.6883,2.4939,0,2,
+41.6829,-0.8903,0,138,Area Zaragoza Calle Poeta Luciano Gracia
+41.6820,-1.7693,0,130,Área de autocaravanas Purujosa
+41.6796,-3.6288,1,44,Camping Municipal La Calabaza
+41.6778,1.2702,1,5,Zona d'acampada Aquelarre
+41.6777,1.2842,0,130,Àrea d'Autocaravanes Cervera
+41.6729,1.8441,0,0,Àrea d'autocaravanes Castellgalí
+41.6703,-3.6932,0,130,Área de Autocaravanas de Aranda de Duero
+41.6697,2.2864,0,2,Àrea autocaravanes La Garriga
+41.6685,2.7063,0,0,Caravaning Club Sant Genís
+41.6643,2.7777,1,0,Càmping La Masia
+41.6640,2.7820,1,0,Càmping s'Abanell
+41.6637,2.4848,1,0,Càmping Roquetes
+41.6631,1.7356,1,1,Camping Montserrat
+41.6631,2.7786,1,0,Càmping Cavall de Mar
+41.6615,2.7781,1,0,Càmping Solmar
+41.6611,2.7762,1,0,Càmping Blanc
+41.6610,2.7788,1,104,Càmping Roca
+41.6587,2.7807,1,252,Càmping Blanes
+41.6583,2.7788,1,0,Càmping Bella Terra
+41.6578,-5.2631,0,130,Área de Autocaravanas de Tiedra
+41.6559,2.7797,1,0,Càmping Voramar
+41.6557,-4.7371,0,9,Aparcamiento Autocaravanas Feria de Muestras
+41.6540,2.7779,1,0,Càmping el Pinar
+41.6530,0.3880,0,202,Àrea de Gimenells
+41.6529,2.2368,1,1,Camping l'Esplanada
+41.6516,2.7747,1,0,Càmping La Tordera
+41.6515,2.7730,1,0,Càmping Les Nacions
+41.6509,-5.8088,0,130,
+41.6497,2.5051,0,0,Municipal Parking For Campers
+41.6490,2.7709,1,0,Càmping Resort Els Pins
+41.6488,2.7648,1,0,Càmping El Pla de Mar
+41.6485,-4.6534,0,130,Área de Autocaravanas de Renedo de Esgueva
+41.6483,2.7678,1,0,Càmping Celmar
+41.6481,2.7639,1,0,Càmping del Mar
+41.6481,2.7671,1,0,Càmping Blaumar
+41.6477,2.7626,1,0,Càmping La Conca
+41.6474,-4.9620,0,130,Área de Autocaravanas de Castrodeza
+41.6444,2.1553,1,0,Camping Pasqualet
+41.6426,1.1382,0,130,Àrea de Tàrrega
+41.6415,2.7229,1,0,Càmping la Piscina
+41.6400,-2.8408,0,194,Área de Autocaravanas de Rioseco de Soria
+41.6391,-6.1455,0,2,Área de Autocaravanas de Fonfría
+41.6382,-0.9412,1,241,Zaragoza Camping
+41.6380,2.7282,1,117,Càmping Stella Maris
+41.6367,0.5298,0,241,Àrea d'autocaravanes de Lleida
+41.6319,2.7211,1,117,Càmping Bon Repòs
+41.6312,-2.6100,0,130,Área de Autocaravanas de Quintanaredonda - El Molino Hariner
+41.6306,2.7133,1,124,Càmping Oasis
+41.6299,2.7179,1,1,Càmping El Pinar Platja
+41.6282,0.8366,0,0,Sidamon aire
+41.6279,-3.4835,1,0,
+41.6229,-4.3607,0,130,Área de Autocaravanas de Quintanilla de Onésimo
+41.6223,2.6862,0,129,Camping ENMAR
+41.6223,2.6891,0,241,Àrea Pineda de Mar
+41.6219,2.6818,1,0,Càmping El Camell
+41.6219,2.6851,1,1,Càmping Enmar
+41.6210,-3.8291,0,130,Área de Autocaravanas de Haza
+41.6197,2.4679,1,0,Àrea d'acampada del Solell
+41.6190,2.6789,1,252,Càmping Bell-sol
+41.6185,2.6765,1,0,Càmping Caballo de Mar
+41.6175,2.6064,1,0,Càmping La Verneda
+41.6172,2.6772,1,0,
+41.6116,-1.4357,0,0,aparcamiento autocaravanas
+41.6100,2.6462,1,0,Càmping El Far
+41.6081,2.6366,1,0,Càmping Roca Grossa
+41.6075,2.6400,1,0,Càmping Bona Vista
+41.6069,-3.3912,0,130,Área de Autocaravanas de Langa de Duero
+41.6042,2.6081,1,0,Càmping La Maresma
+41.5985,2.2785,0,130,Àrea d'autocaravanes de Granollers
+41.5955,1.6242,0,130,Àrea d'acollida d'autocaravanes
+41.5933,2.5984,1,0,Càmping Kanguro
+41.5913,2.5918,1,0,Càmping El Globo
+41.5908,1.8388,1,125,Area esportiva i d'acampada Montserrat
+41.5906,2.5894,1,4,Càmping Costa Dorada
+41.5887,-4.1343,1,0,Camping Riberduero
+41.5874,-4.8232,0,130,Área de Autocaravanas de Simancas
+41.5861,-3.0770,0,193,Área de Autocaravanas del Burgo de Osma
+41.5856,2.5687,1,4,Càmping El Carlitos
+41.5856,2.5727,1,124,Camping Victoria
+41.5842,2.5714,1,0,Càmping El Carro
+41.5834,2.5687,1,0,Càmping Marcos
+41.5827,2.5671,1,0,Càmping Toro Azul
+41.5823,-4.4812,0,194,Área de Autocaravanas de Traspinedo
+41.5800,-4.5824,0,130,Área de Autocaravanas de Tudela de Duero
+41.5793,2.5219,1,0,Alzines bungalows
+41.5616,-0.1317,1,184,Camping La-Estepa
+41.5610,2.4431,1,0,Touring Club Maresme
+41.5546,-0.2139,0,64,
+41.5526,2.0539,0,0,Caravanas Turmo
+41.5520,2.0643,0,128,Expocaravan
+41.5513,2.4829,1,0,Camping Barcelona
+41.5510,2.2519,0,0,
+41.5485,0.9119,0,0,Vinya els Vilars
+41.5416,-6.1360,0,0,
+41.5377,-5.9814,0,130,Area de Autocaravanas Ricobayo
+41.5369,1.3820,0,194,Area Santa Coloma de Queralt
+41.5344,-5.3105,0,2,Area Autocaravanas Morales de Toro
+41.5339,2.1538,0,0,Caravanas Santiga
+41.5323,1.6887,0,2,
+41.5307,-4.0659,1,0,Camping de Rábano
+41.5283,1.2330,2,53,El Fonoll - naturist village
+41.5279,0.3422,0,138,Área de Fraga
+41.5267,1.0875,0,130,Àrea autocaravanes Vallbona de les Monges
+41.5249,2.2586,1,0,Terreny d'acampada Can Girona
+41.5217,2.2922,1,0,El Vedado
+41.5188,-1.5967,0,130,Área autocaravanas
+41.5186,-5.3889,0,129,Área Autocaravanas Toro
+41.5177,-4.9455,0,138,Tordesillas Repsol Autovía de Castilla
+41.5176,-5.2137,0,130,Área de Autocaravanas de Pedrosa del Rey - Los Nogales
+41.5161,0.3546,1,5,Camping Fraga
+41.5135,-4.8671,0,130,Área de Autocaravanas de Villanueva de Duero
+41.5130,2.4003,0,129,Area Camper Barcelona Beach
+41.5120,0.8764,0,128,
+41.5055,2.3808,2,128,Agro Camper Mediterrani
+41.5034,-5.7564,0,130,Área para Autocaravanas de Los Pisones
+41.5001,0.4651,0,209,Àrea autocaravanes Mirador Montefiu
+41.4979,-5.7434,0,138,Área de Autocaravanas Entrepuentes
+41.4961,-5.0056,1,0,Camping El Astral
+41.4915,0.4602,0,138,Àrea d'Autocaravanes d'Aitona
+41.4898,-2.5382,0,130,Área de Autocaravanas de Almazán
+41.4850,-3.5168,0,0,
+41.4787,-4.5937,0,130,Área de Autocaravanas de Portillo
+41.4768,2.1064,0,0,Garaje Camión CAMALEON
+41.4741,-1.4733,0,202,Área Autocaravanas Morata de Jalón
+41.4738,1.5527,1,0,Càmping Vilademager
+41.4722,-1.3775,0,138,La Almunia de Dona Godina Area de Autocaravanas
+41.4650,1.8132,1,0,Camping Can Ferraguet
+41.4641,-5.7215,1,0,Ciudad de Zamora
+41.4631,1.6585,0,130,Àrea d'autocaravanes de Sant Quintí de Mediona
+41.4592,-2.8526,0,194,Área de Autocaravanas de Berlanga de Duero
+41.4547,-4.8650,0,138,Área de Autocaravanas de Serrada
+41.4485,1.6999,0,130,Sant Pere de Riudebitlles
+41.4466,-5.1239,0,130,Área de Autocaravanas de Pollos
+41.4453,-1.5578,1,4,Saviñan Park
+41.4413,-4.9791,0,2,La Loba
+41.4399,1.2568,0,0,
+41.4373,2.1552,0,0,Wheels Rest
+41.4359,-1.2383,0,130,Área Autocaravanas Alfamén
+41.4344,1.7847,0,2,Sant Sadurní d'Anoia
+41.4327,-5.5627,0,130,Area Autocarabanas Sanzoles
+41.4297,0.9705,0,194,
+41.4245,-0.5003,0,0,Area de autocaravanas de Quinto
+41.4240,1.0235,0,210,La Sort
+41.4218,-3.3775,0,0,Aparcamiento
+41.4217,1.1997,1,0,Zona d'acampada Tossal de la Bala
+41.4175,-4.9614,0,130,Área de Autocaravanas de Rueda - Huerto de las Monjas
+41.4156,-4.9047,0,130,Área de Autocaravanas de La Seca
+41.4149,1.7139,0,130,El Pla del Penedès
+41.4147,0.3488,0,202,Àrea d'Autocaravanes de La Granja d'Escarp
+41.4142,1.1728,0,193,Area Autocaravanas de Heretat Masía Poblet
+41.4105,-5.1343,0,130,Área de Autocaravanas de Rueda - La Loba
+41.4015,-4.3201,0,138,
+41.3987,1.1045,0,2,Area Autocaravana l'Espluga de Francolí
+41.3951,1.7671,0,130,RV Penedès · Subirats
+41.3916,-5.5384,0,202,El Prao Venialbo
+41.3885,-5.2707,0,193,Área de Autocaravanas de Castronuño
+41.3884,1.5728,0,130,Torrelles de Foix
+41.3879,1.6635,0,130,Vilobí del Penedès
+41.3842,1.5814,0,0,Camper Penedès
+41.3830,1.6140,0,130,RV Penedès · Sant Martí Sarroca
+41.3784,1.1845,1,0,Montblanc Park
+41.3783,0.3058,1,0,Camping Tres Estrellas Mequinenza
+41.3768,0.3145,1,52,Camping Bellavista
+41.3730,-4.4995,1,4,Zona de Acampada Cristo Rey
+41.3682,-6.1170,0,138,Área de Autocaravanas Bermillo de Sayago
+41.3652,1.1542,1,0,Polígon Pemu 2
+41.3652,2.0256,0,129,Àrea de la Colònia Güell
+41.3621,-5.7234,0,130,Area Autocaravanas Corrales del Vino
+41.3587,1.7492,0,130,Sant Cugat Sesgarrigues
+41.3506,-1.6468,0,138,Area de Autocaravanas Calatayud
+41.3498,0.9589,1,0,Serra de Prades
+41.3489,2.1372,0,1,
+41.3396,1.6907,0,130,Vilafranca del Penedès
+41.3381,-1.2301,0,138,Área de Autocaravanas Cariñena
+41.3323,-1.7899,0,138,Autocaravanas Ateca
+41.3282,1.4570,2,4,Àrea recreativa forestal del Montmell
+41.3229,1.6669,0,130,RV Penedès · Santa Margarida i els Monjos
+41.3196,-6.3056,1,69,Camping Los Arribes
+41.3153,0.8805,1,0,Càmping Montsant Park
+41.3146,1.1589,1,0,Campament Juvenil La Riba
+41.3131,0.9802,1,37,Camping Prades Park
+41.3130,1.9581,1,0,
+41.3087,0.8648,1,1,Àrea d'acampada de Santa Magdalena
+41.3064,-0.7497,0,194,Área de Belchite
+41.3063,-2.0560,0,130,Área de autocaravanas de Ariza
+41.3031,-5.2187,0,202,Área de Autocaravanas de Alaejos
+41.2988,-3.7454,0,2,
+41.2974,0.7836,1,20,La Presa
+41.2951,-0.3245,0,2,
+41.2930,0.0632,1,0,Camping Lake Caspe
+41.2916,-4.6823,0,130,Área de Autocaravanas de Olmedo
+41.2901,1.5919,0,0,
+41.2852,-0.3264,0,138,Escatrón Área de Autocaravanas
+41.2848,0.7508,1,126,el Pont
+41.2783,-4.0987,1,0,El Calonge
+41.2754,-1.7952,0,130,Área de Carenas
+41.2718,2.0434,1,253,Càmping Tres Estrelles
+41.2712,1.9982,1,69,Camping Estrella de Mar
+41.2685,-6.2192,0,138,Área de Autocaravanas Villaseco de Salce
+41.2683,-3.4961,1,252,Camping Riaza
+41.2676,-6.4684,0,138,Área de Autocaravanas Villarino de los Aires
+41.2640,-2.1779,0,10,Area de Autocaravanas de Santa Maria de Huerta
+41.2630,1.1733,0,129,Alcover aparcament d'autocaravanes
+41.2619,0.9420,1,44,Càmping Siurana
+41.2616,1.8163,1,0,Mas Albà
+41.2613,0.9059,0,128,Àrea d'autocaravanes Montsant
+41.2575,-3.9109,1,124,Hoces del Duratón
+41.2540,1.0308,2,0,
+41.2507,1.2972,0,130,
+41.2507,1.8142,0,128,Area AC Sitges
+41.2474,0.4202,1,0,Càmping Riba-roja
+41.2462,1.5699,0,225,Àrea de Bellvei
+41.2437,-6.5273,1,0,
+41.2434,-6.5262,1,0,El Balcón de las Arribes
+41.2418,0.3325,1,0,Camping Fayón Fishing
+41.2416,0.3378,1,117,Montana Camping Fayon
+41.2380,-3.7580,1,0,Campamentos de verano El Colladito
+41.2371,1.7171,1,0,Mas Alegria
+41.2356,0.5482,0,0,
+41.2351,1.7915,0,0,
+41.2333,-3.2607,1,197,Camping Los Bonales
+41.2333,1.6930,1,69,Càmping Vilanova Park
+41.2323,-5.3265,0,130,Area Autocaravanas Castrillo de la Guareña
+41.2323,1.7801,1,253,Holacamp Sitges Garrofer
+41.2317,1.7841,1,69,Holacamp Sitges Relax
+41.2309,1.3114,0,1,
+41.2292,0.3396,0,192,Càmping Port Massaluca
+41.2287,-0.0364,0,138,área de autocaravanas de Caspe
+41.2272,0.3604,1,117,Fishing Camp Matarraña
+41.2203,-6.6135,0,138,Aparcamieto de autocaravanas Aldeadávila de la Ribera
+41.2183,-1.7931,1,4,Lago Park
+41.2172,0.7637,0,0,
+41.2130,-1.7922,0,130,Area de Autocaravanas Nuevalos
+41.2121,-6.6309,1,0,Las Casitas
+41.2101,1.7030,1,0,Càmping El Racó de Mar
+41.2098,1.1397,0,201,Àrea autocaravanes
+41.2094,-4.5345,1,252,Camping Cantosal
+41.2080,1.6910,1,117,Càmping Platja Vilanova
+41.1988,1.6441,1,4,Camping la Rueda
+41.1949,1.6253,0,0,
+41.1947,1.6380,1,0,Càmping Mar de Cunit
+41.1938,-1.8864,0,128,La Viuna
+41.1893,1.6080,0,1,
+41.1878,-4.2707,0,0,
+41.1869,0.5683,0,144,Àrea d'autocaravanes d'Ascó
+41.1867,1.5559,1,69,Camping Estival Vendrell Platja
+41.1843,1.5358,1,0,Camping Sant Salvador
+41.1775,1.5009,1,0,Càmping Francàs
+41.1766,1.3271,0,0,
+41.1713,-2.4316,0,154,Área de Autocaravanas de Medinaceli
+41.1707,1.4710,1,0,Càmping Park Playa Barà
+41.1693,1.4676,1,0,Càmping Arc de Bara
+41.1690,1.4654,1,0,Càmping Stel
+41.1667,1.4565,0,241,Area 340
+41.1633,1.4493,1,52,Càmping la Sirena Dorada
+41.1605,1.4419,1,0,Càmping Creixell
+41.1604,-6.6870,0,138,Área de Autocaravanas Mieza
+41.1599,1.4397,1,0,Càmping L'Alba
+41.1588,-6.1869,0,138,Área de Autocaravanas Villaseco de los Reyes
+41.1580,1.4434,1,0,Gavina Camping Village
+41.1500,1.4223,1,0,Càmping La Nòria
+41.1490,1.4200,1,0,Càmping Clarà
+41.1484,1.4190,1,0,Càmping Relax Sol
+41.1459,1.4122,1,0,Càmping Miramar Playa
+41.1429,0.8177,0,64,Àrea d'acollida d'autocaravanes Falset
+41.1392,1.3559,1,0,Camping Caledonia
+41.1392,1.3812,1,0,Càmping Santa Eulàlia
+41.1386,1.3827,0,0,Santa Eulalia
+41.1380,1.3854,1,0,Càmping Don Quijote
+41.1379,1.3838,0,1,Don Quijote
+41.1353,0.6476,1,0,
+41.1337,1.3580,1,0,Càmping Trillas Spa Tamarit
+41.1324,1.3634,1,0,Càmping Tamarit Park
+41.1316,1.3600,1,0,Càmping Tamarit Park
+41.1305,1.3036,1,4,Camping Platja Llarga
+41.1305,1.3170,1,252,Las Palmeras
+41.1298,1.3067,1,4,Las Salinas
+41.1275,1.3434,1,4,Càmping Torre de la Móra
+41.1271,0.7339,0,2,Àrea d’autocaravanes del Masroig
+41.1230,-4.8402,0,130,Área de Autocaravanas de Muriel de Zapardiel
+41.1212,-0.5075,0,130,Albalate del Arzobispo Area de Autocaravanas
+41.1117,1.0468,1,0,Ecocamp Vinyols
+41.1112,-1.4229,1,252,Camping Daroca
+41.0981,0.8897,1,42,Zona de Lleure L'Acampada
+41.0944,1.1542,0,1,
+41.0900,-6.0046,0,130,Àrea d'autocaravanes de Ledesma, Salamanca
+41.0898,1.1810,1,0,Càmping La Pineda de Salou
+41.0894,-3.6226,1,0,Camping de La Acebeda
+41.0837,1.1434,0,0,
+41.0785,1.1392,1,4,La Siesta
+41.0783,1.1134,1,1,Camping & Resort Sangulí Salou
+41.0779,1.0675,1,124,Càmping Capfun Mirmanda
+41.0759,1.1049,1,0,Càmping La Corona
+41.0749,-2.6359,0,138,Área autocaravanas Sigüenza
+41.0738,-0.1015,1,61,Manju's place
+41.0719,1.0840,1,0,Càmping Baix Camp
+41.0685,1.0820,1,0,Càmping Platja Cambrils Don Camilo
+41.0676,1.0502,0,0,La Llosa
+41.0673,-0.1877,1,0,Camping municipal de Alcañiz
+41.0656,1.0458,1,252,Càmping La Llosa
+41.0647,-3.8075,0,138,Área de autocaravanas de Ceguilla
+41.0576,-5.5468,1,0,Olimpia
+41.0574,1.0268,1,1,Camping Joan
+41.0517,-0.1390,0,128,
+41.0461,1.0047,1,0,Càmping Oasis Mar
+41.0460,-2.1986,0,130,Área de autocaravanas de Maranchon
+41.0439,0.9947,1,0,Camping Playa y Fiesta
+41.0416,0.7383,1,0,Camping-Alberg Tivissa
+41.0401,0.6034,0,2,Area Autocaravanes Miravet
+41.0394,0.9824,1,1,Càmping Alannia Els Prats
+41.0354,0.9746,1,0,Càmping La Torre del Sol
+41.0347,0.9683,1,0,Playa Montroig Camping Resort "Sports Centre"
+41.0324,0.9694,1,0,Càmping Resort Playa Montroig
+41.0279,-0.8042,0,0,
+41.0271,-5.6733,1,0,La Capea
+41.0244,0.9592,1,21,Camping Miramar
+41.0186,0.5170,1,0,Àrea d'acampada municipal
+41.0184,0.1882,0,130,Área de autocaravanas Calaceite
+41.0062,0.3788,1,0,Càmping Terra Alta
+41.0023,-5.6464,0,0,Acampa
+41.0004,-5.6782,1,0,Ruta de la Plata
+40.9859,0.9079,0,128,
+40.9837,-0.4471,0,130,Área de Andorra
+40.9791,0.9040,1,4,Camping Cala d'Oques
+40.9758,0.8986,1,0,Camping El Templo del Sol
+40.9753,-5.6041,1,0,Don Quijote
+40.9672,-5.4701,0,0,Aparcamiento de Huertas
+40.9630,0.3182,1,0,Mas Karmel B&B & Camping
+40.9591,-5.6747,0,2,Parking Salamanca Puente de Sánchez Fabré
+40.9587,-4.0994,0,66,Aparcamiento de Autocaravanas de El Sotillo
+40.9574,-6.6539,1,252,La Hojita
+40.9560,-2.6646,0,138,Area 112
+40.9555,0.3175,0,1,
+40.9549,-5.6751,0,2,
+40.9515,-3.7318,1,108,Camping Monte Holiday
+40.9506,0.1075,0,0,
+40.9476,-5.6147,1,0,Regio
+40.9407,-4.1079,0,138,Segovia Area de Autocaravanas
+40.9398,0.8558,1,5,Camping-Alannia Costa Dorada
+40.9396,-1.2945,0,217,camperparkcalamocha
+40.9392,-5.6548,0,138,Área de Autocaravanas Carbajosa de la Sagrada
+40.9323,-4.0902,1,253,Camping Acueducto
+40.9305,0.2112,0,136,Área de Autocaravanas Cretas
+40.9281,-4.0578,0,138,Aparcamiento de autocaravanas de Palazuelos
+40.9264,-4.9600,0,130,Área de Fontiveros
+40.9201,0.2668,1,4,Els Ports
+40.9200,-3.5329,1,0,Camping de Cervera
+40.9109,0.8280,0,2,
+40.9105,-3.4662,1,0,Centro Diocesano de Infancia y Juventud El Atazar
+40.9066,0.0627,1,0,La Fresneda
+40.9050,-4.0079,0,138,
+40.9022,-0.1069,0,0,
+40.9014,-3.5576,1,0,Camping El Picachuelo
+40.8881,-4.2418,1,124,Fuentemilanos Aeródromo
+40.8879,0.8060,1,0,Camping Nàutic
+40.8820,0.1258,1,0,El Roble
+40.8803,-5.5823,0,202,Area Autocaravanas Terradillos
+40.8767,0.7100,0,0,Àrea d'autocaravanes de el Perelló
+40.8737,0.1485,0,129,Área municipal de Valderrobres
+40.8666,-0.1033,0,194,
+40.8635,0.7790,1,0,Camping Ametlla
+40.8631,0.7171,0,0,
+40.8597,-3.6168,1,5,Pico de la Miel
+40.8592,-5.0566,0,130,Área de autocaravanas de Narros del Castillo
+40.8521,-1.9992,0,0,Aparcamiento día y noche. Área recreativa Corduente
+40.8477,-1.8910,0,201,Àrea autocaravanes Molina de Aragón
+40.8434,-3.7517,1,0,Camping
+40.8382,0.1825,0,2,Aparcamiento Autocaravanas Beceite - Calle Afueras
+40.8318,-0.8812,1,0,Camping "Las Cabañas"
+40.8290,-0.2401,1,0,Camping la Palanca
+40.8281,0.7395,0,2,
+40.8272,0.1833,1,4,Camping Beceite
+40.8269,-3.5334,0,138,Torrelaguna
+40.8263,-3.5331,0,0,Punto de servicios
+40.8215,-5.5166,0,0,
+40.8207,0.4959,0,128,Àrea d'autocaravanes de Roquetes
+40.8196,-3.6381,1,0,Camping D'Oremor
+40.8191,-5.5194,1,0,Camping Tormes
+40.8161,-0.6432,1,0,
+40.8159,0.6391,0,1,Secret Seeds Farm
+40.8090,0.0693,1,0,Camping La Font
+40.8067,-3.6948,1,0,Camping Piscis
+40.8040,0.0637,0,128,
+40.8030,0.5142,0,128,
+40.7991,0.6989,1,52,Taïga Delta de l’Ebre
+40.7967,-4.2842,0,218,Área de Autocaravanas Vegas de Matute
+40.7890,-0.0352,0,2,Área para Autocaravanas de Monroyo
+40.7789,0.6750,0,138,Area autocaravanes
+40.7754,-0.3181,1,0,La Rasmia Camping Castellote
+40.7747,-0.3184,1,0,
+40.7585,0.0423,0,130,Área-Parking de Peñarroya de Tastavins
+40.7555,-1.3377,0,0,Zona de servicios para Autocaravanas
+40.7493,0.6284,0,138,
+40.7491,-0.3020,1,0,EANA
+40.7422,-3.8144,1,0,La Fresneda
+40.7415,-3.8744,1,0,Cámping El Ortigal
+40.7411,-4.0781,1,0,Campamentos de la Peñota
+40.7333,-3.9938,1,4,
+40.7319,0.8310,0,0,Tamariu
+40.7209,0.8506,1,52,Camping l'Aube
+40.7144,0.7160,0,1,Pas de barca de Fermin
+40.7138,0.6836,0,0,
+40.7063,-6.3348,1,0,
+40.7053,0.7130,0,2,Àrea d'autocaravanes de Sant Jaume d'Enveja
+40.7052,0.5852,0,130,L’espai d’autocaravanes d’Amposta
+40.6949,-0.0632,1,0,Campament de Pereroles
+40.6932,-2.5825,1,0,Complejo Turístico Rural «El Colvillo»
+40.6761,-3.9570,1,0,Camping Privado "Los Herrenes"
+40.6739,-0.2015,0,128,Zona d'Autocaravanes de Villores
+40.6736,0.2306,1,0,
+40.6729,-0.6975,1,0,Camping Aliaga
+40.6695,0.2546,1,0,Camping Molí l'Abad
+40.6687,0.7593,0,2,
+40.6646,-2.0090,1,0,Área recreativa «Fuente del Berro»
+40.6622,-4.7056,0,225,Aparkarea Àvila
+40.6594,0.6751,0,130,Àrea de la Casa de Fusta
+40.6568,-4.2042,1,53,Camping Valle Enmedio
+40.6561,0.7794,1,4,Càmping Eucaliptus
+40.6549,-4.2087,1,53,Camping La Nava
+40.6519,-6.0915,1,0,Camping El Rebollar
+40.6513,-4.0684,0,0,
+40.6497,-0.2448,0,0,
+40.6454,0.7179,1,0,Camping La Tancada
+40.6443,0.6895,0,0,
+40.6427,-1.9178,1,0,Campamento Fuente de la Peñuela
+40.6391,0.2850,0,0,
+40.6317,-6.7068,0,0,
+40.6256,0.5902,0,130,Area Municipal de Autocaravanas Ràpita
+40.6246,-3.1692,0,130,Área de autocaravanas de Guadalajara
+40.6240,-0.0916,0,193,Área de autocaravanas de Morella
+40.6227,-4.1002,1,0,Camping El Escorial
+40.6193,0.4675,1,0,Àrea d'acampada de la bassa de l'ermita
+40.6155,0.2211,0,194,
+40.6151,-0.2810,0,130,Àrea d'Autocaravens de la Mata de Morella
+40.6057,-4.0493,0,0,
+40.6042,-6.0066,0,130,Area Autocaravanas "Pico Cervero"
+40.6012,-6.5356,0,0,Ciudad Rodrigo Parking
+40.5951,0.5704,1,249,Camping Alfacs
+40.5936,-1.9280,1,4,Camping La Serradora
+40.5921,-6.5338,1,117,Camping La Pesquera
+40.5907,-5.9296,0,5,Camping el Portal de la Sierra
+40.5899,-1.2953,0,130,
+40.5877,-5.5985,0,0,Área de Autocaravanas de Salvatierra de Tormes
+40.5819,-2.1224,1,0,Campamento Boletus
+40.5754,0.3936,0,1,Spaetzle Fritz
+40.5691,-3.4720,0,0,Camping Daganzo de Arriba
+40.5674,-6.1347,1,117,Camping Las Cavenes
+40.5569,0.5326,1,5,Camping Cases
+40.5453,-1.0021,1,0,Santa pola
+40.5399,0.5207,1,0,Camping Estanyet
+40.5260,-0.4076,0,2,Area de Cantavieja
+40.5212,-6.1388,1,0,Camping Sierra de Francia
+40.5177,-6.1013,1,0,Campamento La Legoriza
+40.5130,-2.1967,1,0,Campamento cristiano Nazaret
+40.5095,-1.7199,1,0,Camping Orea
+40.5094,-6.1223,1,0,Camping Al-Bereka
+40.5078,-4.2866,1,108,El Canto de la Gallina
+40.5078,-4.0507,1,0,San Juan
+40.5053,-4.0565,1,0,Camping Valdemorillo
+40.5043,-0.8607,0,0,Área de Autocaravanas El Pobo
+40.5001,-1.7127,1,0,Campamento Cabrillas
+40.4995,-1.5948,1,0,Las Corralizas
+40.4955,-3.3858,0,0,
+40.4932,0.4843,1,0,Camping Vinaròs
+40.4887,-6.1165,0,138,Área de Autocaravanas La Alberca
+40.4869,-5.5216,2,0,Área de autocaravana Piscina Natural Río Tormes
+40.4825,-2.7272,1,0,Camping Sacedón
+40.4750,-5.9986,1,5,El Burro Blanco
+40.4749,-5.9999,1,0,Camping El Burro Blanco
+40.4721,-5.7137,0,146,Área de Autocaravanas de Ledrada
+40.4629,-4.1184,1,0,Camping de San Pedro
+40.4626,-2.2272,1,196,Camping La Dehesa
+40.4616,-5.3295,0,130,Area de Piedrahíta
+40.4585,-0.8162,0,130,Area Monteagudo del Castillo
+40.4569,-1.2859,0,0,Aarea auto caravanas Cella
+40.4554,0.2734,0,194,
+40.4545,-3.6022,1,252,Cámping Osuna
+40.4517,0.3539,1,253,Camping Orangeraie
+40.4510,0.4541,1,0,
+40.4497,0.2836,1,0,Camping Ciudad del Ciclismo
+40.4440,-6.4464,1,117,Camping “La Dehesa”
+40.4390,-0.2702,1,0,Camping Municipal El Llosar
+40.4360,-6.4801,1,0,
+40.4304,-6.0110,0,68,Camping Vega de Francia
+40.4294,-1.9258,0,128,Área de autocaravanas de Vega del Codorno
+40.4286,-4.6161,1,53,Camping Pantano del Burguillo
+40.4253,0.4374,1,253,Camping Alegria del Mar
+40.4238,-1.7143,0,138,Área de autocaravanas de Griegos
+40.4194,-3.8615,1,0,Campamento Club Las Encinas de Boadilla
+40.4183,-2.9188,0,2,Aparcamiento de autocaravanas Pastrana
+40.4162,-1.5098,0,138,Area Autocaravanas Albarracin Aventur
+40.4162,0.0708,0,128,Pàrquing d'Autocaravanes de Tírig
+40.4161,0.1734,0,128,Area de La Salzadella
+40.4157,0.0703,1,0,
+40.4130,-2.0650,1,0,Camping Serranía
+40.4124,-1.4276,1,252,Camping Ciudad de Albarracín
+40.4089,-1.4277,0,193,Área de autocaravanas albarracín
+40.4079,-4.5745,1,0,Camping Valle de Iruelas
+40.4073,-2.7766,1,0,Los Romerales
+40.4052,0.0669,1,0,Camping Zielo
+40.4039,0.4202,0,130,Papa Luna
+40.4025,0.3819,1,69,Spa Natura Resort-Peniscola
+40.4021,-6.0846,1,204,Camping Riomalo
+40.4017,-1.4243,0,0,Albarrazin zona acampada libre
+40.4014,-1.4243,0,0,Albarrazin acampada libre
+40.4000,-4.4197,2,1,Campamento Las Tórtolas
+40.3979,0.4017,0,145,Stop & Go La Volta
+40.3979,0.4031,1,133,la Volta
+40.3972,-4.7875,1,0,Campamento Santa María del Monte
+40.3954,-4.9800,1,0,Camping Gredos Hoyocasero
+40.3938,0.4083,0,0,Área de Autocaravanas Stop and Go La Rotonda
+40.3936,0.3774,1,0,Peñíscola
+40.3922,0.4068,1,69,Camping Vizmar
+40.3857,-1.6796,1,0,Zona de acampada La Dehesilla
+40.3848,-5.7815,0,130,Caravan Park Béjar
+40.3823,-3.9089,1,4,Arco Iris
+40.3797,0.3836,1,69,Sol d'Or
+40.3792,0.3885,1,69,Los Pinos
+40.3789,-4.0858,1,0,Mirador de Gredos
+40.3788,0.3895,1,0,
+40.3783,0.4064,0,129,Parking Els Daus
+40.3776,-4.8166,0,138,Área de autocaravanas Villanueva de Ávila
+40.3769,-3.9086,0,0,
+40.3760,0.3923,1,253,El Cid
+40.3758,-0.1387,0,128,
+40.3712,0.4030,1,0,Camping Edén - Peniscola
+40.3710,-5.8213,0,193,Área de Autocaravanas de Cantagallo
+40.3710,-4.3244,1,0,La Ardilla Roja
+40.3705,-3.6415,0,65,Area de Autocaravanas Las Cigüeñas
+40.3697,-5.7451,0,2,Aparcamiento de Autocaravanas Candelario
+40.3693,-1.5757,0,0,Parque de autocaravanas El Zafranar
+40.3693,-1.5757,0,0,Área de Autocaravanas de Colomarde
+40.3684,-4.8892,0,130,Area de Autocaravanas de Navarrevisca (Ávila)
+40.3684,-2.7624,1,0,Camping La Veguilla
+40.3677,-2.7620,0,129,Parque de autocaravanas de Buendía
+40.3666,0.3967,0,0,Parking La Brisa
+40.3651,0.0210,0,0,
+40.3645,-4.3252,1,0,Camping La Enfermería
+40.3641,-0.6931,1,69,Camping Los Álamos
+40.3635,-5.7503,1,0,Camping 5 Castaños
+40.3629,0.3951,1,69,Camping Ferrer
+40.3596,-5.5244,0,0,
+40.3533,-0.4560,0,0,Merendero La Huerta
+40.3458,-5.1747,0,2,
+40.3443,-5.3299,1,0,La tortuga de Zapardiel
+40.3430,-3.5332,0,0,Gratis / Vaciado y llenado de agua, wifi
+40.3428,-5.1311,1,68,Camping Navagredos
+40.3428,-3.5328,0,0,Área de Autocaravanas
+40.3424,-5.1926,1,0,
+40.3423,-5.1771,1,0,Campamento la Cerrada
+40.3421,-5.1879,1,0,Camping Hoyos del Espino
+40.3412,-5.1639,1,0,Campamento Huerto del Rey
+40.3407,-5.1747,1,124,Camping de Gredos
+40.3398,-5.1372,1,0,Campamento Navatormes
+40.3375,-5.1781,1,0,
+40.3362,-5.7641,1,1,Campamento de Verano La Dehesa Candelario
+40.3329,-1.0858,0,2,Teruel Avenida de Sagunto
+40.3315,-0.8894,1,0,Alojamiento Rural Teruel Casa Fausto
+40.3303,-0.1719,0,193,Àrea Camping-Car Park de Culla
+40.3267,-0.1628,2,0,Zona d'acampada municipal la Cullola
+40.3230,-5.1788,1,0,Campamento Cruz de Borgoña
+40.3213,-5.8424,1,0,Balcón de Extremadura
+40.3194,-3.6892,1,52,Camping Alpha
+40.3129,-5.8635,0,129,Area de Autocaravanas "Baños de Montemayor"
+40.3122,-2.0034,1,180,Camping Las Majadas
+40.3092,0.2173,1,0,Los Olivos
+40.3077,-1.5235,1,0,Camping Algarbe
+40.3068,0.1190,0,0,
+40.3061,-4.7593,1,0,Campamento Juvenil
+40.3053,-4.4261,1,0,Camping El Pinar de Cadalso
+40.3035,-4.7201,1,0,Campamento lancha el Pinillo
+40.3027,-4.7627,1,0,Camping Fuente Helecha
+40.3011,-4.7487,1,0,Tunkashila
+40.2980,-6.3346,1,0,Camping del Pino
+40.2968,-4.6338,0,138,Área de autocaravanas La Adrada
+40.2936,-2.9771,0,130,Área de Almoguera
+40.2851,-5.8827,1,0,Camping Bungalows Las Cañadas
+40.2742,-5.1021,1,0,La Mata
+40.2728,-0.0182,2,0,Acampada Lliure La Foresa
+40.2709,-5.5105,1,0,La Guilera
+40.2708,-5.8361,1,5,Albergue Valle del Ambroz
+40.2701,-5.8802,1,69,Camping El Pinajarro
+40.2701,0.3076,1,0,Camping Ribamar
+40.2682,-5.9110,1,0,Camping Roma
+40.2675,-4.8604,1,0,Campamento El Escurialejo
+40.2627,-4.8563,1,0,Campamento El Labradero
+40.2622,0.0735,0,192,
+40.2566,0.2437,0,130,
+40.2544,-0.3455,1,0,el Planàs
+40.2538,-0.7504,0,130,Area de Servicios para Autocaravanas de Mora de Rubielos
+40.2490,-0.3502,1,0,Campament Lloma Vela II
+40.2487,-0.3539,1,0,Campament Lloma del Mig
+40.2480,-0.3491,1,0,Campament Lloma Vela I
+40.2458,-4.9290,1,0,
+40.2453,0.2719,0,0,Camper-Park Las Moreras
+40.2391,-5.1313,1,0,La Casilla
+40.2389,-3.6906,0,0,Área por Autocaravanas Pinto
+40.2373,-0.6225,1,0,
+40.2365,-6.5931,0,138,Área de Autocaravanas Gata
+40.2319,0.0780,0,2,
+40.2311,-5.0337,1,0,Camping Prados Abiertos
+40.2306,-2.1037,1,0,Campamento El Cubillo
+40.2305,-5.1603,1,0,Campamento Luis Manuel López
+40.2291,-6.0575,0,193,Victoriano Martin
+40.2284,-3.1087,0,201,Mirador del Sur
+40.2252,0.2689,1,0,Campament Juvenil Jaume I
+40.2225,-6.8683,1,0,Valverde Natural
+40.2217,-6.5712,0,138,Área de Autocaravanas Torre de Don Miguel
+40.2212,0.2672,1,117,Camping Playa Tropicana
+40.2134,-6.6424,1,0,Camping & Bungalows Sierra de Gata
+40.2096,-5.7727,0,0,
+40.2079,-5.7689,1,1,Camping Bungalow Valle del Jerte
+40.2070,-4.9378,1,0,Camping La Eliza
+40.2067,-5.1226,1,0,Tierra de Gredos
+40.2051,-5.7739,1,0,Campamento Juvenil Emperador Carlos V
+40.1987,0.2178,1,0,Camping Torre Nostra
+40.1930,-0.6520,0,0,
+40.1835,-6.6301,1,4,Camping El Merino
+40.1794,-5.8305,0,0,
+40.1794,-1.6726,0,130,Área de Laguna del Marquesado
+40.1788,-2.1451,0,0,El Campichuelo
+40.1727,-6.6930,0,2,
+40.1688,-5.8446,1,0,Camp. Bungalows Rio Jerte
+40.1529,-5.3611,1,0,Complejo La Mata
+40.1485,-5.3576,1,197,Camping Alardos
+40.1453,-1.6890,0,10,
+40.1434,-5.2668,1,212,Camping Candeleda
+40.1423,-2.1377,0,0,
+40.1377,-5.6670,1,0,Jaranda
+40.1323,-1.3067,0,184,Huerto del Cura
+40.1322,-1.3068,0,144,Zona de Autocaravanas
+40.1287,0.1570,1,252,Bravoplaya Camping-Resort
+40.1287,0.1609,1,0,Camping Torrelasal Maria
+40.1280,0.1607,1,1,Camping Torre La Sal
+40.1275,-2.1440,1,1,Camping Caravaning Cuenca
+40.1272,0.1609,0,0,
+40.1267,-0.6762,0,113,Refugio Alto Mijares
+40.1261,-2.1405,0,0,
+40.1257,0.1559,1,72,Camping Riberamar
+40.1256,-5.6938,1,0,Yuste
+40.1230,-5.6388,1,52,Camping-Bungalows La Vera
+40.1221,-5.4981,0,0,
+40.1217,0.1543,1,0,Camping Oasis
+40.1216,0.1581,1,8,Camping Didota
+40.1211,-1.3029,1,0,Camping municipal
+40.1208,0.1577,1,72,Camping Kivu
+40.1186,-0.0492,0,1,Àrea d'Autocaravanes de Vilafamés
+40.1142,-0.7391,0,138,Área de autocaravanas Venta del Aire
+40.1094,-5.5802,1,0,Camping Godoy
+40.1063,-4.4811,1,0,Camping El Paraiso
+40.1059,-5.5764,1,0,Camping Garganta de Cuartos
+40.1046,0.1494,1,0,Camping Cortijomar
+40.1037,-4.4827,1,0,Camping Del Pozo
+40.0991,-5.7187,1,0,Carlos I
+40.0940,-1.2529,0,130,Area de Torrebaja
+40.0837,0.1440,1,0,Camping Voramar
+40.0814,-2.1129,1,2,Mirador Rincón Seco
+40.0763,-2.1292,0,1,Parking del Auditorio de Cuenca
+40.0635,-0.5233,1,0,Camping La Granja
+40.0622,-0.8258,1,0,
+40.0603,0.0834,1,0,Camping Azahar
+40.0581,0.0730,1,124,Camping Bonterra
+40.0552,0.0596,0,130,Area Benicàssim
+40.0549,-5.8527,1,1,Campamento Bungalow Arroyo de los Molinos
+40.0540,-0.4677,0,0,Area de autocaravanas de Cirat
+40.0524,-1.1960,2,6,
+40.0481,-6.6735,0,138,Área de Autocaravanas Moraleja
+40.0455,-6.0566,1,0,La Chopera
+40.0428,-3.5998,1,0,Camping Internacional Aranjuez
+40.0378,0.0438,1,0,Camping Gran Avenida
+40.0362,0.0416,1,252,Camping Tauro
+40.0356,0.0450,1,4,Camping Florida
+40.0328,-0.5519,0,128,
+40.0311,-2.0056,1,0,Campamento Juvenil Los palancares
+40.0302,-1.1440,1,0,Fuente de Don Guillén
+40.0296,-0.7221,1,0,Estación del Palancar
+40.0240,-0.2805,0,0,
+40.0129,-4.6945,1,52,Camping Cazalegas
+40.0113,3.8570,0,0,
+40.0051,-0.0560,0,0,
+39.9982,0.0283,0,0,Autocaravana Playa del Gurugú
+39.9919,-6.5373,0,0,
+39.9879,-4.2776,0,0,Área de autocaravanas de Torrijos
+39.9878,4.0255,0,0,
+39.9865,-2.8597,0,138,Area de Ucles
+39.9850,4.0924,0,1,
+39.9839,-0.0177,0,0,
+39.9804,-0.0653,1,0,Stellplatz Castellon de la Plana
+39.9800,0.0223,0,138,Àrea d'aparcament d'autocaravanes Platja del Pinar
+39.9684,-1.2574,0,1,Area de La Olmeda
+39.9681,-0.2717,0,193,Área de camping-car de Onda
+39.9634,-4.7995,0,0,Área de Autocaravanas La Gaviotra Viajera
+39.9632,-4.7995,0,130,La Gaviota Viajera
+39.9569,-4.8141,0,138,Área de autocaravanas de Talavera
+39.9536,-0.3350,0,0,Àrea d'Autocaravanes de Suera
+39.9513,3.9875,1,116,Càmping s'Atalaia
+39.9481,-0.5728,0,0,
+39.9438,-6.0840,1,252,Camping Monfragüe
+39.9271,-0.6052,1,0,Albergue Santa María de Aguas Blancas
+39.9265,-0.7323,1,1,Camping Los Cloticos
+39.9250,-0.4919,1,0,Camping Valle Espadan
+39.9237,-1.1981,1,0,Los Arces
+39.9213,-5.1675,0,130,Área de autocaravanas Oropesa
+39.9192,4.0890,1,52,Camping Son Bou
+39.9180,-6.2978,1,1,Las Catalinas
+39.9115,-5.1999,0,128,Área de autocaravanas Lagartera
+39.9105,-0.6191,1,0,Villa de viver
+39.9025,-0.4582,0,0,
+39.8918,-0.9571,0,194,La Rambla
+39.8887,-3.5356,0,138,Area de Autocaravanas de Cabañas de Yepes
+39.8854,-0.2611,0,2,Artana
+39.8830,-6.2770,0,1,
+39.8815,-0.3044,0,2,Eslida
+39.8749,-0.5106,1,124,Alto Mira
+39.8739,-0.5105,1,124,Camping Altomira
+39.8697,3.1573,1,0,Campament de la Victòria
+39.8663,-2.5712,0,129,Área Autocaravanas Era 124
+39.8659,-4.0471,1,0,Camping El Greco
+39.8637,-3.6103,0,138,
+39.8563,-0.0872,0,193,Área de autocaravanas de Burriana
+39.8543,-0.1839,0,2,La Vilavella
+39.8530,-0.4965,1,0,Camping Monte San Blas
+39.8499,2.9224,2,4,
+39.8497,-2.0245,0,0,
+39.8477,-0.4820,0,0,Caravamas Segorbe
+39.8471,-0.5158,1,0,Camping municipal d'Altura
+39.8398,-1.2969,1,0,
+39.8389,-1.2961,1,0,Campamento Pinares de Talayuelas
+39.8361,-0.4639,0,192,Área de autocaravanas de Geldo
+39.8333,-0.1049,0,2,Nules
+39.8331,-0.2703,0,2,Alfondeguilla
+39.8235,-0.2502,0,130,Coves de Sant Josep
+39.8226,2.8919,1,0,
+39.8190,2.8853,1,4,Font Coberta
+39.8177,-5.7981,0,128,
+39.8135,4.2777,0,2,
+39.8126,-0.1228,1,252,Camping Playa Costa de Levante
+39.8124,-0.1224,0,217,
+39.8093,-0.1290,1,240,Camping Monmar
+39.7992,2.6988,0,0,
+39.7960,-0.1408,0,130,Moncofa Autocaravana
+39.7926,-0.3206,1,0,Campament Municipal "Les Escales"
+39.7873,-0.8740,1,0,Zona de Acampada Fuente Ladrón
+39.7853,-6.3956,0,0,Cáceres Nature camper park
+39.7820,-1.0433,1,125,HECU-Camping
+39.7804,-0.1498,1,249,Camping Los Naranjos
+39.7758,3.0191,0,2,
+39.7714,-0.2021,0,2,La Llosa
+39.7710,-0.2029,0,2,
+39.7646,3.3771,1,0,Zona d'acampada s'Arenalet
+39.7619,-0.1626,0,2,Xilxes
+39.7586,-5.0152,0,130,Área de autocaravanas de Aldeanueva
+39.7576,-0.1648,1,0,Camping Mediterráneo
+39.7534,2.6727,2,0,
+39.7449,3.2930,1,0,
+39.7414,-6.8954,1,4,Camping Puente de Alcántara
+39.7349,3.2253,0,0,
+39.7335,-1.1157,1,0,Cámping
+39.7331,-1.2243,0,0,Área de autocaravanas de Sinarcas
+39.7322,-0.8128,0,128,
+39.7269,-0.1877,0,2,Almenara
+39.7243,-0.3589,1,0,Camping Sierra Calderona
+39.7198,-0.1928,1,72,Camping Malvarrosa de Corinto
+39.7151,-6.8812,0,138,Área de Alcántara
+39.7092,-2.2585,0,0,Playa de Manchamar
+39.7092,-1.1016,0,0,3A VALENCIA - Utiel -Área Autocaravanas Benagéber - Pk/@€/Al
+39.7090,-1.1017,0,0,Área de Autocaravanas de Benagéber
+39.7016,-1.1008,1,0,Campamento Los Fines
+39.6943,-0.7060,0,0,
+39.6803,2.5452,2,0,
+39.6759,-1.0057,1,6,Zona de acampada de Jórgola
+39.6697,-0.5853,1,0,
+39.6658,2.5753,1,0,Son Tries
+39.6616,-0.8918,0,4,El altico
+39.6614,-2.3830,0,0,Área de autocaravanas del Castillo
+39.6497,-0.4839,1,0,
+39.6304,-0.3622,1,0,
+39.6245,-1.1406,0,0,
+39.6212,-4.4884,1,0,Camping Los Galindos
+39.6211,-3.3318,0,0,Área de autocaravanas de Villacañas
+39.6092,-2.0988,1,4,Camping Pantapino
+39.6059,-0.7795,1,0,Camping Río Turia - Bugarra
+39.6045,-7.1924,0,0,
+39.6038,-0.2704,1,4,Camping Puzol
+39.6004,-0.2718,1,0,Camping València
+39.5888,-3.8641,0,128,Los Yébenes
+39.5861,-0.9467,1,54,Àrea Recreativa i Zona d'Acampada Embassament de Buseo
+39.5814,-0.5298,0,0,
+39.5802,-0.4455,0,193,Valencia Camper Park
+39.5667,-1.2137,0,2,
+39.5655,-0.2924,0,0,
+39.5582,-1.9147,0,202,Motilla del Palancar
+39.5574,-2.7075,0,128,AREADE BELMONTE
+39.5526,-1.4750,1,0,Kiko Park Rural
+39.5484,-0.3441,0,217,Nomadic Valencia Camping Car
+39.5469,-6.4112,0,170,Área de Autocaravanas Casar de Cáceres
+39.5440,-1.0642,1,0,Campamento Lale
+39.5409,-1.5086,1,5,Venta de Contreras
+39.5227,-0.4432,1,0,Camping la Pinaeta
+39.5134,-2.9905,0,130,El Toboso Área de autocaravanas
+39.4962,-1.1440,0,0,Bodegas Vegalfaro
+39.4901,-4.5277,0,1,Camping Navas de Estena
+39.4900,-4.5282,1,0,Centro de Turismo Rural Lincetur
+39.4893,-6.4124,1,0,Camping Cáceres
+39.4873,-1.0888,0,130,Área de autocaravanas de Requena
+39.4805,-1.3575,1,53,Slow Life Camping
+39.4804,-6.3665,0,138,Área de Autocaravanas 'Valhondo'
+39.4718,-0.6416,0,128,Naturcaravaning
+39.4654,3.2602,1,0,Campament Hipocampo
+39.4650,-4.4097,0,0,Área de Autocaravanas
+39.4642,-0.4430,0,0,Xirivella Camper
+39.4626,-0.4479,0,0,Camper Park Aldaia
+39.4572,-5.8723,0,0,Área de Autocaravanas, Trujillo
+39.4569,-5.8731,0,0,Plaza de Toros
+39.4535,-3.6114,0,18,Consuegra
+39.4481,-6.5104,0,138,Malpartida de Cáceres Area Autocaravanas
+39.4449,-0.9644,1,124,Campamento Junior
+39.4414,-5.3155,1,0,Las Villuercas - Guadalupe
+39.4199,-0.6004,1,0,La Pirámide
+39.4109,-3.1228,0,2,Parking de Molinos de Campo de Criptana
+39.4091,-7.2464,0,0,
+39.4015,-0.7989,1,2,Zona de acampada libre de la Cueva de las Palomas
+39.3982,-3.1305,0,2,CIUDAD REAL
+39.3975,-3.1304,0,241,Área Campo de Criptana
+39.3972,-2.4358,0,128,Área de autocaravanas de San Clemente
+39.3964,-0.3329,1,72,Coll Vert
+39.3891,-0.3330,1,253,Camping Park El Saler
+39.3881,-3.2178,0,218,Área de autocaravanas Alcázar de San Juan
+39.3878,-0.3330,1,253,Camping Valencia El Saler
+39.3871,-0.3331,1,248,Bungalows Park Albufera
+39.3870,-0.3320,0,16,Area Campingcar la Marina
+39.3868,-0.3331,0,0,Eco El Saler
+39.3858,-0.3331,0,1,Jardines del Ocio
+39.3853,-3.2370,0,0,Area Autocaravanas Carrefout Alcazar
+39.3694,-3.1870,1,0,Места под палатку
+39.3418,-0.8342,1,0,Campamento de Cuerna
+39.3395,-3.5673,1,0,
+39.3264,-3.4834,0,138,Área de Puerto Lápice "La Sierrecilla"
+39.3248,-7.2477,1,0,Camping Aguas Claras
+39.3232,-4.6501,1,0,El Mirador de Cabaneros
+39.3226,-0.3109,1,0,Devesa Gardens
+39.3203,-3.4830,0,209,Area de Autocaravanas de la Calle Calatrava Puerto Lápice
+39.2957,-6.1001,1,125,Naturist Campsite Las Grullas
+39.2745,-0.2778,1,72,San Pascual
+39.2744,-3.4463,0,0,Aparcamiento y área de descanso
+39.2720,-2.6073,0,0,Area de autocaeavanas de Villarobledo
+39.2681,-1.3269,1,4,Camping La Fuente
+39.2550,-4.4785,0,0,Áreal autocaravanas
+39.2526,-0.2662,1,72,Les Palmeres
+39.2419,-0.2637,1,88,Camping Barraquetes
+39.2318,-6.2955,0,130,Casas de Don Antonio
+39.2315,-6.1397,0,193,Alegria
+39.2297,-0.4530,0,0,Bodega 2024
+39.1975,-0.4325,0,2,
+39.1872,-1.0763,0,130,Área de Jalance
+39.1777,-0.2440,1,0,Camping Bungalows Santamarta
+39.1751,-5.1148,1,0,Campamento "Alfredo Rivas"
+39.1614,-6.2522,0,65,La Tierra Verde
+39.1581,-3.0059,0,0,
+39.1458,-1.6762,0,0,
+39.1407,-1.0797,1,0,Las Jaras
+39.1368,-5.1835,1,0,Camping Puerto Peña
+39.1361,-1.1006,0,0,Tollo Pillete
+39.1330,-3.0826,0,0,Área de Autocaravanas
+39.1329,-0.7907,0,129,Camperstop Bicorp
+39.1319,-3.6926,0,0,Aparcamiento día y noche sin servicios
+39.1290,-0.2931,1,0,
+39.1179,-2.0051,0,128,
+39.0963,-6.0135,1,0,Camping 301
+39.0873,-0.2194,0,0,Ohana Beach Area Camper
+39.0863,-0.8667,1,0,Los Botijos
+39.0848,-0.6984,1,0,Camping Playamonte
+39.0810,-0.2130,0,193,Camping Car La Finca
+39.0747,-3.9120,0,0,Área de Autocaravanas
+39.0700,-0.4095,0,130,Área Hort de Soriano
+39.0681,-1.0509,1,0,
+39.0641,-0.4440,1,0,Casa
+39.0630,-3.0079,0,2,Parking Autocaravanas "Castillo Peñarroya"
+39.0610,-3.6173,0,138,Área de autocaravanas Daimiel
+39.0600,-0.7759,1,0,Zona de acampada Ceja del rio Grande
+39.0575,-1.0325,0,249,El Nogal
+39.0555,-1.0519,0,0,Área de Ayora
+39.0533,-0.1977,1,252,Camping San Vicente
+39.0456,-0.1988,0,193,Area Autocaravanas Xeraco Campers ***
+39.0426,-0.2290,1,0,
+39.0418,-6.3300,0,138,Área de Autocaravanas Aljucén Casiano Larios
+39.0414,-0.3075,0,0,Àrea per a Autocaravanes
+39.0340,-0.6855,1,0,Chellanatura
+39.0217,-0.3183,1,0,Camping La Falaguera
+39.0109,-3.7485,0,202,Área de Torralba de Calatrava
+39.0091,-0.6560,1,0,Camping Albufera de Anna
+39.0075,1.5796,1,0,Camping Cala Nova
+39.0042,-0.1786,1,108,Camping La Naranja
+38.9955,-5.5251,1,0,Camping Balcón de Orellana
+38.9910,1.5755,1,0,Camping Laplaya Ibiza
+38.9869,-3.3803,0,0,Área de autocaravanas Los Galanes
+38.9852,-0.1624,1,0,Camping l'Alqueria
+38.9828,-4.2931,0,193,Área de autocaravanas Luciana
+38.9797,-5.7889,0,0,CP Villanueva de la Serena
+38.9781,-3.9347,0,0,Area de Ciudad Real
+38.9773,1.3110,1,0,Camping San Antonio
+38.9769,-1.8520,0,146,Albacete
+38.9768,-2.8901,0,241,Ruidera
+38.9749,-0.6870,0,1,Camping La Pinada
+38.9745,-2.8882,1,0,
+38.9726,-0.1504,1,252,Camping L'Aventura
+38.9698,-0.1448,0,0,Dunes Area Camper
+38.9659,-5.9627,0,130,Aparcamiento para autocaravanas Medellín
+38.9634,1.2415,1,0,Camping Cala Bassa
+38.9632,-0.2267,0,193,La escalada Gandía
+38.9534,-0.1297,1,0,Coelius
+38.9516,-2.7729,1,0,Los Molinos - cabañas y casas de madera
+38.9515,-1.2265,0,2,
+38.9475,-2.3536,0,138,Área de autocaravanas Lezuza
+38.9456,-6.6734,1,0,
+38.9410,-0.4803,0,193,Área Auto Caravanas Bellús
+38.9383,-0.1528,0,1,
+38.9370,-2.8485,1,245,Camping Los Batanes
+38.9366,-3.2438,0,241,Área de Autocaravanas de La Solana
+38.9357,-2.8215,1,4,Camping Montesinos
+38.9346,-6.3045,1,4,Merida (closed!!!)
+38.9328,-0.0984,0,201,KIKOPARK Camper Area
+38.9328,-0.0979,1,252,Camping Kiko
+38.9257,-6.3561,0,249,Area de autocaravanas Mérida
+38.9243,-0.8413,1,0,El Teularet
+38.9210,-1.7223,0,130,Área de autocaravanas El Cañaveral
+38.9203,-0.8482,1,0,Sierra Natura
+38.9192,-6.3368,0,193,Parking Teatro Romano
+38.9189,-0.9010,1,10,Zona de Acampada Fuente Las Arenas
+38.9171,-0.8895,1,0,Camping de Navalon
+38.9163,-0.5531,0,130,
+38.9154,-0.9008,1,0,Camping de las Arenas
+38.9124,-0.9046,1,0,Camping Los Carasoles
+38.9084,-5.4266,1,0,
+38.9079,-0.0681,1,253,Camping Azul
+38.9065,-0.0668,1,252,Eurocamping
+38.8957,-0.0532,1,0,Camping Olé
+38.8949,-0.0519,1,245,Camping Pepe
+38.8946,-0.0527,0,0,
+38.8939,-5.7263,0,194,Área de Magacela
+38.8858,-0.0396,1,0,Río Mar
+38.8847,-6.9781,0,138,Área de Autocaravanas Badajoz
+38.8846,-3.7102,0,2,Parking Almagro - Calle David Rayo
+38.8811,-3.6958,1,0,Los Arenales
+38.8806,-0.9211,1,50,Zona de Acampada El Regajo
+38.8776,-0.3576,1,0,Camping Natura
+38.8746,-1.1602,0,0,
+38.8727,-0.0216,1,20,Los Patos
+38.8691,1.3224,1,52,Campament de Cala Jondal
+38.8681,-1.1056,0,128,Área de autocarvanas de Almansa
+38.8680,-0.0152,1,125,Los Llanos
+38.8659,-1.3491,0,194,Área de autocaravanas de Bonete
+38.8580,0.0568,0,0,
+38.8576,-0.5024,1,0,El Palomar
+38.8485,-0.1578,1,1,el Tossal del Llop
+38.8445,-6.6213,0,138,Área de autocaravanas Lobón
+38.8437,-0.1110,0,194,
+38.8374,-1.4665,0,130,Aparcamiento de Autocaravanas
+38.8292,0.1475,1,5,Camping Los Pinos
+38.8205,-0.2627,0,65,Espai Recreatiu El Safareig
+38.8131,0.0259,1,0,
+38.8032,-0.0374,0,0,
+38.8031,-0.1610,1,0,Zona d'Acampada de la Vall d'Ebo
+38.7949,-0.2568,1,0,Camping la Vall
+38.7832,-0.5532,1,0,Alfalfara Camper Park
+38.7831,-6.2428,0,2,Aparcamiento día y noche con servicios de aguas. Alange
+38.7831,0.1728,1,5,Camping Jávea
+38.7795,-4.8287,0,0,Zona de caravanas
+38.7776,-3.3922,0,138,Área de autocaravanas Valdepeñas
+38.7775,-0.1055,1,177,Camping & Bungalows Vall de Laguar
+38.7744,-0.5249,2,54,Zona d'Acampada Zamorano
+38.7710,0.1814,1,0,El Naranjal
+38.7651,-0.6018,1,5,Camping Bocairent
+38.7646,-1.0266,1,0,Zona de Acampada controlada "Fuente de Olula"
+38.7559,-0.2736,1,0,Àrea Recreativa El Freginal
+38.7536,-0.1168,0,0,Càmping Benigembla
+38.7519,-0.5503,1,5,Camping Bungalows Mariola
+38.7429,-0.0156,0,241,Camper Park Xaló
+38.7402,-3.0038,0,0,Área autocaravanas Villanueva de los Infantes
+38.7400,-3.8329,0,241,Área de Autocaravanas de Aldea del Rey
+38.7359,-0.2746,0,0,Área de Autocaravanas
+38.7352,-0.4652,1,57,Refugi Les Foietes
+38.7313,-0.3678,1,0,Zona d'Acampada Municipal
+38.7215,0.0604,0,0,
+38.7173,-0.1972,1,0,El Castellet
+38.7151,-6.8255,0,138,Área de La Albuera
+38.7144,-1.1197,0,129,Área de autocaravanas Finca-Caravana
+38.7121,-0.4229,1,0,Camping Rural La Masia
+38.7116,-0.9820,0,130,Área de autocaravanas Caudete
+38.7076,-0.6639,1,0,Molí de l'Ombria
+38.7064,-0.6603,1,0,Molí de l'Ombria
+38.7030,-2.7057,0,0,Área de Autocaravanas
+38.6950,-0.1040,0,202,Àrea Autocaravanes de Tàrbena
+38.6863,0.1192,1,0,Camping Moraira
+38.6798,-0.0403,1,0,Zona d'Acampada Bèrnia
+38.6781,-7.0956,0,0,Área de Autocaravanas
+38.6756,-0.1942,1,4,El Refu de Guadelest
+38.6723,-0.2139,1,5,Camping "Benimantell"
+38.6710,-2.4050,1,117,Peñascosa
+38.6586,0.0260,1,0,
+38.6579,-0.2419,1,0,
+38.6579,0.0776,1,0,Estrella Polar
+38.6544,-0.0932,1,0,Camping Fonts de l'Algar
+38.6544,0.0688,1,1,Camping La Merced
+38.6517,0.0695,0,240,Mediterráneo Camper Area
+38.6501,0.0628,0,16,MarySol Camperpark
+38.6493,0.0668,0,192,Paraiso Camper Area
+38.6489,-0.7265,1,0,Espai recreatiu forestal "Cova negra"
+38.6484,0.0592,1,0,sol Calpe
+38.6478,-5.5987,0,0,Park4night Camper
+38.6453,0.0563,1,1,CalpeMar
+38.6406,-2.3782,1,0,El Mal Paso
+38.6396,-0.7476,1,2,Àrea d'acampanda de la Partida Campaneta (Nom turístic inven
+38.6299,-0.7689,0,130,Àrea d'Autocaravanes Biar
+38.6293,-2.3921,1,0,Fuente de la Peña
+38.6293,-0.1480,0,241,Área Camper Ponoig Benidorm
+38.6291,-4.1107,0,64,Área de Puertollano
+38.6276,-4.1111,1,0,
+38.6264,-0.6810,0,194,Àrea autocaravanes d'Onil
+38.6216,-0.4045,1,0,Buena Vista
+38.6199,-0.9325,1,0,Camping Bola
+38.6158,-6.7949,0,194,Área de Torre de Miguel Sesmero
+38.6079,-2.2100,1,0,
+38.6047,-2.8411,0,0,Área de Autocaravanas
+38.6016,-1.1163,0,130,
+38.5959,-0.6670,0,194,Area Autocaravanes
+38.5859,-0.0600,0,64,San Antonio
+38.5858,-0.0840,0,0,Camperpark Orange Grove
+38.5839,-0.0814,0,0,Camperpark Costa Blanca
+38.5791,-0.0654,1,245,Cap Blanch
+38.5706,-0.1818,1,0,Càmping Puig Campana
+38.5678,-0.0814,0,0,
+38.5677,-0.0987,0,0,
+38.5664,-6.3468,0,130,Villafranca de los Barros Area de Autocaravanas
+38.5663,-0.0961,0,0,Camping & Bungalows La Almafrá
+38.5629,-0.0933,0,0,
+38.5587,-0.0967,1,192,Camping Benisol
+38.5551,-0.0960,1,0,Camping Villamar
+38.5535,-0.0979,1,0,Camping Benidorm
+38.5515,-0.0955,1,253,Camping Arena Blanca
+38.5504,-0.1001,1,0,Camping El Racó
+38.5484,-0.0998,0,0,Camping El Racó
+38.5473,-0.1097,1,253,Camping Armanello
+38.5471,-7.2893,1,0,
+38.5454,-0.1070,1,1,Camping Villasol
+38.5453,-0.1040,1,0,Camping La Torreta
+38.5342,-3.2855,0,0,Área de Autocaravanas
+38.5336,-0.1736,0,241,Finestrat Camper la Cala
+38.5332,-0.1757,0,217,Área Camperalia Finestrat
+38.5255,-0.6728,1,0,
+38.5239,-0.9131,0,0,Camperpark Vista Montaña
+38.5223,-2.6110,0,194,Área de autocaravanas de Bienservida
+38.5207,-0.7649,1,0,Campamento de Caprala “Carmelo Beltrán”
+38.5193,-0.2214,0,0,Thuis - Caravan
+38.5192,-3.5552,0,193,Área de Autocaravanas Peñarrubia
+38.5188,-0.2219,1,0,Camping Alicante Imperium
+38.5164,-0.2001,1,1,Camping El Torres
+38.5156,-0.8553,2,4,Asociación Amigos de Acampada Campo Alegre
+38.5144,-7.0688,0,138,Área de Autocaravanas Alconchel
+38.4997,-0.2492,1,0,Camping Playa Paraiso
+38.4991,-5.1387,0,0,
+38.4963,-2.4215,0,130,Riópar
+38.4906,-0.2819,0,65,La VillajoYosa Camperplaats
+38.4886,-2.3441,1,5,Camping Río Mundo
+38.4831,-2.4486,1,0,Campamento Juvenil San Juan
+38.4805,-0.6998,1,0,Zona de acampada Rincón Bello
+38.4776,-6.9227,1,0,Nuevo Camping
+38.4693,-2.2361,0,130,Molinicos Autocaravas
+38.4583,-0.5591,1,0,Amalur Madre Tierra
+38.4573,-0.3585,1,0,Camping Colmar
+38.4521,-2.5173,0,130,Área autocaravanas Villaverde de Guadalimar
+38.4517,-4.8663,2,0,
+38.4489,-4.3283,0,192,Área de Autocaravanas de Fuencaliente
+38.4458,-0.3732,0,192,Camper Area Coveta
+38.4423,-6.3727,0,130,Área de Autocaravanas Los Santos de Maimona
+38.4355,-0.3884,1,0,Costa Blanca
+38.4298,-2.7380,0,138,Area de autocaravanas de Genave
+38.4252,-6.4111,0,138,Zafra Parking Autocaravanas
+38.4128,-0.4046,1,0,Camping Bon Sol
+38.4093,-1.0859,1,221,Camping El Tranquilo
+38.4057,-0.4104,0,0,Area de Autocaravanas 7
+38.4047,-0.4195,0,0,El Caballo Loco
+38.3965,-4.9968,0,130,Parking de Autocaravanas - Ayuntamiento de Villanueva del Du
+38.3951,-0.4092,0,208,Camper Park Alicante
+38.3947,-0.4105,0,16,Camper Área Campello Beach
+38.3921,-0.4157,1,124,Camping El Jardín
+38.3917,-0.4126,0,120,Área Natur Playa Muchavista
+38.3894,-0.4151,0,0,Sunset Camper Área
+38.3756,-2.5816,1,113,Camping Río Los Molinos
+38.3739,-0.6718,1,0,Zona de Acampada de San Pascual
+38.3719,-2.4396,1,0,Camping Río Tús
+38.3607,-2.3290,0,0,Yeste
+38.3587,-1.8823,1,0,Camping y casas rurales El Cañar
+38.3525,-0.7503,1,0,Casa tonymar
+38.3475,-4.8272,1,0,Camping Municipal de Pozoblanco
+38.3473,-2.5784,1,0,Camping Fuente de la Canalica
+38.3435,-3.5332,1,0,Despeñaperros
+38.3423,-0.6522,1,0,Finca Familia
+38.3286,-0.7738,0,0,The Camperking
+38.3265,-6.7625,0,138,Área de Autocaravanas Jerez de los Caballeros
+38.3253,-2.5746,1,0,Zona de Acampada las Acebeas
+38.2995,-1.1674,2,4,Zona de Acampada Fuente de la Higuera
+38.2969,-2.4153,1,0,Camping Río Segura
+38.2906,-6.0807,0,130,Villagarcía de la Torre
+38.2897,-0.5205,0,0,
+38.2860,-2.7674,1,0,Camping Cañada Catena
+38.2748,-5.8175,0,0,
+38.2677,-0.6823,1,0,Hort de Montenegro
+38.2652,-5.4286,1,0,Camping municipal
+38.2574,-0.5584,0,0,Lomas de Balsares Camper Park
+38.2553,-1.7189,1,180,Los Viveros
+38.2538,-5.6935,1,0,Camping Municipal (cerrado)
+38.2521,-2.6838,1,0,Camping El Robledo
+38.2397,-0.8110,1,0,Las Palmeras
+38.2370,-0.5188,1,0,
+38.2183,-2.6171,1,0,Camping Garrote Gordo
+38.2160,-0.5083,1,0,Handy For Airport ?
+38.2144,-1.1098,0,129,Area de servicios para autocaravanas Los Baños
+38.2114,-1.9480,1,229,Camping La Puerta
+38.2089,-0.5739,1,0,Camping Santa Pola Caravanas
+38.2059,-1.1076,1,0,La Fuente
+38.2021,-0.5697,1,0,Camping Bahía de Santa Pola
+38.1865,-2.7729,1,0,Camping Montillana
+38.1837,-4.0411,1,0,Camping La Mirada
+38.1807,-0.8122,1,0,Alannia Costa Blanca
+38.1701,-2.5666,1,0,Zona de Acampada La Toba
+38.1581,-2.2509,1,0,Campamento Cortijo Covaroca
+38.1549,-5.8940,0,0,Area de Autocaravanas de Pago
+38.1519,-0.6419,0,245,Camper area El Pinet Playa
+38.1408,-2.3041,1,4,Las Nogueras de Nerpio
+38.1305,-0.6480,1,0,La Marina Resort & Camping
+38.1225,-1.2940,0,130,Parque de autocaravanas Archena
+38.1206,-0.6601,0,224,Camperpark San Fulgencio
+38.1204,-0.6573,0,0,Las Dunas
+38.1199,-0.6621,0,224,Camperpark Minicamping Oasis
+38.1190,-0.7905,0,217,Ecoparking Caravan
+38.1189,-0.6565,0,209,Ghol.es Tankstation
+38.1183,-6.5219,0,138,Área de Autocaravanas Segura de León
+38.1178,-0.7508,0,241,La Fabrica Dolores
+38.1102,-1.8646,0,0,Área de Autocaravanas Caravaca
+38.1088,-0.6567,1,1,Alannia Resorts Guardamar
+38.1030,-3.6285,0,0,Área de Autocaravanas
+38.0957,-1.7833,0,192,Maravilla Parking
+38.0942,-6.2772,0,202,Área de Monesterio
+38.0892,-5.8142,0,130,Guadalcanal Zona Ajardinada “El Coso”
+38.0809,-4.9287,1,0,Camping Puente Nuevo
+38.0791,-1.2592,0,130,Aparcamiento de Caravánas
+38.0730,-6.6742,1,0,
+38.0729,-0.6511,1,0,Camping Palm-Mar
+38.0715,-3.3090,1,0,
+38.0597,-6.6374,0,138,Cumbres Mayores area de Autocaravanas
+38.0568,-2.8356,1,0,Camping Fuente de la Pascuala
+38.0547,-0.6563,1,0,Poligono Camping Mare Nostrum (inoperante)
+38.0535,-2.8404,1,132,Camping Llanos de Arance
+38.0527,-1.2189,0,138,Area de Molina de Segura
+38.0510,-0.8993,1,0,Camping La Pedrera
+38.0466,-2.8530,1,0,Camping Chopera de Coto-ríos
+38.0395,-1.4817,0,128,Área de Autocaravanas de Mula
+38.0393,-3.2931,0,130,
+38.0374,-5.7102,0,193,Alameda del Parral
+38.0359,-1.6706,1,116,Camping La Rafa
+38.0348,-1.2520,0,0,
+38.0296,-1.1489,0,0,
+38.0280,-6.2199,0,202,Monesterio Complejo Leo 24 horas
+38.0241,-1.2509,0,0,
+38.0226,-1.1045,0,0,Camper Park Rey Lobo Murcia
+38.0151,-1.0911,0,0,Murcia park
+38.0073,-1.0437,0,193,Camperpark Huerta de Murcia
+38.0065,-3.3795,0,138,Area Autocaravanas Úbeda
+38.0018,-1.0199,1,0,Camper Park Casablanca
+37.9964,-3.4595,0,138,Aparcamiento para autocaravanas de Baeza
+37.9890,-1.1023,0,0,Área Camper Murcia Río
+37.9834,-0.6937,1,0,Urbanización Camping Mi Sol Caravan
+37.9751,-0.7532,0,80,Camping Caravaning Florantilles
+37.9722,-5.6655,1,0,Camping Batán de las Monjas
+37.9669,-4.4607,0,202,Pedro Abad Área de autocaravanas
+37.9621,-4.8107,1,0,Area de acampada Los Villares
+37.9593,-2.4312,0,130,Área de Autocaravanas de Puebla de Don Fadrique
+37.9576,-0.7050,0,1,Camper Park Torrevieja
+37.9548,-1.2612,1,0,Camping La Paz
+37.9537,-4.5542,1,4,La Albolafia
+37.9509,-2.9219,1,0,Los Enebros
+37.9506,-6.1581,0,202,Área de El Real de la Jara
+37.9436,-3.5666,1,0,
+37.9384,-5.6838,1,12,Camping La Fundicion
+37.9291,-5.4629,0,130,Área de Autocaravanas Recinto Ferial Las Navas de la Concepc
+37.9283,-3.3570,1,0,Zona de acampada Iltiraka
+37.9270,-5.7634,1,49,Glamping San Benito
+37.9257,-5.7597,0,0,
+37.9230,-1.5950,0,130,Área de Servicio de Autocaravanas y Caravanas Casas Nuevas
+37.9212,-2.9987,0,130,Área de Autocaravanas de Cazorla
+37.9136,-6.8281,1,1,Camping Ribera del Chanza
+37.9066,-2.9356,1,52,Camping Puente de las Herrerías
+37.9049,-6.6728,1,124,El Madroñal
+37.9044,-3.0136,1,252,Camping Cortijo San Isicio
+37.8888,-1.4933,1,132,Camping Sierra Espuña
+37.8829,-0.8224,1,0,
+37.8789,-0.7677,1,0,Camping Lo Monte
+37.8742,-4.7871,0,128,Córdoba Centro Historico
+37.8740,-6.6696,0,0,
+37.8733,-5.6252,0,0,
+37.8706,-4.8563,0,217,Camper Park Medina Azahara
+37.8692,-1.5211,2,4,Zona de Acampada La Perdiz
+37.8669,-2.7622,1,0,Camping El Cortijillo
+37.8469,-3.0705,0,194,Área de Autocaravanas de Quesada
+37.8468,-3.0705,0,0,Área de Autocaravanas
+37.8395,-5.0614,1,0,Camping "La Breña"
+37.8373,-3.3464,0,130,Área de Autocaravanas Jódar
+37.8363,-6.4518,0,146,Area Autocaravanas Higuera de la Sierra
+37.8344,-1.5806,2,4,Zona de Acampada Las Alquerías
+37.8321,-5.2478,0,178,Área de Hornachuelos
+37.8185,-0.7572,1,0,San Pedro Del Pinatar
+37.8135,-3.4609,1,20,Camping El Cantonet
+37.8075,-0.8454,1,117,Camping San Javier
+37.8043,-0.8176,0,241,Camper Park La Ribera
+37.8033,-5.0995,0,0,Area de autocaravanas de Posadas
+37.7928,-1.5104,0,209,Camperstop Sierra Espuña
+37.7882,-5.3898,0,202,La Puebla de los Infantes
+37.7817,-5.4271,1,244,Camping Puebla
+37.7759,-0.7427,0,0,Parking autocaravanas
+37.7693,-0.8152,1,0,Camping Mar Menor
+37.7643,-0.8286,0,0,Eco Área Los Alcázares
+37.7634,-0.8302,0,249,Area Narejos
+37.7633,-3.0809,0,0,Área de Autocaravanas
+37.7632,-3.0810,0,130,Área de Autocaravanas de Huesa
+37.7603,-2.9133,1,1,Camping La Bolera
+37.7480,-5.1879,1,0,
+37.7425,-3.6966,0,138,Área de autocaravanas La Guardia de Jaén
+37.7396,-3.7211,1,0,
+37.7371,-3.7221,0,0,
+37.7331,-5.3073,0,0,
+37.7329,-5.2898,1,0,Campamento-Albergue Juvenil "Los Cabezos"
+37.7285,-1.5456,0,16,Área de Servicio Agetrans 24h
+37.7184,-2.4808,0,130,Área de Autocaravanas de Orce
+37.7126,-5.3518,0,130,Área de servicio para autocaravanas de Peñaflor
+37.7109,-5.3665,0,0,
+37.7107,-2.6627,1,0,Camping El Lago
+37.7091,-2.2369,1,0,Campsite Sierra María
+37.7081,-6.1201,1,0,Camping Sierra Brava
+37.7079,-2.9401,0,130,
+37.7076,-5.3421,0,0,
+37.6963,-4.4846,0,138,Area de Castro del Río
+37.6962,-6.5974,0,0,Área de Autocaravanas Municipal
+37.6946,-6.3130,0,194,Zona de autocaravanas El Castillo de las Guardas
+37.6930,-6.5508,0,130,Nerva Area de Autocaravanas
+37.6903,-1.0814,1,0,El Mastil Camper Park
+37.6855,-4.4392,1,0,
+37.6826,-4.9203,1,0,Camping Carlos III
+37.6739,-1.6875,0,193,CAMPING-CAR PARK area of Lorca
+37.6701,-5.9872,0,202,Zona de autocaravanas de Castilblanco
+37.6670,-4.2366,0,0,Área de Albalbin
+37.6587,-3.2584,1,0,Camping La Estación
+37.6586,-5.5190,0,130,Aparcamiento de Autocaravanas Lora del Río
+37.6534,-1.0034,0,249,Área de Autocaravanas Cartagena
+37.6525,-2.0730,0,130,Vélez Rubio
+37.6452,-4.6912,0,202,Área de servicios de Autocaravanas
+37.6431,-1.9480,1,0,El Zorro
+37.6426,-1.9486,1,0,
+37.6424,-1.9487,0,0,El Zorro
+37.6377,-1.0751,0,192,
+37.6311,-1.0967,0,18,los llanos
+37.6290,-0.7443,0,0,Camping Caravaning La Manga
+37.6232,-4.8586,1,0,La Campina
+37.6150,-1.0057,0,0,Área Autocaravanas Belmonte
+37.6118,-4.3209,0,193,Área de autocaravanas de Baena (Córdoba)
+37.6106,-4.7303,0,138,Área de la Rambla
+37.6079,-7.2564,0,194,Área de Puebla de Guzmán
+37.6065,-6.5436,0,138,Área de Berrocal
+37.6001,-5.7383,0,0,
+37.5903,-1.2913,0,249,Área Camper Mazarrón
+37.5899,-1.2291,1,117,Camping Las Torres
+37.5897,-4.0892,0,138,Área de autocaravanas Alcaudete
+37.5881,-4.6341,0,138,Área de Autocaravanas Montilla
+37.5857,-1.3131,0,0,Área de autocaravanas "El Moreral"
+37.5841,-1.0679,1,212,TAIGA Costa Cálida
+37.5832,-2.5636,0,130,Area de servicio de autocaravanas Cúllar
+37.5812,-6.7516,0,0,
+37.5810,-1.1965,1,181,Camping Los Madriles
+37.5778,-1.2274,1,0,Camping Los Delfines
+37.5764,-6.1062,0,193,Puerta de Sevilla
+37.5738,-1.7975,0,194,Área de autocaravanas de Puerto Lumbreras
+37.5712,-6.1089,0,192,Repsol - Las Pajanosas
+37.5696,-1.2815,1,1,Camping Bahía Mazarrón
+37.5630,-1.3026,1,124,Camping Playa de Mazarrón
+37.5605,-6.0299,0,0,
+37.5580,-2.9120,1,0,Camping La Cabañuela
+37.5539,-2.6140,0,178,Venta del Peral II
+37.5533,-2.6085,0,130,Área de Servicio Venta del Peral - Restaurante Asador
+37.5513,-5.0770,0,0,Área de Autocaravanas Nevaluz U.D.
+37.5466,-4.3524,0,1,Área de Autocaravanas Doña Mencía
+37.5424,-5.0890,0,130,Área de Servicio para Autocaravanas de Écija
+37.5349,-1.4863,0,192,Area Camper La Ermita
+37.5283,-5.2556,0,194,Área de autocaravanas de La Luisiana
+37.5261,-1.4332,0,0,Wohnmobilhafen Villa Brisa
+37.5226,-2.9477,0,2,
+37.5196,-1.3985,1,245,Camping Playa Parazuelos
+37.5171,-1.4001,0,0,Área Sol Calnegre
+37.5152,-1.3997,0,193,Taray Camper Park
+37.4960,-2.7732,0,202,Area de autocaravanas de Baza
+37.4960,-2.7729,0,0,Área de Autocaravanas
+37.4954,-7.2756,0,66,Area de Villanueva de los Castillejos
+37.4884,-3.8308,0,138,Recinto ferial "Eras del Mecedero"
+37.4778,-5.6495,0,0,
+37.4765,-4.4421,0,130,Área de Cabra II
+37.4735,-5.3505,0,130,Área de Fuentes de Andalucía
+37.4698,-7.4638,0,136,Área para Autocaravanas de Sanlúcar de Guadiana
+37.4665,-4.4236,0,130,Área de autocaravanas Cabra (Córdoba)
+37.4534,-3.9202,0,225,Alcalá Camper Park
+37.4533,-1.6442,0,193,La Quinta Bella
+37.4476,-1.4831,0,193,Área tortuga mora
+37.4442,-4.2758,0,128,
+37.4436,-4.2118,0,138,Área de Autocaravanas Priego de Córdoba
+37.4424,-6.0386,0,0,Área de Autocaravanas
+37.4414,-6.7964,1,0,Camper Park El Alamo
+37.4406,-2.7234,0,130,Área de Caniles
+37.4256,-1.5506,0,241,Dümo Camperpark Aguilas
+37.4181,-4.5889,0,0,
+37.4167,-4.4928,0,16,Área de Lucena
+37.4108,-6.0551,0,2,Castilleja de Guzman Area Autocaravanas
+37.4108,-5.9410,0,241,Área parking Autocaravanas Sevilla
+37.4039,-2.1495,1,252,Camping Albox
+37.3981,-1.9459,0,0,
+37.3980,-4.7635,0,194,Puente Genil
+37.3921,-1.6100,1,253,Camping Bellavista
+37.3917,-5.9734,0,1,Parking de Santa Justa
+37.3887,-1.6167,0,193,Camper Area Aníbal
+37.3842,-6.5581,0,138,Área de La Palma del Condado
+37.3841,-5.7212,0,194,El Viso del Alcor
+37.3719,-6.9625,0,138,Área de La Lobera
+37.3717,-2.8005,1,0,Zona de Acampada Fuente del Pino
+37.3688,-6.1682,0,138,Umbrete Camino la Alcarriguela
+37.3617,-5.9946,0,209,Área Autocaravanas de Sevilla
+37.3615,-5.9892,0,193,Parking Las Razas
+37.3592,-3.4732,1,0,Zona de acampada controlada "El Sotillo"
+37.3528,-5.2205,0,194,Área de Autocaravanas de Lantejuela
+37.3490,-2.4413,0,130,Área de Tíjola
+37.3489,-3.7885,1,0,
+37.3410,-6.0234,0,193,Puerto Gelves
+37.3353,-6.5197,1,0,
+37.3313,-4.3731,0,138,Área de Autocaravanas de Rute I
+37.3294,-5.4236,0,130,Autocaravanas en Marchena
+37.3289,-4.3773,0,130,CP Rute
+37.3286,-5.8050,0,193,Hidalgo parking
+37.3276,-4.3635,0,130,Parking en Paseo del Fresno
+37.3133,-3.2519,0,0,
+37.3039,-3.1336,0,130,Área de autocaravanas Guadix
+37.2991,-1.8768,0,130,Área de autocaravanas de Cuevas de Almanzora
+37.2987,-3.1983,0,138,Área de Autocaravanas de Marchal
+37.2943,-3.4752,1,0,Zona de Acampada Florencia
+37.2904,-5.8725,0,0,Área Autocaravanas CarCaracol
+37.2869,-4.3875,1,0,Camping La Isla
+37.2828,-2.5096,1,49,Camping las Menas
+37.2793,-6.0515,0,0,
+37.2781,-6.2334,1,0,Camping Dehesa Nueva
+37.2779,-5.9370,1,252,Camping Villsom
+37.2758,-3.2816,0,128,
+37.2745,-6.9098,0,0,
+37.2646,-1.8572,0,0,
+37.2631,-4.3237,1,0,Camping Nuevo Valdearenas
+37.2629,-5.5378,0,0,Autocaravanas Arahal
+37.2610,-1.8531,0,0,AC Indalo
+37.2595,-3.5284,1,0,
+37.2587,-1.8653,1,0,Camping VerdeVeras
+37.2575,-5.5570,0,130,Arahal Zorzaleño
+37.2567,-3.2314,0,130,
+37.2475,-6.9562,0,18,Huelva - Avenida Francisco Montenegro
+37.2460,-4.9275,0,138,Gilena Área de Autocaravanas
+37.2458,-7.0821,1,0,Casa del Gato - Territorio Activo
+37.2429,-5.1138,0,154,Area para Autocaravanas de Osuna
+37.2421,-6.3827,1,108,Huttopia Parque Doñana
+37.2408,-3.6320,1,0,Camping Granada
+37.2401,-1.8638,0,1,Area de Autocaravanas Carpe Diem
+37.2369,-1.7980,1,252,Taiga Almeria Playa
+37.2320,-5.0971,0,138,Área de Autocaravas de Osuna
+37.2275,-1.8282,0,49,oasis al mar
+37.2266,-1.8276,0,0,
+37.2251,-3.4880,1,1,Alto de Viñuelas
+37.2249,-5.3044,0,217,Área de Autocaravanas La Puebla de Cazalla
+37.2230,-3.1712,1,0,Camping Cogollos
+37.2217,-7.3219,0,209,Camper Park Playas de Luz
+37.2209,-6.5155,1,0,Global Tribe Biodynamic Ecovillage
+37.2207,-3.4819,0,193,Camper Park Beas de Granada
+37.2204,-3.5863,0,225,Autocamper Jun
+37.2162,-7.1935,1,0,
+37.2162,-3.6443,0,241,Finca Bellavista
+37.2117,-5.9632,0,128,Multiparking La Jabega
+37.2102,-7.4068,0,240,Autocaravanas Puerto de Ayamonte
+37.2085,-7.2518,1,0,Camping Luz
+37.2080,-3.1465,1,5,Camping Las Viñas
+37.2072,-7.0246,1,0,Camping Playa la Bota
+37.2010,-7.3013,1,4,Camping Giralda Isla Cristina
+37.1952,-2.9839,0,2,
+37.1934,-2.4060,1,0,Zona de acampada municipal
+37.1845,-1.9237,1,128,Los Gallardos
+37.1782,-4.4497,0,138,Área de Autocaravanas Villanueva de Algaidas
+37.1762,-5.8760,0,0,Camper Park Cañada Real
+37.1718,-3.5086,1,0,
+37.1715,-3.5795,0,1,Aparcamiento de Caravanas "La Alhambra"
+37.1714,-4.1564,0,130,Área de Autocaravanas de Loja
+37.1689,-3.3955,1,0,Cortijo Balderas
+37.1634,-4.0760,0,2,
+37.1599,-3.4538,1,45,Las Lomas
+37.1564,-3.7522,1,2,Hobo Camp
+37.1555,-3.7528,0,2,
+37.1543,-2.7775,0,130,Abla - Montagón
+37.1542,-3.4935,1,1,Fuente del Lobo
+37.1510,-3.5951,0,193,Área de Geysepark - Los Cármenes
+37.1467,-3.5826,0,192,Área Camper el Cortijo
+37.1446,-2.7736,0,2,
+37.1418,-2.1519,1,0,Savannah Park Resort
+37.1417,-6.4892,1,0,La Aldea
+37.1410,-1.8594,1,0,El Quinto
+37.1406,-1.8591,1,0,
+37.1383,-3.4921,1,0,Camping El Purche
+37.1344,-3.5762,0,192,Área Camper Granada
+37.1325,-2.7990,0,130,
+37.1291,-4.7337,1,0,Camping Fuente de Piedra
+37.1250,-6.7967,1,0,Camping Mazagón
+37.1245,-3.5864,1,125,Camping Reina Isabel
+37.1200,-5.4649,0,138,Área de Morón de la Frontera
+37.1081,-4.6953,1,4,Camping La Sierrecilla
+37.0991,-4.9724,0,2,Los Corrales ParKing Ca,[o de Futbol
+37.0982,-3.3928,0,1,Parking Los Peñones
+37.0956,-6.7279,1,4,Camping Doñana Playa
+37.0952,-2.2881,0,0,Little Texas
+37.0910,-4.3886,0,138,Archidona Area Autocaravanas
+37.0897,-1.8564,1,1,Camping Cueva Negra
+37.0801,-5.6356,0,0,Área de Autocaravanas
+37.0741,-2.3604,0,0,
+37.0698,-5.0925,0,130,Área de El Saucejo (El Baratillo)
+37.0688,-3.6527,1,48,Camping Suspiro del Moro
+37.0653,-1.8692,1,52,Camping Sopalmo
+37.0554,-5.0805,0,2,Mirador de La Lastra
+37.0523,-5.2387,1,0,
+37.0489,-2.4230,1,188,Fort Bravo
+37.0434,-4.8631,0,130,Aparcamiento Autocaravanas Campillos
+37.0213,-4.5719,0,0,Área de Antequera
+37.0139,-2.7454,0,130,Área de Autocaravanas de Canjáyar
+37.0115,-3.0114,1,0,Alpujarras Camping
+37.0112,-4.5622,0,2,Antequerra Calle Santa María la Vieja
+37.0106,-5.8317,0,0,Area El Paisano
+37.0053,-3.9872,0,128,Área de autocaravanas Alhama de Granada
+37.0034,-1.9089,0,0,Camperpark Carbonares
+37.0033,-1.9112,0,193,Camper Park El Rancho
+37.0019,-4.1358,0,0,
+36.9953,-2.7852,1,100,Camping Almócita
+36.9952,-3.8804,1,68,Camping Los Bermejales
+36.9935,-3.5648,1,0,Camping BASE CAMP GRANADA
+36.9926,-3.2711,1,0,Camping Trevélez
+36.9680,-5.4391,0,138,Área de Autocaravanas Coripe
+36.9665,-5.2257,0,130,Pruna Area Autocaravanas
+36.9640,-2.2059,0,0,
+36.9587,-3.0552,0,130,Área de autocaravanas de Ugijar
+36.9484,-3.1715,0,130,Cádiar
+36.9415,-5.2509,0,201,Vía Verde de la Sierra motorhome parking
+36.9411,-1.9374,0,192,Agua Amarga Camper Park
+36.9395,-5.2160,1,0,Camping Pueblo Blanco
+36.9394,-3.1815,0,0,
+36.9350,-4.0747,1,0,La Alcausa
+36.9330,-4.1920,0,0,CP Periana New Place Feb 2026 Not ready
+36.9328,-3.3330,1,4,Camping El Balcón de Pitres - Alpujarra
+36.9317,-2.4259,0,1,Camper Park Sierra Alhamilla
+36.9276,-3.4681,1,0,King of the Mountain
+36.9245,-5.5557,0,2,Parking de la Antigua Estación
+36.9216,-3.3819,1,0,Casa Calabaza
+36.9200,-4.8043,1,124,Parque Ardales Zona 1
+36.9188,-4.2857,1,0,Riogordo Scout
+36.9121,-3.5814,1,0,Zona de Acampada ValleScout
+36.9071,-4.7522,1,0,Olive Branch
+36.9054,-4.7486,1,0,Finca La Campana El Chorro
+36.9039,-3.4387,1,0,Puerta de la Alpujarra
+36.8925,-3.4194,0,1,Area de autocaravanas entre Sierra y Mar
+36.8882,-3.7065,2,0,Zona de acampada El Cañuelo
+36.8875,-3.4172,1,0,Camping Órgiva
+36.8841,-4.2635,0,64,Camping Rural JeSuNoJa
+36.8814,-4.8460,0,0,Parking de autocaravanas (sin servicios)
+36.8741,-4.1851,1,68,Camping Presa La Viñuela
+36.8740,-5.4103,0,130,Área de autocaravanas Algodonales
+36.8737,-4.1851,1,0,Presa La Vinuela
+36.8715,-5.0466,1,0,
+36.8713,-2.0066,1,0,Camping Wecamp Cabo de Gata
+36.8697,-5.1670,1,252,El Nogalejo
+36.8680,-6.0303,0,0,Area de El Cuervo
+36.8640,-4.6845,0,0,B&B Dos Alamos
+36.8602,-3.9307,2,6,
+36.8596,-3.9343,2,6,
+36.8544,-3.9179,2,6,
+36.8482,-2.1181,0,193,Camper Park Olivares, Parque Natural Cabo de Gata-Nijar-Alme
+36.8460,-3.9824,0,192,Área el Mosquin
+36.8386,-2.9468,0,2,Area Autocaravanas Berja
+36.8367,-4.7141,1,0,Hidden Valley Andalucia
+36.8311,-2.4665,0,0,Muelle levante
+36.8261,-2.5168,1,252,La Garrofa
+36.8247,-2.4434,0,0,
+36.8225,-4.7088,0,130,Alora Area autocaravanas
+36.8164,-2.1497,0,241,Cabo de Gata Camper Park
+36.8032,-2.0791,1,252,Camping Los Escullos
+36.8009,-2.2454,1,124,Camping Cabo de Gata
+36.7964,-5.1365,0,0,
+36.7960,-2.5899,1,0,Campsite Roquetas
+36.7933,-4.7298,1,52,Camping Park Pizarra
+36.7889,-5.0480,1,0,Bivouac possible
+36.7865,-5.1119,1,16,Nomading Camp Ronda
+36.7847,-4.1746,1,0,Camping Iznate
+36.7842,-6.3595,0,0,
+36.7826,-5.1171,1,0,El Cortijo
+36.7703,-2.6037,0,2,
+36.7700,-5.4584,1,0,Camping Los Linares
+36.7679,-2.1050,1,253,Camping Tau
+36.7636,-4.0952,0,144,Área de Servicios Autocaravanas Distreax-22
+36.7619,-6.3952,0,97,área Camper Park Sanlúcar de Barrameda
+36.7618,-6.3872,0,161,Camper Park Sanlucar
+36.7600,-3.8348,1,0,Villa del Mar - Camping Nerja
+36.7585,-5.3737,1,0,Tajo Rodillo
+36.7580,-5.7846,1,101,Camping Lago de Arcos
+36.7574,-5.5106,0,138,Área para Autocaravanas de El Bosque
+36.7524,-5.1476,0,249,Area Autocaravanas Ronda
+36.7514,-6.4104,0,0,
+36.7502,-6.4093,1,0,La Siesta de la Gaviota
+36.7492,-5.5045,1,0,La Torrecilla
+36.7483,-4.0657,0,193,Caleta de Velez Autocaravanas
+36.7482,-6.4126,0,0,Niño de Oro
+36.7479,-5.3691,1,0,
+36.7474,-4.4048,0,245,Castillo AlMálaga
+36.7464,-3.8991,1,108,Camping Cortijo San Miguel
+36.7448,-2.6181,0,0,CamperPark
+36.7447,-6.4268,0,209,Autocaravanas Puerto de Chipiona
+36.7438,-6.4323,0,0,
+36.7433,-2.9655,1,0,Las Vegas
+36.7424,-2.9652,1,0,La Habana
+36.7406,-3.9574,0,0,Camper Torrox – Área de Autocaravanas y Caravanas
+36.7402,-3.9494,1,0,El Pino
+36.7402,-3.7534,1,253,Camping Cerro Gordo
+36.7398,-3.6711,0,241,Area de Autocaravanas de Almuñecar
+36.7398,-3.3027,1,0,Camping Castillo de Baños
+36.7396,-3.9495,0,129,El Pino
+36.7387,-3.3057,0,0,
+36.7381,-3.6780,1,0,Camping Tropical Almuñécar
+36.7364,-3.7434,1,0,Camping La Herradura
+36.7360,-4.9279,1,0,Pinsapo Azul
+36.7351,-5.2497,0,1,Montejaque
+36.7351,-3.7410,0,225,Aire Autocaravanas La Herradura
+36.7344,-3.9812,0,192,Torrox Costa Camper Park
+36.7337,-3.9397,0,201,Paradise Beach Camper Area
+36.7328,-3.9438,0,249,MiluCar Camper Area
+36.7321,-3.9446,0,217,Autocaravanas Miramar
+36.7302,-4.1034,1,72,Laguna Playa
+36.7291,-4.1286,0,0,CP Almayata
+36.7273,-4.1162,0,193,Campalmar Almayate
+36.7261,-4.1128,1,248,Almanat
+36.7254,-4.1145,0,0,
+36.7246,-4.1265,1,0,El Hornillo
+36.7245,-4.1348,1,0,Camping Almayate Costa
+36.7243,-4.1400,0,129,Parking Caravans Campers A.M.G.Almayate
+36.7228,-6.4343,0,0,Area de Autocaravanas La Laguna
+36.7226,-2.8771,1,0,Camping Mar Azul Balerma
+36.7220,-5.1723,0,249,El Sur
+36.7217,-3.3619,0,0,Área Camper Castell
+36.7215,-3.3602,1,0,Huerta Romero
+36.7210,-5.1725,1,40,El Sur
+36.7202,-4.1651,1,252,Camping Valle Niza Playa
+36.7192,-3.3638,0,217,Tropic Autocaravanas Camper Park
+36.7186,-3.5472,1,253,Camping Playa de Poniente
+36.7178,-3.5479,1,229,Camping Playa Granada
+36.7162,-4.2379,0,241,MH El Rincon
+36.7157,-4.4492,0,0,
+36.7156,-2.6355,0,0,
+36.7138,-4.3166,0,249,Área Autocaravanas Málaga Beach
+36.7136,-6.1096,0,193,La Morada del Sur
+36.7131,-4.3400,0,2,Penon del Cuervo
+36.7108,-6.1213,0,193,Jerez de Frontera WebCaravan
+36.7091,-6.4150,0,0,Camping Buenavida
+36.7068,-4.6538,0,49,Mariposa Libre
+36.7053,-2.8319,0,0,
+36.7011,-6.4263,0,2,
+36.6983,-3.4799,0,193,
+36.6979,-3.4418,1,0,Don Cactus
+36.6971,-2.7938,0,249,Puerto Deportivo Almerimar
+36.6943,-2.7888,0,193,
+36.6915,-6.1595,0,113,Camper and Van
+36.6814,-4.4605,0,0,
+36.6711,-6.4073,1,0,Camping Playa Aguadulce
+36.6705,-4.4688,0,0,Parking Costa Golf
+36.6700,-5.4504,0,138,Área para Autocaravanas de Ubrique
+36.6660,-4.7440,0,138,Área de Servicio Para Autocaravanas Caravanas
+36.6645,-5.0897,1,0,Camping Las Conejeras
+36.6636,-5.4847,1,0,Centro scout Cerro Mulera Scouts de Andalucia
+36.6609,-5.7862,1,0,Camping "San José del Valle"
+36.6582,-5.2809,0,130,Jimera de Libar Área de Autocaravanas
+36.6555,-5.2886,1,0,Camping Cabañas Jimera de Líbar
+36.6520,-4.6107,1,0,Camping Malaga Monte Parc
+36.6518,-4.7063,1,0,River Lodge Fahala
+36.6462,-4.4878,1,0,Camping Torremolinos
+36.6381,-6.3912,0,137,Area Autocaravanas Rota Punta Candor
+36.6381,-4.6921,0,129,
+36.6372,-6.3920,0,1,Area Autocaravanas Rota
+36.6145,-5.3422,1,0,Camping Municipal Las Camaretas
+36.5985,-6.2214,0,1,Pasarela
+36.5979,-6.2740,1,0,
+36.5970,-4.5107,1,0,Costasol cruseros
+36.5934,-4.5315,0,136,Área de acogida de Autocaravanas "Dr. Lorenzo Valderrama"
+36.5888,-6.2384,1,252,Taiga Puerto Santa Maria
+36.5701,-4.6413,1,0,Camping Suomi Village
+36.5668,-5.2471,1,0,Camping El Genal
+36.5664,-5.2451,1,0,Camping San Juan
+36.5493,-5.2791,0,64,
+36.5385,-6.2900,0,0,
+36.5340,-6.1837,0,0,
+36.5336,-6.3079,0,1,
+36.5216,-4.6993,1,0,Lucas Bushcraft - Supervivencia
+36.5215,-4.6318,1,0,Costa del Sol Glamping Village
+36.5073,-4.8840,0,0,
+36.5026,-4.8045,1,0,Camping Buganvilla
+36.4910,-4.7647,1,0,Camping Marbella Playa
+36.4904,-4.7438,1,125,Camping Cabopino
+36.4901,-4.7181,1,0,Camping Los Jarales
+36.4668,-6.2551,0,2,Torregorda
+36.4628,-5.6659,1,0,Camping los Gazules
+36.4605,-6.1953,0,2,Aparcamiento de Autocaravanas San Fernando - Avenida Ronda d
+36.4566,-5.0525,0,241,Gregorio Beach
+36.4541,-5.0815,1,4,Parque Tropical
+36.4477,-6.2132,0,0,
+36.4461,-5.2786,0,0,Area Autocaravanas Casares
+36.4428,-5.4613,1,68,Camping Los Alcornocales
+36.4342,-6.2261,0,0,Área de Autocaravanas San Fernando
+36.3952,-6.1571,1,0,La Rana Verde
+36.3923,-6.1802,1,0,wild camping
+36.3681,-6.1810,0,0,
+36.3465,-5.2357,1,0,Camping Bellavista
+36.3123,-6.1133,1,117,Camping Roche
+36.3020,-6.1260,1,0,El Faro
+36.2995,-6.1260,1,0,Camping Cala del aceite
+36.2960,-6.1086,1,4,Camping Fuente del Gallo
+36.2930,-6.0924,1,253,La Rosaleda
+36.2907,-6.0993,0,0,Camper Park Conil
+36.2879,-6.0915,1,0,Camping Los Eukaliptos
+36.2834,-6.0836,0,0,
+36.2833,-5.4213,0,130,Área de Autocaravanas de Castellar de la Frontera
+36.2521,-5.9385,1,0,Vejer
+36.2510,-5.3366,1,0,La Casita
+36.2356,-6.0683,0,1,Area Torre nueva
+36.2345,-6.0595,1,0,Camping El Palmar
+36.2325,-6.0690,0,241,Nomada El Palmar
+36.2288,-6.0663,0,241,Caravan Área El Palmar Beach
+36.2166,-6.0581,1,0,
+36.2087,-5.4034,0,201,Caravanas Karmela
+36.2017,-6.0368,1,1,Caños de Meca
+36.2011,-6.0327,1,0,Camping Pinar San José
+36.1914,-5.3348,1,252,Camping Sureuropa
+36.1897,-6.0269,1,64,Camping Faro de Trafalgar
+36.1896,-6.0210,0,130,
+36.1883,-6.0138,1,0,Camping Camaleón
+36.1882,-5.3524,0,0,Zona Residencial Habilitada para Feriantes
+36.1844,-5.9354,0,193,Área de autocaravanas Marina de Barbate
+36.1801,-5.4879,0,0,
+36.1754,-5.8970,1,252,campo y mare
+36.1557,-5.3576,0,153,Area de Autocaravanas Alcaidesa Marina
+36.1503,-5.7073,0,0,Facinas caravan site
+36.1231,-5.8362,1,0,Bahía de la Plata via Zahara de los Atunes
+36.1211,-5.8347,1,0,
+36.0850,-5.6433,2,4,
+36.0809,-5.7605,0,0,
+36.0759,-5.6950,1,0,Camping Paloma
+36.0707,-5.6923,1,57,El Jardín de las Dunas
+36.0692,-5.6808,1,4,Camping Valdevaqueros
+36.0569,-5.6589,1,132,Torre de la Peña
+36.0562,-5.6484,1,0,
+36.0549,-5.6510,1,0,Camping Tarifa
+36.0494,-5.6377,1,0,
+36.0423,-5.6303,1,4,Rio Jara
+36.0385,-5.6179,1,0,
+36.0182,-5.6111,0,129,Área de Autocaravanas de Tarifa
+35.8897,-5.3167,0,0,Maersa
+29.1264,-13.4684,1,0,Finca de Arrieta
+29.1058,-13.4559,1,0,
+29.1013,-13.4533,1,0,
+29.0188,-13.6724,1,0,Olive trees
+28.8449,-13.7827,0,249,Campingplatz Papagayo
+28.8429,-17.7888,0,130,
+28.8417,-17.7896,1,0,La Fajana
+28.8157,-17.9169,1,0,Zona de Acampada y Camping San Antonio del Monte
+28.8086,-17.8021,1,0,Embalse de la Laguna
+28.8082,-17.8022,0,0,Embalse de la Laguna
+28.8072,-17.8043,0,0,
+28.7712,-17.9681,1,1,Centro de la Naturaleza La Rosa
+28.7504,-17.7425,1,0,Nice place for pitch the tent
+28.7246,-17.8746,2,26,Camping Caldera de Taburiente
+28.7118,-13.8735,0,0,
+28.6631,-17.9176,0,0,
+28.6146,-17.8373,1,0,
+28.5712,-16.3315,1,0,Camping Punta del Hidalgo
+28.5379,-16.3761,1,108,Camping invernaderito
+28.5377,-16.3762,1,124,entrance to camping
+28.5357,-16.3739,1,124,Agro Camping Invernaderito
+28.5329,-16.3591,0,0,
+28.5109,-16.1831,0,0,
+28.5092,-16.1873,0,18,Parkplatz am Playa las Teressitas
+28.4460,-16.4114,2,2,Zona de Acampada de Las Calderetas
+28.4244,-16.3710,1,0,Campamento Juvenil La Esperanza
+28.4233,-16.3801,0,0,
+28.4211,-16.3794,2,6,Zona de Acampada de Las Raíces
+28.4185,-16.5551,0,2,Parkplatz beim Leuchtturm von Puerto de la Cruz
+28.4128,-14.0511,0,0,
+28.3733,-16.8689,0,0,
+28.3697,-16.8748,0,0,
+28.3554,-16.5012,2,6,Zona de Acampada de La Caldera
+28.3520,-16.6301,2,6,Zona de Acampada de La Tahona
+28.3435,-16.5846,1,0,Área Recreativa y Acampada de Chanajiga (Los Realejos)
+28.3426,-16.8567,2,6,Zona de Acampada de Los Pedregales
+28.3413,-16.6567,2,4,Campamento El Lagar
+28.3409,-16.6534,2,6,Zona de Acampada El Lagar
+28.3398,-16.6233,2,6,Zona de Acampada de Fuente de Pedro
+28.3375,-16.6277,2,4,Campamento Barranco de la Arena
+28.3359,-16.6760,1,0,
+28.3351,-16.6767,2,6,Zona de Acampada de Las Hayas
+28.3297,-16.5322,2,4,Zona de Acampada de Ramón el Caminero
+28.3275,-16.7836,2,30,Zona de Acampada San José de los Llanos
+28.3204,-13.8970,1,0,
+28.3195,-16.7556,2,6,Zona de Acampada de Arenas Negras
+28.3190,-16.7557,0,0,
+28.3177,-16.6180,1,0,Zonas de Acampada de Tenerife
+28.3153,-16.6064,1,0,
+28.3072,-16.4788,1,0,
+28.3009,-16.4515,1,0,
+28.3000,-16.7961,1,0,
+28.2880,-16.7873,1,0,
+28.2736,-16.6384,2,2,Área de vivac del Teide
+28.2717,-16.7954,1,0,
+28.2707,-16.8402,1,0,
+28.2705,-16.8007,1,0,
+28.2696,-16.6174,2,2,Área de vivac del Puesto de Mulas de Montaña Blanca
+28.2646,-16.7512,2,4,Zona de Acampada de Chío
+28.2637,-16.6617,2,2,Área de vivac de La Degollada de Pico Viejo
+28.2558,-16.6763,1,0,
+28.2421,-16.7179,1,0,
+28.2351,-16.7248,1,0,
+28.2273,-16.8178,1,0,
+28.2195,-16.5531,2,2,Zona de Acampada de Fuente del Llano
+28.2173,-16.5570,1,0,
+28.2172,-16.7594,1,0,
+28.2169,-16.5733,1,0,
+28.2165,-16.6120,2,2,Área de vivac del Alto de Guajara
+28.2144,-16.7110,1,0,Sunset Camp
+28.2097,-16.7705,1,0,
+28.2074,-16.5392,2,52,Zona de Acampada de El Contador
+28.2067,-16.8300,0,0,
+28.2036,-16.6184,1,0,
+28.1980,-16.7836,1,4,El Castillo de Himeche
+28.1962,-16.6028,2,2,Campsite bivouac
+28.1947,-16.6732,1,0,
+28.1947,-16.6128,1,0,
+28.1916,-14.1239,0,0,
+28.1910,-16.6651,1,0,Zona de acampada Las Lajas
+28.1904,-16.6648,2,6,Zona de acampada Las Lajas
+28.1858,-14.1386,0,0,
+28.1827,-16.5973,1,0,
+28.1823,-14.1535,0,0,
+28.1778,-14.1633,0,0,
+28.1747,-14.1800,0,0,
+28.1730,-16.6171,1,0,
+28.1696,-16.6168,1,0,
+28.1657,-16.5952,1,0,
+28.1639,-16.6542,2,0,
+28.1626,-16.6281,1,0,
+28.1549,-16.4360,1,0,
+28.1440,-15.5824,0,0,
+28.1436,-15.5787,0,0,
+28.1373,-17.2146,1,124,La Vista
+28.1252,-15.4266,0,0,
+28.1144,-16.6934,2,0,
+28.1143,-16.4658,1,0,Campamentos Ecologicos de Canaria
+28.1085,-16.4730,0,2,Gestaan met Camper
+28.1071,-16.4736,1,0,
+28.1055,-16.6917,2,0,
+28.0925,-17.3385,0,2,
+28.0737,-14.4990,0,0,Zona de Acampada
+28.0615,-14.3198,0,0,
+28.0584,-15.6956,2,4,Llanos de La Mimbre
+28.0472,-16.7065,0,2,
+28.0445,-16.7056,0,2,
+28.0340,-16.5583,1,4,Camping Montaña Roja
+28.0314,-15.4665,0,0,
+28.0285,-16.6630,1,0,Camping Nauta
+28.0191,-16.6232,1,0,
+28.0089,-16.6646,1,0,
+27.9757,-15.3830,0,0,Club de Camping y Caravaning Gran Canaria
+27.9745,-15.5890,0,24,Zona Acampada Corral de los Juncos
+27.9734,-15.5749,2,6,Llanos del Salado
+27.9699,-15.5856,2,30,Llanos de la Pez
+27.9689,-15.5683,2,6,Altos del Pozo
+27.9684,-15.5872,1,0,Campamento El Garañón
+27.9607,-15.5887,2,6,Bailico
+27.9363,-15.4927,2,0,Refugio del Acebuche (good place to pitch a tent)
+27.9298,-15.6261,2,4,Morro de Santiago
+27.9288,-15.6655,2,28,Presa de Las Niñas
+27.8974,-15.4885,0,0,Camping Temisas
+27.8927,-15.3969,0,0,Camping Vargas
+27.8717,-15.8052,1,0,
+27.8266,-15.6635,0,0,Camping El Pinillo
+27.7858,-18.0083,0,2,
+27.7836,-15.5124,0,0,
+27.7596,-18.0209,1,61,Eco Camping Tejeguate
+27.7571,-15.6758,0,0,
+27.7566,-15.6793,1,0,
+27.7162,-17.9933,0,0,Hoya del Morcillo
+27.7151,-17.9950,1,4,Hoya del Morcillo
+27.6390,-17.9850,0,0,

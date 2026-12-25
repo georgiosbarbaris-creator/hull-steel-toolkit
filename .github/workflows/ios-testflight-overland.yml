@@ -3,9 +3,13 @@ name: iOS → TestFlight (Overland’s Habit)
 # Χρειάζεται τα GitHub secrets: APPLE_TEAM_ID, ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8 (βλ. native/README.md).
 on:
   workflow_dispatch:
+    inputs:
+      runner:
+        description: 'macOS runner label (π.χ. macos-latest, macos-15-intel), αν δεν βρίσκεται ελεύθερος'
+        default: 'macos-latest'
 jobs:
   testflight:
-    runs-on: macos-latest
+    runs-on: ${{ inputs.runner || 'macos-latest' }}
     env:
       TEAM: ${{ secrets.APPLE_TEAM_ID }}
       KEY_ID: ${{ secrets.ASC_KEY_ID }}
@@ -17,6 +21,12 @@ jobs:
         run: |
           for v in TEAM KEY_ID ISSUER P8; do [ -n "${!v}" ] || { echo "Λείπει το secret για $v – δες native/README.md"; exit 1; }; done
       - run: brew install xcodegen
+      - name: Xcode 26+ (το Apple το απαιτεί)
+        run: |
+          ls -d /Applications/Xcode*.app || true
+          X=$(ls -d /Applications/Xcode_26*.app 2>/dev/null | sort -V | tail -1)
+          if [ -n "$X" ]; then sudo xcode-select -s "$X"; fi
+          xcodebuild -version
       - name: Project + API key
         run: |
           cd native/ios-overland && xcodegen generate

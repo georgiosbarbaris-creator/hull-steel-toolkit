@@ -161,7 +161,7 @@ function gpsPage(){T('🛰️ '+L2('GPS Ακριβείας','Precision GPS'));GF
   <button class="btn" style="margin-top:6px" onclick="gfTripReset()">🔄 ${L2('Μηδένισε','Reset')}</button></div>
  <div id="gfgo"></div>
  <div class="box"><b>🛰️ ${L2('Δορυφόροι','Satellites')}</b><div id="gfsat" style="margin-top:6px"></div></div>
- <div class="tools" style="justify-content:center"><button class="btn p" onclick="go('compass')">🧭 ${L2('Πυξίδα, σημεία & χάρτης','Compass, points & map')}</button><button class="btn g" onclick="go('t/back')">↩️ ${L2('Γύρνα πίσω (TracBack)','Track back')}</button></div>
+ <div class="tools" style="justify-content:center"><button class="btn p" onclick="go('t/compass')">🧭 ${L2('Πυξίδα, σημεία & χάρτης','Compass, points & map')}</button><button class="btn g" onclick="go('t/back')">↩️ ${L2('Γύρνα πίσω (TracBack)','Track back')}</button></div>
  <div class="tip"><b>${L2('Για μέγιστη ακρίβεια:','For best accuracy:')}</b><br>
  ① ${L2('Ανοιχτός ουρανός – όχι μέσα σε σπίτι, φαράγγι ή πυκνό δάσος.','Open sky – not indoors, in a gorge or thick forest.')}<br>
  ② ${L2('Μόλις ανοίξεις, περίμενε 1–2 λεπτά να «κλειδώσει».','After opening, wait 1–2 minutes for it to «lock».')}<br>
@@ -231,7 +231,7 @@ function gfUI(force){if(!GF.on||!$('#gfst'))return;const now=Date.now(),p=pos,ap
   gg.innerHTML=`<div class="box" style="text-align:center;border-color:var(--yel)"><b>➡️ ${esc(t.n)}</b><div class="hd" style="font-size:2em">${fmD(d)}</div>
   ${L2('Διόπτευση','Bearing')} <b>${String(Math.round(b)).padStart(3,'0')}° ${gfCard(b)}</b> · ${L2('Άφιξη σε','Arrive in')} ~<b>${eta<3600?Math.max(1,Math.round(eta/60))+' '+L2('λεπτά','min'):(eta/3600).toFixed(1)+' '+L2('ώρες','h')}</b>
   <div class="muted">${L2('Απόσταση σε ευθεία γραμμή. Για βέλος πήγαινε στην Πυξίδα.','Straight-line distance. For the arrow go to the Compass.')}</div>
-  <button class="btn p" style="margin-top:6px" onclick="go('compass')">🧭 ${L2('Δείξε μου το βέλος','Show me the arrow')}</button></div>`}
+  <button class="btn p" style="margin-top:6px" onclick="go('t/compass')">🧭 ${L2('Δείξε μου το βέλος','Show me the arrow')}</button></div>`}
  else gg.innerHTML=w.length?`<div class="muted" style="text-align:center;margin:6px 0">${L2('Για «Πήγαινε σε σημείο» πάτα «➡️ Πάμε» σε ένα σημείο στην Πυξίδα.','For «Go to a point» tap «➡️ Go» on a point in the Compass.')}</div>`:'';
  /* δορυφόροι */
  const sb=$('#gfsat'),S=GF.sat;

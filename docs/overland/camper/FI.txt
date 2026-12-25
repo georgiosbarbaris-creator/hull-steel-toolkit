@@ -1,0 +1,900 @@
+70.0829,27.8920,1,125,Nuorgamin Lomakeskus
+70.0816,27.8654,0,0,Karavan-Alue
+70.0706,27.6066,0,249,Nivajoen camping
+69.9053,27.0191,1,0,Lapinkylä
+69.9051,27.0202,1,0,Camping Lapinkylä Utsjoki Oy
+69.6749,27.0226,2,22,Silkeája
+69.6718,26.9505,2,30,Guoikgáhritája
+69.6666,29.1120,1,0,Näätämö Gateway
+69.6589,26.9211,2,30,Beahcelávojávrrit
+69.6437,26.9126,2,30,Gaskkamuš Njaggaljávri
+69.6385,26.9046,2,30,Njaggaljávri
+69.6117,26.5172,2,26,Kuivi
+69.6040,26.8073,2,18,Gamajotnsuohpášája
+69.5913,26.8083,2,26,Gamajotnjálmmeluoppal
+69.5907,28.4486,2,30,Opukasjärvi
+69.5862,26.5780,2,2,
+69.5736,26.7729,2,30,Roajášjávri
+69.5603,26.3556,2,22,Áhkogoahti
+69.5272,26.6210,2,30,Fiellogahjohka
+69.5093,28.5887,1,13,Peuralammen camping
+69.5059,26.3059,2,22,Njávgoaivi
+69.5058,26.5484,2,30,Gaskkamuš Suohpášája
+69.5032,28.5867,1,1,Sevetinharju Camping
+69.5014,29.2640,2,6,
+69.4983,26.5253,2,30,Suohpášája
+69.4643,26.3499,2,30,Geavvogeašláttu
+69.4558,26.2941,2,22,Ruktajávri
+69.4051,26.1454,2,30,Luopmošjohka
+69.4004,25.8436,1,253,Camping Tenorinne
+69.3553,26.4612,1,17,Kaksavarrin erämajat
+69.3505,26.5160,1,1,
+69.2928,26.7246,0,253,Giellajohka
+69.2519,26.8162,1,116,Tunturikylä Muotkan Ruoktu
+69.2505,26.8170,0,0,
+69.1860,27.9034,1,1,Matkapaikka Jounila
+69.1827,27.2143,1,53,Neljän Tuulen Tupa
+69.1642,27.8404,1,0,Hietajoki
+69.1161,27.2145,1,5,Cafe Sininen Fillari
+69.0923,27.1805,1,1,Jokitörmä
+69.0491,20.7917,0,0,
+69.0482,20.8007,1,253,Kilpisjärven Retkeilykeskus
+69.0134,20.8806,0,121,Kilpisjärven Lomakeskus Tundrea
+68.9077,27.0159,1,197,Inari Camping
+68.9031,27.0726,1,253,Uruniemi Camping
+68.9026,27.0374,0,241,Lomakylä Inari
+68.8569,27.1262,1,0,Parking lookout
+68.7592,26.2348,1,117,Lemmenjoki Camping
+68.7586,26.2341,0,69,Ahkun tupa
+68.7398,27.4865,1,1,Ukontupa
+68.7383,27.4794,1,253,Ukonjärven Lomakylä
+68.7292,26.3562,1,253,Valkeaporo
+68.7253,26.0725,2,2,Searitniva telttailualue 3
+68.7239,26.0743,2,2,Searitniva telttailualue 1
+68.7143,26.0346,2,2,Härkäjärvi
+68.7098,25.8465,2,14,Máttit Ravadas
+68.7021,25.9135,2,30,Ravadasniemi
+68.6877,25.9705,2,30,Ravadasjärvi
+68.6745,25.9420,2,30,Pitkäniemi
+68.6701,25.7788,2,30,Morgamojan kultala
+68.6623,25.9012,2,26,Morgamniva
+68.6537,25.8627,2,26,Kultahamina telttailualue
+68.6511,25.8320,2,26,Kapsuoja
+68.6432,27.5245,0,126,Arctic River Resort
+68.6245,27.5404,1,253,Ivalo River Camping
+68.6221,25.4239,2,26,Postijoki
+68.5968,25.1717,2,26,Vaskolompolo
+68.5710,23.3366,1,61,Erämaamajoitus & Leirintä Aajatieva
+68.4902,25.8875,2,18,Sallivaara
+68.4889,22.2945,1,25,Lätäsenon majat
+68.4809,22.2034,1,117,Vikkurin leirintäalue
+68.4750,27.5695,2,18,Moitakuru
+68.4391,27.5771,2,26,
+68.4272,27.5703,2,26,Vellinsärpimä
+68.3949,28.1537,2,22,Snellmanninmaja
+68.3911,28.0641,2,30,Aittajärvi
+68.3848,23.6094,1,253,Hetan Lomakylä
+68.3845,28.2507,2,30,Jyrkkävaara
+68.3830,27.5013,2,2,Rumakuru
+68.3794,27.5112,2,18,Rumakuru
+68.3479,27.4630,0,113,Kiilopään leirintä
+68.3410,27.8867,2,30,Porttikoski
+68.3355,27.3306,0,213,KaksCaravan
+68.3141,28.1099,2,30,Sarvioja
+68.3131,27.6487,2,30,Rautulampi
+68.3090,27.8128,2,30,Lankojärvi
+68.2563,28.2570,2,30,Muorravaarakka
+68.2539,27.6237,2,18,Suomunruoktu
+68.2504,28.4532,2,30,Anterinmukka
+68.2181,23.9427,2,2,Hannukuru telttailualue
+68.2126,27.8434,2,30,Tuiskukuru
+68.2102,28.0242,2,30,Luirojärvi
+68.1866,28.4577,2,30,Vongoiva
+68.1807,27.0994,1,52,Tankavaara Gold Village
+68.1659,28.2964,2,30,Hammaskuru
+68.1567,25.7579,1,4,
+68.1557,23.2900,0,0,Lapin lomamökit & Camping
+68.1504,24.1203,0,249,Kyrön Loma
+68.1281,28.4629,2,30,Siulanruoktu
+68.1281,28.7017,2,30,
+68.1260,28.5622,2,30,Tahvontupa
+68.1105,27.4412,2,18,Sompiojärven leirintäalue
+68.1068,27.1296,1,117,Vuotson Maja
+68.0835,28.0044,2,2,Tammikämppä
+68.0504,28.9737,2,30,Mantoselkä
+68.0439,28.9695,2,26,Manto-oja
+68.0430,24.0798,1,6,
+68.0326,28.7232,2,30,Härkävaara
+68.0258,24.6459,0,0,Lohiranta
+67.9758,29.0650,2,30,Naltiojoki
+67.9670,29.4369,2,30,Saiho
+67.9630,26.7979,1,61,Kiveliön Kala
+67.9542,23.6739,0,125,Lomamaja Pekonen
+67.9341,23.6568,1,61,Harriniva
+67.9151,29.2251,2,30,Karhuoja
+67.9061,25.0796,1,0,
+67.9000,29.2105,2,30,Mettopalo
+67.8973,29.2622,2,26,Hirvashauta
+67.8641,29.1990,2,30,Kärekeoja
+67.8077,24.7989,0,89,Levilehto apartments
+67.8038,24.7884,0,1,Muumari
+67.7709,29.2103,0,117,Lomakylä Tulppion Majat
+67.7314,27.5789,2,2,Löytöaronniemi
+67.7122,28.3264,0,93,Kairijoen Eräkeskus
+67.6837,26.7947,1,0,Vajusuvannon leirintäalue
+67.6475,24.9357,1,141,Kittilän lomamökit
+67.6176,23.5596,1,0,
+67.6074,24.1442,0,241,Ylläksen Ykkös Caravan
+67.6070,24.1452,1,5,Ylläksen Ykkös Caravan
+67.5967,27.2898,2,6,Voutavaarankoski
+67.5499,24.2590,0,248,Ylläs Ski Resort Ylläsjärvi asuntovaunualue
+67.4185,27.7955,1,0,Tarkkalan Erämaatila
+67.4180,26.6104,1,253,Camping Nilimella
+67.3497,23.8266,1,0,Kolarin Burger & Majat
+67.3377,26.6564,0,53,Orakoski
+67.2709,25.5352,1,0,
+67.2708,25.5351,0,0,
+67.2657,25.5257,1,5,Caravan area
+67.1573,26.9035,0,241,Lapland Hotel Luostotunturi Caravan puisto
+67.1245,24.3576,1,0,Leirikeskus
+67.0955,29.1119,1,85,Naruskan lomamökit
+67.0661,27.2273,1,5,Pyhätunturin Kotakylä / Lomakeskus Lapin Orava
+67.0211,27.2536,0,248,Pyhätunturin Matkailuvaunualue
+67.0031,23.7744,1,20,Jouttensuvannon Ioma
+66.9812,27.5326,1,53,Kuukiuru Holiday Village
+66.8983,26.1983,1,125,Korvalan Kestikievari leirintäalue
+66.7647,28.7623,0,241,Sallaiset
+66.7157,27.4194,1,253,Camping Kemijärvi / Pyhä Safaris
+66.6357,23.8751,1,0,Tolpinranta
+66.6302,25.2635,0,13,SonkaMökit
+66.5933,23.8857,1,125,Arctic Camping
+66.5786,26.0165,1,0,Apukka Resort - Glass Igloos Hotel
+66.5672,27.7190,0,0,Kalasataman
+66.5459,25.8501,0,248,BestPark Arctic Circle
+66.5450,25.8442,0,65,
+66.5425,25.8369,0,0,
+66.5167,25.8463,1,253,Napapiirin Saarituvat
+66.5126,27.2418,1,69,Matkatupa Camping
+66.4980,25.7429,0,253,Ounaskoski Camping
+66.4154,24.6864,1,249,SF-Caravan Mellajärvi
+66.4097,29.1881,2,26,Taivalköngäs telttailualue
+66.3909,29.2502,2,2,Runsulammen telttailualue
+66.3744,23.6910,0,0,Aavasaksa experience
+66.3717,29.2937,1,125,Oulangan kansallispuiston leirintäalue
+66.3692,29.3375,2,2,Kiutaköngäs telttailualue
+66.3199,27.1109,1,5,Wanha Autti
+66.3029,29.5200,2,2,Jussinkämppä
+66.2863,26.0670,1,4,Lamminranta leirikeskus
+66.2731,29.3777,1,117,Juuma Camping
+66.2687,29.4042,1,61,Lomakylä Retkietappi
+66.2655,29.3856,1,5,Jyrävän Leirintä
+66.2642,29.4536,2,26,Harrisuvanto
+66.2548,29.4375,2,26,Siilastupa
+66.2475,24.9019,1,53,Wild Lapland
+66.2277,28.5679,2,22,Riisitunturi
+66.2094,29.6598,1,117,Kuusinki
+66.2094,29.6611,1,0,Kuusingin leirintäalue
+66.2043,29.1299,1,117,Viipuksen Leirintäalue
+66.1725,25.2696,0,253,Ryynäsenniemi
+66.1613,29.1754,0,0,Ruka Caravan laajennusosa
+66.1607,29.1720,0,48,Ruka Caravan
+66.1588,28.3006,2,6,Karitunturi
+66.1566,28.2857,2,30,Ahmatupa
+66.1308,29.2317,0,252,Iisakki Village camping
+66.0811,28.2836,0,125,Lomakeskus Himmerki
+66.0041,29.1673,1,61,Camping Petäjälammen Lomakylä
+66.0031,29.1497,1,253,Camping Matkajoki
+65.9444,26.4613,1,253,Ranua Resort camping
+65.9281,27.9850,0,113,Aneen Loma
+65.9198,26.5760,0,245,Ranuanjärven leirintäalue
+65.9167,27.1220,1,4,Harjumökit
+65.8887,29.7025,2,6,
+65.8728,25.5596,0,201,Hopeaperä
+65.8420,24.5674,1,125,Pohjanranta
+65.8312,24.2051,0,117,Camping Tornio
+65.7764,27.7011,2,2,Rytitupa
+65.7264,24.5695,0,0,Mansikkanokan matkailuvaunualue
+65.7259,24.5704,1,4,LumiLinna Camping
+65.6583,25.0692,1,125,Lapin Rinki
+65.6356,27.7070,0,240,Hotelli Pikku-Syöte Caravan
+65.6306,27.6168,0,241,Syöte Camping
+65.5859,28.9044,0,221,Kylmäluoman leirintäalue
+65.5504,28.1569,1,1,Kolmiloukon leirintämökit
+65.5239,25.2584,1,125,Merihelmi Camping
+65.5142,29.4858,1,1,Teerirannan leirintä
+65.5001,28.5389,1,69,Jokijärven lomat
+65.4690,29.5239,0,253,Karhunkainalon leirintäalue
+65.4657,26.8128,1,117,Camping Livojoki
+65.4432,29.5493,1,253,Camping Hossan Lumo
+65.3986,26.9892,1,125,Jyrkkäkoski Camping
+65.3950,29.0697,1,245,Camping Piispansaunat
+65.3709,25.8523,1,0,
+65.3272,25.3761,1,53,Iin sillat Camping & Inn
+65.1298,25.2390,0,252,SF Caravan Rantasarka
+65.0312,25.4192,1,253,Nallikari Camping
+65.0300,25.4190,1,0,Nallikari
+64.9392,25.5369,0,0,
+64.8886,24.8110,0,1,
+64.8838,28.9193,0,0,
+64.8670,27.6481,0,117,Puolanka Camping
+64.8432,26.0096,1,125,Nature Dream Days
+64.8096,28.8934,1,117,Finn Camping Kangasjoki
+64.7857,25.3545,1,0,Värminkosken leirintä
+64.7123,24.5201,0,4,SF-Caravan Lohenpyrstö
+64.6944,28.4920,1,117,Camping Vonkka
+64.6597,24.7528,1,0,Multaranta SF Caravan
+64.6055,26.4825,0,192,
+64.6047,26.4919,0,1,
+64.5824,26.5000,0,88,Rokuanhovi Caravan
+64.5820,26.4696,1,0,
+64.5547,26.4969,2,30,Pitkäjärven leirintäalue
+64.4900,28.1785,1,125,Ristijärven Pirtti
+64.4852,26.7669,1,117,Oulujärven Lomakylä
+64.4599,24.2395,1,253,Kielo Camp
+64.4535,26.7888,0,253,Oulujärvi Active camping
+64.4084,25.1349,0,4,Lampinsaari Camping
+64.4007,28.4705,1,0,Laahtanen Camping
+64.4002,27.8622,0,217,Paltamo Caravan
+64.3979,27.1283,0,205,Manamansalon Portti
+64.3890,27.0259,0,253,Manamansalon leirintäalue
+64.3811,29.7822,1,188,Lentiiran Lomakylä
+64.3415,27.0910,0,253,Lomakylä Kultahiekat
+64.3234,30.0542,2,22,
+64.3220,30.1383,2,22,
+64.3210,28.0452,0,248,BestPark Kontiomäki
+64.3135,30.2301,2,6,
+64.3127,30.1476,2,22,
+64.2583,24.6081,0,0,Petäjäskosken matkaparkki
+64.2407,23.8390,0,1,Tapion tuvan caravanpuisto
+64.2399,24.9983,0,0,
+64.2348,23.8035,1,0,Top Camping Kalajoki
+64.2091,27.6574,1,0,
+64.1855,30.4020,2,22,
+64.1850,29.5770,1,252,Camping Lentuankoski
+64.1703,28.2079,1,125,Naapurivaaran Lomakeskus
+64.1650,30.3334,2,22,
+64.1388,28.2575,0,0,Vuokatinranta
+64.1354,28.2795,0,249,Vuokatinrinteiden caravan-alue
+64.1331,25.3584,1,5,Kylpyläsaaren Lomakylä
+64.1330,25.3579,1,0,
+64.1329,28.2863,0,245,Kattivankkuri
+64.1299,25.3595,2,2,
+64.1275,27.2544,0,253,SFC-kohtauspaikka
+64.1155,29.5901,0,253,Kalevala Camping
+64.0749,24.5802,0,129,BestPark Ylivieska
+64.0693,23.6329,1,60,Sautinkarin matkailukeskus
+63.9858,25.7564,1,253,Suomela Camping
+63.9248,24.9759,1,1,Nivalan matkaparkki
+63.9177,23.1335,1,0,Hällskarin laavu
+63.8685,27.4395,0,64,
+63.8544,23.1134,1,253,Kokkolan leirintäalue
+63.8347,26.9118,0,253,Hiilimutka
+63.8040,27.4205,1,252,Lohirannan lomakylä
+63.7844,27.4202,1,245,Viitostie camping
+63.7813,25.2972,0,0,Siiponkoski
+63.7215,24.7803,1,125,Urjanlinna
+63.7179,22.7560,1,0,Strandis
+63.7146,24.1387,1,0,Hongiston leirikeskus
+63.7047,22.7300,1,52,Svanen Camping
+63.6975,23.5262,1,0,Seljes Camping
+63.6889,22.6941,1,4,Old harbour camping
+63.6880,22.6962,0,0,Old Harbor Park & Camping
+63.6673,22.5501,0,192,Pikkuhiekan matkaparkki
+63.6673,28.2650,2,6,Koseva telttailualue
+63.6642,25.8972,0,197,Emolahti Camping Pyhäjärvi
+63.6482,28.3024,2,2,Venäjänhiekka telttailualue
+63.6362,28.4510,2,0,
+63.5932,27.1608,1,253,Koljonvirta Kartano & Camping
+63.5892,26.8570,0,240,Runni Spa
+63.5868,28.5611,1,253,Metsäkartano leirintäalue
+63.5585,24.6983,1,68,Kuturanta
+63.5449,23.6865,1,0,
+63.5434,23.7015,1,13,Mosala Caravan
+63.5433,24.6750,1,4,Pitkäniemen leirintäalue
+63.5325,29.2025,0,0,
+63.5317,29.1999,1,0,
+63.4790,22.2616,1,0,Klippan
+63.4729,23.1656,0,0,SFC Sexsjö
+63.4503,24.0977,1,61,Camping Halsuan Helmi
+63.4339,24.8923,1,69,Valkeisjärven leirintäalue
+63.4100,23.4160,1,0,Kokkolahden leirikeskus
+63.3902,30.5236,0,0,
+63.3900,30.4530,1,253,Ruunaan Retkeilykeskus
+63.3869,23.4634,1,1,Sillankorvan leirintäalue
+63.3501,22.0069,1,20,Sandskatan Campground
+63.3466,25.6071,0,197,Niemenharjun Matkailukeskus
+63.3434,30.4512,0,0,
+63.3180,30.0176,0,64,Matkaparkki Lieksa
+63.3176,24.6627,2,28,Pitkälahti
+63.3130,28.0147,2,22,Hiekko
+63.3067,21.0903,0,0,
+63.3063,30.0045,1,117,Lomakylä Timitraniemi Camping
+63.3034,24.6826,2,22,Jyrkkäniemi
+63.2902,22.3688,1,0,Camping
+63.2864,29.4805,0,0,Paalasmaa
+63.2864,29.4813,1,1,Paalasmaa Camping
+63.2847,29.4825,1,0,
+63.2771,24.6759,2,28,Sysilampi
+63.2765,22.9626,0,192,Ruskorannan leirintä
+63.2763,22.9643,1,51,Ruskorannan leirintä
+63.2500,23.6409,0,0,Matkaparkki Kivitippu
+63.2436,23.6604,1,0,Nurkkalan leirintä
+63.2357,24.8237,1,4,Koirasalmen luontotupa
+63.2341,22.8428,0,64,Laiskan Kartano
+63.2292,22.8740,1,108,Green Field Camping
+63.2255,22.8593,1,1,Rio Grande Camping
+63.2052,23.7559,0,1,Vieresniemen karavaanarialue
+63.1589,29.8347,1,0,Loma Koli
+63.1534,22.2691,1,52,Camping Norrvalla
+63.1505,29.8424,1,0,Holiday Koli Camping
+63.1485,30.7472,2,18,Lapinniemi telttailualue
+63.1435,30.0036,1,4,SFC Rekiniemi
+63.1408,30.7917,2,18,Virtaniemi
+63.1392,27.6169,1,49,Viitostuvan mökit
+63.1297,30.7319,1,30,Suomu telttailualue
+63.1288,29.7275,1,0,
+63.1229,25.8248,1,0,
+63.1143,30.6577,2,2,Camping
+63.1008,21.5729,1,0,Top Camping
+63.0980,29.8203,1,0,Hiekkakenttä koli
+63.0897,30.7466,2,18,Teretinniemi
+63.0755,23.6722,1,5,SFC Koivulehto
+63.0572,29.8345,2,6,myllynpuro
+63.0442,24.6045,1,245,Kyyjärvi Camping
+63.0400,29.7126,1,196,Koli Freetime
+63.0379,25.8151,0,125,Hännilänsalmi Camping
+63.0357,29.9208,2,0,Ylä-Murhi
+63.0318,31.0622,1,0,Maatilamajoitus Hirvola
+63.0136,29.9247,2,2,Lakkala telttailualue
+63.0107,26.0696,1,4,
+63.0016,26.6917,1,20,Koski Caravan
+62.9715,26.8135,1,0,Camping U.H. Ranta
+62.9713,21.4922,1,53,Åminne stugby
+62.9600,22.3786,1,0,Kalliojärvi
+62.9498,30.0949,1,0,Ahvenisen uimaranta
+62.9375,28.0182,1,0,Camping Atrain
+62.9031,24.8849,1,53,Karavaanialue Iso Mies
+62.8894,24.3710,1,0,Hankajärven leirintäalue
+62.8829,22.3860,1,0,Orisbergin kristillinen leirintäalue
+62.8627,27.6416,1,253,Matkailukeskus Rauhalahti
+62.8226,25.8026,0,64,SF-Caravan Lintulahti
+62.8038,29.9681,2,0,
+62.8025,28.4976,0,0,Juojärven Helmi
+62.7998,28.5037,0,48,Viihdekeskus Hojo Hojo
+62.7759,29.5500,0,0,Lomakeskus Huhmari
+62.7758,23.8635,1,117,
+62.7591,26.6886,0,9,Matkaparkki
+62.7552,22.8441,1,4,Seinäjoen Leirintäalue
+62.7509,25.1588,1,61,Ahvenlampi Camping
+62.7414,28.9176,1,61,Kolmikannan leirintäalue
+62.7359,29.8380,1,1,KontioLomat Oy
+62.7312,21.1770,1,124,Harrström Camping
+62.7264,22.1871,1,0,Heikin laavu
+62.7255,29.4532,1,0,Sotkuma Kiviniemi
+62.6831,29.9345,1,0,BestPark Kontiolahti Paihola
+62.6753,26.9973,0,0,
+62.6661,27.0510,1,0,
+62.6632,21.9872,1,0,Camping Jurva
+62.6593,21.7540,0,0,Närvijoen vapaa-ajan alue
+62.6527,31.0630,0,0,Ruhkarannan lomakylä
+62.6516,26.0497,1,0,Camping Sumiainen
+62.6507,30.9178,1,0,Anssilan maatila
+62.6487,23.8450,0,0,Sepänniemi karavaanialue
+62.6485,23.8450,1,0,Sepänniemen leirintäalue
+62.6253,26.3427,1,45,Häyrylänranta Camping
+62.6160,26.8315,0,209,Rämäkkä Holidays
+62.6059,23.9082,0,0,Hakojärven Matkaparkki
+62.6048,23.7105,0,253,Karavaanarialue Onnela
+62.5971,29.7410,0,0,
+62.5963,29.7411,1,5,Linnunlahden leirintäalue
+62.5951,23.8060,1,0,Tuuri resorts teltta-alue
+62.5951,23.8063,0,193,Tuuri resorts karavaani-alue
+62.5912,29.7400,0,0,Jokiasema
+62.5876,22.4155,1,5,Pitkämönranta
+62.5808,26.6512,2,0,Enonranta
+62.5793,31.1756,0,0,
+62.5790,31.1764,1,1,
+62.5746,23.1096,0,0,Caravan-Kalajärvi
+62.5593,28.7868,0,0,
+62.5402,24.1735,1,5,Ähtäri Zoo Camping Mekkoranta
+62.5358,25.8384,2,2,Pytinki
+62.5278,24.2794,0,0,
+62.5128,28.6378,0,117,Camping Karvio
+62.4858,27.7713,1,124,Mansikkaharju lomakeskus
+62.4688,25.3037,1,0,Hietasaaren leirintäalue
+62.4414,21.2214,1,0,Tjärlax stugby
+62.4391,28.6369,0,65,
+62.4272,21.8272,0,64,Parran Matkaparkki
+62.4069,24.8104,1,0,
+62.3975,28.7292,2,6,
+62.3939,21.2348,1,0,Mariestrandens Camping
+62.3849,26.4246,1,0,Ruokoniemi Camping
+62.3842,26.4253,1,4,Ruokoniemi Canping
+62.3118,29.5872,1,125,Koivuniemi
+62.3085,28.7456,2,6,Pitkäsaari pohjoinen telttailualue
+62.3074,28.7475,2,6,Pitkäsaari etelä telttailualue
+62.2970,22.4395,1,0,Nummirock Metsäleirintä
+62.2760,27.0459,1,125,Camping Lomatrio
+62.2749,28.7442,2,22,Pyylinoja telttailualue
+62.2725,28.8139,2,22,Lapinniemi telttailualue
+62.2634,21.3623,1,253,Pukinsaari-Bockholmen Camping
+62.2614,25.4687,1,0,Metsäranta Camping
+62.2610,28.8581,2,20,Laajakaarre telttailualue
+62.2568,25.1785,0,0,Petäjäveden matkaparkki
+62.2551,25.6967,0,205,Laajis Urban Caravan
+62.2457,24.7072,1,5,Camping Nyyssänniemi
+62.2446,24.7082,1,0,Nyyssänniemen leirintäalue
+62.2417,24.4613,0,0,
+62.2389,28.8142,2,22,Syväniemi telttailualue
+62.2364,28.8936,2,22,Kirkkoranta
+62.2268,25.6678,2,0,
+62.2251,24.6677,0,84,Hotelli Viikinhovin asuntoauto- ja vaunupaikat
+62.2250,25.7364,2,0,
+62.2221,28.9038,2,18,Hirviniemi
+62.2207,25.7170,2,0,
+62.2159,25.7892,2,0,
+62.2088,24.7972,1,148,Ison Kirjan leirintä
+62.2086,28.9045,2,22,Vaajasalo
+62.2086,28.9203,2,22,Lohilahti itä telttailualue
+62.2082,28.9043,1,0,
+62.2077,28.9184,2,22,Lohilahti länsi telttailualue
+62.1936,23.8392,0,192,SFC Vankkurimännikkö
+62.1899,25.7198,2,0,
+62.1798,28.9128,2,22,Käkövesi telttailualue
+62.1789,27.7847,0,1,SF-C Jokiranta
+62.1784,27.7855,1,253,SF-C Jokiranta
+62.1783,27.7833,1,0,Joroinen Camping Jokiranta
+62.1737,26.1875,1,0,Ruuhimäki camping
+62.1694,25.7224,2,0,
+62.1634,22.1373,1,0,
+62.1331,28.2971,1,0,Rantasalmen Lomakylä
+62.1166,28.4814,2,22,Perpulanluhta telttailualue
+62.1150,28.6040,1,125,Oravi Caravan Camping
+62.1146,28.3767,2,22,Pieni-Lappi telttailualue
+62.1075,25.6897,0,0,
+62.1015,28.5168,2,29,Sammakkoniemi leirintäalue
+62.0954,28.4631,2,22,Mäntyluoto telttailualue
+62.0858,28.5554,2,22,Petäikköluoto telttailualue
+62.0788,28.6058,2,22,Louhisaaret telttailualue
+62.0602,27.5693,1,0,Motomajat
+62.0600,28.5865,2,30,Iso-Tuunas telttailualue
+62.0439,23.8212,2,16,Iso Ruokejärvi
+62.0412,23.8828,1,16,Luomajärvi
+62.0358,21.3081,1,5,Kilen Camping
+62.0302,23.8023,1,24,Haukanhieta
+62.0262,22.4262,0,0,Mäkipirtti
+62.0228,23.7817,1,0,
+62.0170,21.2985,1,0,Jonnsborg lägergård
+62.0151,24.4970,1,0,
+62.0105,23.0071,1,101,Parkano Camping
+62.0002,26.6580,1,61,Camping Kiviniemi
+61.9938,24.0722,1,0,Haapasaaren leirintäalue
+61.9924,23.8935,2,0,Ruokejärvet
+61.9900,25.6994,2,6,Livansaari, virkistysalue
+61.9820,28.1993,0,0,
+61.9819,28.1984,0,0,SFC Alue
+61.9815,28.1995,0,0,Päivin tori
+61.9790,27.0579,1,0,Tähtiniemi
+61.9563,25.1495,1,253,Rasua Camping
+61.9427,29.7562,0,0,Mäntyranta Caravan
+61.9424,29.7576,1,228,Mäntyrannan Lomakylä
+61.9416,30.1955,0,64,Riihijärven Matkaparkki
+61.9298,23.4758,1,0,
+61.9293,25.6383,2,22,Pirttisaari telttailualue
+61.9267,25.1031,0,129,Karavaaniparkki
+61.9237,25.9952,2,22,Lintuniemi
+61.9219,23.3958,1,0,Haukilammen telttailualue
+61.9172,23.4430,1,0,Jokiristi
+61.8974,29.6748,1,0,Ruokkeen lomakylä
+61.8928,27.8227,1,253,Juva Camping
+61.8902,29.7879,1,108,Karjalan Kievari
+61.8886,26.0087,2,6,Harjujärvi telttailualue
+61.8873,21.8391,0,48,Eteläpää
+61.8772,25.2945,0,248,Himos länsirinne asuntovaunualue
+61.8639,28.8064,1,252,Vuohimäki
+61.8576,28.0017,2,22,Riemiö telttailualue
+61.8566,27.9328,2,18,Haravaniemi telttailualue
+61.8493,21.4696,1,4,Merry Camping
+61.8388,26.4385,1,0,
+61.8238,28.1424,1,93,Sulkavan Oravanpesät
+61.8111,29.0733,0,0,Caravan Tanhuvaara
+61.8104,29.0745,0,0,Caravan & Camping Tanhuvaara
+61.8042,29.9637,1,5,Papiniemi Camping
+61.7954,26.1674,1,5,Tampinmylly
+61.7934,25.5277,2,22,Vuorissalo telttailualue
+61.7830,29.2781,0,0,
+61.7784,23.0436,1,253,Toivolansaari Camping
+61.7778,29.2811,0,0,
+61.7768,22.5262,1,5,SFC Kuninkaanlähde
+61.7762,23.0148,0,200,Ikaalinen Spa Park
+61.7739,23.0257,0,0,
+61.7487,22.0091,0,0,Lomakylä Korpirämäkkä
+61.7295,25.3003,1,0,Karijärvi Camping
+61.7200,24.9701,2,2,Renusaari telttailualue
+61.7139,24.9666,2,2,Kalalahti telttailualue
+61.7038,21.8356,1,1,Matkailutila Isojärven Lomakallio
+61.7015,25.0106,2,2,Vahterjärvi telttailupaikka
+61.7005,27.3471,1,1,Visulahti
+61.6986,23.8243,0,0,
+61.6913,21.6550,1,0,Kitukoski
+61.6849,25.0199,2,2,
+61.6721,26.7486,0,249,SFC Etuniemi
+61.6641,21.4551,1,0,Koivuniemen leirikeskus
+61.6546,25.9379,1,1,Kompelonlahden leirikeskus
+61.6343,27.8970,2,6,Hopeahiekka
+61.6284,24.3395,1,0,Säynäniemen leirintä
+61.6279,27.7575,2,6,
+61.6243,27.9134,2,0,
+61.6211,24.5052,0,0,
+61.6191,21.4217,1,60,Siikaranta Camping
+61.6082,27.8955,2,6,Karihiekka
+61.6011,27.6466,1,245,Lakeistenranta Camping
+61.5964,24.1149,1,16,Norojärven laavu
+61.5790,27.8537,2,0,
+61.5741,28.1478,1,253,Sahanlahti
+61.5703,21.5252,0,132,Yyteri Resort & Camping
+61.5646,29.5609,2,6,Siikajärvi
+61.5640,25.1890,1,89,Kuhmoisten Matkaparkki
+61.5631,25.9930,0,253,Gasthaus-Camping Koskenniemi
+61.5601,28.0077,2,0,Pistohiekka
+61.5594,28.0096,0,6,Pistohiekka
+61.5582,28.0179,1,189,Pistocamp
+61.5558,29.4978,0,66,Matkaparkki Parikkala
+61.5547,27.2590,0,0,Löydön Kartano
+61.5412,23.7004,1,0,Torpan kurssikeskus
+61.5405,28.1586,1,244,Koskenselän Lomakylä
+61.5357,28.8128,2,14,Mikonpolvi
+61.5248,29.0692,1,0,
+61.5244,24.5381,2,21,Lake escape destination
+61.5235,27.9705,2,2,Yksköytinen
+61.5230,28.5226,1,22,Hiekkaniemi
+61.5058,21.8769,1,21,FinnDome
+61.5050,28.1448,2,2,Veneretkisaari
+61.5032,27.0636,2,4,Camping 2
+61.5027,27.0608,2,4,Camping 1
+61.5001,21.7772,1,125,Kirjurin Leirintä
+61.4999,24.2171,1,5,Lake escape destination
+61.4992,27.6347,2,4,Tynnörsaari
+61.4976,25.6947,1,125,Camping Sysmä
+61.4907,28.1618,2,2,Kotkatsaari
+61.4727,23.7387,1,0,Härmälän leirintäalue
+61.4720,23.7386,1,1,Harmala
+61.4720,23.7388,0,0,Tampere Camping Härmälä
+61.4659,25.9045,0,253,Krouvin Camping
+61.4191,28.0445,2,2,Lintusalo
+61.4181,25.4471,2,0,Tupasaari
+61.4112,25.4411,2,0,Hietasaari
+61.4036,23.0470,1,5,VuoriCaravan
+61.3983,25.4021,2,0,Höysniemi
+61.3961,27.1146,2,22,Puukonvuori
+61.3951,25.4462,2,0,Likolahti
+61.3919,25.1106,0,1,Mylly-Mäkelä
+61.3887,25.3470,2,0,Iso Lammassaari
+61.3874,24.5018,0,65,Sappee Caravan
+61.3855,25.4522,2,2,Isohieta
+61.3785,25.4551,2,16,Karhunkämmen
+61.3762,27.9313,2,6,Haapasaari
+61.3754,25.2957,2,0,Kalainsaari
+61.3741,25.2881,0,249,Mainiemi Caravan
+61.3723,25.4525,2,16,Koukkulahti
+61.3689,25.4109,2,0,Lietsaari
+61.3682,25.3555,2,0,Vähä Haukkasaio
+61.3646,25.4524,2,18,Nimetönlahti
+61.3631,23.8940,1,0,Tervajärven leirikeskus
+61.3628,26.9346,2,2,Tainan laavu
+61.3577,23.7944,0,201,BestPark
+61.3561,24.9420,1,48,Telaranta
+61.3516,25.4547,2,0,Kyyränlahti
+61.3489,22.9214,1,189,Tervakallio
+61.3429,27.0377,2,2,Mäntysaari
+61.3414,23.6460,0,0,
+61.3403,25.4721,2,2,Hinttolanhiekka
+61.3296,25.4515,2,0,Kirkkosalmi
+61.2877,25.2603,2,6,Taruksenmäki
+61.2843,27.6732,2,2,Hiekkalahti
+61.2836,28.1165,2,2,Rastinniemi
+61.2723,27.1501,1,125,Tommolansalmen leirintäalue
+61.2691,24.0513,1,4,Apianlahti Camping
+61.2515,25.2271,2,6,Koveronjärvi
+61.2441,25.2471,2,4,
+61.2308,26.8365,2,18,Pitkälampi
+61.2235,24.8788,2,0,
+61.2208,25.1147,2,22,Valkea Mustajärvi
+61.2201,22.2746,0,0,Pitkäjärvi, SFC
+61.2175,25.0155,2,22,Niemisjärvi
+61.2165,25.0209,2,2,Niemisjärvi
+61.2154,28.2876,2,2,Ilkonsaaret
+61.2129,26.0141,1,253,Heinola Camping Heinäsaari
+61.2078,26.7780,1,249,Orilammen lomakeskus
+61.2007,27.6719,0,252,Olkkola Camping & Caravan
+61.1969,28.7347,0,1,Sun Camping Imatra
+61.1931,23.7385,0,0,Pumppari Camping
+61.1919,26.8659,2,18,Sukeltajaniemi
+61.1906,23.9018,0,252,BestPark Akaa Toijalan Satama
+61.1880,28.7805,1,253,Vuoksen kalastuspuisto
+61.1872,24.0631,1,0,Pappilanniemen leirikeskus
+61.1848,26.8392,2,30,Olhava
+61.1846,26.8249,2,26,Karhulahti
+61.1844,24.1155,0,0,SFC Hakalanranta
+61.1836,26.8796,2,22,Kirnukangas
+61.1785,25.5371,1,1,Kanavaanari matkaparkki
+61.1765,23.5927,0,0,Savikoski Caravan
+61.1764,26.8961,2,30,Lojukoski
+61.1741,26.8666,2,30,Kuutinkanava
+61.1706,26.8500,2,22,Katajajärvi
+61.1704,28.3826,2,0,
+61.1658,25.5635,0,65,Matkaparkki Hotelli Tallukka
+61.1651,26.8368,2,22,Lapinsalmi
+61.1630,26.8436,2,22,Kapiavesi
+61.1591,26.8778,2,18,Talas
+61.1571,26.8576,2,30,Määkijä
+61.1420,21.4810,0,0,
+61.1348,21.4724,1,125,Poroholman lomakeskus
+61.1269,26.4360,1,121,Aurantolan leirintäalue
+61.1044,25.4921,1,0,Ranta
+61.0904,24.2365,1,1,Jalavaniemi
+61.0730,23.4068,1,0,Kajaniemi Camping
+61.0669,28.1779,0,1,Pallonlahden matkaparkki
+61.0566,24.8739,0,0,SF-Caravan
+61.0557,28.1524,1,253,Camping Lappeenranta
+61.0488,23.4383,1,0,Jaskan Mökit
+61.0182,25.5656,1,125,Camping Messilä
+61.0068,25.7483,1,1,Herrasmannin Leirintäalue
+60.9916,24.4637,0,65,Hämeensaaren matkaparkki
+60.9913,22.2342,0,0,Sieravuori Caravan
+60.9902,22.6110,1,0,Vampulan ulkoilumaja
+60.9845,22.6112,1,0,Klemenlaavu
+60.9805,25.9354,1,5,SFC-Kangaslampi
+60.9798,22.5984,1,0,Rajalaavu
+60.9757,22.4032,1,0,Kekkosplassi
+60.9667,26.8924,0,112,Kevätti
+60.9635,22.6565,1,0,Eräveikkojen maja
+60.9530,21.4345,1,49,Pyhärannan Kievari
+60.9448,22.4162,1,1,Kristalliranta
+60.9280,26.9146,2,22,Jaakonniemi
+60.9137,26.3004,1,253,Leininranta Caravan
+60.9036,24.5176,1,53,Taika Camping
+60.9001,22.3673,1,0,Leirintäalue
+60.8993,22.3659,0,253,Kallionokka
+60.8957,22.3526,1,0,SF- C Valasranta
+60.8952,22.3516,0,0,SF-C Valasranta
+60.8924,21.2567,1,0,
+60.8880,26.7764,1,253,Käyrälampi Resort
+60.8515,27.3261,1,125,Saaramaa Camping
+60.8465,24.1732,0,0,Nummenkylän matkaparkki
+60.8407,22.7023,0,193,SF Caravan Krapuranta
+60.8394,24.6931,1,0,
+60.8392,24.6926,1,61,SFC Hämeenhelmi
+60.8313,24.8185,0,0,SFC Vantaan Talli
+60.8249,27.4513,0,236,SFC Palvaanjarvi
+60.8176,21.2735,1,0,Ihalan leirintäalue
+60.8172,24.7759,1,1,
+60.8097,21.3965,1,125,Santtioranta Camping
+60.8051,21.9541,0,64,Lemmi-Caravan
+60.8047,27.4242,0,249,Purho Caravan
+60.7929,23.8138,1,4,Venesillan leirintäalue
+60.7830,27.7901,1,0,
+60.7821,23.3092,0,0,Paija
+60.7775,24.0331,0,64,SFC Majamäki
+60.7638,21.4233,1,0,Rairanta SF-Caravan
+60.7626,21.4227,0,0,Rairanta
+60.7587,26.0641,0,241,Vuorenmäen leirintäalue
+60.7578,26.0636,0,0,Koira-aitaus
+60.7530,24.8365,1,0,Lempivaara
+60.7484,24.1192,1,1,
+60.7431,22.3901,1,0,
+60.7413,27.3561,0,180,Mustaniemen Leirintä
+60.7402,22.4147,1,28,Kurjenrahkan telttailualue
+60.7395,26.0941,2,18,Pyykkinokka
+60.7386,24.0764,2,6,
+60.7383,24.0709,2,6,
+60.7382,24.0804,2,6,
+60.7372,24.0857,2,6,
+60.7371,24.0550,2,6,
+60.7370,24.0357,1,0,
+60.7343,24.0666,2,6,
+60.7016,23.8724,2,6,Kaksvetisen telttailualue
+60.7005,24.3743,1,1,Erävismaja
+60.6991,23.8915,1,4,Peukalolammin laavu
+60.6982,24.9110,0,64,Lallu, Riihimäen seudun karavaanarit ry
+60.6813,27.6858,1,0,
+60.6775,24.0929,1,0,
+60.6757,23.8618,1,16,Savilahti
+60.6734,24.6426,1,0,Hirvijärven leirikeskus
+60.6720,24.3218,1,0,Luutasuon reitit
+60.6719,25.9066,2,22,Syväjärvi
+60.6504,25.0699,1,1,Kaitaniemen leirikeskus
+60.6376,24.6756,1,0,
+60.6248,21.7535,1,0,
+60.6182,25.0909,1,1,Leirikeskus Leiriniemi
+60.6143,21.7011,0,4,Vankkurivehmas
+60.6138,24.8125,0,0,Best Caravan Oy Matkaparkki Hyvinkäällä
+60.6135,24.6311,1,13,Rytkön leirikeskus
+60.5953,23.6286,1,0,
+60.5936,21.7359,0,192,Kesäniemi
+60.5913,25.5784,2,89,Korttia
+60.5910,21.7317,1,0,Kesäranta
+60.5830,21.3170,1,4,Lomavalkama
+60.5823,24.0751,1,1,Metsäcamping
+60.5807,27.7693,1,0,Vaalimaa camping
+60.5716,21.3046,1,0,Kustavin Lomapalvelut
+60.5684,22.4343,0,0,Zoolandian leirintäalue
+60.5586,25.2782,2,2,
+60.5415,22.7495,1,248,Koiviston loma
+60.5353,21.5408,1,69,Camping Mussalo
+60.5346,21.5413,1,0,
+60.5330,22.3059,0,216,Matkaparkki.com Turku Moisio
+60.5293,21.3698,1,4,Kustavin Lootholma
+60.5289,24.6007,1,0,VihtiPark
+60.5261,27.2531,1,85,Hamina Camping Pitkäthiekat
+60.5249,27.0204,1,0,Leirikeskus Luovi
+60.5234,21.7835,0,69,Livonsaari Caravan RV Park
+60.5227,21.7841,1,124,Livonsaari Caravan
+60.5174,21.0770,1,124,
+60.5105,24.6941,0,0,SFC Sääksi
+60.5015,21.5649,1,0,Tippsundin leirialue
+60.4970,22.5853,0,0,
+60.4957,27.7354,1,0,Hurpun tila camping
+60.4792,22.0697,0,0,Tammiston Matkaparkki
+60.4621,22.0265,1,125,Naantali Camping
+60.4611,22.1161,0,177,Raision matkaparkki
+60.4594,26.1913,0,0,BestPark Loviisa
+60.4590,23.1018,1,0,Salakallio Caravan
+60.4563,26.2207,0,0,
+60.4496,27.6321,2,2,Suuri-Pisi telttailualue
+60.4416,26.2370,0,0,Lovisa Caravan
+60.4412,26.2371,1,53,Loviisa Camping
+60.4380,26.8618,0,253,Santalahti camping
+60.4307,21.9898,1,0,
+60.4245,22.0950,1,252,Ruissalo Camping
+60.4244,22.0930,0,0,
+60.4231,21.8431,1,0,Nuorisoleirialue Saloranta
+60.4203,21.8339,1,196,Salorannan leirintäalue
+60.4200,21.8323,0,217,Saloranta Caravan
+60.4112,20.9814,1,53,Fisketorpet
+60.4061,21.0515,1,0,Bike & Bed
+60.4050,26.5661,2,0,
+60.4040,21.3745,1,0,
+60.3873,22.1864,1,0,SFC Margareta Camping
+60.3865,24.0844,0,0,Kultahiekka Caravan
+60.3851,19.8426,1,53,Soltuna
+60.3831,22.3232,0,0,
+60.3821,27.5055,2,22,Lanskeri telttailualue
+60.3810,22.0167,1,4,Vienolan leirialue
+60.3769,24.5050,0,0,Salmen matkailuvaunualue
+60.3763,24.2393,0,0,Pääkslahti Caravan
+60.3759,24.2381,1,0,Pääkslahden leirintäalue
+60.3758,24.2393,1,0,Pääkslahti Caravan
+60.3737,24.5067,1,2,Salmi
+60.3711,22.5143,0,128,SFC-Harvaluoto
+60.3704,22.5129,1,0,
+60.3701,24.8789,0,0,Ankkalampi Caravan
+60.3682,19.7742,0,0,Hällö husbilscamping
+60.3636,23.0655,1,0,Vuohensaari Camping
+60.3623,26.7792,2,22,Kaunissaari
+60.3590,24.5110,1,0,
+60.3580,24.5125,0,0,SF-Caravan Etelälahti Säilytysalue
+60.3493,27.4549,2,14,Ulko-Tammio Länsilahti telttailualue
+60.3473,27.4573,2,14,Ulko-Tammio eteläinen telttailualue
+60.3439,22.2058,0,0,
+60.3433,25.2070,1,0,Ängesbölen telttapaikka
+60.3424,24.6093,2,6,
+60.3315,21.8967,1,0,
+60.3314,21.8956,0,0,
+60.3238,24.5764,2,0,Valkealammen telttailualue
+60.3219,23.0450,0,0,Meri-Caravan
+60.3210,24.4548,2,0,Saarilammen telttailualue
+60.3206,24.5833,2,2,Pöksynhaaran telttailualue
+60.3182,24.6902,0,0,Luukki
+60.3181,22.3007,0,1,Camping Solliden
+60.3178,20.9952,1,0,
+60.3124,24.4853,1,4,Iso-Holman telttailualue
+60.3115,24.4888,2,4,Iso-Holman pieni telttailualue
+60.3098,24.5072,1,0,Haukanholman telttailualue
+60.3088,24.6229,2,16,Vääräjärven telttailualue
+60.3061,24.5124,2,0,Mustalammen itäpuolen telttailualue
+60.3060,24.5096,2,0,Mustalammen länsipuolen telttailualue
+60.3048,27.3988,2,22,Koivuluoto
+60.3020,24.4906,2,6,Holma-Saarijärven läntinen telttailualue
+60.3012,24.4951,2,6,Holma-Saarijärven itäinen telttailualue
+60.3010,24.6220,1,0,Kattilaniemen leirikeskus
+60.2975,22.8665,1,0,Marjaniemen leiri- ja virkistysalue
+60.2974,21.0488,2,0,
+60.2969,24.5944,2,0,Urjan telttailualue
+60.2955,24.6007,2,4,Valkialammen telttailualue
+60.2954,24.5142,2,16,Kolmoislammen varaustelttailualue ja -tulentekopaikka
+60.2866,21.4428,1,0,Mossala Island Resort
+60.2859,21.4401,0,0,Mossala Island Resort
+60.2855,25.3191,0,253,Camping | Joensuun tila
+60.2838,19.6010,1,0,Eckerö Camping & Stugor
+60.2838,19.6015,1,0,
+60.2822,27.3126,2,22,Kilpisaari telttailualue
+60.2683,20.3925,1,125,Sandösunds Camping
+60.2604,22.1188,1,0,
+60.2578,22.1909,0,0,SF-Caravan Pargas Nejden rf
+60.2523,22.7443,0,217,Sarapisto
+60.2452,24.5395,0,1,SF-C Espoo matkailuajoneuvojen säilytysalue
+60.2444,19.5401,1,48,Hummelvik Camping
+60.2410,25.3655,1,0,
+60.2409,25.3714,2,6,
+60.2389,24.6608,0,0,
+60.2379,19.5432,1,0,Käringsund
+60.2360,22.4668,1,0,
+60.2353,19.5464,1,0,Käringsund Resort & Conference Camping
+60.2352,25.3669,1,0,
+60.2335,19.5476,1,241,Käringsunds Camping
+60.2331,19.8040,1,0,Söderö Stugby
+60.2296,24.0090,0,1,Asuntovaunualue
+60.2253,22.5886,1,4,Grelsbölen tila
+60.2239,19.6911,1,48,Björklidens Stugby
+60.2227,22.5984,1,52,Ekniemen lomakylä
+60.2208,22.9029,0,209,Mathildan Marinan matkaparkki
+60.2185,25.2859,1,0,
+60.2172,26.0083,1,0,
+60.2171,25.2864,2,6,
+60.2149,20.2329,1,5,Puttes camping
+60.2132,25.2834,1,0,
+60.2131,25.2864,2,6,
+60.2090,22.9385,0,153,
+60.2085,25.1203,1,5,Rastila Camping Helsinki
+60.1958,25.2331,1,0,
+60.1957,19.6911,1,117,Kattnäs Camping
+60.1928,19.6219,1,0,Notvikens Stugor & Camping
+60.1883,22.0237,1,4,Nagu Oak Tree B&B & Café
+60.1871,21.4364,1,253,Kittuis camping & caravan
+60.1857,25.1190,1,0,
+60.1820,24.9908,0,0,
+60.1812,21.5854,1,29,Naawa Nature Camp
+60.1779,25.1033,2,22,
+60.1775,19.7032,1,0,
+60.1761,25.1081,2,22,
+60.1759,25.1049,1,0,
+60.1748,25.3385,1,0,
+60.1703,19.5881,1,0,Söderhagen Camping
+60.1695,25.3422,1,60,
+60.1693,25.1438,1,0,
+60.1644,22.9978,0,197,Katiskanmäki
+60.1631,25.3024,1,0,
+60.1623,21.7107,0,0,
+60.1601,22.4938,1,0,
+60.1555,19.5968,1,4,Degersand
+60.1501,24.3383,2,2,
+60.1451,24.8483,1,2,
+60.1423,24.8345,1,2,Käärmesaaren keittokatos
+60.1407,24.9227,1,1,Pihjalajasaaren telttailualue
+60.1123,21.6463,1,5,Rumarstrand
+60.1076,24.7878,1,2,
+60.1066,24.7878,2,6,
+60.1037,25.0497,1,0,
+60.0941,24.7502,1,4,
+60.0907,19.9530,1,252,Gröna uddens camping
+60.0900,24.6868,1,0,
+60.0877,19.9571,1,0,Övernäsgården
+60.0871,20.2711,1,0,Svinö Stugby
+60.0855,22.1517,1,0,
+60.0851,24.6648,1,0,
+60.0840,24.6823,2,5,
+60.0642,21.5806,1,0,Konungsskär
+60.0611,24.5748,1,0,Väransbyn leirintäalue
+60.0594,24.5649,0,0,
+60.0566,21.7942,2,18,Västerby,Berghamn
+60.0462,24.5988,2,6,
+60.0461,24.0079,1,0,Inkoo Bicycle Basecamp & Camping
+60.0372,24.4264,1,0,Hilan Leirikeskus
+60.0365,22.3304,1,0,
+60.0292,22.4380,1,5,Söderlångvik Glamping
+59.9944,23.3426,2,6,Långträsket LA
+59.9794,23.9113,1,0,Elisaaren leirintäalue
+59.9660,23.4478,1,5,Ormnäs camping
+59.9617,23.8900,0,0,Bjurs
+59.9466,21.7617,1,0,Camping
+59.9393,20.8830,1,108,Sandvik
+59.9360,22.3970,0,0,Rantasalo
+59.9235,22.4081,0,192,Kasnäs Caravan
+59.9203,20.9058,0,201,Majlidens ställplats
+59.9100,23.5254,0,0,
+59.9098,23.5253,0,0,SF-Caravan Kopparö ry
+59.9001,23.1129,1,0,Bengtsårin leirisaari
+59.8722,22.2116,1,0,
+59.8528,23.0007,1,0,Camping Silversand
+59.8340,23.1833,1,0,Tvärminne Caravan

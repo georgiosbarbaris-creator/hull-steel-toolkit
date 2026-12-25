@@ -1,0 +1,340 @@
+56.3630,23.2653,1,124,Žagarės Stovyklavietė
+56.2275,22.5518,1,0,Virvytės stovykla
+56.2103,24.7739,0,0,Biržų kempingas
+56.1571,23.5331,1,68,Sunny nights camping
+56.1087,24.4846,0,197,Stovyklavietė ir ekosodyba
+56.0936,22.5807,1,0,Balsių stovykla
+56.0707,21.8305,1,0,Šiaurinė stovyklavietė
+56.0671,21.8294,1,0,Stovyklavietė
+56.0625,21.8676,1,0,Atžalynas
+56.0559,21.8804,1,0,Stovyklavietė „Juodupė“
+56.0550,21.8816,1,0,Algirdo Plokščio turistinė stovykla
+56.0507,21.8829,1,0,Paežerė
+56.0502,24.3732,0,221,Pasvalio kempingas
+56.0440,21.8859,1,0,Paplatelės stovyklavietė
+56.0391,21.8859,1,1,Plokštinės stovyklavietė
+56.0284,21.0914,0,0,Šventosios kempingas
+56.0249,21.8364,1,0,Beržynėlis
+56.0197,21.8500,1,0,Pakalniškynės stovyklavietė
+56.0142,21.0781,1,61,Ošupis
+56.0097,23.4082,1,0,Svetainė prie Kryžių kalno
+56.0082,21.8470,1,0,
+56.0023,21.0756,0,1,OpaKopa
+55.9922,21.0742,1,125,Žvejo sodyba
+55.9717,23.3282,1,4,Gražina
+55.9633,21.0736,0,4,Poilsiavietė prie jūros
+55.9505,22.9013,1,125,Atokvėpis
+55.9502,21.1472,1,0,Board kamping
+55.9169,22.3898,1,0,Gražinos sodyba
+55.8780,21.0639,1,245,Palangos kempingas
+55.8747,21.7501,1,0,Žemsodis
+55.8644,23.1726,1,0,Meškių dvarkiemis
+55.8503,24.9770,1,0,Aukštupėnų poilsiavietė
+55.8449,25.0153,1,0,Pyragių poilsiavietė
+55.8361,25.8055,1,0,Kriaunų stovyklavietė
+55.8321,25.8701,1,0,Bradesių stovyklavietė
+55.8266,23.0465,1,197,Kempingas Kurtuvėnai
+55.8263,25.8718,1,0,Zalvės poilsiavietė
+55.8225,24.5366,1,0,Kopa
+55.8099,21.0733,1,117,Karklės kopos
+55.8087,21.0728,1,192,Karkle Camp
+55.8065,21.0718,1,0,Kempingas Žiogelis
+55.8014,21.0710,1,252,Karkelbeck
+55.7990,21.0788,1,117,Olando kepurė
+55.7979,23.1032,1,0,Pageluvio stovyklavietė
+55.7979,24.4973,1,0,Vaikystės šilelis
+55.7846,25.7685,1,0,Sartų stovyklavietė
+55.7807,25.7838,1,0,Dusetų girios stovyklavietė
+55.7806,25.8276,1,0,Jaskoniškių IV stovyklavietė
+55.7782,25.8250,1,0,Jaskoniškių II stovyklavietė
+55.7776,25.7909,1,0,Stovyklavietė prie Sartų
+55.7773,25.7795,1,0,Kavolių stovyklavietė
+55.7760,25.7968,1,0,Stovyklavietė prie Sartų
+55.7745,25.8122,1,0,Stovyklavietė prie Sartų
+55.7738,25.8229,1,0,Jaskoniškių I stovyklavietė
+55.7722,23.1257,1,0,Dengtilčio stovyklavietė
+55.7713,25.6129,1,0,Poilsiavietė Samanės miške
+55.7661,21.0935,1,56,Kempingas Pajūrio
+55.7624,25.6462,1,0,Poilsiavietė Dauliūnų kaime
+55.7283,22.9649,1,1,Yurtos
+55.7265,21.4100,1,0,Kempingas
+55.7253,22.3407,2,22,
+55.7191,26.2221,1,245,Zarasų kempingas
+55.7044,26.0863,1,0,
+55.6634,25.2621,1,0,Denionių stovyklavietė
+55.6612,25.1944,1,0,Vaitlunkis
+55.6603,25.1682,1,0,Šventosios upės slėnis
+55.6602,25.1997,1,0,Baltupis
+55.6595,25.1782,1,4,Tiltas
+55.6573,24.6918,2,5,RGV MOTO kempingas
+55.6557,23.1954,1,0,Gauštvinio ežero stovyklavietė
+55.6547,26.0541,1,0,Degučių stovyklavietė
+55.6508,25.2557,1,1,Aukštaitijos baidarės
+55.6374,22.2944,1,1,Paršežerio stovyklavietė
+55.6297,26.0752,1,0,Dariaus Šileikio Bikėnų stovyklavietė
+55.6285,26.0756,1,0,Bikėnų kaimo stovyklavietė
+55.6272,26.2043,1,0,Asavo stovyklavietė
+55.6239,26.2162,1,0,Asavo Stovyklavieté
+55.6153,25.6789,1,0,Alaušo slėnis
+55.6086,23.1919,1,0,Kempingas „Gilius“
+55.6009,26.3515,1,6,Skaidrio stovyklavietė
+55.5988,26.3653,1,0,Trilypio stovyklavietė
+55.5949,25.0514,1,4,Paandrioniškio stovyklavietė
+55.5949,26.4223,1,0,Visagino parkas
+55.5891,26.2482,1,0,Žagarinės stovyklavietė
+55.5890,23.2215,1,0,Poilsiavietė „Sedula“
+55.5862,25.6811,1,1,Stovyklavietė „Sudeikiai“
+55.5820,26.1561,1,0,Luodžio stovyklavietė
+55.5784,25.0464,1,0,Latavos upelio stovyklavietė
+55.5784,26.3849,1,0,Karačiunkos poilsiavietė
+55.5755,26.3830,1,0,
+55.5740,26.1522,1,0,Sabalunkų stovyklavietė
+55.5737,23.0697,1,0,Laukiniai vakarai
+55.5679,25.0578,1,0,Žirgo tako 8 km
+55.5630,25.0644,1,0,Prie senojo ąžuolo
+55.5254,25.1634,1,0,Žažumbrio II stovyklavietė
+55.5233,25.2937,1,0,Esina
+55.5214,25.1711,1,0,Prie Žažumbrio ąžuolo
+55.5186,25.0887,1,69,Anykščių kempingas „Po žvaigždėm“
+55.5168,21.2343,1,65,Drevernos stovyklavietė
+55.5108,25.3040,1,0,Kriokšlio stovyklavietė
+55.5032,23.0885,1,0,Lyduvėnų stovyklavietė
+55.4992,21.2454,1,0,Surfhouse Summer Camp
+55.4986,25.0674,1,0,Trečias Šventosios km
+55.4949,21.2448,1,0,
+55.4912,25.3036,1,0,Mačionių 1-oji stovyklavietė
+55.4863,25.2594,1,0,Klykūnų stovyklavietė
+55.4860,25.2675,1,0,Dusyno stovyklavietė
+55.4855,25.0562,1,0,Prie Puntuko
+55.4850,25.2887,1,0,Mušiejaus stovyklavietė - Prie tilto
+55.4850,25.3072,1,0,Mačionių 2-oji stovyklavietė
+55.4751,25.0273,1,0,Peslių stovyklavietė
+55.4728,23.1572,1,0,Pakalnė
+55.4685,25.3021,1,0,Mušiejaus pietinė stovyklavietė
+55.4664,25.0086,2,22,Prie šaltinio
+55.4591,26.0081,1,1,Rūgšteliškio stovyklavietė
+55.4567,26.0100,1,1,Paažvintės stovyklavietė
+55.4446,21.4922,1,0,Norkaičių stovyklavietė
+55.4377,24.9808,1,0,Vilkatėnų stovyklavietė
+55.4371,26.0009,1,2,Ineigos stovyklavietė
+55.4280,23.2251,1,0,Bralinskių stovyklavietė
+55.4218,23.2654,1,0,Luknės stovyklavietė
+55.4173,21.2507,1,22,Kintų stovyklavietė
+55.4143,26.0055,1,0,Bubulių stovyklavietė
+55.4103,23.2430,1,0,Daugodų stovyklavietė
+55.4011,23.2451,1,0,Padubysio stovyklavietė
+55.3943,25.9850,1,2,Almajo stovyklavietė
+55.3902,25.9866,1,0,Stovyklavietė prie Almajo
+55.3890,25.9869,1,1,Stovyklavietė Baidarių uostas
+55.3872,26.0036,1,0,Sravinaičio stovyklavietė
+55.3831,26.0818,1,2,Vaišniūnų stovyklavietė
+55.3777,25.9461,1,0,Kirdeikių švenčių zona
+55.3733,25.9902,1,2,Linkmeno stovyklavietė
+55.3583,26.0418,1,1,Stovyklavietė „Mėmio ragas“
+55.3578,26.0173,1,0,Salų stovyklavietė
+55.3575,21.2844,1,20,Minijos poilsiavietė
+55.3560,21.2045,1,68,Ventainė
+55.3555,26.1032,1,2,Gaveikėnų stovyklavietė
+55.3524,23.3550,2,6,Betygalos stovyklavietė
+55.3450,26.0635,1,0,Meironių stovyklavietė
+55.3447,21.1937,1,0,
+55.3319,26.1060,1,22,Palūšės I stovyklavietė
+55.3292,25.8258,1,6,
+55.3274,26.1052,0,5,Kempingas „Palūšė“
+55.3269,26.0943,1,2,Palūšės II stovyklavietė
+55.3241,24.8929,1,1,River Camp Lithuania
+55.3211,26.0547,1,0,Drūtūnų stovyklavietė
+55.3177,21.3063,1,16,Stovyklavietė prie Pakalnės
+55.3154,21.3199,1,0,Pakalnė
+55.3122,26.0635,1,2,Šakarvos stovyklavietė
+55.3054,25.5917,1,0,Ešerinis
+55.3013,24.8394,1,0,Mūšios rekreacinė zona
+55.2987,20.9817,1,189,Nidos Kempingas
+55.2983,25.7235,1,1,Stovyklavietė Aisetėlė
+55.2756,26.0536,1,2,Pakretuonės stovyklavietė
+55.2741,25.6671,1,0,
+55.2711,24.9984,1,0,Vyto stovyklavietė
+55.2708,26.0486,1,0,Pakretuonės II-oji stovyklavietė
+55.2703,25.6595,1,0,Stovyklavietė prie Ainio ež.
+55.2662,26.0219,1,0,Ožkinių stovyklavietė
+55.2661,25.7907,1,0,Labanoro stovyklavietė
+55.2636,25.7068,1,0,Alnio ežero stovyklavietė
+55.2593,25.8818,1,0,Balto ežero stovyklavietė
+55.2543,25.9965,1,1,Kaltanėnų ugdymo ir turizmo centro stovyklavietė
+55.2525,26.0048,1,1,Stovyklavietė Berželis
+55.2514,25.9536,1,0,Pagilūtės stovyklavietė
+55.2496,26.0019,1,0,Arvydo Baidarės
+55.2443,25.9718,1,1,Kuklių stovyklavietė
+55.2442,25.6727,1,0,Pagraužės stovyklavietė
+55.2402,25.9687,1,1,Kuklių II-oji stovyklavietė
+55.2384,25.9906,1,0,Kaltanėnų stovyklavietė
+55.2342,25.5358,1,77,Siesartis
+55.2273,25.5454,1,0,Poilsiavietė „Ąžuolas“
+55.2246,25.9406,1,0,Keročio stovyklavietė
+55.2243,24.7382,1,0,Bugeniai
+55.2218,25.7631,1,0,Peršokšnų stovyklavietė
+55.2217,25.5295,1,117,Šniūrai
+55.2203,25.5598,1,4,Mindūnų kempingas
+55.2178,25.6876,1,0,„Rašios“ stovyklavietė nr. 5
+55.2178,25.6912,1,0,„Rašios“ stovyklavietė nr. 6
+55.2174,25.6933,1,0,„Rašios“ stovyklavietė nr. 7
+55.2172,25.6850,1,0,„Rašios“ stovyklavietė nr. 4
+55.2169,25.6953,1,0,„Rašios“ stovyklavietė nr. 8
+55.2167,25.6823,1,0,„Rašios“ stovyklavietė nr. 3
+55.2163,25.5511,2,6,Kamužės stovyklavietė
+55.2160,25.9446,1,0,Baidarių stovyklavietė
+55.2159,25.6763,1,4,„Rašios“ stovyklavietė nr. 1
+55.2159,25.6806,1,0,„Rašios“ stovyklavietė nr. 2
+55.2122,25.5325,1,5,Stovyklavietė „Rudesa“
+55.2120,25.9495,1,0,Baidarių stovyklavietė
+55.2056,25.4690,1,0,Poilsio bazė „Rūta“
+55.2029,21.5588,1,0,Poilsiavietė "Nemunas"
+55.2021,21.5517,1,0,Šilininkų kempingas
+55.1912,25.4789,1,0,Poilsio namai „Papartis“
+55.1882,25.6351,1,5,Stovyklavietė „Kertuoja“
+55.1878,25.7897,1,6,Didžiojo Siaurio stovyklavietė
+55.1792,25.6806,2,22,Juodųjų Lakajų stovyklavietė
+55.1756,25.7771,1,0,„Mažojo Siaurio“ stovyklavietė
+55.1674,26.1917,1,0,Beržuvio stovyklavietė
+55.1607,25.3099,1,0,Obuolių sala
+55.1598,26.2179,1,0,Bėlaičio stovyklavietė
+55.1514,25.7801,1,0,Lakajos stovyklavietė
+55.1483,25.7825,1,0,
+55.1468,24.6220,1,1,Senaupė
+55.1369,25.7154,1,0,Prie Labanoro
+55.1219,23.4775,1,1,Dubysa
+55.1216,25.8131,1,0,Poilsiavietė prie Salduškio ežero
+55.1117,24.5624,1,0,
+55.1099,24.3689,1,0,Stovyklavietė „Gegutė“
+55.1053,25.9455,1,0,Žeimenos stovyklavietė
+55.0917,22.9648,1,4,Medaus slėnis
+55.0831,23.3892,1,0,Belvederio Sodai
+55.0817,22.6038,1,125,Muitinės kempingas
+55.0800,24.4033,1,0,Metelio rėva
+55.0790,23.2750,0,64,
+55.0789,22.7846,1,116,Genys
+55.0745,22.5775,1,0,
+55.0740,25.6693,1,6,
+55.0718,22.0430,2,4,Rambyno poilsiavietė
+55.0677,25.9359,1,0,Stovyklavietė prie Juodasų ežero
+55.0550,25.4551,1,22,Dubingių stovykl.
+55.0495,25.6499,1,6,Galono II stovyklavietė
+55.0465,25.5129,1,0,Asvejos stovyklavietė
+55.0464,25.6621,2,2,Arino I stovyklavietė
+55.0422,25.4963,1,6,Jonėnų stovyklavietė
+55.0422,25.6642,2,6,Arino II stovyklavietė
+55.0417,25.5751,1,0,Baluošo stovyklavietė
+55.0323,25.8612,1,0,
+55.0309,24.6659,1,0,
+55.0267,25.4106,1,1,YKD Camping
+55.0126,25.8967,1,0,Liudka
+55.0122,25.5795,1,22,
+55.0093,25.8069,1,0,Stovyklavietė prie Žeimenos
+55.0009,24.8835,1,0,Širvių slėnis
+54.9905,25.6396,1,0,Bekepurių stovyklavietė
+54.9827,25.6449,1,0,Abejučių I stovyklavietė
+54.9812,25.6446,1,0,Abejučių II stovyklavietė
+54.9710,25.6650,1,0,Baltelio stovyklavietė
+54.9588,23.9959,1,5,Panerio poilsiavietė
+54.9348,23.9166,1,117,Kaunas City
+54.9160,23.8336,1,245,Kaunas Lake
+54.8252,24.2082,2,6,Duobakalnio stovyklavietė
+54.8176,24.7986,1,0,Zelvos stovyklavietė
+54.7865,24.9713,1,6,Elniakampio stovyklavietė
+54.7818,24.5898,1,1,Vigio brasta
+54.7617,25.4737,0,0,
+54.7558,24.9552,1,0,Bražuolės stovyklavietė
+54.7027,24.9001,1,1,Riterio Krantas
+54.6781,25.3023,1,125,Downtown Forest Camping
+54.6780,25.3023,0,0,
+54.6744,25.2279,1,253,Vilnius City Camping
+54.6681,24.9286,1,52,Slėnis
+54.6543,24.9547,1,0,Skaisčio stovyklavietė
+54.6528,22.9918,1,20,Evil zaza
+54.6493,24.9243,0,0,
+54.6387,23.0067,1,0,Kapčius
+54.6110,24.0016,1,0,Beržų alėja
+54.6110,24.0177,0,253,Natur Camp
+54.5779,24.2350,1,0,Upių labirintas
+54.5774,24.5650,1,0,Romturas
+54.5733,24.5599,1,0,Vilūnų stovyklavietė
+54.5588,25.0386,1,2,Vilniaus Jėzuitų gimnazijos Guopstų stovyklavietė
+54.5457,24.4610,1,0,Stovyklavietė prie Verknės
+54.5415,24.3891,1,0,
+54.5251,24.6597,1,0,Vilkokšnio stovyklavietė
+54.5203,23.3436,1,252,Marijampolės kempingas
+54.5199,23.3391,1,100,Marių įlanka
+54.5071,24.8908,1,0,Camping Harmonie
+54.4519,22.7349,1,0,Vištyčio stovyklavietė
+54.4285,22.7492,1,125,Pušelė
+54.4095,22.7610,1,0,Viktorija
+54.4010,22.7638,1,0,Gegužinė
+54.3809,24.0629,0,253,Alytaus Kempingas
+54.3766,23.6318,0,0,
+54.3700,24.6405,1,0,Juodikio ežero stovyklavietė
+54.3499,24.8342,1,20,Santakio miško stovyklavietė
+54.3418,24.8474,1,0,Šalčios stovyklavietė
+54.3388,24.8500,1,20,Zamko stovyklavietė
+54.3242,24.7861,1,0,
+54.3110,24.8000,1,0,
+54.3104,24.7422,1,0,
+54.3100,24.7199,1,0,Grikucis
+54.3085,23.7102,1,5,Stovyklavietė „Pušelė“
+54.3056,23.7112,1,0,Lelija
+54.3028,23.7144,1,117,Vitrūna
+54.2933,23.7288,1,0,Vėjo Krantas
+54.2837,24.5659,1,0,Glūko ež. stovyklavietė
+54.2765,23.7397,1,20,Vaickūniškės stovyklavietė
+54.2761,23.7396,1,20,Vytauto stovyklavietė
+54.2719,23.7764,1,0,Akromų sodyba
+54.2704,23.7324,1,0,V. Kasiulionio stovyklavietė
+54.2157,24.5299,1,4,Stovyklavietė „Žiežulis“
+54.2130,23.8601,1,0,Šilaičiai
+54.2004,24.1816,1,0,Pakelinio ež. stovyklavietė
+54.1900,24.1493,1,2,Ešerinio stovyklavietė
+54.1808,24.0106,1,0,Stovyklavietė prie Nemuno
+54.1786,24.0630,1,0,Kuleinio ežero stovyklavietė
+54.1757,24.2236,1,0,Mergelės akelės
+54.1696,24.4289,1,0,Stovyklavietė Perlojos girininkijoje
+54.1645,24.4115,1,0,Stovyklavietė prie Lavyso ežero
+54.1626,24.3338,1,0,Mardasavo stovyklavietė
+54.1598,24.2907,1,0,Glyno ežero stovyklavietė
+54.1576,24.1766,1,0,
+54.1551,24.2861,1,0,Glyno ežero stovyklavietė
+54.1508,23.8876,1,0,Giedavardžio stovyklavietė
+54.1499,23.6353,1,0,Stovyklavietė „Šlavanto“
+54.1457,24.3860,1,0,Trakiškių stovyklavietė
+54.1442,24.2134,1,0,Merkio tilto stovyklavietė
+54.1260,24.4647,1,0,Mančiagirės stovyklavietė
+54.1211,24.3065,1,0,Puvočių stovyklavietė
+54.1166,24.4776,1,0,Mekšrinio ežero stovyklavietė
+54.1073,24.4968,1,0,Zervynos
+54.1033,24.5455,1,0,Pauosupės stovyklavietė
+54.0961,23.8513,1,0,Drefto vila
+54.0939,23.7274,1,1,Stovyklavietė „Saulėtekis“
+54.0928,24.3749,1,0,Grūdos stovyklavietė
+54.0919,24.3737,1,0,
+54.0895,23.9246,1,0,Avirio ež. stovyklavietė
+54.0819,23.6690,1,0,Stovyklavietė „Ančia“
+54.0763,23.7499,1,1,A. Kubiliaus stovyklavietė
+54.0696,24.6596,1,0,Rudnios stovyklavietė
+54.0640,24.6366,1,0,Ūlos ežero stovyklavietė
+54.0599,23.6933,1,0,Stovyklavietė „Šilainės“
+54.0582,24.4239,1,0,Kastinio ežero stovyklavietė
+54.0580,23.7780,1,0,Povilo ir Daivos Varnų stovyklavietė
+54.0409,23.6762,1,1,K. Kočiūno stovyklavietė
+54.0406,23.5957,1,0,Veisiejų ež. stovyklavietė
+54.0362,24.0737,1,0,Grūto girininkijos Ilgio ež. stovyklavietė
+54.0091,23.9775,1,1,Druskininkų kempingas
+54.0088,24.0914,1,0,Ešerinio ež. stovyklavietė
+54.0023,23.6174,1,4,Stovyklavietė prie Ilgio ežero
+54.0013,23.8390,1,0,Guronių stovyklavietė
+53.9958,23.8291,1,0,Norkūnų stovyklavietė
+53.9861,24.1027,1,0,
+53.9819,23.8023,1,0,Baltosios Ančios stovyklavietė
+53.9806,23.6646,1,0,Baltosios Ančios slėnis
+53.9797,23.7952,1,0,Pusiasalio stovyklavietė
+53.9777,23.8015,1,0,Stovyklavietė „Prie elektrinės“
+53.9666,23.7744,1,0,Stovyklavietė „Lino dauba“
+53.9658,23.7555,1,0,Gailiagirio stovyklavietė
+53.9644,23.7593,1,0,Stovyklavietė „Polivarkas“

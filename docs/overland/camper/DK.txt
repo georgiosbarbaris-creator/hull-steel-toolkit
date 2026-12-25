@@ -1,0 +1,1915 @@
+57.7388,10.6329,0,1,Parkeringplads Grenen
+57.7349,10.6004,1,0,Poul Eeg Camping
+57.7308,10.6157,1,253,First Camp Grenen Strand - Skagen
+57.7211,10.5412,1,52,Skagen Camping
+57.7191,10.5855,0,5,Skagen Rådhus P-Plads
+57.7068,10.4841,2,6,Skagen Klitplantage - lille teltplads ved Pælebakke Klit
+57.7043,10.5234,2,28,Skagen Klitplantage - Hulsigstien shelter
+57.7007,10.4876,1,6,Skagen Klitplantage - Lejrpladsen ved Vestre Opsyn
+57.6533,10.4529,1,252,Råbjerg Mile Camping
+57.6457,10.4653,1,0,Skagen Sydstrand Camping
+57.6419,10.4117,2,4,Bunken Klitplantage
+57.6406,10.4420,2,6,
+57.6307,10.4392,2,14,Bamsepladsen
+57.6150,10.2769,1,4,Skiveren Camping
+57.6074,10.2496,2,30,Østerklit telt og shelterplads
+57.6064,10.3597,0,81,Ålbæk Bed & Breakfast
+57.6008,10.2697,2,4,Tversted Plantage - Chr. Skovs vej
+57.5921,10.4265,0,113,Ålbæk Havn
+57.5914,9.9631,0,145,Hirtshals Autocamperplads
+57.5904,10.1894,1,252,Tannisby camping
+57.5886,10.1413,2,6,
+57.5871,10.4173,1,0,DCU-Camping Ålbæk Strand
+57.5863,9.9451,1,253,Hirtshals Camping
+57.5862,10.0777,2,14,
+57.5856,10.1836,1,5,Aabo Camping
+57.5851,10.3862,2,4,Ålbæk Klitplantage - Røde Bro
+57.5849,10.0663,1,6,
+57.5840,10.0328,1,0,Kjul Camping
+57.5814,10.0160,2,6,
+57.5768,9.9847,0,193,Hirtshals Transport Center
+57.5740,9.9991,1,4,
+57.5531,9.9333,1,69,Tornby Strand
+57.5409,9.9151,2,12,Tornby Klitplantage - Lejrpladsen
+57.5322,9.9204,2,14,Tornby Klitplantage - Skidterisletten
+57.5321,9.9050,2,6,
+57.5170,10.2365,2,4,
+57.5103,10.3127,2,4,
+57.4975,10.2680,2,8,
+57.4942,9.8804,1,24,
+57.4927,10.5025,0,81,Strandby Lystbådehavn 2
+57.4926,10.5046,0,81,Strandby Lystbådehavn
+57.4866,10.3042,1,0,Tolne Camping
+57.4813,10.1159,2,8,
+57.4732,9.8016,1,253,Lønstrup Camping
+57.4708,10.4652,1,30,Elling Plantage
+57.4673,9.7978,1,5,Egelunds Camping og Motel
+57.4672,10.1758,1,0,Sindal Camping
+57.4656,10.0028,1,4,Hjørring Camping
+57.4644,10.5298,1,4,Nordstrand - TopCamp
+57.4626,10.5370,0,249,Rønnerhavnen
+57.4583,10.5389,0,1,Palmestranden Parkering
+57.4572,9.8584,1,4,
+57.4464,10.4778,2,0,
+57.4433,9.7775,2,4,
+57.4375,10.2573,2,6,
+57.4281,9.8392,1,0,Hundelev Fælled
+57.4264,10.5270,0,113,Frederikshavn Marina Nord
+57.4241,10.5275,0,81,Frederikshavn Marina
+57.4212,9.7837,2,14,Kajholm
+57.4200,9.7612,1,197,Gl. Klitgaard Camping & Hytteby
+57.4091,9.7552,2,5,
+57.3897,10.1149,0,129,Vendelbo Vans Overnatningsplads
+57.3894,9.7743,0,249,Løkkensvej Bondegårdsferie
+57.3854,9.7247,1,253,Løkken Strand Camping
+57.3853,9.7383,1,245,Vestkystcamping
+57.3790,9.7393,1,253,Løkken Nord Familiecamping
+57.3648,10.4411,1,24,Granly Shelterpladsen
+57.3602,10.5120,1,125,Svalereden Camping & Hytteby
+57.3562,10.5145,1,125,Hedebo Strand Camping
+57.3436,9.7023,1,5,Løkken Klit Camping og Hytteby
+57.3319,10.5342,0,241,Sæby Havn Autocamperplads
+57.3303,10.5349,0,0,
+57.3208,9.6740,1,37,Grønhøj Strand Camping
+57.3196,11.1215,0,249,
+57.3177,11.1322,1,12,Læsø Camping Østerby
+57.3153,11.0497,2,6,
+57.2950,10.9235,0,209,Vesterø Havn
+57.2942,10.2025,2,0,
+57.2902,10.9807,2,6,
+57.2847,10.9372,1,4,Læsø Camping & Hytteby
+57.2807,11.0082,2,6,
+57.2781,9.6623,1,5,Jambo Vesterhav Camping
+57.2761,10.5391,2,6,Professorerns plantage
+57.2748,10.1974,1,30,Geotopen
+57.2744,9.9518,0,130,Autocamperplads i Brønderslev
+57.2606,9.6470,1,1,Skovbrynet
+57.2560,9.5811,0,2,Blokhus Strand
+57.2521,10.9017,2,4,
+57.2493,9.5996,1,5,Blokhus By Camping
+57.2475,10.2836,0,209,Flauenskjold Auto Camping
+57.2409,9.6004,2,28,
+57.2325,9.5737,2,6,
+57.2238,10.2526,1,8,
+57.2221,9.5858,1,5,Blokhus Natur Camping
+57.2161,10.0489,0,193,Ny Vestermark bondegårdscamping
+57.2070,9.9330,1,0,
+57.2038,10.4935,0,229,Voerså Fiskerleje
+57.2008,9.5157,1,5,Rødhuskllit Camping
+57.1887,10.1080,2,28,Oasen
+57.1797,9.5232,1,4,Ajs Holes Plads
+57.1708,9.4588,1,13,Tranum Klit Camping
+57.1647,9.7623,2,0,
+57.1486,9.3197,1,253,Svinkløv Camping
+57.1468,9.0339,2,6,
+57.1456,9.6873,2,26,Birkelse Shelterplads
+57.1447,10.4043,1,1,Asaa Camping og Hytteby
+57.1442,10.4265,0,65,
+57.1365,9.3279,2,4,Svinkløv
+57.1355,9.4639,1,5,DCU Camping Skovly
+57.1343,9.1743,1,253,First Camp Klim Strand
+57.1295,9.7365,2,16,Skeelslund
+57.1294,10.0309,1,8,
+57.1292,9.0251,2,6,
+57.1266,9.0372,2,4,
+57.1246,9.0052,1,0,Bulbjerg Camping
+57.1185,8.6371,2,6,
+57.1118,9.8833,1,0,
+57.1109,8.6694,1,5,Hanstholm Camping
+57.1096,9.0997,1,5,Jammerbugt Camping
+57.0993,9.0770,0,193,Vuust Camperplads
+57.0967,8.7408,2,2,Vigsø Bugt
+57.0917,10.3848,1,5,Mini Camping Nature Ferie
+57.0912,8.7411,2,6,Krægpøt
+57.0894,8.6717,1,125,THY Mini-Camping & Stellplads
+57.0820,9.9738,2,2,Bouet Kystvejen
+57.0800,8.6265,1,6,
+57.0778,8.9879,2,6,Tømmerby 100 Skoven
+57.0739,9.6559,2,26,Gjøl Bjerg Shelterplads
+57.0725,10.3688,1,5,Glamping Skovgaardsminde
+57.0706,9.8724,2,2,Lindholm Fjordpark
+57.0699,10.2570,2,0,Ulvegraven
+57.0644,10.0341,1,26,Hesteskoen
+57.0623,9.7024,0,113,Gjøl Havn
+57.0619,9.8724,2,30,Egholm Shelterplads
+57.0567,9.9040,0,193,
+57.0561,10.3762,0,193,Hou Lystbådehavn
+57.0559,9.8856,1,125,Strandparken Camping
+57.0554,9.2392,2,4,Ørebro Shelters
+57.0547,9.8716,1,121,Aalborg Hytteø
+57.0533,9.8707,1,5,Aalborg Camping
+57.0450,9.5457,2,18,Tøtterne Shelterplads
+57.0448,9.4556,1,5,Attrup Camping
+57.0443,9.8345,2,2,Hasseris Skov - Nord
+57.0433,9.7400,2,22,Nørholm Landingsplads
+57.0392,10.3631,1,5,Hals Strand Camping
+57.0389,8.8962,2,6,Mikkels Hus
+57.0383,9.4565,0,113,Attrup Havn
+57.0342,8.4799,1,252,Nystrup Camping
+57.0302,9.4011,2,58,Haverslev Havn Shelterplads
+57.0299,8.4839,2,2,Trøjborg shelterplads
+57.0299,9.4005,0,225,Haverslev Havn
+57.0291,9.8344,2,0,Hasseris Skov - Syd
+57.0277,9.0200,1,5,Bygholm Campingplads
+57.0274,10.1492,2,30,Skiveren
+57.0257,10.1129,1,30,Nørkærsvej Storvorde
+57.0234,8.6011,2,4,Gå-Nu-Nat
+57.0222,8.6000,2,0,Nors Sø lejrplads
+57.0222,8.6082,2,2,
+57.0155,9.4898,0,2,Staun Havn
+57.0142,10.3528,2,6,Præstens Plantage Kajakplads
+57.0101,9.3797,2,18,Limfjordsplads Nørrekær Enge
+57.0066,8.9415,0,225,Amtoft Havnecamping
+57.0023,9.8080,2,6,Drastrup Skov
+56.9997,8.5679,2,2,
+56.9969,9.3029,1,26,Aggersund Broen, Shelterplads
+56.9915,10.3065,0,65,Hals Bådelaug
+56.9912,8.6210,2,0,Skovhuset
+56.9888,9.6363,0,193,Nibe Lystbådehavn
+56.9876,10.1062,2,0,
+56.9859,8.6449,2,0,
+56.9849,10.0145,2,2,
+56.9824,10.3049,0,113,Egense Sejlklub
+56.9808,10.2201,1,252,Frydenstrand Camping
+56.9807,10.2995,1,5,Egense Strand Camping
+56.9800,9.8839,1,6,
+56.9782,9.7741,2,20,Tostrup brovej shelterplads
+56.9749,8.9216,0,217,Feggesund Autocamperplads
+56.9728,9.6239,1,37,Nibe Camping
+56.9711,8.4770,1,2,Koren
+56.9671,9.2452,0,241,Løgstør Kanalhavn
+56.9651,10.0979,2,0,
+56.9649,8.4074,2,6,Tvorup Vest
+56.9631,9.6686,2,6,
+56.9628,9.2473,1,5,Løgstør Camping
+56.9548,8.3648,1,5,Vorupør Camping
+56.9539,9.4309,1,16,Himmerlands Fiskepark & Campingplads
+56.9517,8.7146,1,53,Thisted Camping og Hytteferie
+56.9512,8.6972,0,1,Autocamperplads
+56.9461,8.7573,2,16,Eshøj Shelterplads
+56.9455,8.9076,2,6,
+56.9411,8.8641,1,25,Skarregaard Shelterplads
+56.9323,10.2591,1,5,Dokkedal Camping
+56.9321,9.7447,2,0,
+56.9308,8.8718,1,5,Camping Slap Af
+56.9182,8.3620,1,1,Stenbjerg Camping
+56.9180,8.9222,0,217,Ejerslev Havn Autocamperplads
+56.9179,9.5750,1,30,Halkær Voldsted Shelterplads
+56.9171,8.3642,1,5,Krohavens Familiecamping
+56.9170,8.9211,2,125,Ejerslev Havn Teltplads
+56.9165,8.9207,1,253,Ejerslev Havn Shelterplads
+56.9052,8.3466,2,30,Stenbjerg Shelterplads
+56.9022,9.2767,2,0,
+56.9022,9.7510,1,4,
+56.8988,8.3970,2,1,Lærkely
+56.8976,9.8133,2,14,
+56.8955,9.8036,2,6,
+56.8947,9.2411,2,0,
+56.8910,9.1670,0,65,Rønbjerg Havn
+56.8896,8.7306,2,25,Gullerup Strand Shelterplads
+56.8884,9.0909,2,0,Livø Campingplads
+56.8870,10.2241,1,0,
+56.8846,8.8371,1,29,Sdr. Dråby Shelterplads
+56.8841,8.6384,0,113,Sundby Havn
+56.8841,8.6673,2,18,Klov Bakker Shelterplads
+56.8839,8.6387,1,26,Shelter ved Sundby Strandbad
+56.8839,9.2557,2,22,Vilsted Sø Shelterplads
+56.8838,9.8661,2,20,Klepholm Naturbase
+56.8830,9.6148,2,6,
+56.8824,8.6286,0,241,Vilsund Havn
+56.8811,8.6288,1,24,Søsport Vilsund Shelterplads
+56.8791,8.6237,1,5,Vildsund Camping
+56.8762,8.6297,2,2,Vildsund Shelters
+56.8673,9.2689,0,193,Skovsgård Autocamperplads
+56.8649,9.5944,1,12,Skivum Aktivitetsplads
+56.8625,9.4317,1,5,Himmerland Camping og Feriecenter
+56.8599,8.3635,1,30,Hvidbjerg Shelterplads
+56.8594,8.4213,2,18,Sønderhå Shelterplads
+56.8509,9.8616,2,6,
+56.8401,9.0015,2,6,Rødsten Shelterplads
+56.8398,9.2137,1,5,Troldebakken Camping
+56.8378,8.6508,2,29,Thorup Strand Shelterplads
+56.8349,8.9769,0,193,FUR Camping - CamperStop
+56.8342,8.9769,1,253,Fur Camping
+56.8329,9.4986,2,6,
+56.8302,9.8464,1,5,Safari Camping
+56.8244,8.2626,2,30,Lodbjerg Fyr Shelterplads
+56.8231,10.2712,1,4,Kattegat Strand Camping
+56.8207,8.3571,2,8,Morup Mølle Shelterplads
+56.8206,9.0664,2,30,Engelstør
+56.8195,9.8529,2,6,
+56.8189,9.8309,2,2,Urskoven
+56.8175,8.6709,1,5,Dragstrup Camping
+56.8161,9.5064,1,5,Aars Camping
+56.8159,9.8544,2,14,Klodholm - Primitiv Teltplads
+56.8137,9.1798,2,5,Slægtsgården
+56.8134,10.1310,2,0,
+56.8129,9.1831,1,5,Ertebølle Strand Camping
+56.8095,9.8838,2,14,Jamborettepladsen
+56.8038,10.2782,0,193,Øster Hurup Havn
+56.8028,9.8762,1,12,
+56.8025,9.8801,2,2,Flyverplads - Primitivteltplads
+56.8019,9.5238,0,2,Aars Autocamper P-plads
+56.7999,10.2698,1,5,Øster Hurup Camping
+56.7985,9.2071,1,5,Myrhøj Camping
+56.7978,8.8751,1,253,Morsø Camping & Hytter
+56.7965,8.9534,1,5,Nøreng Camping
+56.7929,8.8792,0,2,Ørodde
+56.7928,8.8635,0,249,Morsø Sejlklub & Marina Autocamperplads
+56.7909,8.6207,1,25,Tæbring Kirke Shelterplads
+56.7884,8.9534,2,6,
+56.7869,9.1034,1,24,Eskov Strandpark
+56.7818,8.2827,2,29,Tordenhuset
+56.7809,9.8638,1,5,
+56.7804,8.6653,0,49,Morsø Traktormuseum Autocamperplads
+56.7798,8.2619,1,253,Krik Vig Camping
+56.7798,8.8603,1,25,Refshammer Shelterplads
+56.7783,8.2623,0,0,Krik Vig Camping Quick Camp
+56.7755,10.1806,1,28,
+56.7746,9.7093,0,65,Stellplatz E45
+56.7724,8.2749,2,24,Kulhset shelterplads
+56.7654,8.8148,1,5,Jesperhus Camping & Holiday Center
+56.7640,10.2850,0,209,Hvirvelkærgaard Autocamperplads
+56.7633,8.8672,0,65,Glyngøre Havn Autocamperplads
+56.7631,9.1007,1,5,Salling Camping
+56.7600,9.2360,2,12,Grønnerup Strand Kajakplads
+56.7578,9.2455,1,4,Farsø Fjord Camping
+56.7570,9.7771,2,0,
+56.7530,10.2951,1,5,Als Camping
+56.7505,8.8344,1,5,Sallingsund Camping
+56.7486,10.2971,1,5,Als Camping
+56.7463,10.2711,0,97,Vingaarden OddeKystVineri
+56.7460,9.4719,2,12,Østrup Naturanlæg
+56.7424,8.8658,1,5,Glyngøre Camping
+56.7374,8.5051,2,13,Nees Sund Shelterplads
+56.7353,8.8505,2,2,Kybehuse Shelterplads
+56.7339,9.8158,0,113,Bregnedalsgaard
+56.7318,9.4652,2,4,Lerkenfeldt Å
+56.7213,10.1346,1,5,Hadsund Camping og Vandrehjem
+56.7195,8.6271,1,61,Thissinghus Havn Shelterplads
+56.7193,8.6282,0,64,Thissinghus Havn
+56.7190,11.5226,1,5,Anholt Camping
+56.7103,9.1732,0,49,Sundsøre Lystbådehavn
+56.7098,10.1044,0,225,Hadsund Lystbådehavn Autocamperplads
+56.7086,9.2117,1,4,Hvalpsund Familie Camping
+56.7080,8.2162,2,2,Shelterplads i bunker ved Thyborøn Kanal
+56.7031,8.9199,2,24,Harrevig Shelterplads
+56.6976,8.8829,2,22,Harrevig Kajaklejrplads
+56.6969,8.8693,2,0,Hjerk Ø-lejr
+56.6968,8.8818,2,22,Hjerk Bjerg Shelterplads
+56.6950,8.2062,1,5,Thyborøn Camping, Hotel & Hytteby
+56.6938,8.1974,1,26,Shelterplads i bunker ved Naturrum Thyborøn
+56.6917,9.4998,1,5,Aalestrup camping
+56.6844,10.0706,0,225,Kongsdal Havn Autocamperplads
+56.6833,10.0704,2,29,Kongsdal Baadelaug
+56.6819,8.7313,1,25,Sillerslev Havn
+56.6814,8.7314,0,81,Sillerslev Havn Autocamperplads
+56.6807,9.1219,2,2,Mogenstrup Strand Shelterplads
+56.6797,8.5406,2,18,Thyholm Shelter
+56.6779,8.7903,1,26,Nymølle Shelterplads
+56.6755,8.6459,2,17,Hestør Odde Shelterplads
+56.6708,9.9704,2,58,Stinesminde Havn Shelterplads
+56.6658,9.0949,2,6,Jenle Kajakovernatningsplads
+56.6547,9.9723,1,253,Mariager Camping
+56.6547,9.9763,0,0,
+56.6539,9.9846,0,81,Mariager Autocamperplads
+56.6533,8.6372,0,0,
+56.6523,9.8694,1,5,Bramslev Bakker Camping
+56.6511,8.6339,1,29,FDF Sejlcenter Limfjord
+56.6509,9.1490,2,30,Lundø, Jelse Odde, Kajaklejrplads Vest
+56.6498,9.1558,2,6,Lundø, Jelse Odde, Kajaklejrplads øst
+56.6456,9.0918,2,28,Grønning Øre Naturlejrplads
+56.6441,8.5797,1,133,Tambosund Camping
+56.6436,9.8108,0,113,
+56.6424,8.7614,2,26,Vadum Shelterplads
+56.6400,8.6058,2,25,Udgravningen
+56.6380,9.8059,0,49,Hobro Både- og Fiskerihavn
+56.6376,9.8355,2,22,Ørnedalsbugten
+56.6375,9.1483,1,5,Lundø Café & Strand Camping
+56.6352,9.7827,1,125,Gattenborg Camping
+56.6295,9.3135,2,14,Ulbjerg Klint
+56.6254,9.7728,0,2,Fyrkat Møllegaard parkering
+56.6252,8.1576,1,5,Camping Vesterhav
+56.6213,8.7262,1,5,Limfjords Camping
+56.6158,10.3139,2,18,Shelterplads ved Fjord-Centret i Udbyhøj
+56.6110,10.3039,0,65,Udbyhøj Lystbådehavn
+56.6101,9.2915,0,113,Virksund Lystbådehavn Autocamperplads
+56.6095,10.2932,1,253,Udbyhøj Camping
+56.6093,9.2920,2,8,
+56.6073,9.2873,1,5,Virksund Camping
+56.6061,10.3019,0,1,Udbyhøj Syd Lystbådehavn
+56.6057,10.3026,2,24,Shelters ved Lystbådehavnen Udbyhøj Syd
+56.6044,9.2426,0,129,Lund Forsamlingshus Autocamper P-plads
+56.6027,9.2861,2,0,Virksund Kursuscenter
+56.6015,8.7354,2,2,Lihme Sportsplads Shelter
+56.5982,9.0383,1,4,Skive Fjord Camping
+56.5975,8.2908,2,16,Gjellerodde Shelterplads
+56.5914,8.1687,2,2,Noret Shelterplads
+56.5909,8.5285,2,6,Odby Overnatningsplads
+56.5840,9.4413,2,12,
+56.5823,8.5495,0,113,Oddesund Nord Lystbådehavn
+56.5823,8.7124,2,24,Shelters ved Gyldendal Havn
+56.5814,8.7105,0,241,Gyldendal Havn Autocamperplads
+56.5784,9.0235,2,0,
+56.5762,9.0507,0,241,Skive Søsportshavn
+56.5759,9.3544,1,0,Kærby Bakke Shelterplads
+56.5731,9.7456,2,0,
+56.5690,8.4276,2,17,Høgsgård Strand Shelter
+56.5683,8.2922,1,5,Lemvig Camping
+56.5671,8.2939,0,49,Lemvig Camping Autocamperplads
+56.5668,8.7485,1,18,Hostrup Strand Shelterplads
+56.5657,8.7640,1,18,Shelters ved Hostrup Hovedgård
+56.5576,9.2166,0,0,
+56.5571,8.3849,0,245,Nr. Nissum Håndbryg Camplerplads
+56.5539,8.3094,0,113,Lemvig Havn Klimatorium
+56.5511,8.6159,0,209,Venø Havn
+56.5496,8.6294,1,5,Venø Klit Camping
+56.5490,8.5718,1,5,Humlum Fiskerleje og Camping
+56.5472,10.3682,2,20,
+56.5465,8.1774,1,28,Vandborg Fælled
+56.5422,8.5233,2,22,Jeppes Led Overnatningsplads
+56.5416,8.5035,0,81,Aa-Mølle Autocamperplads
+56.5413,8.5051,2,17,Aa-Mølle Shelterplads
+56.5409,8.5305,1,5,Toftum Bjerge Camping
+56.5400,8.1223,2,6,Ferring Strand shelterplads
+56.5354,10.2295,2,16,Shelters på Kanaløen
+56.5345,9.3312,1,253,Hjarbæk Fjord Camping
+56.5316,9.3199,0,241,Hjarbæk Havn
+56.5313,10.7090,0,209,Bønnerup Havn
+56.5300,10.7455,1,5,Albertinelund Camping
+56.5291,8.1252,1,245,Bovbjerg Camping
+56.5273,10.8143,1,5,Gjerrild Nordstrand Camping
+56.5242,10.2226,0,241,Mellerup Bådelaug
+56.5227,9.5940,1,253,Vammen Camping
+56.5225,8.9614,1,4,Skive Flyndersø Camping
+56.5211,10.2391,2,1,
+56.5195,10.2357,1,29,Fjordcentret
+56.5164,10.5919,1,5,Fjellerup Strands Camping
+56.5145,8.9831,2,18,Nørkærbro Shelterplads
+56.5136,9.8562,0,193,Lille Bjørn Camperplads
+56.5116,10.5918,1,5,Hestehaven Camping
+56.5104,8.1725,2,0,Dybe Shelterplads
+56.5101,10.5443,1,5,Dalgård Camping
+56.5085,8.8324,2,2,Skånsø Shelterplads
+56.5057,10.5989,1,28,Shelterplads Fjellerup Østergaard
+56.5030,8.5834,1,5,Bremdal Camping
+56.4969,8.5422,2,2,Resenborg Shelter
+56.4945,8.5898,0,245,Struer Havn
+56.4928,10.2398,2,16,Hollandsbjerg Shelterplads
+56.4877,8.5029,1,18,Hornet Shelterplads
+56.4869,8.2061,1,26,Ramme Shelterplads
+56.4847,8.3020,1,30,Shelterplads ved Staldhøjevej
+56.4830,10.2160,2,0,Shelterplads Albæk Landkanal
+56.4820,8.3560,2,6,Skibakken
+56.4818,8.7213,1,57,Handbjerg Marina Shelters
+56.4811,8.7174,0,241,Handbjerg Marina
+56.4802,8.3775,2,2,Klosterheden Fugletårn
+56.4795,8.8153,2,26,Vinderup Skov Shelterplads
+56.4786,9.8304,2,6,
+56.4711,10.2061,0,49,Uggelhuse Sejlklub
+56.4674,10.0768,2,0,Shelterpladsen Ved Fjordvej
+56.4674,10.0805,0,113,Dronningborg Bådelaug
+56.4669,8.3003,2,4,Stensbæk/Dolmosen Overnatningsplads
+56.4636,9.8422,2,4,Skovpladsen
+56.4626,10.0530,0,81,Randers Lystbådehavn
+56.4619,10.4885,2,4,
+56.4598,8.8703,2,4,
+56.4590,8.3383,1,22,Moselyst Shelterplads
+56.4589,8.8694,1,253,Hedelandets Camping
+56.4574,8.4068,2,6,
+56.4574,10.2332,2,6,
+56.4556,9.4072,0,2,Viborg Autocamperplads
+56.4542,10.9446,1,5,Fornæs Camping
+56.4495,9.9513,1,125,Randers City Camping
+56.4492,9.8317,2,25,Brostedet Shelterplads
+56.4488,10.3814,2,4,
+56.4487,9.9663,1,20,
+56.4486,9.9554,2,24,Fladbroskov Shelterplads Shelterpladsen ligger midt i Fladbr
+56.4484,9.8006,2,0,Lejrplads ved Nørreå
+56.4432,10.3467,2,4,
+56.4428,9.0027,1,24,Vridsted Shelterplads
+56.4384,8.1640,2,16,Høvsøre Shelterplads
+56.4377,9.5562,2,1,Vejrumbro Shelterplads
+56.4374,9.4212,1,5,Viborg Sø-Camping
+56.4276,9.4465,2,2,
+56.4156,10.5657,1,5,Djurs Hytteby og Camping
+56.4101,9.9165,2,29,Johannesberg Overnatningsplads
+56.4056,10.9238,0,241,Grenaa Marina
+56.4054,10.1198,2,0,
+56.4033,10.1127,2,0,
+56.4032,9.3915,1,5,Vedsølejren
+56.3939,9.3361,2,6,
+56.3935,9.5513,2,6,
+56.3933,9.7950,2,24,
+56.3908,9.3369,1,4,
+56.3899,8.3479,1,88,Møborg Shelterplads
+56.3893,9.6962,2,0,
+56.3883,10.9122,1,5,Grenaa Strand Camping
+56.3873,9.7634,1,5,Bamsebo Camping
+56.3872,8.9912,1,5,Haderup Camping
+56.3870,8.3683,1,18,Møborg Skov Shelterplads
+56.3870,9.7077,2,0,
+56.3866,9.9059,1,4,Langå Camping
+56.3836,9.7112,2,6,
+56.3798,8.9098,2,4,
+56.3779,9.6955,2,28,Lejrplads Kjællinghøl
+56.3770,8.1264,1,253,Thorsminde Camping
+56.3770,9.3573,2,6,
+56.3763,8.1235,0,209,Thorsminde Camping Autocamperplads
+56.3762,9.3398,2,6,
+56.3715,8.2019,2,16,Sandbæk Næs Shelterplads
+56.3672,10.5180,2,0,
+56.3671,8.2564,2,10,Skalstrup Skov Shelterplads
+56.3652,8.5098,1,28,Naur Kanoplads
+56.3642,9.9125,2,10,
+56.3640,8.2232,2,18,Harpøth Havn
+56.3591,8.4276,1,12,Bur Kanoplads
+56.3533,10.5158,1,0,FDF Naturbasen
+56.3524,8.6838,1,30,Tvis Å Kanoplads
+56.3511,8.2457,2,10,Damhus Å Havn
+56.3499,8.6442,1,197,Mejdal Camping
+56.3477,10.6293,1,5,MC Touring Camp
+56.3426,10.4740,2,0,
+56.3399,8.3495,1,30,Vemb Kanoplads
+56.3330,10.1126,2,2,
+56.3329,8.2698,2,2,Gørding Fugletårn
+56.3301,8.4848,1,4,
+56.3248,9.1155,1,5,Hessellund Søcamping
+56.3236,10.4528,0,65,Bannislund
+56.3230,8.8098,1,30,Yllebjerg Shelterplads
+56.3224,8.1253,1,5,Bjerghuse Camping
+56.3204,8.1490,1,253,Nissum Fjord Camping
+56.3183,9.3030,2,10,Alheden Skov, Stendal Plantage
+56.3182,10.8066,2,0,
+56.3137,9.5866,1,30,Ans Søbred Shelterplads
+56.3132,8.2049,2,2,Nørhede Shelter
+56.3107,8.2954,1,26,Kytterup Havn Shelterplads
+56.3100,8.8589,2,12,Hodsager Kanoplads
+56.3092,10.5255,1,6,
+56.3067,9.7934,2,0,
+56.3050,8.4990,2,6,Ormstrup lejrplads
+56.2974,10.4996,2,0,
+56.2968,9.6701,1,29,Kongensbro Teltplads
+56.2957,8.2794,2,10,Kloster Havn Shelterplads
+56.2942,10.4040,1,5,Kaløvig Camping
+56.2904,8.5685,2,4,
+56.2837,9.3379,2,4,
+56.2831,9.9037,0,1,Pøt Mølle
+56.2829,8.8481,2,6,
+56.2819,8.1710,2,18,Husby Shelterplads
+56.2809,9.6665,1,5,Søhøjlandets Familiecamping
+56.2803,10.4669,2,6,
+56.2773,10.4950,0,241,Nappedam Bådehavn
+56.2758,9.7444,2,24,Skorup, Gjernbanen
+56.2755,9.4463,2,0,Kernen Shelterplads
+56.2734,10.8216,1,0,Rugaard Camping
+56.2700,10.7515,2,0,Hyllested Bjerge
+56.2656,9.2513,2,4,
+56.2655,8.3138,1,26,Ulfborg Shelterplads
+56.2617,10.0665,2,0,
+56.2604,10.6355,2,2,
+56.2603,9.5395,2,16,Shelterplads ved Kjellerupbanestien
+56.2599,10.6336,2,2,Ørnbjerg Mølle shelterplads
+56.2594,10.6294,2,6,
+56.2584,8.1447,1,5,Vedersø Strand Camping
+56.2582,9.4882,2,126,Hinge Søbad Shelterplads
+56.2531,10.6008,1,5,Krakær Camping
+56.2527,9.7135,0,1,
+56.2515,8.7345,1,25,
+56.2468,8.8781,1,28,Nybro Kanoplads
+56.2462,8.4908,2,4,
+56.2461,10.3391,0,241,Kaløvig Bådelaug
+56.2459,8.3887,1,26,Lystbæk Lejrplads
+56.2434,9.2999,2,0,Shelterplads - Grathe Hede
+56.2421,10.5603,2,8,Basballe Shelterplads
+56.2353,8.6197,2,6,Præstbjerg shelter
+56.2339,8.3077,1,5,Rejkjær camping
+56.2311,8.9247,2,6,
+56.2273,10.1653,1,253,First Camp Aarhus - Jylland
+56.2232,8.4256,2,6,Primitiv Lejrplads Lyngbakken
+56.2220,10.7382,1,5,Dråby Strand Camping
+56.2200,10.5192,1,1,Bjørnen i Bjergene
+56.2197,9.3266,1,30,Christianshøj Shelterplads
+56.2179,9.7138,2,0,
+56.2173,9.6711,1,30,Sminge Kanoteltplads
+56.2160,9.6668,2,24,Sminge Sø Shelterplads
+56.2150,10.6887,1,253,Mols Camping
+56.2143,10.5030,2,22,
+56.2116,10.6770,1,125,Ebeltoft Strand Camping
+56.2110,10.2881,0,241,Egå Marina
+56.2088,9.6849,2,0,Hampenknold
+56.2079,9.0243,1,197,Søgaardens Sunds Søcamp
+56.2043,8.2516,1,5,Thorager Camping
+56.2038,10.4721,0,113,Knebelvig
+56.2033,8.8693,0,113,Sinding Autocamperplads
+56.2020,10.2016,2,0,
+56.2016,10.6774,0,2,Ebeltoft museum
+56.2016,10.7307,2,26,Boeslum Strand
+56.1916,8.8543,2,0,Ansbjerg Kanoplads
+56.1898,10.6696,0,97,Ebeltoft Skudehavn
+56.1877,9.3767,2,0,
+56.1876,9.3539,1,125,Bøllingsø Camping
+56.1841,10.1615,2,2,
+56.1812,10.3751,0,241,Skødshoved Bro Jollehavn
+56.1789,9.6558,1,5,Resenbro Camping Jyllandsringen
+56.1786,8.9462,2,0,
+56.1783,8.9577,2,4,
+56.1781,9.3443,2,14,Bølling Sø, Dværgebakke
+56.1763,9.0570,2,0,
+56.1752,10.5349,1,252,Sølystgård Camping
+56.1749,9.4065,1,30,Skeldalen
+56.1736,10.6430,2,26,Ahl Hage Shelterplads
+56.1729,8.2405,1,30,Alrum Strand Teltplads
+56.1707,9.5752,1,69,Silkeborg Sø Camping
+56.1698,10.0968,2,0,Lundagergård
+56.1685,10.7298,1,109,Blushøj Camping
+56.1680,10.7241,1,125,Elsegårde Camping
+56.1675,8.5173,1,93,Fandens Slot
+56.1666,8.3901,2,6,
+56.1634,10.2209,0,2,Autocamper Aarhus Ø
+56.1587,8.9617,0,2,Holing Center
+56.1576,9.5917,1,4,Korsdalshuspladsen
+56.1567,9.5631,1,5,Ly Outdoor Camp
+56.1544,10.5415,2,6,Dragsmur - Helgenæs
+56.1501,9.3968,1,253,Hesselhus Camping
+56.1455,9.5866,2,28,De Små Fisk Telt- og Shelterplads
+56.1430,8.1766,1,26,Røjklit Havn Shelterplads
+56.1409,9.9527,0,0,Bakkegarden
+56.1403,8.2962,1,5,Familiepark West
+56.1403,9.6218,1,5,Sejs Bakker Camping
+56.1396,10.2203,0,241,Marselisborg Havn
+56.1395,8.5126,2,4,
+56.1378,8.9654,0,2,Markedspladsen Herning Autocamperplads
+56.1359,8.3731,2,18,Lyngsmose Shelterplads
+56.1358,9.5889,2,0,
+56.1357,9.6904,1,5,Askehøj Camping
+56.1287,12.3083,0,1,Gilleleje Havn
+56.1283,10.0207,2,6,
+56.1275,9.6229,2,6,Vestre Gåsekær
+56.1270,8.9763,0,0,Den nordlige rasteplads på Gl. Vejlevej Herning
+56.1257,9.7106,1,53,Terrassen Camping
+56.1255,9.5103,2,4,Jenskærpladsen
+56.1248,9.6378,1,253,Skyttehusets Outdoor Camp
+56.1245,9.4238,1,6,
+56.1243,10.5580,2,20,Esby naturlejrplads
+56.1175,8.7189,2,6,Sidenius Plantage Teltplads
+56.1171,12.3548,2,0,
+56.1170,8.2651,2,2,Følling Bæk - Shelterplads
+56.1166,8.9592,0,1,
+56.1144,8.3192,2,6,No Teltplads
+56.1139,8.6933,2,4,Primitiv Lejrplads ved den Gamle Mergelgrav
+56.1133,9.6413,1,9,Shelterpladsen i Vildmarken
+56.1118,10.5215,2,6,Naldhøj
+56.1112,8.1194,1,5,Søndervig Camping
+56.1109,9.6495,2,4,Knøsen Primitiv teltplads
+56.1101,10.2316,1,245,Blommehaven
+56.1091,9.6920,2,4,Julsø Shelter- og Teltplads
+56.1079,9.6175,2,0,Høgdal Shelterplads
+56.1065,9.7224,2,20,Alling Vest Kanolejrplads
+56.1056,12.3412,1,5,Gilleleje Camping
+56.1039,10.5218,2,14,Slettervang Shelterplads
+56.1033,9.7457,1,5,Birkhede Camping
+56.1020,9.4112,2,4,Småskolen Christianshede
+56.0991,9.5520,2,0,
+56.0991,12.2187,1,5,Smidstrup Camping
+56.0983,10.5103,2,22,Sletterhage Shelter
+56.0980,12.3953,1,5,Dronningmølle Strandcamping
+56.0959,10.5133,0,18,Slettehage Fyr P-plads
+56.0951,9.7479,1,29,Skimminghøj
+56.0933,8.2316,2,18,Shelterplads ved Von Å
+56.0900,9.3892,2,6,
+56.0899,12.4879,2,20,Hornbæk Plantage Shelterplads
+56.0891,12.1482,1,5,Rågeleje Camping
+56.0888,8.3168,1,5,Ringkøbing Camping
+56.0879,8.7084,1,30,Vorgod Primitiv Teltplads
+56.0875,9.9384,2,5,
+56.0862,8.2409,0,249,Ringkøbing Havn
+56.0842,12.4727,1,5,Camping Provianten
+56.0815,12.5113,1,5,Nordsjællands Feriepark og Camping
+56.0756,9.7656,1,253,Holmens Camping
+56.0730,12.1375,1,5,Vejby Strand Camping
+56.0679,12.5302,1,4,Edens Have
+56.0678,8.3168,1,29,Vestjyllands Højskole Forundringens Have - Shelterplads
+56.0665,12.3718,2,4,Primitiv overnatning
+56.0649,8.5924,1,5,Herborg Søcamping
+56.0638,9.2287,2,6,
+56.0623,9.6964,2,4,Kallehave
+56.0604,8.8524,2,4,Momhøje
+56.0578,9.6987,1,61,Gammel Rye Teltplads
+56.0560,12.0594,0,18,Tisvildeleje Strand
+56.0553,8.5080,1,26,Finderup Naturpark
+56.0538,8.1250,1,22,Nr. Lyngvig Havn - Shelterplads
+56.0530,10.2659,2,18,Mariendal Strand Hængekøjeplads
+56.0513,9.4504,1,0,
+56.0507,9.9668,2,0,
+56.0495,9.7214,2,4,Mariedal
+56.0483,8.3203,1,10,Camp Åvang
+56.0482,12.2110,2,6,
+56.0434,12.6049,1,53,Helsingør Camping
+56.0427,8.1094,1,181,Lyngvig Strand
+56.0426,12.4107,1,5,Plejelt Camping
+56.0415,10.2666,1,253,Ajstrup Strand Camping
+56.0410,12.6156,0,193,Helsingør Nordhavn
+56.0403,9.6929,1,30,Klostermølle Teltplads
+56.0402,8.3106,2,18,Velling ved Venner Å - Shelterplads
+56.0400,9.5374,2,6,Hundsø plads
+56.0394,12.3193,2,6,
+56.0383,9.5118,1,53,Velling Koller Camping
+56.0313,9.5039,1,5,
+56.0292,12.4728,2,1,Pigernes Vadested
+56.0286,12.2587,2,6,
+56.0264,9.1026,2,6,
+56.0261,12.4888,2,4,Lille Ø's Krog
+56.0246,9.9030,1,30,Junges Plantage Shelterplads og Shelterhytter
+56.0230,12.0566,2,12,Tisvilde Hegn, Plads nær Asserbo slotsruin - fri teltning
+56.0229,9.5072,1,197,Bryrup Camping & Resort
+56.0228,10.2645,0,241,Norsminde Lystbådehavn
+56.0202,12.3100,2,4,Bolandshus
+56.0201,12.3683,2,2,Tumlinge Vang Nord teltplads
+56.0194,9.8907,1,5,Skanderborg Sø Camping
+56.0187,8.5044,2,6,Hanning Teltplads
+56.0175,8.6375,1,26,Ejstrup Søerne - Shelterplads
+56.0172,8.4219,2,2,Dejbjerg Teltplads
+56.0166,9.8622,2,18,Shelter ved Tåning Å
+56.0165,9.3891,2,6,
+56.0153,9.3657,1,5,Hampen Camping
+56.0144,9.4366,2,6,
+56.0138,10.2670,1,5,NFJ Naturist- Familiecamping / FKK Camping
+56.0127,9.6978,2,29,Voervadsbro Teltplads
+56.0065,12.2928,2,2,
+56.0059,8.4694,1,26,Bundsbæk Naturpark - Shelterplads
+56.0053,12.3483,2,6,
+56.0051,12.3613,2,6,Søskoven, Graverhus
+56.0038,8.1143,0,1,Hvide Sande Nordstrand
+56.0034,12.5730,2,6,Overnatningspladsen i Egebæks Vang
+56.0029,9.1778,2,6,
+56.0026,8.9680,2,24,Arnborg Hjemstavnshus
+56.0016,8.1286,0,49,Hvide Sande Havn
+56.0010,8.1361,0,25,Hvide Sande Beddingsvej
+56.0001,12.4724,2,0,Gydehusplads
+56.0001,12.5173,1,5,Nyrup Camping
+55.9991,11.9661,1,5,Liseleje camping
+55.9976,8.1323,1,30,Hvide Sande ved Mamrelund - Shelterplads
+55.9975,8.1216,0,185,Tungevej Hvide Sande
+55.9960,12.2845,2,0,Bakkehus
+55.9954,8.9628,1,24,Arnborg Hedegaard
+55.9910,9.3659,1,205,Gyvelborg Naturcamping
+55.9868,8.1337,1,5,Hvide Sande Camping
+55.9861,12.2650,2,0,Ornedvej
+55.9851,11.9483,1,28,
+55.9815,12.0988,2,0,
+55.9805,10.2481,1,5,Saksild Strand Camping
+55.9792,9.5974,1,10,Brædstruppladsen
+55.9760,12.2960,2,0,Bomvej
+55.9756,8.8980,1,30,Skarrild Shelterplads
+55.9750,8.8988,0,18,Skarrild Kanoplads
+55.9748,10.5630,1,5,Klitgård Camping
+55.9744,9.0704,2,30,Sandfeld Rast
+55.9729,11.8984,2,0,Ullerup Skov Shelterplads
+55.9726,9.6237,2,2,Brædstrup Primitiv Teltplads
+55.9722,12.2951,2,4,
+55.9720,12.0129,1,5,Frederiksværk Camping og Vandrehjem
+55.9719,8.5421,2,10,Damslund
+55.9718,12.2900,2,0,Helledes Bakke Teltplads
+55.9714,11.3696,0,161,Odden Havn Autocamperplads
+55.9708,12.3595,2,0,Gribskov, Nødebo Holt - fri teltning
+55.9706,8.8759,2,4,
+55.9706,11.3718,2,0,Odden Havn Shelters
+55.9704,12.2911,2,0,Helledes Bakke Lejrplads
+55.9694,11.9530,0,2,Kirsten Culmsee
+55.9687,11.3504,0,113,Kastanielys
+55.9682,12.4566,1,253,Fredensborg Camping
+55.9680,11.8794,2,6,
+55.9677,8.5695,2,4,Teltpladser ved Agner Andersen
+55.9674,11.9992,0,113,Frederiksværk Lystbådehavn
+55.9671,11.8445,0,33,Hundested Havn Nordmolen
+55.9670,12.2545,1,5,Bendstrup Camping
+55.9668,11.8719,2,0,Bålplads Vindås Mose
+55.9667,10.5263,2,6,Vestballe shelterplads
+55.9665,11.9075,1,13,Rosenholm Camping
+55.9656,9.0920,1,5,Brande Camping
+55.9646,9.6994,1,5,Vestbirk Camping
+55.9635,9.1023,2,0,Flø Rast
+55.9632,10.5687,1,5,Nordby Strand lejrplads
+55.9628,11.8429,0,241,Hundested Havn Ved Isefjorden
+55.9624,8.1409,1,253,Dancamps Holmsland
+55.9620,11.9544,1,4,Byaasgaard - Naturcamping & Mikrolandbrug
+55.9583,12.4295,2,0,Knurreborg Vang Lejrplads
+55.9581,11.9359,2,6,
+55.9569,12.4015,2,0,Gammel Grønholt Vang
+55.9563,10.4395,1,6,Spejderpladsen Tunø Nordstrand
+55.9555,9.6810,2,16,Bredvadmølle Kanorasteplads
+55.9553,8.3723,2,18,Stauning Havn - Shelterplads
+55.9551,8.3722,0,249,Stauning Havn
+55.9538,8.7236,2,0,Ahler Østergård - Shelterplads
+55.9517,10.4562,1,5,Tunø Teltplads og Campinghytter
+55.9516,8.6621,2,22,Borris Krog - Shelterplads
+55.9515,11.5353,2,6,
+55.9496,11.8556,1,5,Lynæs Camping
+55.9491,8.1491,1,124,Dancamps Nordsø
+55.9491,12.5288,2,6,Lave Skov - Kystnær overnatningsplads
+55.9458,11.8998,1,5,Sølager Strand Camping
+55.9444,9.2501,1,30,Hastrup Rast
+55.9442,11.8659,0,213,Lynæs Havn
+55.9418,12.5150,1,253,Nivå Camping
+55.9415,8.7868,2,10,Sdr. Felding Shelterplads ved Skjern Å
+55.9411,8.7855,1,5,Sønder Felding Camping
+55.9406,11.6846,1,5,Camping Rørvig Strand
+55.9385,12.5273,0,241,Nivå Havn
+55.9353,9.6520,1,5,Gudenåcamping Brædstrup
+55.9348,11.9105,2,0,
+55.9346,10.2567,1,197,Hygge Strand Camping
+55.9343,10.2571,0,193,Hygge Strand Camping & Autocamper
+55.9327,8.4948,1,53,Skjern Å Camping
+55.9317,10.2567,1,20,Hølken Strand Naturlejrplads
+55.9311,11.7508,2,6,Skydebanen Rørvig shelterplads
+55.9304,11.9093,1,45,Kulhuse Camping
+55.9285,12.0963,2,14,St Lyngby Skov
+55.9277,9.3630,2,20,Ballesbækgaard Naturlejrplads
+55.9276,9.8668,2,8,Tolstrup - Primitiv Teltplads
+55.9264,10.2549,1,53,Hou Strand Camping
+55.9242,12.2964,1,5,Hillerød Camping
+55.9215,9.7678,1,26,Bryrupbanestien, Lundum
+55.9194,8.4113,1,26,Skjern Å Pumpestation Nord - Shelterplads
+55.9147,12.3768,2,2,Odderdam teltplads
+55.9144,11.6706,0,241,Nykøbing Havn
+55.9144,12.1018,2,0,Strø Bjerge
+55.9137,9.3989,2,2,Koutrupgård Shelterplads
+55.9087,9.4036,2,10,Koutrupgård Shelterplads
+55.9016,9.6109,2,4,
+55.9015,12.3474,2,0,
+55.8979,9.4190,2,6,
+55.8926,8.5151,1,141,Birkelund Camping & Outdoor
+55.8923,8.3672,1,253,Skaven Strand Camping
+55.8923,10.5973,1,5,Sælvigbugtens Camping
+55.8895,9.3671,2,6,Kollemorten Krat Teltplads
+55.8872,11.1534,1,5,Sejerø Camping
+55.8835,10.0491,2,14,
+55.8832,9.5736,1,30,Åle Teltplads
+55.8808,8.1732,1,0,Camping Sea-side
+55.8790,12.3994,2,0,
+55.8787,10.0561,1,30,Skablund Skov Primitiv Teltplads
+55.8771,10.0091,1,30,Brigsted Primitiv Teltplads
+55.8743,9.4483,2,6,Jomfruhale shelterplads
+55.8713,9.8166,1,5,Bygholm Sø Camping
+55.8705,12.4556,2,2,Evighedsbakken
+55.8698,10.6537,1,253,Sildeballe 3 Autocamperplads
+55.8697,10.6534,0,245,Sildeballe 3 Autocamperplads
+55.8683,8.1839,1,5,Bjerregaard Camping
+55.8663,11.6998,2,8,
+55.8655,12.3531,2,6,
+55.8647,12.2007,2,6,
+55.8638,12.5238,2,6,
+55.8630,12.2065,2,0,
+55.8626,9.3650,1,5,Hærvejscenteret Kollemorten
+55.8597,9.9183,1,253,Horsens City Camping
+55.8575,9.8731,0,249,Horsens Marina Autocamperplads
+55.8562,12.0091,0,33,Kignæs Havn
+55.8556,12.3542,2,6,Mørkebakke lejrplads
+55.8536,9.4833,1,0,Tørring Teltplads
+55.8532,11.5645,1,5,Vig Camping
+55.8513,11.7135,2,6,
+55.8511,10.5785,2,1,Onsbjerg Shelterplads
+55.8505,9.2308,1,5,Give Camping
+55.8501,8.7592,1,10,Hoven Teltplads
+55.8494,12.3502,2,6,
+55.8493,11.5327,2,6,
+55.8487,8.2758,0,113,Bork Havn
+55.8487,8.7640,2,0,
+55.8480,8.2838,0,241,Bork Havn Camping
+55.8472,8.2777,0,241,Bork Havn Autocamperplads
+55.8469,8.2821,1,253,Bork Havn Camping
+55.8462,12.4784,2,6,
+55.8457,11.4901,1,1,Lillero
+55.8457,11.6709,2,0,
+55.8433,12.4638,2,6,
+55.8426,12.1924,2,0,Spejdergrunden
+55.8425,9.5019,0,1,Blåbærgårdens autocamperplads
+55.8418,12.0894,2,0,Grønlien. Fri teltning.
+55.8387,12.1926,2,6,
+55.8378,8.8885,1,5,Omme Å Camping
+55.8362,12.4674,2,6,
+55.8360,8.2660,2,26,Shelterplads ved Bork Vikingehavn
+55.8344,12.5735,2,6,
+55.8340,10.6391,1,5,Strandskovens Camping
+55.8336,12.4785,2,0,Løjesø
+55.8328,12.0922,2,0,Sillebro Ådal
+55.8327,9.3000,1,5,Riis Feriepark
+55.8325,12.3875,1,4,Stavnsbo-lejren
+55.8312,12.4360,2,6,
+55.8311,8.7413,2,4,
+55.8309,12.5039,2,6,
+55.8286,12.5684,2,6,
+55.8281,12.4979,2,0,
+55.8274,12.0623,0,193,Marbæk Lystbådehavn
+55.8274,12.5596,2,4,
+55.8272,11.4616,2,0,Veddinge shelterplads
+55.8267,8.2139,1,5,Tipperne Camping
+55.8265,10.0814,1,5,Hjarnø Camping
+55.8257,12.5639,2,6,
+55.8231,11.6664,1,5,Kongsøre Camping
+55.8226,9.7881,2,2,Oens Vandværksskov - Primitiv Teltplads
+55.8222,10.0700,1,30,Hjarnø Teltplads
+55.8219,12.5080,2,6,
+55.8210,12.2350,2,0,
+55.8206,12.5531,2,0,
+55.8200,12.2690,2,0,
+55.8191,9.3618,1,30,Knudshøje Naturlejrplads
+55.8190,12.5029,2,6,
+55.8186,12.3104,2,6,
+55.8161,12.3017,2,0,
+55.8156,11.7264,2,6,Isefjordspladsen
+55.8152,12.2497,2,6,
+55.8130,8.6136,1,5,Ølgod campingplads
+55.8127,8.1999,1,125,Nymindegab Familie Camping
+55.8118,11.7204,2,6,Kongsøre Skov, Grusgraven Nord
+55.8116,12.5740,2,0,
+55.8110,11.7196,2,6,Kongsøre Skov, Grusgraven Syd
+55.8109,10.0491,2,0,Shelterplads ved Tønballe Naturcenter
+55.8105,10.0605,2,6,Tønballe Skov Teltplads
+55.8089,12.2443,1,6,
+55.8084,11.8818,2,2,Kyndby Huse shelterplads
+55.8082,12.5398,2,6,
+55.8081,12.5300,1,5,DCU-Camping Nærum
+55.8080,10.5298,2,1,Dallebækken Shelter
+55.8077,12.4858,1,0,
+55.8076,8.6337,2,0,
+55.8075,8.4905,2,20,Lyne Gl Sportsplads Teltplads
+55.8064,12.2543,2,0,KFUM Spejderne Herlev
+55.8062,12.5841,2,6,
+55.8049,12.1705,2,0,
+55.8047,12.5238,2,6,
+55.8040,12.3780,2,12,Bådhus
+55.8035,12.5144,2,6,
+55.8032,12.2907,1,253,Hyldegårdens Camping
+55.8031,12.5455,2,6,
+55.8028,12.3204,2,6,
+55.8026,12.3755,2,6,Klavs Nar
+55.8016,11.6341,2,0,
+55.8003,10.5320,1,1,Campen Camping
+55.8003,12.3542,2,0,Ryget
+55.8001,12.3420,2,6,Lones minde
+55.8001,12.3466,2,0,Præsteskov
+55.7998,12.3587,2,6,Tårnet
+55.7996,8.9225,2,0,
+55.7981,8.2099,2,30,Nyminde - Skydebanehuset
+55.7977,12.3950,2,6,Fandens Mose
+55.7973,12.3118,2,6,Favrbjerg
+55.7966,10.5505,1,5,Camping & Feriecenter Samsø
+55.7964,12.3978,2,6,Dybendal
+55.7956,10.5289,0,113,Kolby Kås Havn Autocamperplads
+55.7914,12.4019,2,6,Under Broen. Fri teltning.
+55.7900,9.7113,2,14,Sebberup Skov - Primitiv overnatning
+55.7897,11.4817,0,1,Anne-Marie Kyhl Sørensen
+55.7890,12.4035,2,6,Von Langen.
+55.7865,12.4053,2,6,Kollekollerenden
+55.7863,12.3893,2,6,
+55.7862,11.7941,1,5,Orø Camping og Hytteby
+55.7856,12.4060,2,0,Lille Kollekolle
+55.7852,9.4625,0,65,Kollerupgaard
+55.7850,12.4078,2,0,Åsevang
+55.7837,12.4104,2,6,
+55.7836,12.4130,2,6,Landgangsstedet Åsevang
+55.7835,12.5316,2,0,
+55.7827,11.9438,2,1,
+55.7804,9.2176,0,81,Bindesbølgård
+55.7804,12.4139,2,0,Ny Åsevang
+55.7761,11.3820,1,5,Sanddobbernes Camping
+55.7758,12.4380,2,6,
+55.7741,12.4317,2,6,
+55.7736,8.2417,1,117,Houstrup Camping
+55.7732,12.3032,2,6,
+55.7731,12.4073,2,6,
+55.7730,12.3376,2,6,
+55.7707,12.4151,2,6,
+55.7703,12.4318,2,6,
+55.7702,8.1979,2,6,Trædesten, Baronens Bjerg
+55.7698,9.2277,2,0,
+55.7683,12.3998,2,6,
+55.7679,12.4049,2,6,
+55.7671,12.3922,2,6,
+55.7669,8.2446,1,5,Farm Camping
+55.7649,8.2699,1,26,Trædestenen Nebel Bjerg Shelterplads
+55.7648,8.3025,1,85,Kløvergaardens
+55.7644,12.3824,2,6,
+55.7638,12.3877,2,6,
+55.7631,12.3777,2,6,
+55.7629,12.4101,2,6,
+55.7619,11.9726,2,6,Lejrplads Nordmandsskoven
+55.7602,12.3522,2,6,
+55.7589,10.2802,1,125,Endelave Camping
+55.7586,12.3732,2,6,Bålpladsen
+55.7578,12.3645,2,6,Jonstrup Vang
+55.7578,12.3822,2,6,
+55.7569,11.3670,1,5,Teglværksgårdens Camping
+55.7554,12.3656,2,6,Gederygsmose
+55.7549,12.3549,2,0,Fuglehavehuspladsen
+55.7548,12.3808,2,0,
+55.7543,12.3643,2,6,
+55.7541,11.3240,0,65,Havnsø Havn
+55.7540,11.8511,2,0,Shelter Hammer Bakke
+55.7533,9.4022,1,253,Jelling Familie Camping
+55.7526,11.8605,2,5,
+55.7505,10.2523,1,0,Endelavelejren
+55.7505,12.4358,2,0,Kildegårdens overnatningslejr
+55.7496,11.7695,2,6,Bognæs Skov, Tuse Næs
+55.7494,8.9179,1,5,Grindsted Aktiv Camping
+55.7482,11.6178,2,92,Hagested shelterplads
+55.7463,12.5866,1,253,Charlottenlund Fort Camping
+55.7455,12.5865,0,217,Charlottenlund fort
+55.7450,12.3342,2,0,
+55.7449,12.1474,2,0,Ørebjerg
+55.7447,10.9910,2,5,Strandhøjgård
+55.7436,12.0970,0,241,Jyllinge Lystbådehavn
+55.7434,11.3087,1,253,Vesterlyng Camping
+55.7416,10.8873,2,6,Røsnæs, Skanseskoven
+55.7392,10.8964,2,6,
+55.7386,8.1849,1,253,Henne Strand Resort
+55.7360,8.2071,1,5,Naturistforeningen Lyngboparken
+55.7351,9.4151,1,5,Fårup Sø Camping
+55.7349,11.7059,0,49,Hørby Lystbådehavn
+55.7331,8.2235,1,5,Henneby Camping
+55.7312,9.8880,2,2,Barrit Primitiv Teltplads
+55.7297,9.1369,1,5,Legoland Holiday Village
+55.7292,10.9831,1,20,Elverdam Camping
+55.7289,11.1138,1,5,Saltbæk Camping
+55.7252,11.4547,2,0,Primitiv teltplads
+55.7242,12.2887,2,0,Spejderpladsen, Råbroholm
+55.7232,11.7626,0,241,Holbæk Marina Autocamperplads
+55.7218,9.2653,2,22,Gødding Skov
+55.7211,12.1124,2,4,Salvadparken, Roskilde Fjord
+55.7206,9.0288,2,18,Gyttegård Shelterplads
+55.7193,9.3234,2,22,
+55.7186,9.9985,0,2,Juelsminde
+55.7182,12.5896,0,201,Svanemøllehavnen
+55.7171,11.7619,1,5,Holbæk Fjord Camping
+55.7163,11.9801,0,113,Gershøj Havn
+55.7154,8.3460,0,240,Autocamper-Outrup
+55.7149,9.5639,1,253,Vejle City Camping
+55.7144,10.0151,0,193,Juelsminde Havn
+55.7128,10.0159,1,4,Juelsminde Strand Camping
+55.7125,9.6675,1,30,Ulbækhus Teltplads
+55.7125,10.0146,0,129,Juelsminde Strand Camping
+55.7109,9.6832,1,25,Vejlefjordskolens Shelterplads
+55.7098,11.8456,1,5,Solbakken Naturistcamping
+55.7097,8.3827,0,65,Bækhuse fisk og ferie camping
+55.7096,12.2824,1,0,Tysmosen FriluftsCenter
+55.7091,8.7142,2,26,Naturrum Stemmeværkspladsen
+55.7080,9.7457,1,0,Belle Baghave
+55.7077,9.5510,0,241,Vejle Lystbådehavn
+55.7073,9.8431,1,253,Løgballe Camping
+55.7044,9.2708,2,6,
+55.7015,8.7487,0,193,Ansager Autocamperplads
+55.7010,9.4297,2,4,Kvak Mølle Teltplads
+55.6956,9.2482,2,4,
+55.6921,9.6097,1,30,Munkebjerg Teltplads
+55.6913,9.6641,1,26,Andkærvig Shelterplads
+55.6912,8.6869,0,0,Kristiansminde
+55.6898,12.3900,2,6,
+55.6897,9.7336,2,22,Grund Skov Shelter
+55.6895,9.2693,1,125,Randbøl Camping
+55.6869,11.8416,2,6,
+55.6868,12.3050,2,4,Shelter ved Tusculanum
+55.6849,9.8730,2,18,Stagsrode Skov Shelterplads
+55.6834,9.8664,2,6,Stagsrode Skov Teltplads
+55.6827,8.1838,1,30,Blochsgård, lejrplads
+55.6825,8.1803,2,22,Kærgård - Primitiv Teltplads
+55.6803,11.1583,2,4,
+55.6778,9.8118,1,4,Rosenvold Strand Camping
+55.6776,9.3832,1,16,Vingsted Shelterplads
+55.6768,11.9863,2,4,
+55.6756,9.8149,0,129,Rosenvold Strand Camping Udenfor
+55.6751,9.3880,2,4,Vingsted Sø Primitiv Teltplads
+55.6749,9.2196,2,2,Frederikshåb Plantage Teltplads
+55.6748,9.3468,1,30,Ravning Teltplads
+55.6745,9.8158,0,129,Rosenvold Strand Camping Parkering
+55.6741,9.6889,0,65,Brejning Havn
+55.6737,9.1971,1,30,Klithus Shelter
+55.6737,12.0823,1,253,Roskilde Camping
+55.6731,9.6915,1,26,Brejning Strand Shelterplads
+55.6721,12.4314,1,253,DCU-Copenhagen Camp "Absalon"
+55.6718,12.4336,0,25,DCU-Copenhagen Camp "Absalon"
+55.6690,12.0403,2,2,Kong Roar Shelterplads, Boserup Skov
+55.6675,8.1462,1,5,Børsmose Strand Camping
+55.6667,12.1185,2,6,Himmelev Skov, Fanen. Fri teltning.
+55.6661,8.6872,2,0,
+55.6650,9.7130,2,22,Vongkær Enge Shelterplads
+55.6631,9.2811,2,4,Birkelund Shelterplads
+55.6607,11.7644,1,4,First Camp Tempelkrogen - Holbæk
+55.6601,9.1881,2,10,Kirstinelyst, Primitiv teltplads
+55.6596,8.7323,2,0,
+55.6595,9.7287,1,53,Hagen Strand
+55.6588,8.5774,2,0,Trædestenen v. Sig Kapelbanke
+55.6586,9.1849,1,8,Kirstinelyst Shelter 4 & 5
+55.6585,9.1839,1,8,Kirstinelyst Shelter 2 & 3
+55.6583,9.1838,1,8,Kirstinelyst Shelter #1
+55.6581,9.7262,1,5,Mørkholt Strand Camping
+55.6581,12.5507,0,241,Urban Camp Copenhagen
+55.6570,9.2614,1,9,Bindeballe Station - teltplads
+55.6565,9.2601,1,5,
+55.6549,12.5397,0,249,Camperparking.dk
+55.6542,9.7051,2,2,Gårslev Skov - Primitiv Teltplads
+55.6519,11.9204,1,5,Borrevejle Camping
+55.6508,11.8633,2,0,
+55.6502,8.5711,1,30,Teltplads ved Karlsgårdeværket
+55.6498,8.6089,1,30,Overnatningspladsen ved Karlsgårde Sø
+55.6495,8.8049,2,6,
+55.6477,8.4501,1,4,MC overnatning
+55.6419,12.6494,0,241,Kastrup Lystbådehavn
+55.6410,8.2792,1,4,CampWest
+55.6385,8.8740,2,6,
+55.6360,11.8572,2,0,
+55.6323,8.2439,2,6,Trædesten Nøkkesø
+55.6307,12.2180,2,6,
+55.6258,9.0824,1,5,Vorbasse Camping
+55.6253,9.8339,1,252,Trelde Næs Camping
+55.6240,9.8422,2,4,
+55.6235,9.0941,1,0,Vorbasse Shelterby
+55.6218,11.4843,1,0,Dansk Caravan Klub
+55.6208,8.1507,2,1,
+55.6208,10.3001,1,5,Flyvesandet Camping
+55.6207,11.1195,1,5,Ugerløse Feriecenter, Motel og Camping
+55.6200,8.4114,1,28,Hyllerslev Shelterplads
+55.6189,8.1362,1,5,Vejers Familie Camping
+55.6185,8.1424,1,5,Stjerne Camping Vejers
+55.6172,8.1202,1,5,Vejers Strand Camping
+55.6166,12.5421,2,6,
+55.6164,9.8439,2,2,Trelde Næs – Syd
+55.6154,8.3703,2,22,Janderup Ladeplads
+55.6139,11.8116,2,0,
+55.6133,12.3960,0,193,Vallensbæk Havn
+55.6127,8.2793,2,4,
+55.6117,12.5171,2,6,
+55.6114,12.3721,1,5,Ishøj Strand Camping
+55.6100,8.9324,1,64,Holme Å Familie Camping
+55.6090,10.6241,1,253,Fyns Hoved Camping
+55.6088,12.3815,1,253,Tangloppen Camping
+55.6086,8.9268,2,6,
+55.6086,10.6036,2,4,Jøvet Shelterplads
+55.6082,9.6921,2,6,
+55.6061,11.4266,2,5,Åmose Naturcamp
+55.6060,9.2804,1,5,Egtved Camping
+55.6024,12.5320,2,6,
+55.5993,8.2893,1,30,Overnatningsplads ved Kjelst Plantage
+55.5970,12.3566,0,17,Mågen Greve Marina
+55.5969,11.6824,0,65,Minnislyst Quickstop
+55.5966,12.5503,2,4,
+55.5948,12.5530,2,4,Lejrpladsen ved Ottehøjevej
+55.5943,12.3428,1,5,Hundige Strand Familiecamping
+55.5935,12.3561,0,17,Hejren Greve
+55.5931,10.1935,2,13,Lindøgård Naturcamping
+55.5930,12.5657,2,6,
+55.5930,12.6782,0,1,Dragør Havn
+55.5922,11.4457,2,4,
+55.5895,12.6770,0,193,Dragør Lystbådehavn - Autocampere
+55.5889,9.5313,2,0,Håstrup, primitiv overnatning
+55.5887,10.4002,2,6,
+55.5869,12.5490,2,4,Lejrpladsen Ålen
+55.5867,8.5408,2,0,
+55.5866,12.2263,2,6,
+55.5842,12.0049,0,77,
+55.5832,11.6512,2,0,Ugerløse shelters
+55.5828,9.1496,1,2,Shelter- & teltplads Bække
+55.5827,12.5525,2,6,Katedralen i Pinseskoven
+55.5819,11.3835,1,5,Lykkebjerg bondegårdscamping
+55.5809,12.6289,1,5,Copenhagen Camping
+55.5784,12.5583,2,6,Lejrpladsen Viben
+55.5784,12.5857,2,6,
+55.5781,11.1549,1,5,Urhøj Camping
+55.5767,12.5564,2,4,Lejrpladsen Ved Hejresøen
+55.5763,8.3224,1,30,Kravnsø Shelterplads
+55.5757,9.7376,2,0,
+55.5757,12.5649,2,6,
+55.5748,11.2517,2,1,Fugledegård
+55.5717,8.3056,1,24,Myrthuegård Shelterplads
+55.5702,12.5655,2,6,Skydestedet, Kongelunden
+55.5688,10.0909,1,5,Kirkebakkens Camping
+55.5683,10.0777,0,241,Bogense autocamper parkering
+55.5680,9.0243,2,0,Teltplads i Lindknud Oplevelsespark
+55.5677,10.0854,1,5,Kyst Camping Bogense
+55.5677,12.5932,2,6,
+55.5666,9.1373,2,5,Bække Anlæg Shelterplads
+55.5665,12.5946,2,0,Lingsted Høj
+55.5664,8.1735,1,30,Oksby Klitplantage - Overnatningsplads
+55.5663,10.0807,0,97,Bogense Havn & Marina Sejlerkajen
+55.5640,10.0814,0,97,Bogense Havn og Marina, Marinavej
+55.5633,11.1625,1,253,Bjerge Sydstrand Camping
+55.5629,11.1669,1,5,Solholm Camping
+55.5620,10.4562,1,37,First Camp Hasmark Strand Camping
+55.5614,10.0863,1,125,First Camp Bogense City – Fyn
+55.5612,10.1033,0,1,Autocamper-Parkering ved Fredskoven
+55.5587,11.5704,1,5,Assentorp Camping
+55.5551,8.9918,2,5,
+55.5543,8.3236,1,12,Kravnsø Shelterplads
+55.5522,9.7296,0,65,Fredericia Marina
+55.5521,8.2188,2,4,Ho Overnatningsplads
+55.5501,8.7867,0,129,Boldinggaard Hønseri
+55.5471,8.2252,0,0,Kik ind
+55.5464,8.1396,1,5,Hvidbjerg Strand Feriepark
+55.5453,8.3416,1,0,Sjæl-Borg
+55.5381,9.7642,0,185,Strib Bådehavn
+55.5372,9.3966,2,2,Ferup Sø Shelterne
+55.5372,9.4487,1,5,DANCAMPS Kolding
+55.5355,11.4385,2,6,
+55.5327,8.2231,1,30,Ho Klitplantage - Overnatningsplads
+55.5319,9.2418,1,5,Camping Gesten
+55.5257,9.4132,2,0,
+55.5248,9.7063,2,30,Snoghøjgårdparkens Teltplads
+55.5248,11.1079,1,5,Reersø Camping
+55.5246,11.1044,2,0,
+55.5243,8.5904,0,65,Rasteplads Korskro
+55.5225,12.0539,1,133,Ørsted Ørredvand
+55.5223,8.7730,0,0,
+55.5205,9.8496,1,5,Vejlby Fed Strand Camping
+55.5201,9.3927,2,0,
+55.5190,9.5821,2,0,Lejrplads 5
+55.5184,9.5888,2,0,Lejrplads 17
+55.5181,9.5816,2,0,Lejrplads 8
+55.5181,9.5838,2,0,Lejrplads 9
+55.5181,9.5863,2,0,Lejrplads 14
+55.5180,9.5564,2,4,Teltplads ved stavkirken
+55.5177,9.5809,2,0,Lejrplads 7
+55.5176,9.5564,1,28,Shelters bag stavkirken
+55.5176,9.5840,2,0,Lejrplads 10
+55.5173,9.5883,2,0,Lejrplads 16
+55.5169,9.5878,2,0,Lejrplads 15
+55.5167,9.5820,2,0,Lejrplads 6
+55.5167,9.5868,2,0,Tømmerflådepladsen
+55.5167,9.7002,1,25,Shelterplads i Naturparken Hindsgavl Dyrehave
+55.5165,11.1174,0,209,Reersø Havn Autocamperplads
+55.5162,9.5798,2,0,Lejrplads 2
+55.5162,9.5850,2,0,Lejrplads 12
+55.5160,11.1540,2,24,Dalby shelterplads
+55.5159,9.5775,2,4,Teltplads ved Roverknuden
+55.5159,9.6811,1,5,noordwind camping galsklint
+55.5156,9.5801,2,0,Lejrplads 3
+55.5156,9.5841,2,0,Lejrplads 11
+55.5154,9.5778,2,0,Lejrplads 1
+55.5143,9.5800,2,0,Lejrplads 4
+55.5130,9.6277,0,80,
+55.5126,9.6996,1,1,Hindsgavl Camping
+55.5122,8.3870,1,49,Esbjerg Camping
+55.5122,10.1836,2,4,Lavvangs Teltplads
+55.5109,9.6399,2,1,Skærbæk Standparken
+55.5102,11.2713,2,0,
+55.5089,10.2973,0,18,Autocamperplads ved Glavendruplunden
+55.5085,9.9048,1,5,Båringskov Camping
+55.5078,10.7119,1,5,Camp Hverringe
+55.5057,9.8988,1,253,Skovlund Camping
+55.5052,9.7375,0,209,NyHavn 2
+55.5030,9.7380,0,2,Kvickly Middelfart
+55.4967,9.4130,2,2,Påby Enge Shelterplads
+55.4961,11.8566,1,252,Skovly Camping
+55.4950,9.6110,1,30,Stenderup Nørreskov Teltplads
+55.4944,9.7033,0,130,Fænø Odde Rasteplads
+55.4937,11.1748,0,241,Mullerup Havn
+55.4936,8.9542,2,0,
+55.4929,9.7307,0,193,Middelfart Marina
+55.4918,9.9726,2,4,
+55.4913,9.6610,2,6,Fænø Kalv Teltplads
+55.4902,11.7940,2,6,
+55.4895,10.1207,0,2,Labøllegaard Autocamperplads
+55.4879,9.5011,0,249,Kolding Lystbådehavn Autocamperplads
+55.4865,8.5305,2,0,Knudsens Plads
+55.4864,8.5315,2,0,
+55.4862,9.5236,2,62,Ræbæk Strand Teltplads
+55.4855,9.6493,2,4,Borgsted Banke
+55.4849,9.0521,2,0,
+55.4846,9.9148,0,0,One night stay
+55.4838,8.4120,0,50,Esbjerg Strand Lystbådehavn
+55.4819,9.6366,2,6,
+55.4814,9.2281,2,2,Andereden
+55.4794,10.4529,0,49,Klintebjerg Havn Autocamperplads
+55.4793,12.0530,2,28,Spanager Naturlejrplads
+55.4788,10.4701,2,6,
+55.4771,9.1184,0,65,
+55.4768,9.1201,0,193,Autocamper-parkering ved Sportscenter Danmark, Vejen
+55.4765,9.1193,1,0,Vejen Camping
+55.4762,9.9040,2,53,
+55.4720,12.1952,0,241,Køge Marina Autocamperplads
+55.4705,11.4089,1,0,Vestermose Natur- og Idrætsfriskoles shelterby
+55.4677,10.5698,0,0,
+55.4674,9.6815,1,237,Gammel Ålbo Camping
+55.4673,9.1815,2,4,Andst Å ved Vejen
+55.4652,10.6131,2,4,
+55.4646,10.6700,1,5,Kerteminde Camping
+55.4644,11.9450,1,0,Corona Camping
+55.4636,11.4852,2,0,Vedsø Vang Naturlejrplads
+55.4605,9.7784,1,117,Lillebælt Naturistcamping
+55.4576,10.5124,1,0,Dræby Shelterplads
+55.4576,10.5461,2,0,
+55.4555,9.1441,2,0,Skoleskoven shelterplads
+55.4551,11.2019,2,2,Bildsø Skov Shelter
+55.4551,11.2100,1,5,Bildsø Camping
+55.4534,10.6138,0,81,Rødkærgård Autocamperplads
+55.4525,10.6647,0,249,Autocamperplads Kerteminde Marina
+55.4498,11.8010,0,66,Autocamper P-plads Ringsted
+55.4473,11.5475,1,253,Sorø Sø Camping
+55.4463,9.1901,2,0,
+55.4444,9.6692,2,22,Stenderup Sønderskov, Shelterplads
+55.4440,12.1929,1,125,Køge & Vallø Camping
+55.4426,9.1542,2,6,Teltplads ved Hermansens Høj
+55.4419,9.0000,1,5,Foldingbro Camping
+55.4414,10.4277,2,0,Stige Ø Shelterplads
+55.4399,9.8225,1,253,Ronæs Strand Camping
+55.4382,10.3223,2,6,
+55.4373,8.3854,1,5,Tempo Camping
+55.4365,9.8263,2,2,Nr. Åby - Primitiv Teltplads
+55.4355,9.9260,2,6,
+55.4354,8.6417,1,253,Darum Camping
+55.4348,9.1090,2,30,Shelterplads ved Frihedsbroen
+55.4341,10.4337,1,0,Shelterplads Mindelunden
+55.4340,8.3929,0,1,Fanø Fiskesø
+55.4333,9.6425,1,26,Skibelund Shelterplads
+55.4330,9.6411,1,28,Skibelund Teltsplads
+55.4301,8.3913,1,5,Feldberg Familie Camping
+55.4299,9.3357,2,0,Hjarup - primitiv teltplads
+55.4289,11.3608,2,6,
+55.4269,10.5837,2,17,Kølstrup Shelterplads
+55.4265,8.3891,1,5,Rødgaard Camping
+55.4256,8.3931,1,5,Rindby Camping
+55.4240,9.4054,2,0,Fovslet Skov - primitiv teltplads
+55.4237,8.3833,1,133,Feldberg Strand Camping
+55.4225,10.4055,1,4,Naturoplevelsesplads Grunden
+55.4214,11.4533,1,5,Stenrøjlergårdens LandboCamping
+55.4206,9.1568,2,0,Bålhytte og shelter ved Skodborg Børnesø
+55.4202,9.5840,1,125,Stensager Strand Camping
+55.4166,9.2375,2,0,Basholt - primitiv teltplads
+55.4121,9.5914,1,5,Grønninghoved Strand Camping
+55.4118,9.2630,2,0,Bastrup - primitiv teltsplads
+55.4113,8.8771,2,20,Shelterplads Skelhøj
+55.4083,8.7550,1,5,Elins Have
+55.4076,10.7290,0,18,Dinestrup Strand
+55.4070,8.8839,1,5,Kongeaa Camping og Kano
+55.4020,10.5933,2,4,
+55.3986,12.2882,1,5,Nordstevns Camping
+55.3959,11.3819,2,6,Soldatens Lod
+55.3948,8.7125,1,30,Vilslev Shelterplads
+55.3947,11.3446,1,5,Slagelse Campingplads
+55.3942,8.4384,1,22,Annesdalbjerge shelterplads
+55.3901,12.2521,0,49,Vallø Golf
+55.3885,10.2476,1,5,Blommenslyst Camping
+55.3883,9.4375,2,0,Tapsøre Skov - Primitiv teltplads
+55.3881,11.6516,2,6,
+55.3879,11.6490,2,4,
+55.3870,9.6155,2,6,
+55.3865,10.3226,2,0,Lysningen
+55.3838,11.5351,2,6,
+55.3819,11.5297,2,6,
+55.3818,11.2016,2,2,Frølunde Fed Shelter
+55.3803,8.6484,2,22,Shelterplads ved Kongeåslusen
+55.3799,10.0467,0,2,Autocamperplads Meny Aarup
+55.3795,11.5534,2,6,Frederikskilde Teltplads
+55.3782,11.5691,2,6,
+55.3771,10.1721,0,97,Magtenbølle Autocamperplads
+55.3770,10.3737,1,1,Camp Kiwara
+55.3766,8.7298,0,89,Egon Kulmback
+55.3766,9.0859,2,2,
+55.3761,11.5376,2,4,Kongskilde overnatningsplads
+55.3755,9.9818,2,6,
+55.3732,9.9754,2,6,
+55.3704,10.3910,1,5,DCU Odense City Camp
+55.3701,10.2315,1,4,
+55.3684,10.1500,2,0,Spejdergrunden i Skalbjerg
+55.3671,9.6003,1,125,Hejlsminde Strand Camping
+55.3656,9.2092,0,193,Royal Oak Camperplads
+55.3655,10.4663,0,2,Tarup Campingcenter Stellplatz
+55.3600,8.4651,1,5,Sønderho Nycamping
+55.3594,11.1492,2,0,Højbjerg overnatningsplads
+55.3593,10.7886,1,253,Grønnehave Strand Camping
+55.3581,11.1626,2,0,Rødhøjlund Skov naturlejrplads
+55.3575,9.2099,1,5,Jels Sø Camping
+55.3558,9.6178,1,253,Anslet Camping
+55.3551,9.2112,0,128,Jels Kultur og Sportscenter Autocamperplads
+55.3551,9.5086,2,4,
+55.3543,11.3908,1,0,Sludstrup Lejrplads
+55.3538,11.6711,2,0,
+55.3535,12.2001,0,69,Dambækgaard
+55.3526,11.2659,2,4,Bakkely Skov lejrplads
+55.3525,12.1692,2,5,Lerskovens teltplads
+55.3513,9.9016,0,65,Arne Hansen i Nakke
+55.3507,11.5926,2,6,Hørhavegaard teltplads
+55.3491,8.4626,1,5,Camping Klitten
+55.3490,10.0822,0,2,Annemette og Lars Mogensen, Orte
+55.3481,11.5029,0,209,Camper parkering Panzermuseum East
+55.3474,11.5965,2,0,
+55.3470,10.1436,2,22,Brændholt Bjerg
+55.3469,11.1055,1,1,Storebælt Camping
+55.3432,8.8049,2,6,
+55.3431,8.7652,1,253,Ribe Camping
+55.3414,8.7648,0,193,Ribe Camping
+55.3406,8.7668,0,1,Ribe Camping Quick Stop
+55.3385,8.6785,0,145,Kammerslusen Autocamperplads
+55.3352,9.8905,1,248,Sandager Næs Camping
+55.3347,9.6334,1,5,Sandersvig Camping
+55.3343,10.5390,2,6,Primitiv lejrplads Davinde sø
+55.3335,10.5364,2,0,Shelterpladsen Davinde Sø
+55.3329,9.9137,2,4,Filshuse telt- og shelterplads
+55.3300,11.6528,2,0,Kanocamping
+55.3279,11.1978,2,0,Hulby Møllegård naturlejrplads
+55.3269,11.1322,0,145,Korsør Lystbådehavn Autocamperplads
+55.3261,11.1315,0,249,Korsør Lystbådehavn Autocampere
+55.3259,12.4487,1,12,Flagbanken
+55.3255,10.5277,2,2,Kunstshelterpladsen
+55.3250,8.8094,2,2,
+55.3246,8.7577,0,146,Ribe Centrum Syd
+55.3232,11.1852,1,253,Lystskov Camping
+55.3223,9.3016,0,0,Elmegård
+55.3220,10.1383,0,64,Danmarks Fugle Zoo
+55.3220,15.1901,2,5,Christiansø teltplads
+55.3219,10.5387,2,6,Nautilen
+55.3215,11.7252,2,0,
+55.3213,10.7468,2,0,Jagtenborg Skov Shelters
+55.3211,15.1892,2,0,
+55.3199,10.5174,0,2,AutoCamper Ibjerg
+55.3194,10.5410,2,0,Shelterpladsen Østersøen
+55.3162,8.7598,1,5,Storkesøen Naturcamping
+55.3159,11.9509,2,0,
+55.3152,9.1949,2,9,Stursbøl Kro - Primitiv Teltplads
+55.3122,9.4648,2,2,Krejsel Skov Shelter-site
+55.3117,9.9024,2,125,Aborg Mark - Telt og shelterplads
+55.3116,9.0954,2,4,
+55.3103,11.1702,2,0,Skovhyttens shelterplads
+55.3075,10.7866,0,209,Nyborg Marina
+55.3057,8.9988,1,1,Hygge Lake
+55.3052,10.8248,1,5,Nyborg Strandcamping
+55.3018,11.2685,2,4,Shelterplads Boeslunde
+55.2984,11.4086,1,10,Dalmose Lejrplads
+55.2983,9.8013,1,77,Baagø Camping
+55.2978,10.7751,2,4,Dyrehavehuse Naturcampingplads
+55.2967,9.0266,2,2,Kanorasteplads - Primitiv Teltplads
+55.2964,9.0602,0,65,Gram Slot Autocamperplads
+55.2963,9.0612,1,25,Shelters ved Gram Slot
+55.2936,10.7125,2,4,Sulkendrup Mølle
+55.2935,10.7122,0,81,Sulkendrup Mølle
+55.2917,8.6573,1,24,Digebørsteshelterne
+55.2899,8.9476,1,5,Enderupskov Camping
+55.2896,11.2667,1,5,Boeslunde Camping
+55.2891,14.7745,1,5,Sandvig Familie Camping
+55.2888,11.3782,2,0,Primitiv lejrplads uden vand
+55.2870,9.3422,1,30,Maugstrup - Primitive teltplads
+55.2857,9.0486,2,0,
+55.2856,11.6956,1,0,Nåby Kano og Camping
+55.2830,8.9492,2,20,Enderupskov Rasteplads
+55.2823,9.5552,0,225,Kolindsholm Autocamperplads
+55.2820,9.9881,0,65,Gamtofte Autocamperplace
+55.2815,14.7611,2,2,
+55.2814,11.4379,1,121,Møllegaardens Trætophytter
+55.2809,10.3326,2,4,
+55.2800,14.7609,2,30,Lejrplads Sjøljan
+55.2779,14.7673,2,6,Hammersholm
+55.2749,9.3213,2,2,Maugstrup Plantage - Shelterplads
+55.2743,8.5391,1,253,Mandø Camping
+55.2726,14.7644,2,6,Teltplads Møllebakken
+55.2723,9.4970,0,17,CamperParken
+55.2721,9.4993,0,1,Park2Night
+55.2718,10.4805,2,0,
+55.2714,14.7779,1,61,Lejrplads Egeløkke
+55.2710,14.7664,2,6,Møllesletterne primitive lejrplads
+55.2705,12.2201,1,5,Lægårdens Camping
+55.2691,9.8842,0,241,Assens Marina
+55.2683,10.4974,2,0,
+55.2683,11.4832,1,0,Hårslev shelterplads
+55.2658,8.9717,2,6,
+55.2652,9.8863,1,53,CityCamp Assens Strand
+55.2651,9.8868,0,129,CityCamp Assens Strand
+55.2633,11.7609,2,0,Shelter Øllebjerg
+55.2632,9.7055,1,24,Aarøsund Havn Shelterplads
+55.2631,14.8118,1,120,Sandkaas Familiecamping
+55.2627,9.7069,0,249,Aarøsund Autocamper Plads
+55.2611,9.7318,2,24,Aarø Havn Shelterplads
+55.2607,9.3648,1,30,Styding - Primitive teltplads
+55.2604,9.7531,1,253,Aarø Camping
+55.2604,14.7707,2,6,
+55.2601,11.6020,1,4,Hyllinge lejrplads
+55.2599,11.2473,0,0,Kobæk Strand Autocamper
+55.2597,11.3877,1,26,Ved Lungen shelterplads
+55.2587,10.1345,1,5,Hjemstavnsgårdens Camping
+55.2579,11.2838,1,61,Skælskør Solskinscamping
+55.2575,12.3947,2,0,Naturlejrplads Boesdal Kalkbrud
+55.2573,11.2826,0,193,Skælskør Nor Solskinscamping ABCD
+55.2555,14.7607,1,109,Lyngholt Familiecamping
+55.2553,11.6711,1,0,Fodby Shelterplads
+55.2544,12.3735,0,177,Rødvig Havn
+55.2540,9.1554,2,2,Midtgaard - Primitiv Teltplads
+55.2533,8.9869,2,0,Birkelund Shelterplads
+55.2532,14.7431,2,30,Finnedalen Teltplads
+55.2529,11.2899,0,17,Stellplads Skælskør Havn
+55.2505,12.3469,1,253,Feriebyens Camping
+55.2501,9.3129,1,5,Vojens Campingplads
+55.2493,9.7130,1,253,Gammelbro Camping
+55.2491,11.2490,1,0,Vasebro naturlejrplads
+55.2478,9.5000,0,249,Haderslev Sejl-Clubs Autocamper Plads
+55.2476,14.8364,0,209,Tejn Havn
+55.2452,9.4777,1,5,Haderslev Camping
+55.2422,14.7304,2,6,Ringebakkerne
+55.2421,12.2739,2,0,Lille Torøje
+55.2407,10.0657,1,29,
+55.2404,9.7117,2,6,Råde Strand Overnatningsplads
+55.2402,10.4724,1,253,Midtfyns Camping
+55.2401,9.0024,2,4,Gelstoft Shelter- og Teltplads
+55.2399,12.2421,1,5,Vemmetofte Strand Camping
+55.2397,12.3027,1,4,
+55.2394,14.8572,1,1,Tejn Camping
+55.2375,14.8734,2,6,Stammershalle
+55.2366,10.8094,1,5,Tårup Strand Camping
+55.2350,9.1252,2,2,Åbøl Shelterplads
+55.2320,9.3876,1,30,Christiansdal - Primitive Teltplads
+55.2314,8.6782,1,28,Rejsby Sluse
+55.2310,11.7528,0,194,Næstved Autocamperplads
+55.2300,9.4428,2,26,Bergs Plads - Shelterplads
+55.2295,9.1245,1,30,Aabøl - Primitiv Teltplads
+55.2279,8.9974,0,1,Udsigtens Autocamperplads
+55.2237,9.1512,2,4,Lunden - Primitiv Teltplads
+55.2228,12.1777,1,5,Faxe Ladeplads Camping
+55.2210,10.8059,1,5,Kongshøj Strand Camping
+55.2201,11.7460,2,4,
+55.2180,9.9763,1,253,Aa Strand Camping
+55.2174,11.1845,1,0,Buddhi Camp
+55.2170,8.8370,2,5,Kernen – Naturlejr- og legeplads
+55.2170,10.4366,1,5,MC-Camp Fyn
+55.2162,11.7387,0,65,Alpina Marine
+55.2153,11.2410,2,0,Ørnehoved Skov shelterplads
+55.2150,11.8276,2,0,
+55.2143,9.1581,1,25,Hjartbro Spejdercenter - Primitiv Teltplads
+55.2136,12.1587,0,113,Faxe Ladeplads Lystbådehavn
+55.2134,11.1960,1,5,Agersø Camping
+55.2104,11.1973,0,1,Agersø Lystbådehavn
+55.2098,14.9413,2,6,
+55.2093,11.1859,2,0,Agersø Naturcenter shelterplads
+55.2092,11.7140,2,0,
+55.2080,14.9773,1,125,Gudhjem Camping
+55.2068,10.8091,1,5,Revsøre Strandcamping
+55.2038,14.8577,2,6,
+55.2037,12.1461,2,0,Faxehus Efterskole
+55.2012,11.2737,2,2,Klintehusets Lejrplads
+55.2010,9.5416,2,10,Kelstrup - Primitive Teltplads
+55.2006,11.4968,1,5,Bisserup Camping
+55.1998,11.4929,0,113,Bisserup Havn
+55.1997,11.6664,1,5,De Hvide Svaner Camping
+55.1974,11.5288,2,4,Kristiansholm Plantage Lejrplads
+55.1971,9.0655,2,6,Toftlund Skov - Primitiv Teltplads
+55.1966,14.9864,1,5,Sannes Familiecamping
+55.1955,11.5351,2,0,
+55.1950,10.8061,1,5,Bøsøre Strand Feriepark
+55.1933,9.6147,1,24,Hejsager Strand Shelter
+55.1916,10.0801,2,6,
+55.1893,14.8839,2,6,Nordhus shelterplads
+55.1861,9.6553,1,253,Halk Strand Camping
+55.1852,14.9518,1,4,
+55.1840,12.1153,2,18,
+55.1823,10.2089,2,2,
+55.1822,14.8999,2,6,
+55.1804,10.2038,1,0,Gunnars Plads
+55.1797,10.0743,0,65,Løgismosestrand Camping udenfor bommen
+55.1786,14.7061,1,253,Hasle Camping
+55.1783,9.0773,0,193,Dahls autocamperplads i Toftlund
+55.1779,10.0737,1,5,Løgismosestrand Camping
+55.1771,11.6535,0,81,Karrebæksminde Inderhavn
+55.1762,14.8889,2,6,
+55.1761,12.1033,1,253,Feddet Strand Resort
+55.1760,8.9441,2,6,Hønning Plantage - Primitiv Teltplads
+55.1760,10.2126,0,2,Dronningepladsen
+55.1759,11.6536,0,2,
+55.1752,14.9000,2,6,
+55.1748,11.6525,1,125,Enø Camping
+55.1746,10.2431,2,4,
+55.1719,10.4879,0,1,Egeskov P-plads
+55.1719,11.9774,2,0,Naturbase Folkeskoven
+55.1719,11.9835,1,5,Camping Tappernøje Nr. 1
+55.1703,12.0946,2,0,
+55.1700,11.1605,1,5,Omø Campingplads
+55.1687,11.1565,2,1,Økofeens Have
+55.1671,8.7848,1,5,Skærbæk Familie Camping
+55.1629,8.5482,0,193,Rømø Familie Camping foran bom
+55.1623,8.5449,1,253,Rømø Familie Camping
+55.1581,9.3502,2,5,Immervad Bro - Primitiv Teltplads
+55.1566,8.7443,0,241,Marsk Camp Motorhome Pitch
+55.1563,11.7407,2,6,
+55.1554,8.7435,1,5,Marsk Camp Glamping
+55.1552,10.5193,2,0,
+55.1549,10.4895,2,0,
+55.1547,10.2646,0,2,Kongeudsigten Stenderup
+55.1537,10.0166,2,0,Helnæs Mølle Friluftsgård - Primitiv Teltplads
+55.1535,11.9975,1,5,Evalds Telt Camping
+55.1534,8.9586,1,5,Arrild Ferieby Camping
+55.1532,10.1448,0,209,AutoCamper Faldsled
+55.1513,8.9470,1,26,Egernhytten - Shelterplads
+55.1513,10.2703,2,6,
+55.1506,9.4980,1,5,Vikær Strand Camping
+55.1505,11.1559,1,0,Omø Ølejr
+55.1473,8.4949,1,253,First Camp Lakolk Strand-Rømø
+55.1465,10.1518,1,109,Falsled Strand Camping
+55.1462,10.2806,2,6,
+55.1457,15.1114,0,65,Listed Havn
+55.1452,10.2812,2,6,Primitiv overnatningsplads Rislebækken
+55.1451,12.0133,2,0,Even Overdrev
+55.1432,10.2719,2,6,
+55.1429,9.5002,1,5,Gåsevig Strand Camping
+55.1412,10.7836,1,253,Lundeborg Ny Camping
+55.1395,14.7193,2,6,Prinsekilde
+55.1392,14.9002,2,6,
+55.1387,10.2593,2,4,
+55.1380,10.9259,2,4,
+55.1378,10.7845,0,249,Lundeborg Autocamperplads
+55.1354,10.1613,2,0,Millinge Klint
+55.1350,10.9022,0,97,Lohals Havn
+55.1343,14.7173,2,6,Tillehøjene
+55.1340,10.9067,1,5,Lohals Camping
+55.1335,9.4763,1,5,Sønderballe Strand Camping
+55.1334,10.0367,1,5,Helnæs Camping
+55.1332,12.0119,2,6,Faksinge skov lejrplads
+55.1314,14.9477,2,6,
+55.1297,15.1509,1,5,Hullehavn Camping
+55.1283,10.7744,1,53,Knarreborg Mølle Camping
+55.1266,14.9335,2,4,
+55.1245,12.0433,0,113,Præstø Havn
+55.1244,14.9024,2,6,Åremyr
+55.1239,10.9139,2,4,
+55.1238,10.2462,2,6,
+55.1238,14.9200,2,6,Hareløkkerne
+55.1233,14.8981,2,6,
+55.1221,10.9284,2,6,
+55.1219,9.4565,2,6,Kalvø - Primitiv Teltplads
+55.1214,9.3313,2,4,Damgård mølle teltplads
+55.1192,8.8986,2,6,Råbjerg
+55.1191,12.0385,1,125,Præstø Camping
+55.1190,14.7035,1,5,Nordskovens Camping
+55.1173,9.4978,1,125,Sandskaer Camping
+55.1165,10.2466,1,5,Faaborg Camping
+55.1164,9.0771,2,4,
+55.1156,10.1684,2,2,Horne - Primitiv Teltplads
+55.1135,15.1408,1,4,Thygegaard naturcamping
+55.1104,14.9154,1,5,Ekkodalens Naturcamping
+55.1101,9.4407,1,5,Genner Hoel Camping
+55.1100,10.4518,2,0,Mynderup Hestehave ved Hundstup
+55.1060,10.1051,1,5,First Camp Bøjden Strand - Fyn
+55.1048,9.5251,1,125,Tiny Seaside - Loddenhøj Camping
+55.1030,14.9564,2,4,
+55.1024,10.4939,2,6,
+55.1018,14.8666,2,4,
+55.0991,8.5457,1,5,Kommandørgårdens Camping og Feriepark
+55.0965,10.2336,0,241,Faaborg Havn Autocamperplads
+55.0954,8.5414,0,241,Autocamperplads Oasen Rømø 3
+55.0945,8.5415,0,241,Autocamperplads Oasen Rømø 1
+55.0942,15.1116,2,6,Ellesgård
+55.0936,10.2449,0,18,Banegårdspladsen
+55.0929,14.7447,2,4,
+55.0915,8.5391,0,241,Autocamperplads Oasen Rømø 2
+55.0885,14.7050,1,5,Galløkken Strand Camping
+55.0884,9.3092,1,52,Rødekro Fiskepark
+55.0872,15.0670,2,6,
+55.0847,10.8798,1,53,Fuglsang Ferie
+55.0813,10.1858,1,5,Sinebjerg Camping
+55.0790,9.7286,1,253,Købingsmark Strand Camping
+55.0784,8.6577,1,26,Ballum Naturplads
+55.0784,9.7295,0,193,Autocamperplads Als
+55.0775,9.7138,1,5,Augustenhof Strand Camping
+55.0775,10.0825,1,1,Naturistforeningen Fyn
+55.0770,9.2096,2,4,Gustes Eng
+55.0749,11.7728,2,0,Avnø primitiv overnatningsplads
+55.0725,15.1423,1,253,Nexø Camping og Feriehytter
+55.0714,10.7434,1,5,Åbyskov Strand Camping
+55.0706,9.7951,1,252,Lavensby Strand Camping
+55.0702,12.1206,2,5,Stejlepladsen
+55.0701,10.4150,2,6,
+55.0686,8.6628,1,181,Ballum Camping
+55.0681,11.9707,0,65,Østerskovgård
+55.0672,10.3928,2,1,Skovlyst
+55.0659,14.7753,2,6,Lejrpladsen Baunehøj
+55.0648,8.9389,2,0,
+55.0638,10.3132,1,253,Nab Strand Camping
+55.0621,10.8626,0,209,Dageløkke Havn
+55.0619,14.9233,1,28,Aakirkeby Camping
+55.0616,10.2482,2,2,Bjørnø - Shelterplads
+55.0615,10.6249,2,5,
+55.0611,10.6241,0,65,
+55.0608,10.3791,0,193,Fjellebroen Havn
+55.0606,12.1235,1,30,Shelter Sandvig Havn
+55.0602,10.7101,1,5,Skårupøre Camping
+55.0594,9.1524,0,65,Green II
+55.0588,15.1379,0,241,Nexø Havn
+55.0584,9.3414,1,61,Skrivergårdens Teltplads
+55.0537,10.7038,1,5,Møllegaardens Strand Camping
+55.0535,10.6316,1,5,Svendborgsund Camping
+55.0532,10.3345,2,0,
+55.0519,8.8260,1,125,Bredebro Camping
+55.0512,14.8070,2,6,
+55.0505,10.5355,2,6,
+55.0496,10.1341,1,8,Højen - Shelterplads
+55.0470,12.1069,1,5,Lilbygård
+55.0465,10.1493,1,4,Lyø Camping
+55.0463,9.4997,1,93,Skarrev Camping / Tiny Seaside Camping
+55.0442,12.2044,2,0,Hyldevang lejrplads
+55.0436,10.7083,1,253,Thurø Camping
+55.0424,14.8448,2,4,
+55.0422,9.4500,2,6,Jørgensgard Skov Teltplads
+55.0413,10.4585,1,53,Syltemae Camping
+55.0405,9.5755,2,14,Varnæs Hoved Teltplads
+55.0396,15.1092,0,2,Balka Strand
+55.0390,10.2519,2,61,
+55.0390,12.2803,1,69,Møn Strandcamping
+55.0384,9.4242,0,249,Aabenraa Båd Club
+55.0363,15.1084,1,0,Eco Beach Camp
+55.0350,14.9949,2,6,
+55.0347,10.7139,2,6,
+55.0346,10.8504,1,5,Emmerbølle Strand Camping
+55.0345,10.5411,0,1,Rantzausminde Lystbådehavn Autocamperplads
+55.0344,9.4235,0,241,Autocamper Aabenraa Sejl Club
+55.0324,10.6194,1,5,Carlsberg Camping
+55.0315,9.7151,2,61,Mjelsvig Bådehavn
+55.0315,10.5256,1,5,Rantzausminde Camping
+55.0314,9.7151,0,121,Mjelsvig Bådehavn
+55.0296,14.9682,2,4,
+55.0292,10.2593,1,0,Avernakø Kajakcampingplads
+55.0287,14.9681,0,37,Lille Gadegård
+55.0267,9.7121,0,65,Mjels Autocamperplads
+55.0264,15.1206,2,0,
+55.0253,9.4133,1,5,Fjordlyst Hotel og Camping
+55.0247,12.2944,2,6,Overnatningspladsen Hegnede
+55.0230,9.3111,2,12,Stokhytten
+55.0225,10.2576,2,6,
+55.0219,10.2561,1,0,
+55.0119,9.7251,2,29,Lusig Skov Shelter og Teltplads
+55.0114,12.5028,1,29,Pomlerende Lejrplads
+55.0110,9.9542,2,2,Taksensandpladsen
+55.0108,12.4228,1,5,Naturblokken
+55.0106,15.1060,2,6,Nordbakkegård
+55.0086,9.9589,1,0,Dreier camping
+55.0083,10.4699,2,13,Skarø Teltplads
+55.0083,12.2996,2,30,Mosehældgård primitiv overnatningsplads
+55.0069,10.3384,2,20,Korshavn Camping
+55.0065,14.9756,2,4,
+55.0061,11.8740,1,253,Ore Strandcamping
+55.0055,9.7969,2,24,Sandvig Høhotel
+55.0044,11.9193,0,241,Vordingborg Nordhavn
+55.0042,9.1368,2,0,
+55.0026,15.0961,1,45,Bornholms Familie Camping - Dueodde
+55.0022,12.4034,0,105,Keldborg
+55.0019,12.4034,1,124,Keldborg Bed & Bath og Camp
+55.0017,9.9074,1,5,Lysmos Autocamp
+54.9982,11.9571,2,0,Vintersbølle Skov
+54.9966,15.0880,1,5,Dueodde Vandrerhjem & Camping
+54.9960,12.5252,2,6,Lejrpladsen ved Skriversøen
+54.9958,12.4422,2,29,Mødestedet Østerpol
+54.9958,15.0802,1,5,Møllers Dueodde Camping
+54.9955,12.1658,0,253,Kalvehave Havn
+54.9954,12.1659,1,125,Kalvehave havn
+54.9949,11.8995,0,249,Masnedsund Havn
+54.9943,15.0450,2,6,Bassebo primitive teltplads
+54.9940,9.9759,1,253,Naldmose Camping
+54.9925,9.4252,2,4,
+54.9922,12.3563,1,109,Keldby Camping Møn
+54.9911,9.9846,0,97,Fynshav Bådehavn
+54.9902,12.2853,1,5,Stege Camping
+54.9858,8.6636,1,253,Vadehavs Camping
+54.9858,9.9907,1,5,Lillebælt Camping
+54.9850,12.1744,1,125,Mønbroen Camping
+54.9845,12.5344,2,6,Lille Ørnebjerg lejrplads, Møns Klint
+54.9844,9.4687,2,0,
+54.9844,12.2807,0,121,Stege Havn Autocamperplads
+54.9828,9.3559,0,1,Katrinegaard
+54.9820,9.8689,0,65,Egen Autocamperplads
+54.9799,9.9925,1,0,Lille Græsgård Feriegård & Farmcamping
+54.9798,12.5211,1,0,Camp Møns Klint
+54.9792,12.5205,2,0,
+54.9785,10.6889,2,93,Hegnet shelterplads
+54.9782,10.6312,1,5,Tåsinge Camping
+54.9763,12.0716,2,0,Teltpladsen Solvang
+54.9755,9.7386,1,30,Snogbækskov Teltplads
+54.9754,11.5317,2,5,
+54.9746,10.4198,2,13,
+54.9735,9.7586,2,4,Arnkil - Primitiv Teltplads
+54.9734,9.3449,0,0,Stellplads Green
+54.9709,8.8558,2,0,
+54.9701,12.3516,2,125,Museumsgården på Møn
+54.9686,10.2074,0,1,Autocamperpladsen ved Skjoldnæs Fyr
+54.9682,10.4350,2,5,
+54.9680,8.7464,1,5,Daler Camping
+54.9672,10.4118,2,5,
+54.9662,10.4926,2,60,
+54.9660,10.5981,1,5,
+54.9642,9.2898,1,0,Uge Lystfiskeri Og Camping
+54.9622,12.2924,2,14,Tøvelde Gamle Skole
+54.9609,10.8038,0,17,Tullebølle Fritidspark
+54.9604,12.3369,2,5,Lindegård Plads
+54.9550,8.6836,0,1,Hohenwarte
+54.9545,9.1932,1,5,Terkelsbøl Lystfiskeri & Camping
+54.9537,10.0230,2,6,Blommeskobbel fri teltplads
+54.9533,12.4736,0,73,Klintholm Havn
+54.9507,11.9835,0,2,Farø
+54.9465,10.7648,0,117,Linkehøj
+54.9464,9.8531,1,5,Hertugbyens Camping
+54.9442,12.5157,2,22,Mandemarke Haver primitiv overnatningsplads
+54.9437,9.8468,2,6,Augustenborg Skov Shelter- og Teltplads
+54.9432,8.9143,2,2,
+54.9419,9.8717,0,65,Augustenborg Yachthavn.
+54.9415,10.2612,0,0,Søby Havn Autocamperplads
+54.9409,8.8080,0,18,Schackenborg Slot autocamperplads
+54.9407,9.8686,1,1,Augustenborg Yachthavns Camping
+54.9404,10.7098,0,241,Rudkøbing Lystbådehavn Autocamperplads
+54.9402,11.1249,1,0,Onsevig Camping
+54.9387,10.2586,2,4,
+54.9381,11.3736,1,5,RO Naturcamp
+54.9372,8.7985,1,253,Møgeltønder Camping
+54.9369,12.0288,0,89,Skåninge Bro Havn
+54.9368,10.2445,1,5,Søby Strand Camping
+54.9358,9.8448,1,253,Sønderborg Strand Camping
+54.9357,9.7657,2,22,Kær Vestermark Lille Shelterplads
+54.9353,8.8783,0,89,Tønder Campingplads
+54.9353,11.8020,2,5,Vålse Vig
+54.9346,8.8785,1,125,Tønder Campingplads
+54.9338,10.7172,1,125,Rudkøbing Camping
+54.9331,10.8279,1,5,Færgegårdens Camping
+54.9330,9.7659,2,29,Kær Vestermark Stor Shelter- og Teltplads
+54.9322,9.3617,0,65,Autocamping Lindely
+54.9319,10.0429,1,253,Mommark Marina Camping
+54.9304,12.0290,2,5,Staldens teltplads
+54.9302,12.1970,2,9,Lerbæk primitiv overnatning
+54.9301,10.0434,1,1,Shelterpladsen
+54.9277,10.4991,2,0,
+54.9243,10.8056,1,5,Langelands Camping og Motel
+54.9197,9.5558,2,22,Rinkenæs Skov - Primitiv Teltplads
+54.9168,9.5699,2,2,Syvstjernen
+54.9162,8.9597,2,12,Holmgård Teltplads
+54.9148,11.9819,2,5,Sortsø Fritidshavn
+54.9142,11.3567,0,253,Kragenæs Marina Lystcamp
+54.9136,12.0511,2,6,Bogø Havn Shelter
+54.9129,12.0518,0,113,Bogø Havn Autocamperplads
+54.9128,9.6252,2,6,Skodsbøl Skov primitive overnatningsplads
+54.9121,9.5999,0,65,Gråsten Sejlklub Autocamperplads
+54.9119,8.8377,2,25,Lægan Marskshelters
+54.9102,12.1264,2,5,Lille Damme Plads
+54.9092,11.7597,2,5,Vester Kippinge
+54.9065,12.1356,1,5,Fanefjorden plads
+54.9060,9.0039,2,5,
+54.9058,9.8853,1,22,Høruphav Teltplads
+54.9035,10.6234,2,5,
+54.9033,12.1535,2,5,Teltplads ved Fanefjord Kirke
+54.9027,10.7346,0,113,Nørhavegård
+54.9020,9.7333,2,6,Dybbøl Shelter- og Teltplads
+54.9014,9.7985,1,61,Sønderborg Camping
+54.9003,8.7508,1,5,Rudbøl Camping
+54.9001,9.5729,1,5,Lærkelunden Camping
+54.8994,9.6358,2,5,
+54.8983,9.7973,0,249,Sønderborg Lystbådehavn Autocamperplads
+54.8950,9.9464,2,4,
+54.8950,10.4021,1,45,Ærø Strandcamping
+54.8935,9.5541,1,5,Rinkenæs Camping
+54.8917,12.0267,1,253,Stubbekøbing Campingplads
+54.8909,9.3635,1,12,Primitiv overnatningsplads
+54.8908,12.0470,0,241,Stubbekøbing Havn
+54.8907,9.8385,2,6,
+54.8904,9.8276,2,6,Sønderskovens Teltplads
+54.8904,12.1335,0,241,Hårbølle Havn Autocamperplads
+54.8900,10.4137,0,176,Ærøskøbing Havn Holdeplads
+54.8896,10.0577,1,5,Lysabildskov Camping og Feriecenter
+54.8851,11.4828,2,0,Askø Teltplads
+54.8849,9.7296,1,125,Gammelmark Strand Camping
+54.8839,12.2110,2,22,Slotshaven
+54.8823,12.1535,1,253,Møn Camping Hårbølle Strand
+54.8798,9.4357,2,4,Primitiv overnatningsplads, Kelstrup Plantage
+54.8789,11.0239,2,5,Tårs primitiv overnatning
+54.8784,11.0244,0,209,Tårs Lystbådehavn
+54.8743,10.4927,2,29,Teltpladsen
+54.8721,10.0144,1,5,Skovmose Camping
+54.8704,10.4807,1,92,Kleven Havn Teltplads
+54.8701,10.3325,1,4,Primitiv overnatningsplads Voderup Klint
+54.8687,9.6438,2,6,Shelter- og Teltplads ved Iller Strand
+54.8687,11.4311,0,97,Blans Havn
+54.8679,10.0017,1,72,Kernelandferien
+54.8674,9.7431,0,0,Broager Strand Camping
+54.8663,9.4963,2,4,Natur Pladser - fri Overnatting
+54.8661,9.8917,1,5,Sønderby Strand Camping
+54.8658,11.7345,1,29,Guldborg Camping
+54.8656,12.0353,2,0,
+54.8627,10.0015,1,253,Drejby Strand Camping
+54.8588,9.5082,2,18,Mågen
+54.8587,9.5071,2,22,Store Okseø Teltplads
+54.8581,9.5083,2,18,Spurven og Mejsen
+54.8574,9.5074,2,18,Skarven
+54.8573,9.7579,2,28,Skeldekobbel Lejrplads
+54.8541,9.9581,1,5,Sønderkobbel Strand Camping
+54.8531,9.7591,2,6,Skelde Kobbelskov Teltplads
+54.8529,9.3991,1,5,Kruså Camping og Hytter
+54.8525,9.4798,2,4,Waldeck Skov Teltplads
+54.8501,10.5220,0,65,Marstal Havn Autocamperplads
+54.8471,10.7823,1,12,Skovgaard Overnatning i det fri
+54.8464,9.3301,2,14,Karsten Thomsens Plads
+54.8457,9.4670,1,5,DCU-Camping Kollund
+54.8456,10.5170,1,5,Marstal Camping
+54.8451,11.1130,2,6,Teglværksskoven shelterplads
+54.8450,9.7546,2,14,Frydenlund Shelterplads
+54.8443,10.5126,1,0,Egehovedskovens Beboerlaug
+54.8442,9.4583,1,253,Frigård Camping
+54.8398,11.4794,0,65,Bandholm-Stellplatz
+54.8388,11.0184,2,16,Shelterplads Enehøje
+54.8382,9.3090,2,0,
+54.8376,9.4425,2,22,Shelterplads i Kollund Skov
+54.8341,11.0912,1,253,Nakskov Fjord Camping
+54.8340,9.4318,2,6,Kollund Skov Teltplads
+54.8284,10.6990,0,18,Autocamperplads Humble
+54.8283,11.9544,2,6,Virkethus Lejrplads, Hannenov Skov
+54.8273,11.5048,1,1,Camp Ruaha
+54.8240,11.5138,1,1,Camp Wood Buffalo
+54.8229,11.4953,1,1,Camp Zov Tigra
+54.8220,11.5091,1,1,Camp Masai Mara
+54.8220,12.1335,0,2,Hesnæs Badested parkering
+54.8211,11.1625,2,0,Krukholmskovensprimitv overnatning
+54.8208,10.6418,1,253,Ristinge SommerCamp
+54.8188,11.5076,1,1,Camp Masai Mara
+54.8187,11.5064,1,1,Camp Samburu
+54.8166,9.2995,2,6,
+54.8160,11.0172,0,177,Langø lystbådehavn
+54.8128,11.0163,1,1,Langø Fjord Glamping
+54.8118,12.0767,1,5,MOJO Camping Falster
+54.8090,12.0373,0,65,Eged Teglværksgården
+54.8089,12.0370,2,4,Eged Teglværksgården
+54.8072,11.7819,2,12,Teltplads Hjelm Bådelaug
+54.8030,11.9925,2,5,
+54.8017,11.3505,2,5,
+54.7989,11.6406,1,5,Sakskøbing Camping
+54.7931,10.9844,1,4,DCU-Camping Albuen Strand
+54.7772,11.2061,1,0,Holmegaard Vin og Glamping
+54.7754,11.8460,2,13,Sundby Nord Teltplads
+54.7705,11.4943,1,125,Maribo Sø Camping
+54.7702,11.7624,2,60,Grænge Beboerhus
+54.7699,11.5124,1,5,Spejdervænget shelterplads
+54.7651,11.7353,1,5,MC-Camp Sydhavsøerne
+54.7625,11.8935,1,5,Falster City Camping
+54.7601,11.8595,0,241,Toreby Sejlklubs havn
+54.7583,11.4869,2,5,Bursø Hestehave
+54.7532,10.6805,1,5,Strandgårdens Camping, Bagenkop
+54.7526,11.7784,2,16,
+54.7517,10.6771,0,241,Bagenkop Havn
+54.7510,11.6610,1,5,Fjelde Camp
+54.7488,11.0709,2,0,Shelter Næsby Strand
+54.7421,11.3568,2,5,
+54.7408,12.0291,1,253,Ulslev Strand Camping
+54.7352,10.6948,2,6,
+54.7341,10.7251,2,6,
+54.7332,11.8740,2,0,Hasselø Natursti
+54.7329,10.6810,2,4,
+54.7260,10.6956,2,0,
+54.7231,12.0150,2,22,Havlykkevej Strand
+54.7192,11.2275,1,60,Hummingen Camping
+54.7182,11.6679,1,1,Naturlig Glamping på Korsgaarden
+54.7114,11.9779,1,53,Marielyst Ny Camping
+54.7092,11.2574,1,5,Western Camp
+54.7016,11.9710,1,5,Laxenborg Camping
+54.6745,11.9435,1,5,FamilyFunPark
+54.6715,11.4969,1,5,
+54.6683,11.8720,2,61,Bruserup Strand Naturlejrplads
+54.6629,11.6006,0,1,Sandager Havn
+54.6629,11.6008,2,93,Sandanger Havn
+54.6626,11.7308,0,49,Nysted Havn
+54.6559,11.7342,0,225,Nysted Strand Camping uden for bom
+54.6555,11.9580,1,253,Østersøstrand Camping
+54.6543,11.7321,1,5,Nysted Strand Camping
+54.6457,11.5493,2,5,
+54.6448,11.7970,2,30,Holten Strand
+54.6371,11.5115,0,17,Lundehøje Havn
+54.6367,11.5103,1,5,
+54.6346,11.4065,0,1,Hyldtofte Østersøbad Autocamper
+54.5806,11.9239,2,120,Gedser Lystbådehavn
+54.5707,11.9396,2,61,Gedser Naturskole Primi-Camp
