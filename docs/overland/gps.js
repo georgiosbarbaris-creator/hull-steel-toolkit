@@ -76,7 +76,7 @@ startGeo=function(){if(geoW!==null)return;if(!navigator.geolocation){const g=$('
 {const _s=stopGeo;stopGeo=function(){_s();if(!rec&&!GF.on)gfBaro(0)}}
 function gfPermTxt(){const app=window.NATIVE_APP;
  if(app==='ios')return L2('iPhone: Ρυθμίσεις → Overland’s Habit → Τοποθεσία → «Κατά τη χρήση» + «Ακριβής θέση».','iPhone: Settings → Overland’s Habit → Location → «While Using» + «Precise Location».');
- if(app==='android')return L2('Άλλα κινητά: Ρυθμίσεις → Εφαρμογές → Overland’s Habit → Άδειες → Τοποθεσία → «Κατά τη χρήση» + «Ακριβής τοποθεσία».','Other phones: Settings → Apps → Overland’s Habit → Permissions → Location → «While using» + «Precise location».');
+ if(app==='android')return L2('Ρυθμίσεις → Εφαρμογές → Overland’s Habit → Άδειες → Τοποθεσία → «Κατά τη χρήση» + «Ακριβής τοποθεσία».','Settings → Apps → Overland’s Habit → Permissions → Location → «While using» + «Precise location».');
  return L2('iPhone: Ρυθμίσεις → Απόρρητο → Υπηρεσίες τοποθεσίας → Safari → «Κατά τη χρήση». Άλλα κινητά: άδεια τοποθεσίας στον browser.','iPhone: Settings → Privacy → Location Services → Safari → «While Using». Other phones: allow location in the browser.')}
 
 /* ---- βαρομετρικό υψόμετρο (σαν συσκευή GPS): το βαρόμετρο δίνει τις ΑΛΛΑΓΕΣ ύψους (±1 m), το GPS δίνει τη βάση (αργός μέσος όρος) ---- */
