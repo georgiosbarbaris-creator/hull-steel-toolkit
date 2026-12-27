@@ -95,6 +95,8 @@ body.dragon #phB,body.dragon #phA{outline:3px dashed var(--acc);outline-offset:4
   <div class="row" style="margin-top:4px"><button class="btn p" id="wrStart" style="flex:1">🚶 Walk-round</button><button class="btn" id="xPdf">📄 Job Order List</button><button class="btn" id="xPz" title="PDF Tools: compress, merge, photos→PDF">🗜 PDF</button></div>
   <div class="row" style="margin:6px 0 0;align-items:center;gap:8px"><span class="note" style="white-space:nowrap">Photo labels in report:</span><select id="phLab" style="flex:1"><option value="num">Number only (1/12)</option><option value="ba">BEFORE / AFTER + number</option><option value="none">No labels</option></select></div>
   <div class="row" style="margin:6px 0 0;align-items:center;gap:8px"><span class="note" style="white-space:nowrap">Photo comments in report:</span><select id="phCap" style="flex:1"><option value="below">Below the photo</option><option value="on">On the photo</option></select></div>
+  <div class="row" style="margin:6px 0 0;align-items:center;gap:8px"><span class="note" style="white-space:nowrap">Report font:</span><select id="rpF" style="flex:1"><option value="sys">Standard</option><option value="Arial, Helvetica, sans-serif">Arial</option><option value="Verdana, Geneva, sans-serif">Verdana</option><option value="'Trebuchet MS', sans-serif">Trebuchet</option><option value="Georgia, serif">Georgia</option><option value="'Times New Roman', Times, serif">Times New Roman</option><option value="'Courier New', Courier, monospace">Courier</option></select><label style="display:flex;align-items:center;gap:4px;white-space:nowrap;font-weight:800"><input type="checkbox" id="rpB" style="width:22px;height:22px">Bold</label></div>
+  <div id="rpPv" class="note" style="margin-top:4px;padding:6px 8px;border:1px dashed var(--line);border-radius:8px;color:var(--ink)">#83 Renew fire hose box hinges P/S — preview</div>
   <div class="row" style="margin:8px 0"><button class="btn" id="xIcs" style="flex:1">📅 Phone reminders</button><button class="btn" id="xTxt">💬</button><button class="btn" id="xCsv">📊</button></div>
   <div class="row" style="margin:0 0 8px"><button class="btn" id="xZip" style="flex:1">🗂 Photos + voice notes (ZIP)</button></div>
   <button class="btn big mic" id="vVoice" style="margin-bottom:8px">🎙 Quick finding — speak now, write later</button>
@@ -466,8 +468,8 @@ function makePdf(pages){const enc=new TextEncoder(),ch=[],off=[];let len=0;const
   const x=len,t=3+N*3;w(`xref\n0 ${t}\n0000000000 65535 f \n`);for(let i=1;i<t;i++)w(String(off[i]).padStart(10,"0")+" 00000 n \n");w(`trailer\n<< /Size ${t} /Root 1 0 R >>\nstartxref\n${x}\n%%EOF`);
   const o=new Uint8Array(len);let q=0;ch.forEach(c=>{o.set(c,q);q+=c.length;});return o;}
 $("#xPdf").onclick=async e=>{const b=e.currentTarget,tx=b.textContent;b.disabled=true;b.textContent="⏳ PDF…";
-  try{const v=V(),all=vItems().sort(srt),op=all.filter(i=>i.st!=="Done"),dn=all.filter(i=>i.st==="Done"),W=1240,H=1754,M=60,Fn="system-ui,-apple-system,sans-serif",pages=[];let c,g,y,pn=0;
-    const np=()=>{c=document.createElement("canvas");c.width=W;c.height=H;g=c.getContext("2d");g.fillStyle="#fff";g.fillRect(0,0,W,H);pn++;g.fillStyle="#123b3a";g.fillRect(0,0,W,100);
+  try{const v=V(),all=vItems().sort(srt),op=all.filter(i=>i.st!=="Done"),dn=all.filter(i=>i.st==="Done"),W=1240,H=1754,M=60,Fn=RPF()==="sys"?"system-ui,-apple-system,sans-serif":RPF(),BOLD=RPB(),pages=[];let c,g,y,pn=0;
+    const np=()=>{c=document.createElement("canvas");c.width=W;c.height=H;g=c.getContext("2d");if(BOLD){const pr=Object.getPrototypeOf(g),d=Object.getOwnPropertyDescriptor(pr,"font");Object.defineProperty(g,"font",{get(){return d.get.call(g);},set(v){d.set.call(g,/^\s*bold\b/.test(v)?v:"bold "+v);}});}g.fillStyle="#fff";g.fillRect(0,0,W,H);pn++;g.fillStyle="#123b3a";g.fillRect(0,0,W,100);
       g.fillStyle="#fff";g.font=`bold 34px ${Fn}`;g.fillText(fit(`JOB ORDER LIST — ${v.name}${lTitle()}`,W-2*M),M,50);g.font=`20px ${Fn}`;g.fillText(`${fd(today())}  ·  Open ${op.length}  ·  Overdue ${op.filter(i=>stat(i)==="ov").length}  ·  Done ${dn.length}`,M,82);
       g.fillStyle="#888";g.font=`17px ${Fn}`;g.fillText(`Page ${pn}`,M,H-30);y=140;};
     const ep=(q=.8)=>{const d=c.toDataURL("image/jpeg",q),bb=atob(d.split(",")[1]),u=new Uint8Array(bb.length);for(let i=0;i<bb.length;i++)u[i]=bb.charCodeAt(i);pages.push(u);};
@@ -533,6 +535,11 @@ async function saveAll(w){const arr=w==="B"?draft.photos:draft.after;if(!arr.len
 $("#svB").onclick=()=>saveAll("B");$("#svA").onclick=()=>saveAll("A");
 
 const PHL=()=>{try{return localStorage.getItem("jo_phlab")||"num";}catch(e){return "num";}};
+const RPF=()=>{try{return localStorage.getItem("jo_rpf")||"sys";}catch(e){return "sys";}},RPB=()=>{try{return localStorage.getItem("jo_rpb")==="1";}catch(e){return false;}};
+const rpPv=()=>{const f=RPF();$("#rpPv").style.fontFamily=f==="sys"?"":f;$("#rpPv").style.fontWeight=RPB()?"800":"400";};
+$("#rpF").value=RPF();$("#rpB").checked=RPB();rpPv();
+$("#rpF").onchange=e=>{try{localStorage.setItem("jo_rpf",e.target.value);}catch(x){}rpPv();toast("✔ Saved");};
+$("#rpB").onchange=e=>{try{localStorage.setItem("jo_rpb",e.target.checked?"1":"0");}catch(x){}rpPv();toast("✔ Saved");};
 const PHC=()=>{try{return localStorage.getItem("jo_phcap")||"below";}catch(e){return "below";}};$("#phCap").value=PHC();$("#phCap").onchange=e=>{try{localStorage.setItem("jo_phcap",e.target.value);}catch(x){}toast("✔ Saved");};
 $("#phLab").value=PHL();$("#phLab").onchange=e=>{try{localStorage.setItem("jo_phlab",e.target.value);}catch(x){}toast("✔ Saved");};
 
