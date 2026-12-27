@@ -32,6 +32,11 @@ const check = (n, ok, x) => { console.log((ok ? 'OK   ' : 'FAIL ') + n + (x !== 
   const sos = await ev(() => document.querySelector('main').innerText); check('SOS χωρίς πρώτες βοήθειες', /112/.test(sos) && /166/.test(sos) && !/first aid|bleeding|CPR|fracture/i.test(sos) && await ev(() => typeof AID === 'undefined' && typeof AIDS === 'undefined' && typeof icPage === 'undefined'));
   check('χωρίς ιατρική κάρτα', !/medical id|emergency card|allergies|blood type/i.test(sos)); check('User-Agent', /OverlandsHabitApp\/[\d.]+ \(\+https/.test(await ev(() => navigator.userAgent)));
   check('Ακαδημία: μαθήματα', await ev(() => ALL.length === 181 && !ALL.some(l => /firstaid|c1214_scene/.test(l.id))), await ev(() => ALL.length));
+  // νέα της 1.2, χωρίς internet: όλα τα οχήματα, καταφύγια του κόσμου, κύριο όχημα στους υπολογιστές, κανάλια
+  check('οχήματα', await ev(() => VDB.length) === 1034, await ev(() => VDB.length + ' · ' + VDB.filter(d => d.awd).length + ' χωρίς αργά'));
+  await ev(() => go('huts/world')); await wait(3500); await shot('71_huts_world'); const hw = await ev(() => hwLoad().then(() => document.querySelector('main').innerText.replace(/\s+/g, ' ').slice(0, 160))); check('καταφύγια του κόσμου offline', hw.length > 100, hw);
+  await ev(() => go('t/c_tilt')); await wait(3500); check('κύριο όχημα στον υπολογιστή', await ev(() => { const d = document.querySelector('main iframe').contentDocument; return /My 4x4|4×4 wagon/.test(d.body.innerText + [...d.querySelectorAll('select')].map(s => s.selectedOptions[0] && s.selectedOptions[0].text).join(' ')); })); await shot('72_calc_vehicle');
+  await ev(() => go('t/incl')); await wait(1000); await shot('73_incl_lc120');
   // κουμπί «Πίσω» του κινητού, 5 φορές. Το input keyevent επιστρέφει πριν το επεξεργαστεί η εφαρμογή, γι' αυτό περιμένουμε την αλλαγή έως 8″.
   for (let k = 1; k <= 5; k++) {
     await ev(() => go('tools')); await wait(600); await ev(() => go('t/fuel')); await wait(600);
@@ -65,6 +70,7 @@ const check = (n, ok, x) => { console.log((ok ? 'OK   ' : 'FAIL ') + n + (x !== 
   check('χάρτης μονοπατιών', await ev(() => !!MP.gl && MP.gl.getMaplibreMap().queryRenderedFeatures().length > 20)); await shot('60_trails');
   await ev(() => rpOpen({ lat: 39.7697, lon: 21.1827, n: 'Metsovo' }, { lat: 39.6650, lon: 20.8537, n: 'Ioannina' })); const km = await until(() => RP.res && RP.res.surf && RP.res.km, 60000);
   check('διαδρομή Α→Β', km > 20 && km < 120, km); await shot('61_route');
+  await ev(() => fitGo(RP.res, null)); const fit = await until(() => FT.c && FT.c.F && FT.c.F.K.map(k => +k.toFixed(1)).join(' / '), 90000); check('Περνάει το δικό μου;', !!fit, fit); await wait(2500); await shot('74_fit'); await ev(() => fitOff());
   await ev(() => { RP.find = true; rpUI(); document.querySelector('#rfq').value = 'Konitsa'; rfGo(); }); check('αναζήτηση', await until(() => RF.L.length, 25000)); await shot('62_search');
   await ev(() => { RP.find = false; rpUI(); nvPrime(); return rpSave(1); }); await wait(12000); check('οθόνη οδήγησης', await ev(() => NV.on && !!NV.r)); await shot('63_drive');
   await ev(() => go('t/wx')); await wait(1000); await ev(() => wfFor(39.77, 21.18)); check('καιρός', await until(() => wfAll().length, 25000)); await ev(() => go('t/wx')); await wait(2000); await shot('64_weather');
