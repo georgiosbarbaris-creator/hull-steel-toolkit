@@ -75,13 +75,13 @@ table.t{width:100%;border-collapse:collapse;font-size:.9em}table.t td,table.t th
 .wst{display:flex;gap:4px}.wst button{border:1px solid var(--line);background:#141312;color:var(--mut);border-radius:8px;padding:6px 8px;font-weight:800;font-size:.85em}
 .wst button.k.on{background:var(--grn);color:#fff;border-color:var(--grn)}.wst button.d.on{background:var(--red);color:#fff;border-color:var(--red)}.wst button.n.on{background:#555;color:#fff}
 body.mfull{overflow:hidden}body.mfull #mwrap{position:fixed!important;inset:0;z-index:40;background:#141312;--mt:env(safe-area-inset-top)}body.mfull.sa #mwrap{--mt:max(env(safe-area-inset-top),54px)}body.mfull #map{height:100%!important;border:0!important;border-radius:0!important}
-body.mfull #mpos{top:calc(var(--mt) + 8px)!important;left:calc(env(safe-area-inset-left) + 8px)!important}body.mfull #mbtns{top:calc(var(--mt) + 8px)!important;right:calc(env(safe-area-inset-right) + 8px)!important}body.mfull #mrb{top:calc(var(--mt) + 62px)!important}body.mfull #mbar{bottom:calc(env(safe-area-inset-bottom) + 16px)!important;left:calc(env(safe-area-inset-left) + 8px)!important;right:calc(env(safe-area-inset-right) + 8px)!important}
+@media(max-width:350px){#mpos{max-width:calc(100% - 118px)}}body.mfull #mpos{top:calc(var(--mt) + 8px)!important;left:calc(env(safe-area-inset-left) + 8px)!important}body.mfull #mbtns{top:calc(var(--mt) + 8px)!important;right:calc(env(safe-area-inset-right) + 8px)!important}body.mfull #mrb{top:calc(var(--mt) + 62px)!important}body.mfull #mbar{bottom:calc(env(safe-area-inset-bottom) + 16px)!important;left:calc(env(safe-area-inset-left) + 8px)!important;right:calc(env(safe-area-inset-right) + 8px)!important}
 #mtst{display:none;position:absolute;left:8px;right:62px;top:calc(var(--mt,0px) + 106px);z-index:510;background:#1f1e1dee;border:1px solid var(--line);border-radius:12px;padding:8px 12px;font-size:.85em}
 html.night body.mfull main{filter:none}html.night body.mfull #mwrap{filter:grayscale(1) sepia(1) saturate(12) hue-rotate(-50deg) brightness(.55)}
 html.night header,html.night main,html.night nav{filter:grayscale(1) sepia(1) saturate(12) hue-rotate(-50deg) brightness(.55)}html.night,html.night body{background:#000}
 @media print{header,#nv,nav,button,.big,input{display:none!important}body{background:#fff!important;color:#000!important}.box,.tip,.note,.kv{background:#fff!important;color:#000!important;border:1px solid #999!important;break-inside:avoid}.muted{color:#444!important}h1,h2,h3,b{color:#000!important}}
 </style></head><body>
-<script>if(window.NATIVE_APP!=="android"&&(navigator.standalone||matchMedia("(display-mode: standalone)").matches))document.body.classList.add("sa")</script><header><button class="hb" id="bk" onclick="back()" aria-label="Πίσω">◀</button><div class="tw"><h1 id="ttl">Overland’s Habit</h1><div id="tag">Adventure is a Habit…</div></div>
+<script>if(navigator.standalone||matchMedia("(display-mode: standalone)").matches)document.body.classList.add("sa")</script><header><button class="hb" id="bk" onclick="back()" aria-label="Πίσω">◀</button><div class="tw"><h1 id="ttl">Overland’s Habit</h1><div id="tag">Adventure is a Habit…</div></div>
 <button class="hb" data-nt onclick="setLang(LANG==='en'?'el':'en')" aria-label="Language">🌐 <script>document.write(LANG==='en'?'ΕΛ':'EN')</script></button><button class="hb" onclick="fz(-1)">A−</button><button class="hb" onclick="fz(1)">A+</button></header>
 <main id="m"></main>
 <nav id="nv">
@@ -95,6 +95,8 @@ html.night header,html.night main,html.night nav{filter:grayscale(1) sepia(1) sa
 <script src="calc/grade/data.js"></script>
 <script src="data.js"></script>
 <script src="vehicles3.js"></script>
+<script src="vehicles4.js"></script>
+<script src="lc120.js"></script>
 <script src="walk-guide.js"></script>
 <script>
 /* ===== Overland’s Habit, Created by George Barbaris ===== */
@@ -120,17 +122,26 @@ const vib=p=>{try{navigator.vibrate&&navigator.vibrate(p)}catch(e){}};
 const SUN_SVG=`<svg viewBox="0 0 120 72"><g fill="#d97757">${[1,2,3,4,5,6,7,8,9,10,11].map(k=>{const a=Math.PI+Math.PI*k/12,r1=32,r2=k%2?44:52,w=k%2?.05:.07,cx=60,cy=60;return`<polygon points="${cx+r1*Math.cos(a-w)},${cy+r1*Math.sin(a-w)} ${cx+r2*Math.cos(a)},${cy+r2*Math.sin(a)} ${cx+r1*Math.cos(a+w)},${cy+r1*Math.sin(a+w)}"/>`}).join('')}<path d="M34 60 A26 26 0 0 1 86 60 Z"/></g><rect x="6" y="60" width="108" height="3" fill="#f5f0e8"/></svg>`;
 
 /* ===================== ΟΧΗΜΑ ===================== */
-/* Βάση: vehicles3.js, μόνο 4x4 με low range. Ό,τι δεν έχει πηγή συμπληρώνεται από την κατηγορία και φαίνεται με ≈ */
-const VDB=(typeof VEH3!=='undefined'?VEH3:[]).map(([mk,m,yr,q,src,c])=>{const g=k=>+q[k]||0;return{id:'x'+(mk+m+yr).toLowerCase().replace(/[^a-z0-9]+/g,'-'),mk,m,yr,name:mk+' '+m+(yr?' ('+yr.replace(/-$/,'–')+')':''),cls:VEHCLS[c]||VEHCLS.W,src,low:g(0),curb:g(1),gvw:g(2),geo:{clr:g(3),app:g(4),brk:g(5),dep:g(6),wade:g(7),track:g(8),h:g(9),wb:g(10),side:g(11),s:src}}});
+/* Βάση: vehicles3.js + vehicles4.js, 4x4 με low range και, χωριστά, όσα δεν έχουν low range (awd). e = εκτιμήσεις βάρους και διαστάσεων του συγκεκριμένου μοντέλου. Ό,τι δεν έχει πηγή συμπληρώνεται από την κατηγορία και φαίνεται με ≈ */
+const VDB=(typeof VEH3!=='undefined'?VEH3:[]).map(([mk,m,yr,q,src,c,e])=>{const g=k=>+q[k]||0;e=e||[];return{e:{curb:+e[0]||0,clr:+e[1]||0,track:+e[2]||0,h:+e[3]||0,wb:+e[4]||0},id:'x'+(mk+m+yr).toLowerCase().replace(/[^a-z0-9]+/g,'-'),mk,m,yr,name:mk+' '+m+(yr?' ('+yr.replace(/-$/,'–')+')':''),cls:VEHCLS[c]||VEHCLS.W,awd:VEHCLS[c]&&VEHCLS[c].awd?1:0,src,low:g(0),curb:g(1),gvw:g(2),geo:{clr:g(3),app:g(4),brk:g(5),dep:g(6),wade:g(7),track:g(8),h:g(9),wb:g(10),side:g(11),s:src}}});
+{const o={};VDB.forEach((d,i)=>{d.i=i;if(!d.awd&&!(d.mk in o))o[d.mk]=i});VDB.sort((a,b)=>a.awd-b.awd||(a.awd?a.mk.localeCompare(b.mk):o[a.mk]-o[b.mk])||a.i-b.i)}
+/* μικτό βάρος όταν λείπει: απόβαρο + 25% (pickup, van + 35%), πάντα ως εκτίμηση */
+const vdW=d=>{const c=d.curb||d.e.curb,k=/pickup|hilux|navara|ranger|l200|tacoma|tundra|van|transporter|vito|sprinter|ducato/i.test(d.name)?1.35:1.25;return{curb:c,gvw:d.gvw||(c?Math.round(c*k/10)*10:0)}};
+/* αναζήτηση: λέξεις από μάρκα ή μοντέλο, και έτος (π.χ. «forester 2005») */
+const vWords=q=>String(q||'').toLowerCase().split(/\s+/).filter(Boolean);
+function vHit(d,w){const t=d.name.toLowerCase(),y=(d.yr||'').split('-');return w.every(x=>t.includes(x)||(/^(19|20)\d\d$/.test(x)&&+x>=+y[0]&&+x<=(y.length<2?+y[0]:+y[1]||9999)))}
 const VEK=['clr','app','dep','brk','wade','side','grd'];
 /* στοιχείο της βάσης: {x: τιμή, a: 1 αν είναι εκτίμηση} */
-function vdQ(d,k){const g=d.geo;if(k==='side'&&!g.side&&g.track&&g.h)return{x:sideLim({track:g.track,h:g.h}),a:1};return g[k]?{x:g[k],a:0}:{x:d.cls[k],a:1}}
+function vdQ(d,k){const g=d.geo;if(k==='side'&&!g.side&&g.track&&g.h&&!d.awd)return{x:sideLim({track:g.track,h:g.h}),a:1};return g[k]?{x:g[k],a:0}:{x:d.e[k]||d.cls[k],a:1}}
 /* στοιχείο του δικού σου οχήματος · σε παλιές εγγραφές λείπει η ανηφόρα, βάζουμε συντηρητικά 30° */
 const vEst=(v,k)=>!!(v&&v.est&&v.est.includes(k));
 const vGrd=v=>v&&v.grd?{x:+v.grd,a:vEst(v,'grd')}:{x:30,a:1};
 const vWad=v=>v&&v.wade?{x:+v.wade,a:vEst(v,'wade')}:{x:500,a:1};
 const vSid=v=>({x:sideLimL(v),a:!(v&&v.side)||vEst(v,'side')});
 const vA=(q,u)=>(q.a?'≈ ':'')+q.x+(u||'');
+/* Χωρίς low range (SUV, επιβατικά AWD, van, ηλεκτρικά): ξεχωριστή ομάδα και προειδοποίηση παντού όπου φαίνονται τα όριά του */
+const AWDG=()=>L2('Χωρίς αργά','No low range');
+const awdNote=()=>`<div class="note" style="color:var(--txt,#f5f0e8);font-weight:400"><b>⚠️ ${L2('Χωρίς αργά (low range)','No low range')}</b><br>${L2('Κατηφόρα: ο κινητήρας δεν κρατάει αρκετά. Βάλε 1η ή χειροκίνητη επιλογή και τον έλεγχο κατάβασης, αν έχει. Μην κατεβαίνεις μόνο με το φρένο: καίγεται.','Downhill: the engine does not hold you back enough. Use 1st or manual mode and hill descent control, if fitted. Do not ride the brakes: they overheat.')}<br>${L2('Άμμος, λάσπη, απότομη ανηφόρα: ο συμπλέκτης της τετρακίνησης και το κιβώτιο ζεσταίνονται. Αν βγει προειδοποίηση ή μυρίσει, σταμάτα και άφησέ τα να κρυώσουν.','Sand, mud, steep climbs: the AWD clutch and the gearbox heat up. If a warning comes on or you smell burning, stop and let them cool down.')}<br>${L2('Ηλεκτρικό: με γεμάτη μπαταρία η ανάκτηση κρατάει λιγότερο στην κατηφόρα. Η μπαταρία είναι κάτω από το πάτωμα: πρόσεχε τις πέτρες.','Electric: with a full battery, regenerative braking holds you back less downhill. The battery is under the floor: watch out for rocks.')}</div>`;
 function vehs(){return LS.g('vehs',[])}
 function veh(){const L=vehs(),id=LS.g('vact',null);return L.find(v=>v.id===id)||L[0]||null}
 const VF=[['name','Όνομα (π.χ. «Το Cruiser»)','text'],['model','Μοντέλο','text'],['curb','Απόβαρο (kg)','number'],['gvw','Μέγιστο μικτό GVM (kg)','number'],['roof','Όριο σχάρας εν κινήσει (kg)','number'],
@@ -143,33 +154,36 @@ function sideLim(v){if(!v)return 30;if(v.side)return +v.side;if(v.track&&v.h){co
 function vehPage(){T('🚙 Το όχημά μου');const L=vehs(),a=veh();
  M.innerHTML=(L.length?L.map(v=>`<div class="vcard" style="${a&&a.id===v.id?'':'opacity:.7;background:var(--card);border-color:var(--line)'}"><span class="e">🚙</span><div style="flex:1"><b>${esc(v.name||v.model)}</b><small class="muted">${esc(v.model||'')}</small></div>
  ${a&&a.id===v.id?'<span class="btn g">✓ Ενεργό</span>':`<button class="btn" onclick="LS.s('vact','${v.id}');vehPage()">Ενεργό</button>`}<button class="btn" onclick="go('veh/${v.id}')">✏️</button></div>`).join(''):'<div class="note">Πρόσθεσε το αυτοκίνητό σου. Όλα τα εργαλεία (κλισιόμετρο, νερό, ανάκτηση, πίεση, καύσιμο) παίρνουν τα στοιχεία από εδώ.</div>')+
- `<h3>➕ Πρόσθεσε όχημα</h3>${vPick('vdb')}
+ `<div class="muted">🧮 ${L2('Το ενεργό όχημα μπαίνει μόνο του και σε όλους τους υπολογιστές Pro. Εκεί μπορείς να το αλλάξεις μόνο για εκείνον τον υπολογισμό.','The active vehicle also goes into all Pro calculators by itself. There you can change it just for that calculation.')}</div><h3>➕ Πρόσθεσε όχημα</h3>${vPick('vdb')}
  <div class="tools"><button class="btn p" onclick="vehAdd($('#vdb').value)">➕ Πρόσθεσε από βάση</button><button class="btn" onclick="vehAdd('')">✍️ Κενό, γράφω μόνος μου</button></div>
  <button class="row" onclick="go('vehdb')"><span class="e">📋</span><span><b>${L2('Όλα τα οχήματα σε πίνακα','All vehicles in a table')}</b><small>${L2('ανηφόρα, πλαϊνή κλίση, νερό','climb, side slope, water')}</small></span></button>
  <div class="muted">${VEST()}</div>`;vShow('vdb')}
 const VEST=()=>L2('≈ σημαίνει εκτίμηση από την κατηγορία του οχήματος, επειδή δεν βρέθηκε στοιχείο με πηγή. Έλεγξε πάντα με το εγχειρίδιό σου: lift, ελαστικά και φορτίο τα αλλάζουν όλα.','≈ means an estimate from the type of vehicle, because no sourced figure was found. Always check your manual: lift, tyres and load change everything.');
 /* Επιλογή από τη βάση: αναζήτηση, μάρκες, προεπισκόπηση */
-function vOpts(q){const w=q?q.toLowerCase().split(/\s+/).filter(Boolean):[],by={};let c=0;VDB.forEach(d=>{const t=d.name.toLowerCase();if(w.every(x=>t.includes(x))){(by[d.mk]=by[d.mk]||[]).push(d);c++}});
+function vOpts(q){const w=vWords(q),by={};let c=0;VDB.forEach(d=>{if(vHit(d,w)){{const k=d.awd?AWDG()+' · '+d.mk:d.mk;(by[k]=by[k]||[]).push(d);c++}}});
  return{c,h:Object.entries(by).map(([m,L])=>`<optgroup label="${esc(m)}">${L.map(d=>`<option value="${d.id}">${esc(d.name)}</option>`).join('')}</optgroup>`).join(''),first:(Object.values(by)[0]||[])[0]}}
-function vPick(id){return`<input id="${id}q" type="search" autocomplete="off" placeholder="🔎 ${L2('Ψάξε σε','Search')} ${VDB.length} ${L2('οχήματα με low range (π.χ. Patrol Y60)','vehicles with low range (e.g. Patrol Y60)')}" oninput="vFind('${id}')"><select id="${id}" onchange="vShow('${id}')"><option value="">${L2('Μοντέλο από τη βάση…','Model from the database…')}</option>${vOpts('').h}</select><div id="${id}p"></div>`}
+function vPick(id){return`<input id="${id}q" type="search" autocomplete="off" placeholder="🔎 ${L2('Ψάξε σε','Search')} ${VDB.length} ${L2('οχήματα (π.χ. Patrol Y60)','vehicles (e.g. Patrol Y60)')}" oninput="vFind('${id}')"><select id="${id}" onchange="vShow('${id}')"><option value="">${L2('Μοντέλο από τη βάση…','Model from the database…')}</option>${vOpts('').h}</select><div id="${id}p"></div>`}
 function vFind(id){const q=$('#'+id+'q').value.trim(),r=vOpts(q),e=$('#'+id);e.innerHTML=`<option value="">${r.c?r.c+' '+L2('αποτελέσματα, διάλεξε…','results, choose…'):L2('Δεν βρέθηκε. Πάτα «γράφω μόνος μου».','Not found. Tap «I will fill it in».')}</option>`+r.h;if(q&&r.c===1)e.value=r.first.id;vShow(id)}
-const vCard=d=>`<div class="kv box" style="margin:6px 0"><span>⛰️ ${L2('Ανηφόρα έως','Climb up to')}</span><b>${vA(vdQ(d,'grd'),'°')}</b><span>📐 ${L2('Πλαϊνή κλίση έως','Side slope up to')}</span><b>${vA(vdQ(d,'side'),'°')}</b><span>🌊 ${L2('Πέρασμα νερού έως','Water crossing up to')}</span><b>${vA({x:vdQ(d,'wade').x/10,a:vdQ(d,'wade').a},' cm')}</b><span>${L2('Προσέγγιση / απομάκρυνση','Approach / departure')}</span><b>${vA(vdQ(d,'app'),'°')} / ${vA(vdQ(d,'dep'),'°')}</b><span>${L2('Από το έδαφος','Ground clearance')}</span><b>${vA(vdQ(d,'clr'),' mm')}</b></div>`;
+const vCard=d=>`<div class="kv box" style="margin:6px 0"><span>⛰️ ${L2('Ανηφόρα έως','Climb up to')}</span><b>${vA(vdQ(d,'grd'),'°')}</b><span>📐 ${L2('Πλαϊνή κλίση έως','Side slope up to')}</span><b>${vA(vdQ(d,'side'),'°')}</b><span>🌊 ${L2('Πέρασμα νερού έως','Water crossing up to')}</span><b>${vA({x:vdQ(d,'wade').x/10,a:vdQ(d,'wade').a},' cm')}</b><span>${L2('Προσέγγιση / απομάκρυνση','Approach / departure')}</span><b>${vA(vdQ(d,'app'),'°')} / ${vA(vdQ(d,'dep'),'°')}</b><span>${L2('Από το έδαφος','Ground clearance')}</span><b>${vA(vdQ(d,'clr'),' mm')}</b></div>${d.awd?awdNote():''}`;
 function vShow(id){const e=$('#'+id+'p'),d=VDB.find(x=>x.id===$('#'+id).value);if(e)e.innerHTML=d?vCard(d):''}
 /* Πίνακας όλων */
-function vehDbPage(){T('📋 '+L2('Οχήματα με low range','Vehicles with low range'));M.innerHTML=`<input id="vtq" type="search" autocomplete="off" placeholder="🔎 ${L2('Μάρκα ή μοντέλο','Make or model')}" oninput="vehTab()"><div class="muted">${VEST()}</div><div id="vtb"></div>
- <div class="note">${L2('Η ανηφόρα είναι σε στεγνό, σκληρό έδαφος με low range και σωστά λάστιχα. Σε λάσπη, χαλίκι ή βρεγμένο βράχο είναι πολύ μικρότερη. Τα όρια δεν είναι στόχος: μείνε αρκετά κάτω από αυτά.','The climb is on dry, firm ground in low range with proper tyres. On mud, loose gravel or wet rock it is much lower. Limits are not a target: stay well below them.')}</div>`;vehTab()}
-function vehTab(){const w=$('#vtq').value.toLowerCase().split(/\s+/).filter(Boolean),R=VDB.filter(d=>w.every(x=>d.name.toLowerCase().includes(x)));let mk='';
- $('#vtb').innerHTML=`<table class="t"><tr><th>${R.length} ${L2('οχήματα','vehicles')}</th><th>⛰️</th><th>📐</th><th>🌊</th></tr>${R.map(d=>{const h=d.mk!==mk?`<tr><td colspan="4" style="color:var(--org);font-weight:700">${esc(mk=d.mk)}</td></tr>`:'';return h+`<tr onclick="vehTabAdd('${d.id}')"><td>${esc(d.m)}<br><small class="muted">${esc(d.yr)}</small></td><td style="white-space:nowrap">${vA(vdQ(d,'grd'),'°')}</td><td style="white-space:nowrap">${vA(vdQ(d,'side'),'°')}</td><td style="white-space:nowrap">${vA({x:vdQ(d,'wade').x/10,a:vdQ(d,'wade').a},' cm')}</td></tr>`}).join('')}</table>`}
+let VTF='';
+function vehTabF(v){VTF=v;document.querySelectorAll('[data-vtf]').forEach(b=>b.classList.toggle('on',b.dataset.vtf===v));vehTab()}
+function vehDbPage(){T('📋 '+L2('Όλα τα οχήματα','All vehicles'));M.innerHTML=`<input id="vtq" type="search" autocomplete="off" placeholder="🔎 ${L2('Μάρκα ή μοντέλο','Make or model')}" oninput="vehTab()"><div class="seg">${[['',L2('Όλα','All')],['0',L2('Με αργά','With low range')],['1',AWDG()]].map(([v,l])=>`<button data-vtf="${v}" class="${v===VTF?'on':''}" onclick="vehTabF('${v}')">${l}</button>`).join('')}</div><div class="muted">${VEST()}</div><div id="vtb"></div>
+ <div class="note">${L2('Η ανηφόρα είναι σε στεγνό, σκληρό έδαφος με σωστά λάστιχα και, όπου υπάρχουν, με αργά (low range). Σε λάσπη, χαλίκι ή βρεγμένο βράχο είναι πολύ μικρότερη. Τα όρια δεν είναι στόχος: μείνε αρκετά κάτω από αυτά.','The climb is on dry, firm ground with proper tyres and, where fitted, in low range. On mud, loose gravel or wet rock it is much lower. Limits are not a target: stay well below them.')}</div>`;vehTab()}
+function vehTab(){const w=vWords($('#vtq').value),R=VDB.filter(d=>(!VTF||String(d.awd)===VTF)&&vHit(d,w));let mk='',nt=0;
+ $('#vtb').innerHTML=`<table class="t"><tr><th>${R.length} ${L2('οχήματα','vehicles')}</th><th>⛰️</th><th>📐</th><th>🌊</th></tr>${R.map(d=>{const G=d.awd?AWDG()+' · '+d.mk:d.mk,h=G!==mk?`<tr><td colspan="4" style="color:var(--org);font-weight:700">${esc(mk=G)}${d.awd&&!nt++?awdNote():''}</td></tr>`:'';return h+`<tr onclick="vehTabAdd('${d.id}')"><td>${esc(d.m)}<br><small class="muted">${esc(d.yr)}</small></td><td style="white-space:nowrap">${vA(vdQ(d,'grd'),'°')}</td><td style="white-space:nowrap">${vA(vdQ(d,'side'),'°')}</td><td style="white-space:nowrap">${vA({x:vdQ(d,'wade').x/10,a:vdQ(d,'wade').a},' cm')}</td></tr>`}).join('')}</table>`}
 function vehTabAdd(id){const d=VDB.find(x=>x.id===id);if(d&&confirm(L2('Να προστεθεί στα οχήματά μου; ','Add to my vehicles? ')+d.name))vehAdd(id)}
 function vehAdd(dbid,stay){const d=VDB.find(x=>x.id===dbid),g=d?d.geo:{},id='v'+Date.now();
- const est=d?VEK.filter(k=>!g[k]&&!(k==='side'&&g.track&&g.h)):[],q=k=>d&&est.includes(k)?d.cls[k]:g[k]||'';
- const v={id,name:d?'':'Το αυτοκίνητό μου',model:d?d.name:'',curb:d&&d.curb||'',gvw:d&&d.gvw||'',roof:'',clr:q('clr'),app:q('app'),dep:q('dep'),brk:q('brk'),wade:q('wade'),side:q('side'),grd:q('grd'),low:d&&d.low||'',est,track:g.track||'',h:g.h||'',wb:g.wb||'',tyre:'',pf:'',pr:'',tank:'',fuel:'diesel',cr:'',co:'',lock:'',winch:'',snork:'όχι',src:g.s||''};
+ const est=d?VEK.filter(k=>!g[k]&&!(k==='side'&&g.track&&g.h&&!d.awd)):[],q=k=>d&&est.includes(k)?d.e[k]||d.cls[k]:g[k]||'',w=d?vdW(d):{},z=k=>g[k]||(d&&d.e[k]&&est.push(k),d&&d.e[k])||'';
+ if(d){if(!d.curb&&w.curb)est.push('curb');if(!d.gvw&&w.gvw)est.push('gvw')}
+ const v={id,name:d?'':'Το αυτοκίνητό μου',model:d?d.name:'',db:d?d.id:'',curb:w.curb||'',gvw:w.gvw||'',roof:'',clr:q('clr'),app:q('app'),dep:q('dep'),brk:q('brk'),wade:q('wade'),side:q('side'),grd:q('grd'),low:d&&d.low||'',est,track:z('track'),h:z('h'),wb:z('wb'),awd:d&&d.awd||0,tyre:'',pf:'',pr:'',tank:'',fuel:'diesel',cr:'',co:'',lock:'',winch:'',snork:'όχι',src:g.s||''};
  const L=vehs();L.push(v);LS.s('vehs',L);LS.s('vact',id);if(!stay)go('veh/'+id)}
 function vehEdit(id){const v=vehs().find(x=>x.id===id);if(!v)return vehPage();T('✏️ '+(v.name||v.model||'Όχημα'));
- M.innerHTML=(v.src?`<div class="muted">Πηγή γεωμετρίας: ${esc(v.src)}</div>`:'')+(v.est&&v.est.length?`<div class="note">${VEST()}</div>`:'')+VF.map(([k,l,t])=>`<label>${l}${vEst(v,k)?` <b style="color:var(--yel)">≈ ${L2('εκτίμηση','estimate')}</b>`:''}</label><input id="vf_${k}" type="${t}" ${t==='number'?'inputmode="decimal" step="any"':''} value="${esc((k==='pf'||k==='pr')&&v[k]!==''&&v[k]!=null?Math.round(v[k]*PSI):k==='wb'&&v[k]?v[k]/1000:v[k])}">`).join('')+
+ M.innerHTML=(v.src?`<div class="muted">Πηγή γεωμετρίας: ${esc(v.src)}</div>`:'')+(v.est&&v.est.length?`<div class="note">${VEST()}</div>`:'')+(v.awd?awdNote():'')+VF.map(([k,l,t])=>`<label>${l}${vEst(v,k)?` <b style="color:var(--yel)">≈ ${L2('εκτίμηση','estimate')}</b>`:''}</label><input id="vf_${k}" type="${t}" ${t==='number'?'inputmode="decimal" step="any"':''} value="${esc((k==='pf'||k==='pr')&&v[k]!==''&&v[k]!=null?Math.round(v[k]*PSI):k==='wb'&&v[k]?v[k]/1000:v[k])}">`).join('')+
  `<div class="note">Όριο πλευρικής κλίσης: αν δεν το ξέρεις, άφησέ το κενό. Η εφαρμογή το υπολογίζει από μετατρόχιο & ύψος με περιθώριο ασφαλείας 15° (τώρα: <b>${sideLim(v)}°</b>).</div>
  <button class="big org" onclick="vehSave('${id}')">💾 Αποθήκευση</button><button class="btn r" onclick="vehDel('${id}')">🗑 Διαγραφή οχήματος</button>`}
-function vehSave(id){const L=vehs(),v=L.find(x=>x.id===id);VF.forEach(([k,,t])=>{const e=$('#vf_'+k);if(e&&v.est&&v.est.includes(k)&&n(e.value)!==n(v[k]))v.est=v.est.filter(x=>x!==k);if(e)v[k]=t==='number'?(e.value===''?'':(k==='pf'||k==='pr')?Math.round(n(e.value)/PSI*100)/100:k==='wb'&&n(e.value)<100?Math.round(n(e.value)*1000):n(e.value)):e.value.trim()});LS.s('vehs',L);const ret=LS.g('vret','');if(ret){LS.s('vret','');go(ret)}else go('veh')}
+function vehSave(id){const L=vehs(),v=L.find(x=>x.id===id);VF.forEach(([k,,t])=>{const e=$('#vf_'+k);if(e&&v.est&&v.est.includes(k)&&(k==='wb'&&n(e.value)<100?Math.round(n(e.value)*1000):n(e.value))!==n(v[k]))v.est=v.est.filter(x=>x!==k);if(e)v[k]=t==='number'?(e.value===''?'':(k==='pf'||k==='pr')?Math.round(n(e.value)/PSI*100)/100:k==='wb'&&n(e.value)<100?Math.round(n(e.value)*1000):n(e.value)):e.value.trim()});LS.s('vehs',L);const ret=LS.g('vret','');if(ret){LS.s('vret','');go(ret)}else go('veh')}
 function vehDel(id){if(!confirm('Διαγραφή του οχήματος;'))return;LS.s('vehs',vehs().filter(x=>x.id!==id));if(LS.g('vact',null)===id)LS.s('vact',null);go('veh')}
 /* Επιλογή οχήματος μέσα σε κάθε εργαλείο, διαλέγεις εδώ, χωρίς να φύγεις */
 function vehBar(){const L=vehs(),a=veh();
@@ -218,8 +232,9 @@ let calc=()=>{};
 /* ---------- Κλισιόμετρο ---------- */
 const IN={on:false,p:0,r:0,mp:0,mr:0,last:0,raw:null,beep:0};
 function inLimits(){const v=veh();return{side:sideLimL(v),pitch:LS.g('plim',null)||Math.min(35,(v&&+v.grd)||35)}}
-function carRear(){return `<svg viewBox="-80 -70 160 120"><line x1="-78" y1="40" x2="78" y2="40" stroke="#3d3935" stroke-width="2"/><g id="crr"><rect x="-46" y="-40" width="92" height="56" rx="10" fill="#3a2a20" stroke="#d97757" stroke-width="3"/><rect x="-36" y="-32" width="72" height="22" rx="4" fill="#141312"/><rect x="-60" y="10" width="20" height="30" rx="5" fill="#f5f0e8"/><rect x="40" y="10" width="20" height="30" rx="5" fill="#f5f0e8"/><rect x="-30" y="-52" width="60" height="10" rx="3" fill="#a8a29e"/></g></svg>`}
-function carSide(){return `<svg viewBox="-90 -70 180 120"><line x1="-88" y1="40" x2="88" y2="40" stroke="#3d3935" stroke-width="2"/><g id="crs"><path d="M-70 18 L-70 -8 L-40 -10 L-25 -38 L40 -38 L52 -10 L72 -6 L72 18 Z" fill="#3a2a20" stroke="#d97757" stroke-width="3"/><rect x="-18" y="-33" width="52" height="20" rx="3" fill="#141312"/><circle cx="-45" cy="24" r="16" fill="#f5f0e8"/><circle cx="48" cy="24" r="16" fill="#f5f0e8"/><text x="62" y="-14" font-size="14" fill="#a8a29e">▶</text></g></svg>`}
+/* Το αυτοκίνητο στο κλισιόμετρο: Land Cruiser 120 (lc120.js), όπως στο λογότυπο του Overland’s Habit */
+function carRear(){return `<svg viewBox="-80 -70 160 120"><line x1="-78" y1="40" x2="78" y2="40" stroke="#3d3935" stroke-width="2"/><g id="crr">${LC120.rear()}</g></svg>`}
+function carSide(){return `<svg viewBox="-92 -70 184 120"><line x1="-90" y1="40" x2="90" y2="40" stroke="#3d3935" stroke-width="2"/><g id="crs">${LC120.side()}</g></svg>`}
 function tIncl(){T('📐 Κλισιόμετρο');const L=inLimits(),v=veh();
  M.innerHTML=`${vehBar()}${v?'':`<div class="note">${L2('Χωρίς όχημα: γενικά όρια.','No vehicle: general limits.')}</div>`}
  <div class="incl"><div class="box"><div class="muted">Πλευρική (roll)</div>${carRear()}<div class="v" id="inr">—</div><div class="muted" id="inrl">όριο ${L.side}°</div></div>
@@ -325,7 +340,7 @@ function wdC(){const st=LS.g('wd',{c:'0',b:'g',sn:0});st.d=n($('#wdd').value);LS
 /* ---------- Θα περάσω; ---------- */
 function tPass(){T('🚧 Θα περάσω;');const v=veh();if(!v){M.innerHTML=vehBar();return}
  const st=Object.assign({step:25,ra:25,cr:15,w:40,sd:20,up:20},LS.g('ps',{}));
- M.innerHTML=vehBar()+`<div class="kv box"><span>Από το έδαφος</span><b>${vPs(v,'clr',' mm')}</b><span>Προσέγγιση / απομάκρυνση</span><b>${vPs(v,'app','°')} / ${vPs(v,'dep','°')}</b><span>Ράμπα (breakover)</span><b>${vPs(v,'brk','°')}</b><span>${L2('Ανηφόρα έως','Climb up to')}</span><b>${vA(vGrd(v),'°')}</b><span>Νερό</span><b>${vA(vWad(v),' mm')}</b><span>Πλευρική</span><b>${vA(vSid(v),'°')}</b></div>
+ M.innerHTML=vehBar()+`<div class="kv box"><span>Από το έδαφος</span><b>${vPs(v,'clr',' mm')}</b><span>Προσέγγιση / απομάκρυνση</span><b>${vPs(v,'app','°')} / ${vPs(v,'dep','°')}</b><span>Ράμπα (breakover)</span><b>${vPs(v,'brk','°')}</b><span>${L2('Ανηφόρα έως','Climb up to')}</span><b>${vA(vGrd(v),'°')}</b><span>Νερό</span><b>${vA(vWad(v),' mm')}</b><span>Πλευρική</span><b>${vA(vSid(v),'°')}</b></div>${v.awd?awdNote():''}
  ${inp('pss','Ύψος σκαλιού / πέτρας που θα πατήσει ο τροχός (cm)',st.step,'psC()')}${inp('psr','Γωνία ράμπας στην είσοδο/έξοδο (°)',st.ra,'psC()')}${inp('psc','Γωνία «κορυφής» που θα περάσει κάτω από το σασί (°)',st.cr,'psC()')}${inp('psu',L2('Ανηφόρα που θα ανέβεις (°)','Climb ahead (°)'),st.up,'psC()')}${inp('psw','Βάθος νερού (cm)',st.w,'psC()')}${inp('psd','Πλευρική κλίση (°)',st.sd,'psC()')}
  <div id="pso"></div><div class="tip">Γωνίες μετράς με το <a href="#t/incl" style="color:var(--yel)">κλισιόμετρο</a> ακουμπώντας το κινητό στο έδαφος. Για «έχει η μηχανή δύναμη να ανέβει;» δες την <a href="#t/c_grade" style="color:var(--yel)">Off-Road Gradeability</a>.</div>`;psC()}
 const vPs=(v,k,u)=>v[k]?(vEst(v,k)?'≈ ':'')+v[k]+u:'—';
@@ -337,8 +352,8 @@ function psC(){const v=veh(),st={up:n($('#psu').value),step:n($('#pss').value),r
  <div class="muted">Τα όρια είναι στατικά, με άδειο αυτοκίνητο. Με φορτίο το αυτοκίνητο κάθεται χαμηλότερα. Όταν βλέπεις 🟡: spotter έξω από το αυτοκίνητο.</div></div>`}
 
 /* ---------- Βάρος & φορτίο ---------- */
-function tPayload(){T('⚖️ Βάρος & φορτίο');const v=veh()||{},st=LS.g('pl',{curb:v.curb||2100,gvw:v.gvw||2850,roofL:v.roof||100,ppl:2,pkg:80,items:[['Recovery kit',25],['Ψυγείο γεμάτο',35],['Κουζίνα & γκαζάκι',20],['Σκηνή οροφής',60],['Νερό (L = kg)',40],['Ρούχα & ύπνος',30],['Εργαλεία & ανταλλακτικά',25]],roof:[['Σκηνή οροφής',60]],fuelL:v.tank||80,fd:(v.fuel||'').startsWith('β')?0.74:0.84,jer:0});LS.s('pl',st);
- M.innerHTML=vehBar()+`<button class="btn p" style="width:100%;margin-bottom:8px" onclick="go('garage')">🧰 ${L2('Πάρε τα βάρη από «Το γκαράζ μου»','Take weights from «My garage»')}</button><div class="grid"><div>${inp('plc','Απόβαρο (kg)',st.curb,'plC()')}</div><div>${inp('plg','GVM (kg)',st.gvw,'plC()')}</div><div>${inp('plp','Άτομα',st.ppl,'plC()')}</div><div>${inp('plk','kg ανά άτομο',st.pkg,'plC()')}</div><div>${inp('plf','Καύσιμο στο ρεζερβουάρ (L)',st.fuelL,'plC()')}</div><div>${inp('plj','Επιπλέον μπιτόνια (L)',st.jer,'plC()')}</div></div>
+function tPayload(){T('⚖️ Βάρος & φορτίο');const v=veh()||{},we=vEst(v,'curb')||vEst(v,'gvw'),st=LS.g('pl',{curb:v.curb||2100,gvw:v.gvw||2850,roofL:v.roof||100,ppl:2,pkg:80,items:[['Recovery kit',25],['Ψυγείο γεμάτο',35],['Κουζίνα & γκαζάκι',20],['Σκηνή οροφής',60],['Νερό (L = kg)',40],['Ρούχα & ύπνος',30],['Εργαλεία & ανταλλακτικά',25]],roof:[['Σκηνή οροφής',60]],fuelL:v.tank||80,fd:(v.fuel||'').startsWith('β')?0.74:0.84,jer:0});LS.s('pl',st);
+ M.innerHTML=vehBar()+(we?`<div class="note">≈ ${L2('Τα βάρη του οχήματος είναι εκτίμηση. Γράψε το απόβαρο και το μικτό από την άδεια κυκλοφορίας, αλλιώς το «πόσο φορτίο χωράει» δεν είναι σίγουρο.','The vehicle weights are an estimate. Enter the kerb and gross weight from your registration papers, otherwise the remaining payload is not reliable.')}</div>`:'')+`<button class="btn p" style="width:100%;margin-bottom:8px" onclick="go('garage')">🧰 ${L2('Πάρε τα βάρη από «Το γκαράζ μου»','Take weights from «My garage»')}</button><div class="grid"><div>${inp('plc','Απόβαρο (kg)',st.curb,'plC()')}</div><div>${inp('plg','GVM (kg)',st.gvw,'plC()')}</div><div>${inp('plp','Άτομα',st.ppl,'plC()')}</div><div>${inp('plk','kg ανά άτομο',st.pkg,'plC()')}</div><div>${inp('plf','Καύσιμο στο ρεζερβουάρ (L)',st.fuelL,'plC()')}</div><div>${inp('plj','Επιπλέον μπιτόνια (L)',st.jer,'plC()')}</div></div>
  <div class="muted" style="margin-top:-6px">Το απόβαρο συνήθως περιλαμβάνει γεμάτο ρεζερβουάρ, αν ναι, βάλε 0 στο καύσιμο.</div>
  <h3>Εξοπλισμός (μέσα & πίσω)</h3><div id="pli"></div><button class="btn" onclick="plAdd('items')">➕ Γραμμή</button>
  <h3>Στη σχάρα</h3>${inp('plrl','Όριο σχάρας εν κινήσει (kg)',st.roofL,'plC()')}<div id="plr"></div><button class="btn" onclick="plAdd('roof')">➕ Γραμμή</button><div id="plo"></div>`;plRows();plC()}
@@ -497,7 +512,7 @@ function sosPage(){T('🆘 SOS');startGeo();
 function stopAll(){toolStop();calc=()=>{};if(typeof moOn!=='undefined'&&(moOn||moTorch))moStop();const cvOn=(typeof cvMe==='function'&&cvMe())||(typeof RT!=='undefined'&&RT.w!==null);if(!rec&&!cvOn&&!(typeof airOn==='function'&&airOn()))stopGeo();if(!rec&&!keepOn&&!cvOn)wake(0);
  if(orientOn){window.removeEventListener('deviceorientation',onOr,true);window.removeEventListener('deviceorientationabsolute',onOr,true);orientOn=false;hdg=null}}
 function render(r){document.body.classList.toggle('rl',r==='rally'||r==='drive');if(typeof airBanner==='function'){airBanner();if(airOn())startGeo()}const[a,b]=r.split('/');document.querySelectorAll('#nv button').forEach(x=>x.classList.toggle('on',x.dataset.r===(a==='t'||a==='veh'||a==='vehdb'?'tools':a==='list'?'trip':a==='gear'?'learn':a)||(a==='home'&&x.dataset.r==='home')));
- if(a==='veh'){if(b)vehEdit(b);else vehPage();return}if(a==='vehdb')return vehDbPage();if(a==='camper')return csPage(b);if(a==='ctry')return ctPage(b);if(a==='phr')return phPage(b);if(a==='ice'&&typeof icPage==='function')return icPage(b);if(a==='t')return tool(b);if(a==='tools')return tools();if(a==='trip')return trip();if(a==='list')return list(b);if(a==='learn')return learn(b);if(a==='gear')return gear(b);if(a==='sos')return sosPage();if(a==='map')return mapPage(b,r.split('/').slice(2).join('/'));if(a==='convoy')return convoy(b,r.split('/').slice(2).join('/'));if(a==='rally')return rally(b);if(a==='plan')return planPage();if(a==='drive')return drive();if(a==='after')return afterPage();if(a==='garage')return garPage();if(a==='maint')return maintPage();if(a==='log')return logPage(b);if(a==='backup')return backupPage();home()}
+ if(a==='veh'){if(b)vehEdit(b);else vehPage();return}if(a==='vehdb')return vehDbPage();if(a==='camper')return csPage(b);if(a==='huts')return hwPage(b);if(a==='ctry')return ctPage(b);if(a==='phr')return phPage(b);if(a==='ice'&&typeof icPage==='function')return icPage(b);if(a==='t')return tool(b);if(a==='tools')return tools();if(a==='trip')return trip();if(a==='list')return list(b);if(a==='learn')return learn(b);if(a==='gear')return gear(b);if(a==='sos')return sosPage();if(a==='map')return mapPage(b,r.split('/').slice(2).join('/'));if(a==='convoy')return convoy(b,r.split('/').slice(2).join('/'));if(a==='rally')return rally(b);if(a==='plan')return planPage();if(a==='drive')return drive();if(a==='after')return afterPage();if(a==='garage')return garPage();if(a==='maint')return maintPage();if(a==='log')return logPage(b);if(a==='backup')return backupPage();home()}
 window.addEventListener('hashchange',()=>{stopAll();render(location.hash.slice(1)||'home');window.scrollTo(0,0)});
 </script>
 <script src="lib/leaflet.js"></script>
@@ -509,6 +524,7 @@ window.addEventListener('hashchange',()=>{stopAll();render(location.hash.slice(1
 <script src="country-tips.js"></script>
 <script src="camper-index.js"></script>
 <script src="camper.js"></script>
+<script src="huts-world.js"></script>
 <script src="huts.js"></script>
 <script src="plan.js"></script>
 <script src="pnr.js"></script>
@@ -535,6 +551,7 @@ window.addEventListener('hashchange',()=>{stopAll();render(location.hash.slice(1
 <script src="travel.js"></script>
 <script src="ice.js"></script>
 <script src="plotter.js"></script>
+<script src="fit.js"></script>
 <script src="nav.js"></script>
 <script src="ham.js"></script>
 <script>if(typeof EQD!=="undefined"&&EQD.wiz)EQW=EQD.wiz</script>

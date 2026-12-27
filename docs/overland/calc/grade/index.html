@@ -73,7 +73,7 @@ details summary{cursor:pointer;font-weight:600;font-size:14px;color:var(--acc);p
 <section id="t-veh">
  <div class="card">
   <h2>🚙 Όχημα</h2>
-  <label>Επιλογή από τη βάση<select id="vSel"></select></label>
+  <div id="ohBar"></div><label for="vSel">Επιλογή από τη βάση</label><div id="ohQ"></div><select id="vSel"></select>
   <div class="note" id="vNote" style="margin-top:6px"></div>
  </div>
 
@@ -356,6 +356,9 @@ details summary{cursor:pointer;font-weight:600;font-size:14px;color:var(--acc);p
 <script src="en.js"></script>
 <script src="data.js"></script>
 <script src="tips.js"></script>
+<script src="../../vehicles3.js"></script>
+<script src="../../vehicles4.js"></script>
+<script src="../main-veh.js"></script>
 <script>
 "use strict";
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
@@ -393,11 +396,18 @@ let S=Object.assign({vid:"x0",wmode:"gvw",load:200,roof:0,curb:null,tmode:"db",t
 let CUSTOM=LS.get("grade_custom",[]), OVER=LS.get("grade_over",{}), GEO=LS.get("grade_geo",{});
 const save=()=>{LS.set("grade_state",S);LS.set("grade_custom",CUSTOM);LS.set("grade_over",OVER);LS.set("grade_geo",GEO)};
 
+/* κύριο όχημα και όλη η βάση (main-veh.js) */
+const OHC={};
+function ohV(id){if(OHC[id])return OHC[id];const v=OH.find(id);if(!v)return null;const x=v.f;return OHC[id]={id,name:v.name,src:"list",oh:v,tq:x.tq,rpm:x.rpm,eff:x.ev?.9:.85,ig:x.g1,iv:x.fd,ia:x.lo,r:OH.R3(x.D/2000),gvw:x.gvw,curb:x.curb,gears:x.ev?[1]:undefined,auto:x.ev?true:undefined,geo:{track:x.track,h:x.h,wb:x.wb,clr:x.clr,app:x.app,dep:x.dep,brk:x.brk,wade:x.wade,side:x.side,s:(x.src?x.src+" · ":"")+"≈"}}}
+const withOver=v=>v&&OVER[v.id]?Object.assign({},v,OVER[v.id],{edited:true}):v;
+function useV(id){S.vid=id;S.curb=null;const v=OH.find(id);if(v)S.drive=v.awd?"awd":"4wd"}
+window.ohUse=()=>{useV("main");fillVSel();render()};
 function allV(){return VEH.map(v=>OVER[v.id]?Object.assign({},v,OVER[v.id],{edited:true}):v).concat(CUSTOM)}
-function getV(id){return allV().find(v=>v.id===id)||allV()[0]}
+function getV(id){return allV().find(v=>v.id===id)||withOver(ohV(id))||allV()[0]}
+if(OH.changed('grade'))useV('main');
 const terr=id=>TERR.find(t=>t.id===id)||TERR[0];
 const f=(x,d=1)=>isFinite(x)?Number(x).toLocaleString(GLANG==="en"?"en-GB":"el-GR",{minimumFractionDigits:d,maximumFractionDigits:d}):"—";
-const srcTag=v=>v.src==="excel"?'<span class="tag">Βάση</span>':v.src==="claude"?'<span class="tag">Έρευνα</span>':'<span class="tag">Δικό μου</span>';
+const srcTag=v=>v.src==="excel"?'<span class="tag">Βάση</span>':v.src==="claude"?'<span class="tag">Έρευνα</span>':v.src==="list"?'<span class="tag">≈</span>':'<span class="tag">Δικό μου</span>';
 const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const num=x=>{const n=parseFloat(x);return isFinite(n)?n:0};
 
@@ -522,7 +532,8 @@ function svgFront(v,o,phi){const G2=geoEff(v,o),e=G2.eff;const sc=sideCalc(v,o,1
 /* ---- UI: vehicle select ---- */
 function fillVSel(){const vs=allV();const grp={excel:"📗 Βασικός πίνακας",claude:"📘 Από έρευνα",mine:"📙 Δικά μου"};
  let h="";for(const s of ["mine","excel","claude"]){const L=vs.filter(v=>(v.src||"mine")===s);if(!L.length)continue;h+=`<optgroup label="${grp[s]}">`+L.map(v=>`<option value="${v.id}">${v.geo?"📐 ":""}${esc(v.name)}</option>`).join("")+"</optgroup>"}
- $("#vSel").innerHTML=h;if(!vs.find(v=>v.id===S.vid))S.vid=vs[0].id;$("#vSel").value=S.vid}
+ const en=GLANG==="en";$("#vSel").innerHTML=OH.mainOpt(S.vid,en)+h+OH.allOpt(S.vid,en);if(!vs.find(v=>v.id===S.vid)&&!OH.find(S.vid))S.vid=vs[0].id;$("#vSel").value=S.vid;
+ $("#ohBar").innerHTML=OH.bar(S.vid,en);$("#ohQ").innerHTML=OH.box(en,"vq");OH.search($("#vq"),$("#vSel"))}
 function terrOpts(){return TERR.map(t=>`<option value="${t.id}">${t.n}</option>`).join("")}
 function segSet(id,val){$$(`#${id} button`).forEach(b=>b.classList.toggle("on",b.dataset.v===val))}
 function bindSeg(id,key){$$(`#${id} button`).forEach(b=>b.onclick=()=>{S[key]=b.dataset.v;render()})}
@@ -551,7 +562,7 @@ function syncInputs(){
 function renderVeh(){
  const v=getV(S.vid);const c=calc(v,terr("asd"));
  $("#hdrV").textContent=v.name;
- $("#vNote").innerHTML=`${srcTag(v)} ${v.edited?'<span class="tag">διορθωμένο</span>':""} Ροπή <b>${v.tq}</b> Nm${v.rpm?" @ "+esc(v.rpm):""} · iG ${v.ig} · iV ${v.iv} · iA ${v.ia} · η ${v.eff} · r ${v.r} m · GVW ${v.gvw} kg${v.curb?" · κενό "+v.curb+" kg":""}${v.note?"<br>"+esc(v.note):""}${v.geo?'<br>📐 Γεωμετρία: '+esc(v.geo.s):''}`;
+ $("#vNote").innerHTML=`${srcTag(v)} ${v.edited?'<span class="tag">διορθωμένο</span>':""} Ροπή <b>${v.tq}</b> Nm${v.rpm?" @ "+esc(v.rpm):""} · iG ${v.ig} · iV ${v.iv} · iA ${v.ia} · η ${v.eff} · r ${v.r} m · GVW ${v.gvw} kg${v.curb?" · κενό "+v.curb+" kg":""}${v.note?"<br>"+esc(v.note):""}${v.oh?"<br>"+OH.note(v.oh,["gears","tyre","gvw"],GLANG==="en"):""}${v.geo?'<br>📐 Γεωμετρία: '+esc(v.geo.s):''}`;
  $("#wNote").textContent=`Βάρος υπολογισμού: ${f(c.m,0)} kg`+(S.wmode==="load"&&!(num(S.curb)||v.curb)?" — λείπει κενό βάρος, χρησιμοποιώ GVW":"");
  const G2=geoEff(v,S),e=G2.eff;const d=c.r*2;
  $("#tNote").innerHTML=`Ακτίνα ${f(c.r,3)} m · διάμετρος ${f(d*1000,0)} mm = ${f(d/0.0254,1)}″`+(Math.abs(e.dR)>1?` · ${e.dR>0?"+":""}${f(e.dR,0)} mm ακτίνα από τη βάση → διαφορικό ${e.dR>0?"ψηλότερα":"χαμηλότερα"} κατά ${f(Math.abs(e.dR),0)} mm, δύναμη ${e.dR>0?"−":"+"}${f(Math.abs(1-v.r/c.r)*100,0)}%`:"");
@@ -701,7 +712,7 @@ $("#tiltUseG").onclick=()=>{S.pSide=Math.round(tiltG*10)/10;render()};
 /* ---- compare ---- */
 function renderCmp(){
  const t=terr(S.cTerr); const o=Object.assign({},S,{wmode:"gvw",tmode:"db",roof:0,lift:0,snork:false,uneven:S.cUneven});
- const vs=allV(); S.cmp=S.cmp.filter(id=>vs.find(v=>v.id===id));
+ const vs=allV(); S.cmp=S.cmp.filter(id=>vs.find(v=>v.id===id)||OH.find(id));
  if(!S.cmp.length)S.cmp=[S.vid];
  $("#cChips").innerHTML=S.cmp.map(id=>`<button class="btn sm" data-rm="${id}">✕ ${esc(getV(id).name.slice(0,28))}</button>`).join("");
  $$("#cChips [data-rm]").forEach(b=>b.onclick=()=>{S.cmp=S.cmp.filter(x=>x!==b.dataset.rm);render()});
@@ -713,17 +724,17 @@ function renderCmp(){
  $("#cGeo").innerHTML=`<tr><th>Όχημα</th><th>Προσ.</th><th>Ράμπα</th><th>Έξοδ.</th><th>Απόστ.</th><th>Wading</th><th>Πλάγια*</th></tr>`+rows.map(r=>`<tr><td style="font-size:12.5px">${esc(r.v.name)}</td><td>${gv(r,"app",0,"°")}</td><td>${gv(r,"brk",0,"°")}</td><td>${gv(r,"dep",0,"°")}</td><td>${gv(r,"clr",0,"")}</td><td>${gv(r,"wade",0,"")}</td><td>${has(r)?f(r.sd.safeTip,0)+"°":"—"}</td></tr>`).join("");
 }
 function renderPick(){const q=$("#cSearch").value.trim().toLowerCase();if(!q){$("#cPick").innerHTML="";return}
- const L=allV().filter(v=>v.name.toLowerCase().includes(q)&&!S.cmp.includes(v.id)).slice(0,8);
+ const L=allV().concat(OH.ALL).filter(v=>v.name.toLowerCase().includes(q)&&!S.cmp.includes(v.id)).slice(0,12);
  $("#cPick").innerHTML=L.map(v=>`<div class="vl"><div class="n"><b>${esc(v.name)}</b></div><button class="btn sm p" data-add="${v.id}">＋</button></div>`).join("")||'<div class="note">Τίποτα</div>';
  $$("#cPick [data-add]").forEach(b=>b.onclick=()=>{S.cmp.push(b.dataset.add);$("#cSearch").value="";renderPick();render()})}
 
 /* ---- base ---- */
-function renderDb(){const q=$("#dbSearch").value.trim().toLowerCase();const vs=allV();$("#dbCount").textContent=vs.length+" οχήματα";
- const L=vs.filter(v=>!q||v.name.toLowerCase().includes(q));
+function renderDb(){const q=$("#dbSearch").value.trim().toLowerCase();const vs=allV();$("#dbCount").textContent=vs.length+OH.ALL.length+" οχήματα";
+ const L=vs.filter(v=>!q||v.name.toLowerCase().includes(q)).concat(q.length>1?OH.ALL.filter(v=>v.name.toLowerCase().includes(q)).slice(0,60).map(v=>withOver(ohV(v.id))):[]);
  $("#dbList").innerHTML=L.map(v=>{const c=calc(v,terr("asd"),Object.assign({},S,{wmode:"gvw",tmode:"db",gear:"low"}));
   return `<div class="vl"><div class="n"><b>${esc(v.name)} ${srcTag(v)}${v.geo?'<span class="tag m">📐</span>':""}${v.edited?'<span class="tag">διορθ.</span>':""}</b><span>${v.tq} Nm · crawl ${f(c.cr,1)} · ${v.gvw} kg${v.geo&&v.geo.app?` · ${v.geo.app}°/${v.geo.dep}°`:""}${v.geo&&v.geo.wade?` · wading ${v.geo.wade}`:""}</span></div>
   <button class="btn sm" data-ed="${v.id}">✏️</button><button class="btn sm ${v.id===S.vid?"p":""}" data-use="${v.id}">${v.id===S.vid?"✓":"Επιλογή"}</button></div>`}).join("");
- $$("#dbList [data-use]").forEach(b=>b.onclick=()=>{S.vid=b.dataset.use;S.curb=null;fillVSel();render();go("veh")});
+ $$("#dbList [data-use]").forEach(b=>b.onclick=()=>{useV(b.dataset.use);fillVSel();render();go("veh")});
  $$("#dbList [data-ed]").forEach(b=>b.onclick=()=>openEd(b.dataset.ed));
 }
 let edId=null;const EF=["name","tq","rpm","eff","ig","iv","ia","r","gvw","curb","note"];
@@ -752,7 +763,7 @@ $("#dbExp").onclick=()=>{const blob=new Blob([JSON.stringify({custom:CUSTOM,over
 $("#dbImp").onchange=e=>{const fl=e.target.files[0];if(!fl)return;fl.text().then(tx=>{try{const d=JSON.parse(tx);if(d.custom)for(const v of d.custom){if(!CUSTOM.find(x=>x.id===v.id))CUSTOM.push(Object.assign(v,{src:"mine"}))}Object.assign(OVER,d.over||{});Object.assign(GEO,d.geo||{});save();fillVSel();render();alert("Έγινε import")}catch(err){alert("Λάθος αρχείο")}});e.target.value=""};
 
 /* ---- bindings ---- */
-$("#vSel").onchange=e=>{S.vid=e.target.value;S.curb=null;render()};
+$("#vSel").onchange=e=>{useV(e.target.value);fillVSel();render()};
 bindSeg("wMode","wmode");bindSeg("tMode","tmode");
 for(const k of ["load","roof","curb","tw","ta","trim","tin","lift","snorkH"])$("#"+k).oninput=e=>{S[k]=e.target.value===""?(k==="curb"?null:0):+e.target.value;render()};
 for(const k of ["tType","drive","diff","gear","method"])$("#"+k).onchange=e=>{S[k]=e.target.value;render()};

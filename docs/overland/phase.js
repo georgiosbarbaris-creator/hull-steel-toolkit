@@ -27,7 +27,7 @@ function phBody(p){
   fpHomeRow()+
   logRow()+
   hR('t/pnr','🔙','Point of No Return',L2('πόσο ακόμα μπορείς να πας και να γυρίσεις','how much further you can go and still get back'))+
-  hR('map/route','🧭',L2('Διαδρομή Α→Β','Route A→B'),L2('χιλιόμετρα, χρόνος, σώσιμο για offline','distance, time, save for offline'))+
+  hR('map/route','🧭',L2('Διαδρομή Α→Β','Route A→B'),L2('χιλιόμετρα, χρόνος, «περνάει το δικό μου;», offline','distance, time, “will mine make it?”, offline'))+
   hR('map','🗺️',L2('Χάρτης «Πού είμαι»','Map «Where am I»'),L2('θέση, υψόμετρο, στίγματα · εφαρμογή χαρτών','position, altitude, pins · map app'))+
   hR('convoy','🚐','Κομβόι, ζωντανά',(typeof cvMe==='function'&&cvMe())?'🟢 ενεργό · κωδικός '+cvMe().code:'όλα τα αυτοκίνητα στον χάρτη, συναγερμός αν χαθεί κάποιος, SOS')+
   hR('rally','🏁','Ράλι, Tripmaster & Roadbook',(typeof RL==='function'&&RL().run?'🟢 μετράει · ':'')+'Total/Partial, regularity, CAP, roadbook με κουτιά')+
@@ -36,6 +36,7 @@ function phBody(p){
   logRow()+
   hR('map/huts','🛖',L2('Καταφύγια & camper stops Ελλάδας','Huts & camper stops of Greece'),L2('καταφύγια, στέγαστρα, camper, κάμπινγκ, πηγές · offline','huts, shelters, camper, campsites, springs · offline'))+
   hR('camper','🚐',L2('Camper stops & κάμπινγκ','Camper stops & campsites'),L2('ανά χώρα, ανοίγουν στο Google Maps · offline λίστα','by country, open in Google Maps · offline list'))+
+  hR('huts','🛖',L2('Καταφύγια του κόσμου','Mountain huts worldwide'),L2('ανά χώρα ή τα πιο κοντινά σου · offline λίστα','by country or nearest to you · offline list'))+
   hR('map/tent','⛺',L2('Κάνει εδώ για σκηνή;','Is this a good tent spot?'),L2('κλίση, ρέματα, άνεμος για το σημείο που είσαι','slope, streams, wind for where you are'))+
   hR('learn/c1011_campsite','🏕️',L2('Πού στήνω: επιλογή θέσης','Where to pitch: choosing a site'),L2('μάθημα Ακαδημίας','Academy lesson'))+
   hR('learn/c1011_fire','🔥',L2('Φωτιά με ασφάλεια','Fire, safely'),L2('μάθημα Ακαδημίας','Academy lesson'))+
@@ -54,7 +55,7 @@ function home(){T(TITLE);const p=phAuto();
  ${hR('learn','🎓','Ακαδημία',`${ALL.filter(l=>done(l.id)).length}/${ALL.length} μαθήματα · quiz · από αρχάριο μέχρι expert`)}
  ${hR('gear','🧰',L2('Εξοπλισμός του overlander','The overlander\'s gear'),L2('σκηνές, ψυγεία, ενέργεια, κουζίνα, άρθρα · τιμές, υπέρ/κατά','tents, fridges, power, kitchen, articles · prices, pros/cons'))}
  ${p!=='pre'&&bkNeed()?bkHomeRow():''}
- <footer>Overland’s Habit v1.1 · Created by George Barbaris<br><i>Adventure is a Habit.</i><br>${L2('Τα δεδομένα μένουν μόνο στο κινητό σου.','Your data stays only on your phone.')}<br>${L2('Χάρτες & σημεία','Maps & points')} © OpenStreetMap contributors · OpenTopoMap · OpenFreeMap © OpenMapTiles · Terrain Tiles · Leaflet · MapLibre · ${L2('Καιρός','Weather')} MET Norway</footer>`}
+ ${socHtml()}<footer>Overland’s Habit v1.2 · Created by George Barbaris<br><i>Adventure is a Habit.</i><br>${L2('Τα δεδομένα μένουν μόνο στο κινητό σου.','Your data stays only on your phone.')}<br>${L2('Χάρτες & σημεία','Maps & points')} © OpenStreetMap contributors · OpenTopoMap · OpenFreeMap © OpenMapTiles · Terrain Tiles · Leaflet · MapLibre · ${L2('Καιρός','Weather')} MET Norway</footer>`}
 
 /* ===================== ΛΕΙΤΟΥΡΓΙΑ ΟΔΗΓΗΣΗΣ ===================== */
 let DRV={last:null};
@@ -126,3 +127,7 @@ function afNew(){if(!confirm(L2('Να καθαρίσουν όλα τα ✓;','Cl
 .dbg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}.dbtn{background:var(--card);border:2px solid var(--line);color:var(--tx);border-radius:18px;min-height:86px;font-size:1.05em;font-weight:800;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}.dbtn span{font-size:1.9em;line-height:1}.dbtn.red{background:var(--red);border-color:var(--red);color:#fff}
 .dtoast{position:fixed;left:50%;bottom:110px;transform:translateX(-50%);background:var(--grn);color:#fff;padding:10px 16px;border-radius:12px;font-weight:800;z-index:70}
 @media (orientation:landscape){.dgrid{grid-template-columns:repeat(4,1fr)}.dbg{grid-template-columns:repeat(5,1fr)}.dbtn{min-height:70px}}`;document.head.appendChild(st)})();
+
+/* Τα κανάλια του Overland’s Habit, στο κάτω μέρος της Αρχικής */
+const SOC=[['👍','Facebook','https://www.facebook.com/profile.php?id=61596534355558'],['📸','Instagram','https://www.instagram.com/overlandshabit'],['▶️','YouTube','https://www.youtube.com/@overlandshabit']];
+function socHtml(){return`<h3>${L2('Ακολούθησέ μας','Follow us')} · Overland’s Habit</h3><div class="tools" style="justify-content:center">${SOC.map(([e,n,u])=>`<a class="btn" style="flex:1 1 30%;min-width:0;padding-left:6px;padding-right:6px;text-align:center" href="${u}" target="_blank" rel="noopener">${e} ${n}</a>`).join('')}</div>`}
