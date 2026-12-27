@@ -143,7 +143,7 @@ function plLog(keep){const e=$('#pllog');if(!e)return;if(e.innerHTML&&!keep){e.i
  <div class="tools" style="margin:6px 0 0"><button class="btn" onclick="plGPX()">💾 GPX</button><button class="btn" onclick="$('#pllog').innerHTML=''">✖ ${L2('Κλείσε','Close')}</button></div></div>`}
 /* 💾 GPX – συσκευές GPS, Google Earth, OpenCPN, Navionics */
 function plGPX(){const w=LS.g('wps',[]),o=typeof altOff==='function'?altOff():0,iso=t=>new Date(t).toISOString(),xe=s=>String(s).replace(/[<>&"']/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;',"'":'&apos;'}[c]));
- if(!trk.length&&!w.length){alert(L2('Δεν υπάρχει ακόμα διαδρομή ή σημείο για αποθήκευση.','There is no track or waypoint to save yet.'));return}
+ if(!trk.length&&!w.length){alert(L2('Δεν υπάρχει ακόμα διαδρομή ή σημείο για αποθήκευση. Ό,τι έγραψες από τον Χάρτη είναι στο Χάρτης → Διαδρομές.','There is no track or waypoint to save yet. Tracks recorded on the Map are in Map → Routes.'));return}
  const d=new Date(),p2=n=>String(n).padStart(2,'0'),ds=`${d.getFullYear()}-${p2(d.getMonth()+1)}-${p2(d.getDate())}_${p2(d.getHours())}${p2(d.getMinutes())}`;
  let g='<?xml version="1.0" encoding="UTF-8"?>\n<gpx version="1.1" creator="Overland’s Habit" xmlns="http://www.topografix.com/GPX/1/1">\n';
  w.forEach(p=>g+=`<wpt lat="${(+p.lat).toFixed(6)}" lon="${(+p.lon).toFixed(6)}">${p.t?`<time>${iso(p.t)}</time>`:''}<name>${xe(p.n)}</name></wpt>\n`);
