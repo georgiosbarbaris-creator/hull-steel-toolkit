@@ -140,4 +140,9 @@ if WANT:
         raise SystemExit("Δεν βρέθηκε έτοιμο build")
     call("PATCH", f"/v1/appStoreVersions/{vid}/relationships/build", {"data": {"type": "builds", "id": best["id"]}})
     print("Build", best["attributes"]["version"], "στην έκδοση", VER)
+# τι βλέπει τελικά το App Store Connect σε κάθε γλώσσα
+for x in call("GET", f"/v1/appStoreVersions/{vid}/appStoreVersionLocalizations?limit=50")["data"]:
+    n = {q["attributes"]["screenshotDisplayType"]: len(call("GET", f"/v1/appScreenshotSets/{q['id']}/appScreenshots?limit=20")["data"]) for q in call("GET", f"/v1/appStoreVersionLocalizations/{x['id']}/appScreenshotSets?limit=50")["data"]}
+    a = x["attributes"]
+    print("ΤΕΛΙΚΟ", a["locale"], n, "περιγραφή", len(a["description"] or ""), "λέξεις", a["keywords"], "νέα", len(a["whatsNew"] or ""))
 print("Τέλος. Δεν έγινε υποβολή.")
