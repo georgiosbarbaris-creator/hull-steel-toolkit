@@ -70,6 +70,21 @@ const check = (n, ok, x) => { console.log((ok ? 'OK   ' : 'FAIL ') + n + (x !== 
   await ev(() => go('t/wx')); await wait(1000); await ev(() => wfFor(39.77, 21.18)); check('καιρός', await until(() => wfAll().length, 25000)); await ev(() => go('t/wx')); await wait(2000); await shot('64_weather');
   for (const [n, r] of [['65_country', 'ctry/IT'], ['66_phrases', 'phr/de'], ['67_camper', 'camper/IT'], ['68_vehicles', 'vehdb'], ['69_compass', 't/compass']]) { await ev(x => go(x), r); await wait(3500); await shot(n); }
 
+  // GPX: το αρχείο μένει πραγματικά στις Λήψεις, ακέραιο, και ανοίγει το μενού κοινοποίησης
+  const dl = '/sdcard/Download/OverlandsHabit', sh = c => { try { return execSync(`adb shell "${c}"`).toString(); } catch (e) { return ''; } };
+  sh(`rm -rf ${dl}`);
+  await ev(() => { trk = [{ lat: 39.77, lon: 21.18, t: Date.now() - 60000, e: 1100, a: 5 }, { lat: 39.771, lon: 21.182, t: Date.now(), e: 1110, a: 5 }]; go('t/compass'); });
+  await wait(1500); await ev(() => gpxOut()); await wait(5000); await shot('70_gpx');
+  const ls = sh(`ls ${dl}`).trim(), gpx = sh(`cat ${dl}/*.gpx`);
+  check('GPX καταγραφής στις Λήψεις', /^track_[\d_-]+\.gpx$/.test(ls), ls); check('GPX ακέραιο', /<trkpt lat="39.77".*<ele>.*<time>/.test(gpx) && /<\/gpx>\s*$/.test(gpx), gpx.length);
+  check('μενού κοινοποίησης', /chooser|intentresolver/i.test(sh('dumpsys activity activities | grep -i ResumedActivity')));
+  execSync('adb shell input keyevent KEYCODE_BACK'); await wait(2000);
+  await ev(async () => { const r = { id: 'rT', n: 'Εγγραφή 27/12 · 5,4 km', pts: [[39.77, 21.18, 1100], [39.78, 21.19, 1120]], wps: [], km: 1.4, up: 20, dn: 0, t: Date.now() }; await DB.put('routes', r); return rGpx('rT'); }); await wait(5000);
+  const ls2 = sh(`ls ${dl}`).trim().split('\n'); check('GPX αποθηκευμένης διαδρομής', ls2.length === 2 && ls2.every(x => x.trim().endsWith('.gpx')), ls2.join(' , '));
+  execSync('adb shell input keyevent KEYCODE_BACK'); await wait(2000);
+  // όχημα: μεταξόνιο σε m στη φόρμα, mm στην αποθήκευση
+  await ev(() => go('veh/v1')); await wait(700); const wb = await ev(() => document.querySelector('#vf_wb').value); await ev(() => vehSave('v1')); check('μεταξόνιο', wb === '2.79' && await ev(() => veh().wb) === 2790, wb);
+
   // εκτύπωση ημερολογίου
   await ev(() => { LS.s('logs', [{ id: 'a', n: 'Pindos', d1: Date.now(), e: [] }]); return logPrint('a'); }); await wait(8000); await shot('92_print');
   const top = execSync('adb shell dumpsys activity activities').toString().match(/(?:topResumedActivity|ResumedActivity).*/g); check('εκτύπωση', /printspooler/i.test(String(top)), top && top[0]);

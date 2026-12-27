@@ -59,6 +59,7 @@ import java.util.Locale;
 import java.util.Map;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
+import java.util.regex.Pattern;
 import org.json.JSONArray;
 import org.json.JSONObject;
 
@@ -76,7 +77,7 @@ public class MainActivity extends Activity {
     static final String BASE = "https://" + HOST + PREFIX;
     static final int BG = 0xFF1F1E1D;
 
-    private static final int REQ_FILE = 41, REQ_GEO = 51, REQ_MEDIA = 52, REQ_GPS = 53, REQ_CAM = 55;
+    private static final int REQ_FILE = 41, REQ_GEO = 51, REQ_MEDIA = 52, REQ_GPS = 53, REQ_CAM = 55, REQ_DOC = 56;
 
     private WebView web;
     private String shim = "";
@@ -85,6 +86,8 @@ public class MainActivity extends Activity {
     private Uri cameraUri;
     private WebChromeClient.FileChooserParams fileParams;
     private WebView printView;
+    private byte[] docData;
+    private Intent docThen;
     private GeolocationPermissions.Callback geoCb;
     private String geoOrigin;
     private PermissionRequest mediaReq;
@@ -297,6 +300,7 @@ public class MainActivity extends Activity {
     @Override
     protected void onActivityResult(int req, int res, Intent data) {
         super.onActivityResult(req, res, data);
+        if (req == REQ_DOC) { docSaved(res == RESULT_OK && data != null ? data.getData() : null); return; }
         if (req != REQ_FILE || filePending == null) return;
         Uri[] out = null;
         if (res == RESULT_OK) {
@@ -354,7 +358,7 @@ public class MainActivity extends Activity {
     private void share(JSONObject a) throws Exception {
         JSONArray fs = a.optJSONArray("files");
         String text = a.optString("text"), title = a.optString("title");
-        Intent i;
+        Intent i, doc = null;
         if (fs == null || fs.length() == 0) {
             i = new Intent(Intent.ACTION_SEND).setType("text/plain");
         } else {
@@ -363,9 +367,15 @@ public class MainActivity extends Activity {
             for (int k = 0; k < fs.length(); k++) {
                 JSONObject o = fs.getJSONObject(k);
                 File f = outFile(o.optString("name"));
-                try (OutputStream out = new FileOutputStream(f)) { out.write(Base64.decode(o.optString("data"), Base64.DEFAULT)); }
+                byte[] b = Base64.decode(o.optString("data"), Base64.DEFAULT);
+                try (OutputStream out = new FileOutputStream(f)) { out.write(b); }
                 uris.add(uriOf(f));
                 String m = o.optString("mime", "*/*");
+                // Το μενού κοινοποίησης του Android δεν έχει «Αποθήκευση στα Αρχεία» όπως το iPhone: τα αρχεία δεδομένων μένουν ΚΑΙ στις Λήψεις
+                if (KEEP.matcher(f.getName()).find() && !toDownloads(f.getName(), m, b)) {
+                    docData = b;
+                    doc = new Intent(Intent.ACTION_CREATE_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType("application/octet-stream").putExtra(Intent.EXTRA_TITLE, f.getName());
+                }
                 mime = (mime == null || mime.equals(m)) ? m : "*/*";
             }
             if (uris.size() == 1) { i = new Intent(Intent.ACTION_SEND); i.putExtra(Intent.EXTRA_STREAM, uris.get(0)); }
@@ -375,7 +385,40 @@ public class MainActivity extends Activity {
         }
         if (!text.isEmpty()) i.putExtra(Intent.EXTRA_TEXT, text);
         if (!title.isEmpty()) i.putExtra(Intent.EXTRA_SUBJECT, title);
-        startActivity(Intent.createChooser(i, getString(R.string.share)));
+        Intent menu = Intent.createChooser(i, getString(R.string.share));
+        if (doc != null) {   // Android 8–9: πρώτα διαλέγει πού θα σωθεί, μετά το μενού κοινοποίησης
+            docThen = menu;
+            try { startActivityForResult(doc, REQ_DOC); return; } catch (Exception e) { docData = null; docThen = null; }
+        }
+        startActivity(menu);
+    }
+
+    private static final Pattern KEEP = Pattern.compile("\\.(gpx|kml|kmz|json|ohmap|adi|csv|pdf)$", Pattern.CASE_INSENSITIVE);
+
+    /** Γράφει αντίγραφο στο Download/OverlandsHabit (Android 10+). false = δεν γράφτηκε. */
+    private boolean toDownloads(String name, String mime, byte[] b) {
+        if (Build.VERSION.SDK_INT < 29) return false;
+        Uri d = null;
+        try {
+            ContentValues cv = new ContentValues();
+            cv.put(MediaStore.Downloads.DISPLAY_NAME, name);
+            cv.put(MediaStore.Downloads.MIME_TYPE, name.endsWith(".adi") ? "application/octet-stream" : mime);   // text/plain θα έκανε το .adi σε .adi.txt
+            cv.put(MediaStore.Downloads.RELATIVE_PATH, "Download/OverlandsHabit");
+            d = getContentResolver().insert(MediaStore.Downloads.EXTERNAL_CONTENT_URI, cv);
+            if (d == null) return false;
+            try (OutputStream o = getContentResolver().openOutputStream(d)) { o.write(b); }
+            Toast.makeText(this, getString(R.string.saved, "Download/OverlandsHabit/" + name), Toast.LENGTH_LONG).show();
+            return true;
+        } catch (Exception e) {
+            if (d != null) try { getContentResolver().delete(d, null, null); } catch (Exception ignored) {}
+            return false;
+        }
+    }
+
+    private void docSaved(Uri to) {
+        byte[] b = docData; Intent next = docThen; docData = null; docThen = null;
+        if (to != null && b != null) try (OutputStream o = getContentResolver().openOutputStream(to)) { o.write(b); } catch (Exception ignored) {}
+        if (next != null) startActivity(next);
     }
 
     private void saveAsset(String rel, String name) {
@@ -396,19 +439,7 @@ public class MainActivity extends Activity {
         try {
             File f = outFile(name);
             try (OutputStream out = new FileOutputStream(f)) { out.write(b); }
-            if (Build.VERSION.SDK_INT >= 29) {
-                try {
-                    ContentValues cv = new ContentValues();
-                    cv.put(MediaStore.Downloads.DISPLAY_NAME, f.getName());
-                    cv.put(MediaStore.Downloads.MIME_TYPE, mime);
-                    cv.put(MediaStore.Downloads.RELATIVE_PATH, "Download/OverlandsHabit");
-                    Uri d = getContentResolver().insert(MediaStore.Downloads.EXTERNAL_CONTENT_URI, cv);
-                    if (d != null) {
-                        try (OutputStream o = getContentResolver().openOutputStream(d)) { o.write(b); }
-                        Toast.makeText(this, getString(R.string.saved, "Download/OverlandsHabit/" + f.getName()), Toast.LENGTH_LONG).show();
-                    }
-                } catch (Exception ignored) {}
-            }
+            toDownloads(f.getName(), mime, b);
             Uri u = uriOf(f);
             Intent view = new Intent(Intent.ACTION_VIEW).setDataAndType(u, mime).addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
             if (view.resolveActivity(getPackageManager()) != null) {
