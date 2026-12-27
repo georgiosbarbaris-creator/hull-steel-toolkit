@@ -146,7 +146,7 @@ function vehs(){return LS.g('vehs',[])}
 function veh(){const L=vehs(),id=LS.g('vact',null);return L.find(v=>v.id===id)||L[0]||null}
 const VF=[['name','Όνομα (π.χ. «Το Cruiser»)','text'],['model','Μοντέλο','text'],['curb','Απόβαρο (kg)','number'],['gvw','Μέγιστο μικτό GVM (kg)','number'],['roof','Όριο σχάρας εν κινήσει (kg)','number'],
  ['clr','Απόσταση από το έδαφος (mm)','number'],['app','Γωνία προσέγγισης (°)','number'],['dep','Γωνία απομάκρυνσης (°)','number'],['brk','Γωνία ράμπας / breakover (°)','number'],['grd',L2('Μέγιστη ανηφόρα (°)','Steepest climb (°)'),'number'],['wade','Βάθος νερού κατασκευαστή (mm)','number'],
- ['side','Όριο πλευρικής κλίσης κατασκευαστή (°)','number'],['low',L2('Σχέση low range','Low range ratio'),'number'],['track','Μετατρόχιο (m)','number'],['h','Ύψος οχήματος (m)','number'],['wb','Μεταξόνιο (mm)','number'],
+ ['side','Όριο πλευρικής κλίσης κατασκευαστή (°)','number'],['low',L2('Σχέση low range','Low range ratio'),'number'],['track','Μετατρόχιο (m)','number'],['h','Ύψος οχήματος (m)','number'],['wb',L2('Μεταξόνιο (m)','Wheelbase (m)'),'number'],
  ['tyre','Ελαστικά (π.χ. 265/70R16)','text'],['pf','Πίεση δρόμου εμπρός (psi)','number'],['pr','Πίεση δρόμου πίσω (psi)','number'],
  ['tank','Ρεζερβουάρ (L)','number'],['fuel','Καύσιμο (diesel / βενζίνη)','text'],['cr','Κατανάλωση δρόμου (L/100km)','number'],['co','Κατανάλωση εκτός δρόμου (L/100km)','number'],
  ['lock','Μπλοκέ / LSD (π.χ. κεντρικό + πίσω)','text'],['winch','Εργάτης, ονομαστική έλξη (kg)','number'],['snork','Snorkel (ναι/όχι)','text']];
@@ -180,10 +180,10 @@ function vehAdd(dbid,stay){const d=VDB.find(x=>x.id===dbid),g=d?d.geo:{},id='v'+
  const v={id,name:d?'':'Το αυτοκίνητό μου',model:d?d.name:'',db:d?d.id:'',curb:w.curb||'',gvw:w.gvw||'',roof:'',clr:q('clr'),app:q('app'),dep:q('dep'),brk:q('brk'),wade:q('wade'),side:q('side'),grd:q('grd'),low:d&&d.low||'',est,track:z('track'),h:z('h'),wb:z('wb'),awd:d&&d.awd||0,tyre:'',pf:'',pr:'',tank:'',fuel:'diesel',cr:'',co:'',lock:'',winch:'',snork:'όχι',src:g.s||''};
  const L=vehs();L.push(v);LS.s('vehs',L);LS.s('vact',id);if(!stay)go('veh/'+id)}
 function vehEdit(id){const v=vehs().find(x=>x.id===id);if(!v)return vehPage();T('✏️ '+(v.name||v.model||'Όχημα'));
- M.innerHTML=(v.src?`<div class="muted">Πηγή γεωμετρίας: ${esc(v.src)}</div>`:'')+(v.est&&v.est.length?`<div class="note">${VEST()}</div>`:'')+(v.awd?awdNote():'')+VF.map(([k,l,t])=>`<label>${l}${vEst(v,k)?` <b style="color:var(--yel)">≈ ${L2('εκτίμηση','estimate')}</b>`:''}</label><input id="vf_${k}" type="${t}" ${t==='number'?'inputmode="decimal" step="any"':''} value="${esc((k==='pf'||k==='pr')&&v[k]!==''&&v[k]!=null?Math.round(v[k]*PSI):v[k])}">`).join('')+
+ M.innerHTML=(v.src?`<div class="muted">Πηγή γεωμετρίας: ${esc(v.src)}</div>`:'')+(v.est&&v.est.length?`<div class="note">${VEST()}</div>`:'')+(v.awd?awdNote():'')+VF.map(([k,l,t])=>`<label>${l}${vEst(v,k)?` <b style="color:var(--yel)">≈ ${L2('εκτίμηση','estimate')}</b>`:''}</label><input id="vf_${k}" type="${t}" ${t==='number'?'inputmode="decimal" step="any"':''} value="${esc((k==='pf'||k==='pr')&&v[k]!==''&&v[k]!=null?Math.round(v[k]*PSI):k==='wb'&&v[k]?v[k]/1000:v[k])}">`).join('')+
  `<div class="note">Όριο πλευρικής κλίσης: αν δεν το ξέρεις, άφησέ το κενό. Η εφαρμογή το υπολογίζει από μετατρόχιο & ύψος με περιθώριο ασφαλείας 15° (τώρα: <b>${sideLim(v)}°</b>).</div>
  <button class="big org" onclick="vehSave('${id}')">💾 Αποθήκευση</button><button class="btn r" onclick="vehDel('${id}')">🗑 Διαγραφή οχήματος</button>`}
-function vehSave(id){const L=vehs(),v=L.find(x=>x.id===id);VF.forEach(([k,,t])=>{const e=$('#vf_'+k);if(e&&v.est&&v.est.includes(k)&&n(e.value)!==n(v[k]))v.est=v.est.filter(x=>x!==k);if(e)v[k]=t==='number'?(e.value===''?'':(k==='pf'||k==='pr')?Math.round(n(e.value)/PSI*100)/100:n(e.value)):e.value.trim()});LS.s('vehs',L);const ret=LS.g('vret','');if(ret){LS.s('vret','');go(ret)}else go('veh')}
+function vehSave(id){const L=vehs(),v=L.find(x=>x.id===id);VF.forEach(([k,,t])=>{const e=$('#vf_'+k);if(e&&v.est&&v.est.includes(k)&&(k==='wb'&&n(e.value)<100?Math.round(n(e.value)*1000):n(e.value))!==n(v[k]))v.est=v.est.filter(x=>x!==k);if(e)v[k]=t==='number'?(e.value===''?'':(k==='pf'||k==='pr')?Math.round(n(e.value)/PSI*100)/100:k==='wb'&&n(e.value)<100?Math.round(n(e.value)*1000):n(e.value)):e.value.trim()});LS.s('vehs',L);const ret=LS.g('vret','');if(ret){LS.s('vret','');go(ret)}else go('veh')}
 function vehDel(id){if(!confirm('Διαγραφή του οχήματος;'))return;LS.s('vehs',vehs().filter(x=>x.id!==id));if(LS.g('vact',null)===id)LS.s('vact',null);go('veh')}
 /* Επιλογή οχήματος μέσα σε κάθε εργαλείο, διαλέγεις εδώ, χωρίς να φύγεις */
 function vehBar(){const L=vehs(),a=veh();
@@ -457,9 +457,8 @@ function tAwake(){keepOn=!keepOn;LS.s('keepon',keepOn);wake(keepOn?1:0);tools()}
 
 /* ---------- Πυξίδα + GPX ---------- */
 function tCompass(){compass();const b=document.createElement('div');b.className='box';b.innerHTML=`<b>📤 Διαδρομή & σημεία σε GPX</b><div class="muted">Για εφαρμογές χαρτών και συσκευές GPS.</div><div class="tools"><button class="btn p" onclick="gpxOut()">📤 Export GPX</button></div>`;M.appendChild(b)}
-function gpxOut(){const w=LS.g('wps',[]),t=new Date().toISOString();let g=`<?xml version="1.0" encoding="UTF-8"?>\n<gpx version="1.1" creator="Overland’s Habit" xmlns="http://www.topografix.com/GPX/1/1">\n`;
- w.forEach(p=>g+=`<wpt lat="${p.lat}" lon="${p.lon}"><name>${esc(p.n)}</name></wpt>\n`);if(trk.length)g+=`<trk><name>Overland’s Habit ${t.slice(0,10)}</name><trkseg>\n${trk.map(p=>`<trkpt lat="${p.lat}" lon="${p.lon}"/>`).join('\n')}\n</trkseg></trk>\n`;g+='</gpx>';
- const f=new File([g],'overland-'+t.slice(0,10)+'.gpx',{type:'application/gpx+xml'});if(navigator.canShare&&navigator.canShare({files:[f]}))navigator.share({files:[f]}).catch(()=>{});else{const a=document.createElement('a');a.href=URL.createObjectURL(f);a.download=f.name;a.click()}}
+/* ίδιο αρχείο με το 💾 GPX του plotter: ώρα, υψόμετρο, και μήνυμα όταν δεν υπάρχει τίποτα να γραφτεί */
+function gpxOut(){plGPX()}
 
 /* ===================== ΤΑΞΙΔΙ ===================== */
 function trip(){T('🗺️ Ταξίδι & λίστες');const tr=LS.g('trip',{n:'',d1:'',nights:2,ppl:2,ter:'',wx:''});
