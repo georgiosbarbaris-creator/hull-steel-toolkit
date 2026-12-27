@@ -129,5 +129,5 @@ function afNew(){if(!confirm(L2('Να καθαρίσουν όλα τα ✓;','Cl
 @media (orientation:landscape){.dgrid{grid-template-columns:repeat(4,1fr)}.dbg{grid-template-columns:repeat(5,1fr)}.dbtn{min-height:70px}}`;document.head.appendChild(st)})();
 
 /* Τα κανάλια του Overland’s Habit, στο κάτω μέρος της Αρχικής */
-const SOC=[['📸','Instagram','https://www.instagram.com/overlandshabit'],['▶️','YouTube','https://www.youtube.com/@overlandshabit']];
-function socHtml(){return`<h3>${L2('Ακολούθησέ μας','Follow us')} · Overland’s Habit</h3><div class="tools" style="justify-content:center">${SOC.map(([e,n,u])=>`<a class="btn" style="flex:1;text-align:center" href="${u}" target="_blank" rel="noopener">${e} ${n}</a>`).join('')}</div>`}
+const SOC=[['👍','Facebook','https://www.facebook.com/profile.php?id=61596534355558'],['📸','Instagram','https://www.instagram.com/overlandshabit'],['▶️','YouTube','https://www.youtube.com/@overlandshabit']];
+function socHtml(){return`<h3>${L2('Ακολούθησέ μας','Follow us')} · Overland’s Habit</h3><div class="tools" style="justify-content:center">${SOC.map(([e,n,u])=>`<a class="btn" style="flex:1 1 30%;min-width:0;padding-left:6px;padding-right:6px;text-align:center" href="${u}" target="_blank" rel="noopener">${e} ${n}</a>`).join('')}</div>`}
