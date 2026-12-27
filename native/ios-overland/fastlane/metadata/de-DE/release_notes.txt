@@ -1,3 +1,4 @@
+- Schafft es meiner? Deine Route in Grün, Gelb und Rot für dein Fahrzeug: Steigung, Untergrund, Regen oder Schnee, mit Begründung. Stufen, Auswaschungen und Flüsse sieht die Karte nicht
 - Über 1.000 Fahrzeuge: 4x4 und Allrad ab 2000, mit und ohne Untersetzung, zusätzlich zur bisherigen Liste. Schätzwerte sind mit ≈ markiert
 - Dein Hauptfahrzeug wird in alle 5 Pro-Rechner übernommen und lässt sich dort einzeln ändern
 - 52.000 Berghütten und Schutzhütten weltweit, auf dem iPhone gespeichert

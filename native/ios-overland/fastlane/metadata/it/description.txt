@@ -8,7 +8,7 @@ DOVE CAMPEGGIARE
 Aree di sosta camper, campeggi e piazzole semplici da OpenStreetMap, prima i più vicini. Circa 4.000 in Italia, 12.600 in Francia, 7.600 in Germania. Acqua, docce, corrente e scarico sono indicati dove risultano registrati. Tocca un posto per aprirlo nella tua app di mappe. Rifugi di montagna, rifugi non custoditi e ripari semplici in oltre 180 paesi e territori, circa 4.700 in Italia. "Is this a good tent spot?" controlla pendenza, acqua, strade e meteo.
 
 MAPPA E PERCORSI
-Percorsi da A a B con fino a 12 tappe, più sterrato se vuoi, km di asfalto e sterrato, profilo altimetrico ed esportazione GPX. Vista di guida con prossima svolta, voce e deviazione per strade chiuse. Mappe offline da scaricare, con sentieri, curve di livello, acqua, carburante e officine. Registrazione della traccia a schermo acceso.
+Percorsi da A a B con fino a 12 tappe, più sterrato se vuoi, km di asfalto e sterrato, profilo altimetrico ed esportazione GPX. "Will mine make it?" colora il percorso in verde, giallo o rosso per il tuo veicolo, in base a pendenze, fondo e meteo. Vista di guida con prossima svolta, voce e deviazione per strade chiuse. Mappe offline da scaricare, con sentieri, curve di livello, acqua, carburante e officine. Registrazione della traccia a schermo acceso.
 
 CALCOLATORI
 Il tuo veicolo principale è già inserito, e in ogni calcolatore puoi provarne un altro.

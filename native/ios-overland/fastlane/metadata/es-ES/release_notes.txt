@@ -1,3 +1,4 @@
+- ¿Pasa el mío? Tu ruta en verde, amarillo y rojo para tu vehículo: pendientes, firme, lluvia o nieve, con el motivo. El mapa no ve escalones, cárcavas ni ríos
 - Más de 1.000 vehículos: 4x4 y tracción total desde 2000, con o sin reductora, además de la lista anterior. Las estimaciones llevan ≈
 - Tu vehículo principal se pone solo en las 5 calculadoras Pro y puedes cambiarlo en cada una
 - 52.000 refugios y cobijos en todo el mundo, guardados en el iPhone

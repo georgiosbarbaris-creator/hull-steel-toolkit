@@ -8,7 +8,7 @@ WO CAMPEN
 Stellplätze, Campingplätze und einfache Zeltplätze aus OpenStreetMap, die nächsten zuerst. Allein in Deutschland rund 7.600, in Frankreich 12.600, in Italien 4.000. Wasser, Dusche, Strom und Entsorgung werden angezeigt, wo sie eingetragen sind. Ein Tipp öffnet den Platz in deiner Karten-App. Berghütten, unbewirtschaftete Hütten und einfache Unterstände in über 180 Ländern und Gebieten, davon rund 3.600 in Deutschland und 1.800 in Österreich. „Is this a good tent spot?“ prüft Neigung, Wasser, Wege und Wetter.
 
 KARTE UND ROUTEN
-Routen von A nach B mit bis zu 12 Zwischenzielen, auf Wunsch mit mehr Piste, mit Asphalt- und Pisten-km, Höhenprofil und GPX-Export. Fahransicht mit nächster Abzweigung, Sprachansage und Umfahrung gesperrter Straßen. Offline-Karten zum Herunterladen, mit Wegen, Höhenlinien, Wasser, Tankstellen und Werkstätten. Track-Aufzeichnung bei eingeschaltetem Bildschirm.
+Routen von A nach B mit bis zu 12 Zwischenzielen, auf Wunsch mit mehr Piste, mit Asphalt- und Pisten-km, Höhenprofil und GPX-Export. „Will mine make it?“ färbt die Route grün, gelb oder rot für dein Fahrzeug, nach Steigung, Untergrund und Wetter. Fahransicht mit nächster Abzweigung, Sprachansage und Umfahrung gesperrter Straßen. Offline-Karten zum Herunterladen, mit Wegen, Höhenlinien, Wasser, Tankstellen und Werkstätten. Track-Aufzeichnung bei eingeschaltetem Bildschirm.
 
 RECHNER
 Dein Hauptfahrzeug ist schon eingetragen, in jedem Rechner kannst du ein anderes ausprobieren.

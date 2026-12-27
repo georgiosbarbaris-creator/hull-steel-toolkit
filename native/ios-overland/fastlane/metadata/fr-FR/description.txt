@@ -8,7 +8,7 @@ OÙ CAMPER
 Aires de camping-car, campings et emplacements simples issus d'OpenStreetMap, les plus proches d'abord. Environ 12 600 en France, 3 200 en Espagne, 4 000 en Italie. Eau, douche, électricité et vidange sont indiquées quand elles sont renseignées. Touchez un lieu pour l'ouvrir dans votre application de cartes. Refuges de montagne, refuges non gardés et abris simples dans plus de 180 pays et territoires, dont environ 3 700 en France. « Is this a good tent spot? » vérifie la pente, l'eau, les pistes et la météo.
 
 CARTE ET ITINÉRAIRES
-Itinéraires de A à B avec jusqu'à 12 étapes, davantage de piste si vous le souhaitez, km de route et de piste, profil d'altitude et export GPX. Vue de conduite avec prochain virage, voix et contournement des routes fermées. Cartes hors ligne à télécharger, avec sentiers, courbes de niveau, eau, carburant et garages. Enregistrement de la trace, écran allumé.
+Itinéraires de A à B avec jusqu'à 12 étapes, davantage de piste si vous le souhaitez, km de route et de piste, profil d'altitude et export GPX. « Will mine make it? » colore l'itinéraire en vert, jaune ou rouge pour votre véhicule, selon les pentes, le revêtement et la météo. Vue de conduite avec prochain virage, voix et contournement des routes fermées. Cartes hors ligne à télécharger, avec sentiers, courbes de niveau, eau, carburant et garages. Enregistrement de la trace, écran allumé.
 
 CALCULATEURS
 Votre véhicule principal est déjà renseigné, et vous pouvez en essayer un autre dans chaque calculateur.

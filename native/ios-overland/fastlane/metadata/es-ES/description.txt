@@ -8,7 +8,7 @@ DÓNDE ACAMPAR
 Áreas de autocaravanas, campings y zonas sencillas de OpenStreetMap, primero los más cercanos. Unos 3.200 en España, 700 en Portugal, 12.600 en Francia. Agua, ducha, electricidad y vaciado aparecen cuando están registrados. Toca un sitio para abrirlo en tu app de mapas. Refugios de montaña, refugios no guardados y cobijos sencillos en más de 180 países y territorios, unos 2.100 en España. «Is this a good tent spot?» comprueba pendiente, agua, caminos y tiempo.
 
 MAPA Y RUTAS
-Rutas de A a B con hasta 12 puntos intermedios, más pista si quieres, km de asfalto y de tierra, perfil de altitud y exportación GPX. Vista de conducción con próximo giro, voz y desvío por carretera cerrada. Mapas sin conexión para descargar, con senderos, curvas de nivel, agua, combustible y talleres. Grabación del recorrido con la pantalla encendida.
+Rutas de A a B con hasta 12 puntos intermedios, más pista si quieres, km de asfalto y de tierra, perfil de altitud y exportación GPX. «Will mine make it?» colorea la ruta en verde, amarillo o rojo para tu vehículo, según pendientes, firme y tiempo. Vista de conducción con próximo giro, voz y desvío por carretera cerrada. Mapas sin conexión para descargar, con senderos, curvas de nivel, agua, combustible y talleres. Grabación del recorrido con la pantalla encendida.
 
 CALCULADORAS
 Tu vehículo principal ya aparece puesto, y en cada calculadora puedes probar otro.
