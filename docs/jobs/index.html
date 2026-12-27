@@ -186,7 +186,7 @@ body.dragon #phB,body.dragon #phA{outline:3px dashed var(--acc);outline-offset:4
   <div class="bar"><button id="tcX">✔ Done</button><button class="shut" id="tcS">📸</button><button id="tcL">🔦</button></div></div>
 <div class="an hide" id="an"><div class="bar"><button id="anX">✕</button><b style="flex:1;text-align:center">✏️ Mark the problem</b><button id="anOk" style="background:#1d7a46;color:#fff">✔ Done</button></div>
   <div class="cv"><canvas id="anC"></canvas></div>
-  <div class="tl"><button data-at="arrow" class="on">➚ Arrow</button><button data-at="circle">◯ Circle</button><button data-at="box">▭ Box</button>
+  <div class="tl"><button data-at="arrow" class="on">➚ Arrow</button><button data-at="circle">◯ Circle</button><button data-at="box">▭ Box</button><button data-at="text">T Text</button>
    <button data-ac="#ff1744" class="c on" style="background:#ff1744"></button><button data-ac="#ffd600" class="c" style="background:#ffd600"></button><button data-ac="#ffffff" class="c" style="background:#fff"></button>
    <button id="anU">↶</button><button id="anR" title="Back to original photo">↺ Original</button></div></div>
 <div class="lb hide" id="lb"><div class="bar"><b id="lbT" style="flex:1"></b><button id="lbX">✕</button></div><div class="im" id="lbIm"><img id="lbImg"></div>
@@ -313,12 +313,14 @@ function anDraw(prev){const {cv,img,sh}=MK,g=cv.getContext("2d");g.drawImage(img
     if(o.t==="arrow"){const a=Math.atan2(o.y2-o.y1,o.x2-o.x1),h=lw*4.5;g.beginPath();g.moveTo(o.x1,o.y1);g.lineTo(o.x2-Math.cos(a)*h*.6,o.y2-Math.sin(a)*h*.6);g.stroke();
       g.beginPath();g.moveTo(o.x2,o.y2);g.lineTo(o.x2-h*Math.cos(a-.45),o.y2-h*Math.sin(a-.45));g.lineTo(o.x2-h*Math.cos(a+.45),o.y2-h*Math.sin(a+.45));g.closePath();g.fill();}
     else if(o.t==="circle"){g.beginPath();g.ellipse((o.x1+o.x2)/2,(o.y1+o.y2)/2,Math.max(lw,Math.abs(o.x2-o.x1)/2),Math.max(lw,Math.abs(o.y2-o.y1)/2),0,0,Math.PI*2);g.stroke();}
+    else if(o.t==="text"){const fs=Math.max(18,Math.round(cv.width/24));g.shadowBlur=0;g.font=`900 ${fs}px system-ui,-apple-system,sans-serif`;g.textBaseline="middle";const lines=String(o.s).split("\n");
+      lines.forEach((l,j)=>{const yy=o.y1+j*fs*1.2;g.lineWidth=Math.max(3,fs/6);g.strokeStyle=o.c==="#ffffff"||o.c==="#ffd600"?"rgba(0,0,0,.85)":"#fff";g.strokeText(l,o.x1,yy);g.fillStyle=o.c;g.fillText(l,o.x1,yy);});g.textBaseline="alphabetic";}
     else{g.strokeRect(Math.min(o.x1,o.x2),Math.min(o.y1,o.y2),Math.abs(o.x2-o.x1),Math.abs(o.y2-o.y1));}}g.shadowBlur=0;}
 async function anOpen(){if(!LB||!draft)return;const k=LB.arr[LB.i];if(![...draft.photos,...draft.after].includes(k)){toast("Open the job to mark photos");return;}
   const d=await IDB.get(k);if(!d)return;const img=await loadImg(d),cv=$("#anC");cv.width=img.width;cv.height=img.height;
   MK={k,img,cv,sh:[],t:MK?MK.t:"arrow",c:MK?MK.c:"#ff1744",orig:await IDB.get("o_"+k).catch(()=>null)};$("#anR").style.display=MK.orig?"":"none";anDraw();$("#an").classList.remove("hide");}
 (()=>{const cv=$("#anC");let st=null;const pt=e=>{const r=cv.getBoundingClientRect();return [(e.clientX-r.left)*cv.width/r.width,(e.clientY-r.top)*cv.height/r.height];};
-  cv.addEventListener("pointerdown",e=>{if(!MK)return;e.preventDefault();cv.setPointerCapture(e.pointerId);const [x,y]=pt(e);st={t:MK.t,c:MK.c,x1:x,y1:y,x2:x,y2:y};});
+  cv.addEventListener("pointerdown",e=>{if(!MK)return;e.preventDefault();if(MK.t==="text"){const [x,y]=pt(e);setTimeout(()=>{const t=prompt("Text on the photo:","");if(t&&t.trim()){MK.sh.push({t:"text",c:MK.c,s:t.trim(),x1:x,y1:y,x2:x,y2:y});anDraw();}},30);return;}cv.setPointerCapture(e.pointerId);const [x,y]=pt(e);st={t:MK.t,c:MK.c,x1:x,y1:y,x2:x,y2:y};});
   cv.addEventListener("pointermove",e=>{if(!st)return;e.preventDefault();[st.x2,st.y2]=pt(e);anDraw(st);});
   const end=e=>{if(!st)return;const o=st;st=null;if(Math.hypot(o.x2-o.x1,o.y2-o.y1)<cv.width/60){if(o.t==="circle"||o.t==="box"){const r=cv.width/14;o.x1-=r;o.y1-=r;o.x2+=r;o.y2+=r;}else{anDraw();return;}}MK.sh.push(o);anDraw();};
   cv.addEventListener("pointerup",end);cv.addEventListener("pointercancel",end);})();
