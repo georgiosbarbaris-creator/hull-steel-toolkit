@@ -1,16 +1,17 @@
-126.000 áreas de autocaravanas, campings y zonas sencillas para tienda en 50 países, guardados en el iPhone: Europa, EE. UU., Canadá y Australia. Fichas de 51 países con las normas de acampada libre y los teléfonos de emergencia. Rutas de A a B que prefieren la pista. Y las herramientas que hacen falta en 4x4, de la presión de los neumáticos al cabrestante.
+126.000 áreas de autocaravanas, campings y zonas sencillas para tienda en 50 países, guardados en el iPhone: Europa, EE. UU., Canadá y Australia. Y 52.000 refugios y cobijos en todo el mundo. Fichas de 51 países con las normas de acampada libre y los teléfonos de emergencia. Rutas de A a B que prefieren la pista. Y las herramientas que hacen falta en 4x4, de la presión de los neumáticos al cabrestante.
 
 Aviso: la app está en inglés y en griego, no en español.
 
 Un solo pago. Sin suscripción, sin anuncios, sin cuenta. Las herramientas, la academia y los mapas guardados funcionan sin internet.
 
 DÓNDE ACAMPAR
-Áreas de autocaravanas, campings y zonas sencillas de OpenStreetMap, primero los más cercanos. Unos 3.200 en España, 700 en Portugal, 12.600 en Francia. Agua, ducha, electricidad y vaciado aparecen cuando están registrados. Toca un sitio para abrirlo en tu app de mapas. «Is this a good tent spot?» comprueba pendiente, agua, caminos y tiempo.
+Áreas de autocaravanas, campings y zonas sencillas de OpenStreetMap, primero los más cercanos. Unos 3.200 en España, 700 en Portugal, 12.600 en Francia. Agua, ducha, electricidad y vaciado aparecen cuando están registrados. Toca un sitio para abrirlo en tu app de mapas. Refugios de montaña, refugios no guardados y cobijos sencillos en más de 180 países y territorios, unos 2.100 en España. «Is this a good tent spot?» comprueba pendiente, agua, caminos y tiempo.
 
 MAPA Y RUTAS
 Rutas de A a B con hasta 12 puntos intermedios, más pista si quieres, km de asfalto y de tierra, perfil de altitud y exportación GPX. Vista de conducción con próximo giro, voz y desvío por carretera cerrada. Mapas sin conexión para descargar, con senderos, curvas de nivel, agua, combustible y talleres. Grabación del recorrido con la pantalla encendida.
 
 CALCULADORAS
+Tu vehículo principal ya aparece puesto, y en cada calculadora puedes probar otro.
 - Presión de neumáticos según terreno y carga, con ayuda si te quedas atascado
 - Cabrestante: fuerza de tiro, poleas, ángulo lateral
 - Relación de reducción y pendiente superable
@@ -20,7 +21,7 @@ EN EL TERRENO
 Inclinómetro con los límites de tu vehículo, vadeo, GPS preciso con UTM y MGRS, brújula con regreso al inicio, barómetro, sol, nudos, morse, pantalla roja nocturna.
 
 PREPARACIÓN
-Más de 400 todoterrenos con reductora (las estimaciones están marcadas), carga y masa máxima, autonomía, agua, batería y solar, plan de viaje para dejar en casa, mantenimiento y diario.
+Más de 1.000 vehículos 4x4 y de tracción total, más de 450 con reductora (las estimaciones llevan ≈), carga y masa máxima, autonomía, agua, batería y solar, plan de viaje para dejar en casa, mantenimiento y diario.
 
 PAÍSES Y EMERGENCIAS
 Fichas de 51 países con viñetas, límites de velocidad, acampada libre y teléfonos de emergencia. Frases de emergencia en 16 idiomas. Tarjeta de emergencia para cada viajero.

@@ -1,16 +1,17 @@
-126.000 aree di sosta, campeggi e piazzole semplici per tenda in 50 paesi, salvati sull'iPhone: Europa, USA, Canada e Australia. Schede di 51 paesi con le regole sul campeggio libero e i numeri di emergenza. Percorsi da A a B che preferiscono lo sterrato. E gli strumenti che servono in 4x4, dalla pressione delle gomme al verricello.
+126.000 aree di sosta, campeggi e piazzole semplici per tenda in 50 paesi, salvati sull'iPhone: Europa, USA, Canada e Australia. E 52.000 rifugi e ripari in tutto il mondo. Schede di 51 paesi con le regole sul campeggio libero e i numeri di emergenza. Percorsi da A a B che preferiscono lo sterrato. E gli strumenti che servono in 4x4, dalla pressione delle gomme al verricello.
 
 Nota: l'app è in inglese e in greco, non in italiano.
 
 Paghi una volta sola. Nessun abbonamento, nessuna pubblicità, nessun account. Strumenti, accademia e mappe salvate funzionano senza internet.
 
 DOVE CAMPEGGIARE
-Aree di sosta camper, campeggi e piazzole semplici da OpenStreetMap, prima i più vicini. Circa 4.000 in Italia, 12.600 in Francia, 7.600 in Germania. Acqua, docce, corrente e scarico sono indicati dove risultano registrati. Tocca un posto per aprirlo nella tua app di mappe. "Is this a good tent spot?" controlla pendenza, acqua, strade e meteo.
+Aree di sosta camper, campeggi e piazzole semplici da OpenStreetMap, prima i più vicini. Circa 4.000 in Italia, 12.600 in Francia, 7.600 in Germania. Acqua, docce, corrente e scarico sono indicati dove risultano registrati. Tocca un posto per aprirlo nella tua app di mappe. Rifugi di montagna, rifugi non custoditi e ripari semplici in oltre 180 paesi e territori, circa 4.700 in Italia. "Is this a good tent spot?" controlla pendenza, acqua, strade e meteo.
 
 MAPPA E PERCORSI
 Percorsi da A a B con fino a 12 tappe, più sterrato se vuoi, km di asfalto e sterrato, profilo altimetrico ed esportazione GPX. Vista di guida con prossima svolta, voce e deviazione per strade chiuse. Mappe offline da scaricare, con sentieri, curve di livello, acqua, carburante e officine. Registrazione della traccia a schermo acceso.
 
 CALCOLATORI
+Il tuo veicolo principale è già inserito, e in ogni calcolatore puoi provarne un altro.
 - Pressione delle gomme per terreno e carico, con aiuto se resti bloccato
 - Verricello: forza di traino, carrucole, angolo laterale
 - Rapporto di riduzione e pendenza superabile
@@ -20,7 +21,7 @@ SUL CAMPO
 Inclinometro con i limiti del tuo veicolo, guado, GPS preciso con UTM e MGRS, bussola con ritorno al punto di partenza, barometro, sole, nodi, Morse, schermo rosso notturno.
 
 PREPARAZIONE
-Oltre 400 veri 4x4 con ridotte (le stime sono segnalate), carico e massa massima, autonomia, acqua, batteria e solare, piano di viaggio da lasciare a casa, manutenzione e diario.
+Oltre 1.000 veicoli 4x4 e a trazione integrale, più di 450 con ridotte (le stime sono segnate con ≈), carico e massa massima, autonomia, acqua, batteria e solare, piano di viaggio da lasciare a casa, manutenzione e diario.
 
 PAESI ED EMERGENZE
 Schede di 51 paesi con vignette, limiti di velocità, campeggio libero e numeri di emergenza. Frasi di emergenza in 16 lingue. Scheda di emergenza per ogni viaggiatore.

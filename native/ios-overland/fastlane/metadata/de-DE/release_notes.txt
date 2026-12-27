@@ -1,2 +1,5 @@
-- Neue App-Store-Seite auf Deutsch (die App selbst bleibt auf Englisch und Griechisch)
-- Kleine Textkorrektur auf dem Startbildschirm
+- Über 1.000 Fahrzeuge: 4x4 und Allrad ab 2000, mit und ohne Untersetzung, zusätzlich zur bisherigen Liste. Schätzwerte sind mit ≈ markiert
+- Dein Hauptfahrzeug wird in alle 5 Pro-Rechner übernommen und lässt sich dort einzeln ändern
+- 52.000 Berghütten und Schutzhütten weltweit, auf dem iPhone gespeichert
+- Neue 4x4-Zeichnung im Neigungsmesser
+- Links zu Facebook, Instagram und YouTube

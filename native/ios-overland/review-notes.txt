@@ -1,6 +1,11 @@
-Overland's Habit 1.1.1 - notes for review
+Overland's Habit 1.2 - notes for review
 
-1.1.1 adds App Store pages in German, French, Italian and Spanish and new English screenshots. The only change in the app is one line of text on the English home screen. The app is in English and Greek, and each new page says so.
+What is new in 1.2 and where to find it:
+- Larger vehicle list (4x4 and AWD, with and without low range): Home > Add your vehicle (top of the screen) > choose from the list. Values that are estimates are marked with ≈.
+- The active vehicle is filled in automatically in the five Pro calculators and can be changed inside each one.
+- Mountain huts and shelters worldwide, stored in the app: Home > Camp > Mountain huts worldwide, or the hut button on the map. Data: OpenStreetMap.
+- New vehicle drawing on the inclinometer.
+- Links to our own Facebook, Instagram and YouTube pages at the bottom of Home. They open outside the app. No social login or tracking code is included.
 
 No account or login is needed. Everything is in the app after accepting the terms on first launch.
 

@@ -1,2 +1,5 @@
-- Nouvelle page App Store en français (l'application reste en anglais et en grec)
-- Petite correction de texte sur l'écran d'accueil
+- Plus de 1 000 véhicules : 4x4 et transmission intégrale depuis 2000, avec ou sans gamme courte, en plus de la liste existante. Les estimations sont marquées ≈
+- Votre véhicule principal est repris dans les 5 calculateurs Pro, et peut être changé dans chacun
+- 52 000 refuges et abris dans le monde entier, enregistrés sur l'iPhone
+- Nouveau dessin de 4x4 dans l'inclinomètre
+- Liens vers Facebook, Instagram et YouTube

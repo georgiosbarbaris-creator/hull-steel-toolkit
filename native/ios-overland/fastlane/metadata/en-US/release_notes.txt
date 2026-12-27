@@ -1,2 +1,5 @@
-- New store pages in German, French, Italian and Spanish (the app itself stays in English and Greek)
-- Small text fix on the English home screen
+- 1,000+ vehicles: 4x4 and AWD from 2000 on, with or without low range, added to the list you had. Search by make, model and year. Estimates are marked ≈
+- Your main vehicle now fills in all 5 Pro calculators. Change it in any of them without touching the main one
+- 52,000 mountain huts and shelters worldwide, stored on your phone
+- New 4x4 drawing on the inclinometer
+- Links to our Facebook, Instagram and YouTube

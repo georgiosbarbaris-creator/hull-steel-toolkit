@@ -1,16 +1,17 @@
-126 000 aires, campings et emplacements de tente simples dans 50 pays, enregistrés sur l'iPhone : l'Europe, les États-Unis, le Canada et l'Australie. Des fiches pour 51 pays avec les règles du bivouac et les numéros d'urgence. Des itinéraires de A à B qui préfèrent la piste. Et les outils utiles en 4x4, de la pression des pneus au treuil.
+126 000 aires, campings et emplacements de tente simples dans 50 pays, enregistrés sur l'iPhone : l'Europe, les États-Unis, le Canada et l'Australie. Et 52 000 refuges et abris dans le monde entier. Des fiches pour 51 pays avec les règles du bivouac et les numéros d'urgence. Des itinéraires de A à B qui préfèrent la piste. Et les outils utiles en 4x4, de la pression des pneus au treuil.
 
 À savoir : l'application elle-même est en anglais et en grec, pas en français.
 
 Un seul paiement. Pas d'abonnement, pas de publicité, pas de compte. Les outils, l'académie et les cartes enregistrées fonctionnent sans internet.
 
 OÙ CAMPER
-Aires de camping-car, campings et emplacements simples issus d'OpenStreetMap, les plus proches d'abord. Environ 12 600 en France, 3 200 en Espagne, 4 000 en Italie. Eau, douche, électricité et vidange sont indiquées quand elles sont renseignées. Touchez un lieu pour l'ouvrir dans votre application de cartes. « Is this a good tent spot? » vérifie la pente, l'eau, les pistes et la météo.
+Aires de camping-car, campings et emplacements simples issus d'OpenStreetMap, les plus proches d'abord. Environ 12 600 en France, 3 200 en Espagne, 4 000 en Italie. Eau, douche, électricité et vidange sont indiquées quand elles sont renseignées. Touchez un lieu pour l'ouvrir dans votre application de cartes. Refuges de montagne, refuges non gardés et abris simples dans plus de 180 pays et territoires, dont environ 3 700 en France. « Is this a good tent spot? » vérifie la pente, l'eau, les pistes et la météo.
 
 CARTE ET ITINÉRAIRES
 Itinéraires de A à B avec jusqu'à 12 étapes, davantage de piste si vous le souhaitez, km de route et de piste, profil d'altitude et export GPX. Vue de conduite avec prochain virage, voix et contournement des routes fermées. Cartes hors ligne à télécharger, avec sentiers, courbes de niveau, eau, carburant et garages. Enregistrement de la trace, écran allumé.
 
 CALCULATEURS
+Votre véhicule principal est déjà renseigné, et vous pouvez en essayer un autre dans chaque calculateur.
 - Pression des pneus selon le terrain et la charge, avec aide en cas d'enlisement
 - Treuil : force de traction, poulies, angle latéral
 - Rapport de réduction et capacité en pente
@@ -20,7 +21,7 @@ SUR LE TERRAIN
 Inclinomètre avec les limites de votre véhicule, passage à gué, GPS précis avec UTM et MGRS, boussole avec retour au départ, baromètre, soleil, nœuds, morse, écran rouge de nuit.
 
 PRÉPARATION
-Plus de 400 vrais 4x4 avec gamme courte (les estimations sont signalées), charge et PTAC, autonomie, eau, batterie et solaire, plan de voyage à laisser à un proche, entretien et carnet de route.
+Plus de 1 000 véhicules 4x4 et à transmission intégrale, dont plus de 450 avec gamme courte (les estimations sont marquées ≈), charge et PTAC, autonomie, eau, batterie et solaire, plan de voyage à laisser à un proche, entretien et carnet de route.
 
 PAYS ET URGENCES
 Fiches pour 51 pays : vignettes, limitations, bivouac et numéros d'urgence. Phrases d'urgence en 16 langues. Fiche d'urgence pour chaque voyageur.
