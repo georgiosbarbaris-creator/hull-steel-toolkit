@@ -1,4 +1,9 @@
+126,000 camper stops, campsites and basic tent sites in 50 countries, stored on your phone: Europe, the USA, Canada and Australia. Country cards with wild camping rules and emergency numbers for 51 countries. A to B routes that prefer dirt. And every tool a 4x4 traveller needs, from tyre pressure to winching.
+
 Overland's Habit is a complete toolbox for anyone who travels and camps with a 4x4 or SUV, from a first weekend on a gravel road to a multi-week expedition. The tools, the academy and the maps you save work without internet. One price, no subscription, no ads, no account.
+
+WHERE TO CAMP
+Camper stops, campsites and basic tent sites from OpenStreetMap: USA 39,000, Canada 12,700, France 12,600, Australia 9,500, UK 8,100, Germany 7,600 and more. Filter by type, see water, showers, power and dump points where they are recorded, nearest first. Tap a place to open it in your maps app. Greece also has mountain huts, shelters and springs. "Is this a good tent spot?" checks slope, water, roads and weather.
 
 PRECISION GPS
 Position straight from the phone's GPS receiver with a Kalman filter, accuracy in metres, barometric + GPS altitude, climb and descent, speed and course, averaged waypoint marking, "go to" with bearing and ETA. Coordinates in degrees-minutes, decimal, DMS, UTM, MGRS and the Greek grid (GGRS87).
@@ -17,7 +22,7 @@ PLANNING
 My vehicle (400+ real 4x4s with low range: geometry, climb angle, side slope and water crossing, approximate values marked), payload and GVM, fuel range, water, battery, fridge and solar, pre-trip walk-round, Point of No Return, trip plan to leave with someone at home, garage and maintenance, trip diary.
 
 MAP AND CONVOY
-A to B routes with as many via points as you like, a preference for dirt, paved and dirt distance, elevation profile and GPX sharing. Driving view with next turn, voice and closed road avoidance. Record your track with the screen on: distance, climb and GPX. Offline maps you download by area, with trails, contours, water, fuel, dump stations and workshops. Camper stops and campsites in Europe, the USA, Canada and Australia (126,000 places) that open in your maps app. "Is this a good tent spot?" check for slope, water and wind. Your position, waypoints, GPX routes and off-route warning, live convoy with end-to-end encrypted positions and messages.
+A to B routes with as many via points as you like, a preference for dirt, paved and dirt distance, elevation profile and GPX sharing. Driving view with next turn, voice and closed road avoidance. Record your track with the screen on: distance, climb and GPX. Offline maps you download by area, with trails, contours, water, fuel, dump stations and workshops. Your position, waypoints, GPX routes and off-route warning, live convoy with end-to-end encrypted positions and messages.
 
 WEATHER
 Forecast for up to 6 places, saved on the phone: wind, humidity, temperature and pressure. The barometer keeps a record while the app is open and tells you if the weather is changing.
@@ -26,10 +31,10 @@ HAM RADIO
 QTH locator from the GPS, terrain check between two stations, antenna length, calling and emergency frequencies, call sign abroad, Q codes and a QSO log with ADIF export.
 
 ABROAD
-Country cards with vignettes, limits, wild camping and emergency numbers, emergency phrases in 16 languages, and an emergency card for each traveller.
+Cards for 51 countries with what to watch for, vignettes, speed limits, wild camping and emergency numbers, emergency phrases in 16 languages, and an emergency card for each traveller.
 
 ACADEMY
-178 illustrated lessons from beginner to expert: driving on sand, mud, snow and rock, recovery, wild camping, cooking, safety, gear lists and long articles. In English and Greek.
+186 lessons from beginner to expert: driving on sand, mud, snow and rock, recovery, wild camping, cooking, safety, gear lists and long articles. In English and Greek.
 
 Your data stays only on your phone.
 
