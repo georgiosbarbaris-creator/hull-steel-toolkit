@@ -55,7 +55,7 @@ function home(){T(TITLE);const p=phAuto();
  ${hR('learn','🎓','Ακαδημία',`${ALL.filter(l=>done(l.id)).length}/${ALL.length} μαθήματα · quiz · από αρχάριο μέχρι expert`)}
  ${hR('gear','🧰',L2('Εξοπλισμός του overlander','The overlander\'s gear'),L2('σκηνές, ψυγεία, ενέργεια, κουζίνα, άρθρα · τιμές, υπέρ/κατά','tents, fridges, power, kitchen, articles · prices, pros/cons'))}
  ${p!=='pre'&&bkNeed()?bkHomeRow():''}
- <footer>Overland’s Habit v1.1 · Created by George Barbaris<br><i>Adventure is a Habit.</i><br>${L2('Τα δεδομένα μένουν μόνο στο κινητό σου.','Your data stays only on your phone.')}<br>${L2('Χάρτες & σημεία','Maps & points')} © OpenStreetMap contributors · OpenTopoMap · OpenFreeMap © OpenMapTiles · Terrain Tiles · Leaflet · MapLibre · ${L2('Καιρός','Weather')} MET Norway</footer>`}
+ ${socHtml()}<footer>Overland’s Habit v1.2 · Created by George Barbaris<br><i>Adventure is a Habit.</i><br>${L2('Τα δεδομένα μένουν μόνο στο κινητό σου.','Your data stays only on your phone.')}<br>${L2('Χάρτες & σημεία','Maps & points')} © OpenStreetMap contributors · OpenTopoMap · OpenFreeMap © OpenMapTiles · Terrain Tiles · Leaflet · MapLibre · ${L2('Καιρός','Weather')} MET Norway</footer>`}
 
 /* ===================== ΛΕΙΤΟΥΡΓΙΑ ΟΔΗΓΗΣΗΣ ===================== */
 let DRV={last:null};
@@ -127,3 +127,7 @@ function afNew(){if(!confirm(L2('Να καθαρίσουν όλα τα ✓;','Cl
 .dbg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}.dbtn{background:var(--card);border:2px solid var(--line);color:var(--tx);border-radius:18px;min-height:86px;font-size:1.05em;font-weight:800;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}.dbtn span{font-size:1.9em;line-height:1}.dbtn.red{background:var(--red);border-color:var(--red);color:#fff}
 .dtoast{position:fixed;left:50%;bottom:110px;transform:translateX(-50%);background:var(--grn);color:#fff;padding:10px 16px;border-radius:12px;font-weight:800;z-index:70}
 @media (orientation:landscape){.dgrid{grid-template-columns:repeat(4,1fr)}.dbg{grid-template-columns:repeat(5,1fr)}.dbtn{min-height:70px}}`;document.head.appendChild(st)})();
+
+/* Τα κανάλια του Overland’s Habit, στο κάτω μέρος της Αρχικής */
+const SOC=[['📸','Instagram','https://www.instagram.com/overlandshabit'],['▶️','YouTube','https://www.youtube.com/@overlandshabit']];
+function socHtml(){return`<h3>${L2('Ακολούθησέ μας','Follow us')} · Overland’s Habit</h3><div class="tools" style="justify-content:center">${SOC.map(([e,n,u])=>`<a class="btn" style="flex:1;text-align:center" href="${u}" target="_blank" rel="noopener">${e} ${n}</a>`).join('')}</div>`}

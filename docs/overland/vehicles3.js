@@ -8,7 +8,10 @@
 const VEHCLS={S:{clr:190,app:36,brk:23,dep:36,wade:400,side:27,grd:31},C:{clr:200,app:38,brk:24,dep:30,wade:450,side:26,grd:31},W:{clr:200,app:29,brk:20,dep:23,wade:500,side:27,grd:31},P:{clr:200,app:28,brk:20,dep:21,wade:500,side:28,grd:30},
  F:{clr:205,app:23,brk:18,dep:21,wade:500,side:28,grd:28},X:{clr:200,app:24,brk:18,dep:21,wade:450,side:28,grd:28},R:{clr:210,app:30,brk:20,dep:25,wade:550,side:27,grd:33},H:{clr:270,app:38,brk:25,dep:35,wade:600,side:25,grd:33},
  /* V = van / φορτηγάκι με low range. A, N (awd:1) = SUV και van ΧΩΡΙΣ low range: αυστηρότερα όρια, χωρίς αργά υπερθερμαίνονται σε ανηφόρα και άμμο και δεν κρατάνε με τον κινητήρα στην κατηφόρα */
- V:{clr:200,app:20,brk:16,dep:16,wade:400,side:20,grd:25},A:{awd:1,clr:170,app:17,brk:16,dep:19,wade:300,side:22,grd:18},N:{awd:1,clr:160,app:15,brk:13,dep:14,wade:250,side:18,grd:15}};
+ V:{clr:200,app:20,brk:16,dep:16,wade:400,side:20,grd:25},A:{awd:1,clr:170,app:17,brk:16,dep:19,wade:300,side:22,grd:18},N:{awd:1,clr:160,app:15,brk:13,dep:14,wade:250,side:18,grd:15},
+ /* επίσης awd:1, για το vehicles4.js: B = μικρό crossover, G = στέισον με ψηλότερη ανάρτηση, E = επιβατικό / σπορ, L = pickup χωρίς αργά, Z = ηλεκτρικό (ev:1) */
+ B:{awd:1,clr:165,app:17,brk:15,dep:20,wade:250,side:22,grd:17},G:{awd:1,clr:160,app:14,brk:13,dep:16,wade:250,side:22,grd:16},E:{awd:1,clr:120,app:11,brk:10,dep:13,wade:150,side:22,grd:12},
+ L:{awd:1,clr:195,app:19,brk:16,dep:19,wade:350,side:22,grd:18},Z:{awd:1,ev:1,clr:160,app:15,brk:13,dep:18,wade:250,side:22,grd:18}};
 const VEH3=[
 ["Agrale","Marruá","2004-",[],"","H"],
 ["Alfa Romeo","1900 M Matta","1951-1954",[],"","C"],

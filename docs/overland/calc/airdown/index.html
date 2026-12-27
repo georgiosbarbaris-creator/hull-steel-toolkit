@@ -8,6 +8,9 @@
 <script src="../crawl/data.js"></script>
 <script src="../crawl/vehicles2.js"></script>
 <script src="../crawl/extra.js"></script>
+<script src="../../vehicles3.js"></script>
+<script src="../../vehicles4.js"></script>
+<script src="../main-veh.js"></script>
 <script src="terrain.js"></script>
 <style>
 :root{--bg:#1a1918;--card:#262422;--line:#3d3935;--tx:#f5f0e8;--mut:#a8a29e;--red:#d9534f;--org:#d97757;--grn:#5f9e7a;--yel:#e8b86d;--blu:#6a9fb5}
@@ -114,6 +117,9 @@ const DB=(()=>{const o=[],seen={};
  (typeof VEH2!=='undefined'?VEH2:[]).forEach(v=>add(v.id,v.name,v.kg,v.tyre));
  (typeof VEH!=='undefined'?VEH:[]).forEach(v=>add(v.id,v.name.replace(/\b([A-Z]{2,})\b/g,w=>w[0]+w.slice(1).toLowerCase()),v.gvw,v.tyre,v.r));
  return o.sort((a,b)=>a.name.localeCompare(b.name));})();
+/* κύριο όχημα και όλη η βάση (main-veh.js) */
+const ohV=id=>{const v=OH.find(id);return v?{id,name:v.name,gvw:v.f.gvw,tyre:v.f.tyre,D:v.f.D/25.4,pl:v.awd||!v.f.gvw?v.f.pl:0,pf:v.f.pf,pr:v.f.pr,awd:v.awd,oh:v}:null};
+const getV=id=>DB.find(x=>x.id===id)||ohV(id);
 /* εκτίμηση ετικέτας από το μικτό βάρος (Jimny 26 psi, μεσαία 4x4 30–33, μεγάλα 34–36): ΜΟΝΟ αν ο χρήστης δεν έβαλε τη δική του */
 const estPl=g=>!g?33:g<1600?26:g<2300?30:g<2900?33:36;
 
@@ -122,7 +128,7 @@ function tyre(){const s=String(S.tyre||'').toUpperCase().replace(/\s+/g,'');let 
  if(m){const w=+m[1],a=+m[2],rim=+m[3],sh=w*a/100;return{ok:1,w,sh,rim,D:rim+2*sh/25.4}}
  m=s.match(/(\d{2}(?:\.\d+)?)X(\d{1,2}(?:\.\d+)?)R?(\d{2}(?:\.5)?)/);
  if(m){const D=+m[1],w=+m[2]*25.4,rim=+m[3],sh=(D-rim)/2*25.4;return{ok:1,w,sh,rim,D}}
- const v=DB.find(x=>x.id===S.vid);return{ok:0,w:265,sh:185,rim:17,D:v&&v.D?v.D:31.6}}
+ const v=getV(S.vid);return{ok:0,w:265,sh:185,rim:17,D:v&&v.D?v.D:31.6}}
 const vol=t=>t.w*t.sh*(t.rim*25.4+t.sh); /* ανάλογο του όγκου αέρα (τόρος) */
 const VREF=vol({w:255,sh:216.75,rim:16}); /* 255/85R16 του τεστ Overland Journal */
 
@@ -165,9 +171,9 @@ function render(){
  <button class="btn o" onclick="localStorage.setItem('air_seen',1);$('howto').open=false">👍 ${L('Κατάλαβα','Got it')}</button></div></details>
 
 <div class="card"><h2><b>1</b>${L('Αυτοκίνητο & ελαστικό','Vehicle & tyre')}</h2>
- <label>${L('Μοντέλο','Model')} (${DB.length} ${L('μοντέλα','models')})</label>
- <input id="q" placeholder="🔎 ${L('Ψάξε… π.χ. Hilux, Jimny, Land Cruiser','Search… e.g. Hilux, Jimny, Land Cruiser')}" style="margin-bottom:8px" oninput="filt()">
- <select id="vid" onchange="pickV(this.value)"><option value="">✏️ ${L('Δικά μου νούμερα','My own numbers')}</option>${MY.length?`<optgroup label="${L('Τα δικά μου','My vehicles')}">${MY.map(opt).join('')}</optgroup>`:''}<optgroup label="${L('Λίστα','List')}">${DB.map(opt).join('')}</optgroup></select>
+ ${OH.bar(S.vid,LANG==='en')}<label>${L('Μοντέλο','Model')} (${DB.length+OH.ALL.length} ${L('επιλογές','choices')})</label>
+ ${OH.box(LANG==='en')}
+ <select id="vid" onchange="pickV(this.value)"><option value="">✏️ ${L('Δικά μου νούμερα','My own numbers')}</option>${OH.mainOpt(S.vid,LANG==='en')}${MY.length?`<optgroup label="${L('Τα δικά μου','My vehicles')}">${MY.map(opt).join('')}</optgroup>`:''}<optgroup label="${L('Λίστα με εργοστασιακό λάστιχο','List with factory tyre size')}">${DB.map(opt).join('')}</optgroup>${OH.allOpt(S.vid,LANG==='en')}</select><div class="note">${OH.note(OH.find(S.vid),['tyre','gvw'],LANG==='en')}</div>
  <div class="grid" style="margin-top:10px">
   <div><label>${L('Ελαστικό (π.χ. 265/70R17 ή 33x12.5R15)','Tyre (e.g. 265/70R17 or 33x12.5R15)')}</label><input id="tyre" value="${esc(S.tyre)}" oninput="S.tyre=this.value;save();calc()"></div>
   <div><label>${L('Κατασκευή','Construction')}</label><div class="chips">${chip('lt',1,'LT')}${chip('lt',0,L('P / επιβατικό','P / passenger'))}</div></div>
@@ -220,17 +226,15 @@ function render(){
 
 ${learn()}
 <footer><b>Overland’s Habit</b> · Air Down Calculator · Overland’s Habit<br>Created by George Barbaris<br>© 2026 George Barbaris · ${L('Με την επιφύλαξη παντός δικαιώματος','All rights reserved')}<br><a href="#" onclick="legalOpen();return false" style="color:var(--org)">⚖️ ${L('Όροι χρήσης & αποποίηση ευθύνης','Terms of use & disclaimer')}</a><br>${L('Ενδεικτικά εύρη από δημοσιευμένες πηγές. Ισχύουν πάντα οι οδηγίες του κατασκευαστή του ελαστικού και του οχήματος.','Indicative ranges from published sources. Your tyre and vehicle makers’ instructions always apply.')}</footer>`;
- calc();if(STUCKON)showStuck();}
+ OH.search($('q'),$('vid'));calc();if(STUCKON)showStuck();}
 
 function setK(k,v){S[k]=v;save();if(k==='terr'){STUCKON=false;ST={}}render();if(k==='terr')setTimeout(()=>$('rescard').scrollIntoView({behavior:'smooth',block:'start'}),50)}
 function setPl(k,v){const x=fromU(num(v));if(isFinite(x)&&x>5){S[k]=Math.round(x*10)/10;S.plEst=0;save();calc()}}
-function filt(){const q=$('q').value.toLowerCase().trim(),sel=$('vid');const words=q.split(/\s+/).filter(Boolean);
- [...sel.querySelectorAll('option')].forEach(o=>{if(!o.value)return;o.hidden=words.length&&!words.every(w=>o.textContent.toLowerCase().includes(w))});
- const first=[...sel.querySelectorAll('option')].find(o=>o.value&&!o.hidden);if(q.length>2&&first&&sel.value!==first.value){sel.value=first.value;pickV(first.value,1)}}
 function pickV(id,keep){S.vid=id;const m=MY.find(v=>v.id===id);
- if(m){Object.assign(S,m.st)}else{const v=DB.find(x=>x.id===id);if(v){if(v.tyre)S.tyre=v.tyre;if(S.plEst||!keep){const p=estPl(v.gvw);S.pf=p;S.pr=S.load==='h'?p+3:p;S.plEst=1}}}
- save();if(keep){const q=$('q').value;render();$('q').value=q;filt();$('q').focus()}else render()}
-function saveMy(){const v=DB.find(x=>x.id===S.vid),m=MY.find(x=>x.id===S.vid);const n=prompt(L('Όνομα για το δικό σου αυτοκίνητο:','Name for your vehicle:'),m?m.name:(v?v.name:'')+' · '+S.tyre);if(!n)return;
+ if(m){Object.assign(S,m.st)}else{const v=getV(id);if(v){if(v.tyre||v.oh)S.tyre=v.tyre;if(v.oh)S.lt=v.awd?0:1;if(v.pf){S.pf=Math.round(v.pf*10)/10;S.pr=Math.round(v.pr*10)/10;S.plEst=0}else if(S.plEst||!keep){const p=v.pl||estPl(v.gvw);S.pf=p;S.pr=S.load==='h'?p+3:p;S.plEst=1}}}
+ save();render()}
+window.ohUse=()=>pickV('main');
+function saveMy(){const v=getV(S.vid),m=MY.find(x=>x.id===S.vid);const n=prompt(L('Όνομα για το δικό σου αυτοκίνητο:','Name for your vehicle:'),m?m.name:(v?v.name:'')+' · '+S.tyre);if(!n)return;
  const st={tyre:S.tyre,lt:S.lt,pf:S.pf,pr:S.pr,bl:S.bl,plEst:0};
  if(m){m.name=n;m.st=st}else{const id='my'+Date.now();MY.push({id,name:n,st});S.vid=id}
  try{localStorage.setItem('air_my',JSON.stringify(MY))}catch(e){}save();render()}
@@ -426,7 +430,8 @@ function learn(){const kit=[['gauge',L('Μανόμετρο που δείχνει
 </div></details>`}
 
 $('lang').onclick=()=>{LANG=LANG==='el'?'en':'el';localStorage.setItem('air_lang',LANG);render()};
-render();
+if(S.vid==='main'&&!OH.MAIN)S.vid='';
+if(OH.changed('air'))pickV('main');else render();
 /* SW: μέσα στην Overland's Habit τον κάνει η κύρια εφαρμογή */
 </script>
 <script src="legal.js"></script>

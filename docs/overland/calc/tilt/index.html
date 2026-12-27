@@ -8,6 +8,10 @@
 <script src="../crawl/data.js"></script>
 <script src="../crawl/vehicles2.js"></script>
 <script src="../crawl/extra.js"></script>
+<script src="../../lc120.js"></script>
+<script src="../../vehicles3.js"></script>
+<script src="../../vehicles4.js"></script>
+<script src="../main-veh.js"></script>
 <script src="roofdb.js"></script>
 <script src="guide.js"></script>
 <style>
@@ -119,12 +123,16 @@ const DB=(()=>{const o=[],seen={};
  (typeof VEH!=='undefined'?VEH:[]).forEach(v=>add(v.id,v.name.replace(/\b([A-Z]{2,})\b/g,w=>w[0]+w.slice(1).toLowerCase()),v.gvw,v.curb,v.geo));
  (typeof ROOFDB!=='undefined'?ROOFDB:[]).forEach((r,i)=>{if(r.add)add('rf'+i,r.n,r.gvw,r.kerb,null,r)});
  return o.sort((a,b)=>a.name.localeCompare(b.name));})();
-const allV=()=>[...MY,...DB];
+/* κύριο όχημα και όλη η βάση (main-veh.js) */
+const ohV=id=>{const v=OH.find(id);if(!v)return null;const r=fam(v.name)||{},f=v.f,own=!f.est.includes('roof');return{id,name:v.name,oh:v,gvw:f.gvw,kerb:f.curb,T:f.track,H:f.h,wb:f.wb,dyn:own?f.roof:r.dyn||f.roof,stat:own?0:r.stat||0,ss:own?'':r.ss||'',side:r.side||Math.min(f.side,30),rs:own?'':r.src||'',rv:own?0:r.v?1:0,fam:own?'':r.n||''}};
+const getV=id=>[...MY,...DB].find(x=>x.id===id)||ohV(id);
 const TRS=[['όπως το παραθέτουν','as quoted by'],['όπως το παραθέτει η','as quoted by'],['όπως το παραθέτει το','as quoted by'],['όπως το παραθέτει','as quoted by'],['όπως το παρουσιάζει','as presented'],['κατασκευαστής σχάρας','rack maker'],['εκτός δρόμου','off-road'],['δρόμος','road'],['στατικό','static'],['δυναμικό','dynamic'],['έλεγξε το εγχειρίδιο του δικού σου','check your own manual'],['έλεγξε το εγχειρίδιο','check the manual'],['εγχειρίδιο','manual'],['εκτίμηση','estimate'],['ΜΑΖΙ με τη σχάρα','INCLUDING the rack'],['από παρουσίαση','from launch material'],['ζεύγη ποδιών','pairs of feet'],['ανά ζεύγος','per pair'],['παρκαρισμένο επιτρέπεται περισσότερο (σκηνή)','more allowed when parked (tent)'],['σε φόρουμ γράφουν ως 200 kg, αναξιόπιστο','forums say up to 200 kg, unreliable'],['ανάλογα με το σύστημα','depending on the system'],['ο πίνακας κατασκευαστή σχαρών δείχνει','the roof-rack maker’s chart shows'],['Η Toyota γράφει λιγότερα','Toyota states less'],['το νέο Amarok είναι ίδια πλατφόρμα','the new Amarok is the same platform'],['με track kit','with track kit'],['επίσημο δελτίο τύπου','official press release'],['περιοδικό','magazine'],['όχι πάνω από 30° πλάγια, κατέβασε το φορτίο οροφής πριν από πλαγιά','not above 30° sideways, take the roof load down before a slope'],['η Jeep δεν θέλει φορτίο πάνω στο hardtop: σχάρα στο αμάξωμα','Jeep wants no load on the hardtop: body-mounted rack'],['για','for'],['και','and']];
 const trS=t=>LANG==='el'?t:TRS.reduce((a,[g,e])=>a.split(g).join(e),t);
 function applyV(v){if(!v)return;S.vid=v.id;
  if(v.T)S.T=+(+v.T).toFixed(3);if(v.H)S.H=+(+v.H).toFixed(3);if(v.wb)S.wb=v.wb;if(v.gvw)S.gvw=v.gvw;
  S.kerb=v.kerb||(v.gvw?Math.round(v.gvw*0.72):S.kerb);if(v.dyn)S.dyn=v.dyn;S.stat=v.stat||'';S.statSrc=v.ss||'';S.side=v.side||30;if(v.mine){Object.assign(S,v.st||{})}}
+window.ohUse=()=>{applyV(getV('main'));save();render()};
+if(OH.changed('tilt')){applyV(getV('main'));save()}
 if(!S.vid){const lc=DB.find(v=>/Land Cruiser 120 4\.0/i.test(v.name))||DB.find(v=>/Land Cruiser 120/i.test(v.name));if(lc)applyV(lc);}
 
 /* ===== Υπολογισμός ===== */
@@ -167,9 +175,9 @@ function render(){
  <button class="btn o" onclick="localStorage.setItem('tilt_seen',1);document.getElementById('howto').open=false">👍 ${L('Κατάλαβα','Got it')}</button></div></details>
 
 <div class="card"><h2><b>1</b>${L('Το αυτοκίνητό σου','Your vehicle')}</h2>
- <label>${L('Μοντέλο','Model')} (${DB.length} ${L('μοντέλα','models')})</label>
- <input id="q" placeholder="🔎 ${L('Ψάξε… π.χ. Hilux, Jimny, Patrol','Search… e.g. Hilux, Jimny, Patrol')}" style="margin-bottom:8px">
- <select id="vid"><option value="custom">✏️ ${L('Δικά μου νούμερα','My own numbers')}</option>${MY.length?`<optgroup label="${L('Τα δικά μου','My vehicles')}">${MY.map(opt).join('')}</optgroup>`:''}<optgroup label="${L('Λίστα','List')}">${DB.map(opt).join('')}</optgroup></select>
+ ${OH.bar(S.vid,LANG==='en')}<label>${L('Μοντέλο','Model')} (${DB.length+OH.ALL.length} ${L('επιλογές','choices')})</label>
+ ${OH.box(LANG==='en')}
+ <select id="vid"><option value="custom">✏️ ${L('Δικά μου νούμερα','My own numbers')}</option>${OH.mainOpt(S.vid,LANG==='en')}${MY.length?`<optgroup label="${L('Τα δικά μου','My vehicles')}">${MY.map(opt).join('')}</optgroup>`:''}<optgroup label="${L('Λίστα με στοιχεία οροφής','List with roof data')}">${DB.map(opt).join('')}</optgroup>${OH.allOpt(S.vid,LANG==='en')}</select><div class="note">${OH.note(OH.find(S.vid),['track','h','curb','gvw','side'],LANG==='en')}</div>
  <div id="vsrc" class="note"></div>
  <div class="grid" style="margin-top:10px">
   <div><label>${L('Μετατρόχιο (m)','Track width (m)')}</label><input id="T" inputmode="decimal" value="${S.T}"></div>
@@ -234,10 +242,7 @@ function bind(){
  ['T','H','kerb','gvw','cab','lift','wb','side','frac','front','dyn','rackLim','stat','rackH','ppl','pkg','bed'].forEach(k=>$(k).addEventListener('input',e=>{S[k]=e.target.value;
   if(['T','H','kerb','gvw','wb','dyn','stat'].includes(k)&&!MY.some(v=>v.id===S.vid)&&S.vid!=='custom'){S.vid='custom';$('vid').value='custom';}
   if(k==='stat')S.statSrc='';save();calc();}));
- $('vid').onchange=e=>{const v=allV().find(x=>x.id===e.target.value);if(v)applyV(v);else S.vid='custom';save();render();};
- $('q').addEventListener('input',e=>{const q=e.target.value.toLowerCase().trim(),sel=$('vid');let first=null;
-  [...sel.querySelectorAll('optgroup option')].forEach(o=>{const ok=!q||o.textContent.toLowerCase().includes(q);o.hidden=!ok;o.disabled=!ok;if(ok&&!first&&q)first=o;});
-  if(first&&first.value!==S.vid){const v=allV().find(x=>x.id===first.value);if(v){applyV(v);save();sel.value=v.id;['T','H','kerb','gvw','wb','dyn','stat','side'].forEach(k=>$(k).value=S[k]);calc();}}});
+ $('vid').onchange=e=>{const v=getV(e.target.value);if(v)applyV(v);else S.vid='custom';save();render();};OH.search($('q'),$('vid'));
  document.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{const k=b.dataset.p;S.items[k]=(+S.items[k]||0)+1;save();render();});
  document.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{const k=b.dataset.m;S.items[k]=Math.max(0,(+S.items[k]||0)-1);save();render();});
  document.querySelectorAll('[data-kg]').forEach(i=>i.addEventListener('input',()=>{S.kg[i.dataset.kg]=i.value;save();calc();}));
@@ -258,7 +263,7 @@ function bind(){
 function meter(v,lim,lab){const p=lim>0?v/lim:0,c=p<=0.85?'var(--grn)':p<=1?'var(--yel)':'var(--red)';
  return `<div class="meter"><i style="width:${Math.min(100,p*100)}%;background:${c}"></i></div><div class="ml"><span>${lab}</span><span><b style="color:var(--tx)">${f(v)} kg</b> / ${isFinite(lim)?f(lim)+' kg':'?'} (${isFinite(p)&&lim?f(p*100):'–'}%)</span></div>`}
 function calc(){
- const $=id=>document.getElementById(id),R=model(),v=allV().find(x=>x.id===S.vid);
+ const $=id=>document.getElementById(id),R=model(),v=getV(S.vid);
  /* πηγή */
  $('vsrc').innerHTML=v&&!v.mine?(v.fam?`${L('Οροφή από','Roof data from')}: <b>${esc(v.fam)}</b>${v.rv?' ✅':' ⚠️ '+L('εκτίμηση, έλεγξε το εγχειρίδιο','estimate, check your manual')}${v.rs?`<br><span style="font-size:.9em">${esc(trS(v.rs))}</span>`:''}`:`⚠️ ${L('Δεν έχουμε όριο οροφής για αυτό το μοντέλο: γράψε το από το εγχειρίδιο (συνήθως 50–100 kg).','We have no roof limit for this model: type it from your manual (usually 50–100 kg).')}`):'';
  $('limnote').innerHTML=`${L('Δυναμικό = όταν το αυτοκίνητο κινείται (το γράφει το εγχειρίδιο). Ισχύει το <b>μικρότερο</b> από οροφή και σχάρα.','Dynamic = when the car is moving (it is in the manual). The <b>lower</b> of roof and rack applies.')} ${num(S.stat)?(S.statSrc?`${L('Στατικό από','Static from')}: ${esc(trS(S.statSrc))}.`:L('Στατικό: το δικό σου νούμερο.','Static: your own number.')):L(`Στατικό (αυτόματο) ≈ ${STATX} × δυναμικό (κανόνας κατασκευαστών σχαρών) = <b>${f(R.sLim)} kg</b>. Έλεγξε και το όριο της σκηνής και της σχάρας.`,`Static (auto) ≈ ${STATX} × dynamic (rack-maker rule) = <b>${f(R.sLim)} kg</b>. Also check the tent and rack limits.`)}`;
@@ -344,14 +349,15 @@ function inShow(){const r=document.getElementById('ir');if(!r)return;const Lm=in
  else if(hi>=.6){w.className='';w.style.color='var(--yel)';w.textContent=L('🟡 Προσοχή: αργά, χωρίς απότομες κινήσεις.','🟡 Careful: slowly, no sudden moves.')}
  else{w.className='';w.style.color='#8fd1a8';w.textContent=L('🟢 Μέσα στα όρια.','🟢 Within limits.')}}
 function drawCars(){const R=model(),q=x=>+S.items[x]||0,tent=q('rtts')||q('rtth'),rack=q('rack'),stuff=R.road>0;
- const roofR=`${rack||stuff?'<rect x="-40" y="-52" width="80" height="6" rx="2" fill="#a8a29e"/>':''}${tent?'<rect x="-36" y="-70" width="72" height="18" rx="4" fill="#d97757"/>':stuff&&!rack?'<rect x="-30" y="-62" width="60" height="10" rx="3" fill="#d97757"/>':''}`;
- const roofS=`${rack||stuff?'<rect x="-28" y="-46" width="74" height="6" rx="2" fill="#a8a29e"/>':''}${tent?'<rect x="-24" y="-64" width="66" height="18" rx="4" fill="#d97757"/>':''}`;
+ const roofR=`${rack||stuff?'<rect x="-34" y="-47" width="68" height="4.5" rx="2" fill="#a8a29e"/>':''}${tent?'<rect x="-32" y="-64" width="64" height="16" rx="4" fill="#d97757"/>':stuff&&!rack?'<rect x="-26" y="-57" width="52" height="9" rx="3" fill="#d97757"/>':''}`;
+ const roofS=`${rack||stuff?'<rect x="-64" y="-36" width="66" height="4.5" rx="2" fill="#a8a29e"/>':''}${tent?'<rect x="-62" y="-52" width="60" height="15" rx="4" fill="#d97757"/>':stuff&&!rack?'<rect x="-56" y="-45" width="48" height="8" rx="3" fill="#d97757"/>':''}`;
  const a=document.getElementById('svr'),b=document.getElementById('svp');if(!a)return;
- a.innerHTML=`<line x1="-78" y1="48" x2="78" y2="48" stroke="#3d3935" stroke-width="2"/><g id="crr"><rect x="-46" y="-40" width="92" height="56" rx="10" fill="#3a2a20" stroke="#d97757" stroke-width="3"/><rect x="-36" y="-32" width="72" height="22" rx="4" fill="#141312"/><rect x="-60" y="12" width="20" height="34" rx="5" fill="#f5f0e8"/><rect x="40" y="12" width="20" height="34" rx="5" fill="#f5f0e8"/>${roofR}<circle cx="0" cy="${(-R.h1*40/((R.H||1.9)/2)+40).toFixed(1)}" r="5" fill="#e8b86d"/></g>`;
- b.innerHTML=`<line x1="-90" y1="48" x2="90" y2="48" stroke="#3d3935" stroke-width="2"/><g id="crs"><path d="M-70 22 L-70 -6 L-40 -8 L-25 -40 L46 -40 L56 -8 L74 -4 L74 22 Z" fill="#3a2a20" stroke="#d97757" stroke-width="3"/><rect x="-18" y="-35" width="54" height="20" rx="3" fill="#141312"/>${roofS}<circle cx="-45" cy="28" r="17" fill="#f5f0e8"/><circle cx="50" cy="28" r="17" fill="#f5f0e8"/><text x="66" y="-14" font-size="14" fill="#a8a29e">▶</text></g>`;
+ a.innerHTML=`<line x1="-78" y1="40" x2="78" y2="40" stroke="#3d3935" stroke-width="2"/><g id="crr">${LC120.rear(roofR)}<circle cx="0" cy="${(-R.h1*40/((R.H||1.9)/2)+40).toFixed(1)}" r="5" fill="#e8b86d" stroke="#141312" stroke-width="1.5"/></g>`;
+ b.innerHTML=`<line x1="-90" y1="40" x2="90" y2="40" stroke="#3d3935" stroke-width="2"/><g id="crs">${LC120.side(roofS)}</g>`;
  if(IN.on)inShow()}
 function inFull(){const c=document.getElementById('incard');if(c.classList.toggle('fs')){try{c.requestFullscreen&&c.requestFullscreen()}catch(e){}if(!IN.on)inGo()}else{try{document.fullscreenElement&&document.exitFullscreen()}catch(e){}}}
 document.addEventListener('visibilitychange',()=>{if(IN.on&&document.visibilityState==='visible')wake()});
+if(S.vid==='main'&&!OH.MAIN)S.vid='custom';
 render();
 /* SW: μέσα στην Overland's Habit τον κάνει η κύρια εφαρμογή */
 </script>
