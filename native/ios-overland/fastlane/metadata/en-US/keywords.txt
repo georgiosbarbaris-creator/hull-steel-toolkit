@@ -1,1 +1,1 @@
-overland,4x4,offroad,4wd,winch,tyre pressure,inclinometer,camping,expedition,recovery,overlanding
+overlanding,camper,campsite,4wd,trail,map,gpx,route,winch,tire,pressure,inclinometer,rv,van,boondock

@@ -1,5 +1,5 @@
-name: App Store → ετοιμασία έκδοσης 1.1 (Overland’s Habit)
-# Φτιάχνει (αν λείπει) την έκδοση, βάζει κείμενα EL/EN + What's New + σημειώσεις ελέγχου και συνδέει το νεότερο build.
+name: App Store → ετοιμασία έκδοσης (Overland’s Habit)
+# Φτιάχνει (αν λείπει) την έκδοση, βάζει κείμενα όλων των γλωσσών + screenshots + What's New + σημειώσεις ελέγχου και συνδέει το νεότερο build.
 # ΔΕΝ κάνει Submit – αυτό το αποφασίζει μόνο ο Καπετάνιος. Τρέχει όταν αλλάξει το native/ios-overland/prepare.txt.
 on:
   workflow_dispatch:
