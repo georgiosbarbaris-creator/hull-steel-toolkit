@@ -72,7 +72,7 @@ ol,ul{padding-left:20px;margin:6px 0}
  </div>
  <div id="res"></div>
  <div class="card wod" id="wod"></div>
- <a class="card" style="display:block;text-decoration:none;color:inherit" href="../rito/"><b>🦉 Κέρμα Σοφίας</b><div class="muted">Νέα εφαρμογή: γράψε την ερώτησή σου, γύρνα το κέρμα, πάρε το ρητό σου →</div></a>
+ <a class="card" style="display:block;text-decoration:none;color:inherit" href="../rito/"><b>🏛️ Ο Σωκράτης στο διηνεκές του χρόνου</b><div class="muted">Γράψε την ερώτησή σου, γύρνα το κέρμα, πάρε το ρητό σου →</div></a>
 </section>
 
 <!-- ΚΑΤΑΣΤΑΣΕΙΣ -->
@@ -427,7 +427,7 @@ function run(){
  }
  const st=searchSit(q);
  if(st.length)h=st.map(s=>phraseCard(s.w,"📍 "+s.t+(s.tip?" — "+s.tip:""),"Κατάσταση")).join("")+h;
- h+=`<a class="card" style="display:block;text-decoration:none;color:inherit" href="../rito/?q=${encodeURIComponent(q)}"><b>🦉 Κέρμα Σοφίας</b><div class="muted">Ρίξε το κέρμα με την ίδια ερώτηση και πάρε ένα ρητό →</div></a>`;
+ h+=`<a class="card" style="display:block;text-decoration:none;color:inherit" href="../rito/?q=${encodeURIComponent(q)}"><b>🏛️ Ο Σωκράτης στο διηνεκές του χρόνου</b><div class="muted">Ρίξε το κέρμα με την ίδια ερώτηση και πάρε ένα ρητό →</div></a>`;
  $("res").innerHTML=h;
  hist=[{q,w:r[0]?r[0].w:"TOGETHER",t:Date.now()},...hist.filter(x=>x.q!==q)].slice(0,30);store.set("sw_hist",hist);
 }

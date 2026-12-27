@@ -3,16 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Κέρμα Σοφίας</title>
+<title>Ο Σωκράτης στο διηνεκές του χρόνου</title>
+<meta name="description" content="Ένα ταξίδι με τον Σωκράτη: κάνε την ερώτησή σου, γύρνα το κέρμα, πάρε το ρητό σου. Η εφαρμογή του βιβλίου του Γεώργιου Μπαρμπαρή.">
+<meta property="og:title" content="Ο Σωκράτης στο διηνεκές του χρόνου"><meta property="og:description" content="Ένα ταξίδι με τον Σωκράτη — η εφαρμογή του βιβλίου"><meta property="og:image" content="https://georgiosbarbaris-creator.github.io/hull-steel-toolkit/rito/icon-512.png">
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" href="icon-192.png">
-<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Κέρμα Σοφίας">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#14213a">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Σωκράτης">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#0b0706">
 <style>
-:root{--bg:#f3efe6;--card:#fffdf8;--ink:#1d2433;--muted:#6a6f7a;--line:#e1d9c7;--navy:#14213a;--gold:#b98a1e;--acc:#c0622b}
-@media (prefers-color-scheme:dark){:root{--bg:#0e131d;--card:#171e2b;--ink:#ece6d8;--muted:#9aa1ad;--line:#2b3343;--navy:#d9c08a;--gold:#e0b44c;--acc:#e8844a}}
+:root{color-scheme:dark;--bg:#0b0706;--card:#18110c;--ink:#f3e7d2;--muted:#b7a485;--line:#3b2c1f;--navy:#ffd58a;--gold:#ffd58a;--acc:#e2734b;--blue:#8fabd8}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 body{margin:0;font:16px/1.45 -apple-system,system-ui,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);padding-bottom:calc(76px + env(safe-area-inset-bottom))}
-header{background:#14213a;color:#fff;padding:calc(12px + env(safe-area-inset-top)) 16px 12px;position:sticky;top:0;z-index:5}
+header{background:#0b0706;border-bottom:1px solid var(--line);color:#fff;padding:calc(12px + env(safe-area-inset-top)) 16px 12px;position:sticky;top:0;z-index:5}
 header h1{margin:0;font-size:19px}header p{margin:2px 0 0;font-size:12.5px;opacity:.8}
 main{padding:14px;max-width:720px;margin:0 auto}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px}
@@ -23,7 +24,7 @@ button.ghost{background:transparent;color:var(--navy);border:1px solid var(--lin
 .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
 .chip{background:var(--bg);border:1px solid var(--line);color:var(--ink);font-weight:500;padding:7px 11px;border-radius:999px;font-size:14px}
-.chip.on{border-color:var(--gold);background:var(--gold);color:#fff}
+.chip.on{border-color:var(--gold);background:var(--gold);color:#24160a}
 .muted{color:var(--muted);font-size:13.5px}
 h2{font-size:17px;margin:0 0 8px}h3{font-size:15px;margin:14px 0 4px}
 nav{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);display:flex;padding-bottom:env(safe-area-inset-bottom);z-index:6}
@@ -42,33 +43,43 @@ nav button.on{color:var(--gold)}
 .coin.spin{animation:spin 1.6s cubic-bezier(.2,.7,.25,1) forwards}
 @keyframes spin{0%{transform:translateY(0) rotateY(var(--start))}40%{transform:translateY(-70px) rotateY(var(--mid))}100%{transform:translateY(0) rotateY(var(--end))}}
 .hint{font-size:13px;color:var(--muted);margin-top:8px;text-align:center}
-.go{width:100%;margin-top:10px;background:linear-gradient(135deg,#b8871d,#e0b44c);color:#2a1d02;font-size:17px;padding:14px}
+.go{width:100%;margin-top:10px;background:linear-gradient(135deg,#d9653f,#f0a35e);color:#1f0f06;font-size:17px;padding:14px}
 /* ρητό */
-.quote{background:linear-gradient(160deg,#14213a,#243b63);color:#f6efe0;border:0;position:relative;overflow:hidden}
-.quote:before{content:"“";position:absolute;top:-30px;left:8px;font:160px/1 Georgia,serif;color:rgba(224,180,76,.18)}
+.quote{background:linear-gradient(160deg,#241610,#4b2517 60%,#3a3140);color:#f8ecd6;border:1px solid #6b3f27;position:relative;overflow:hidden}
+.quote:before{content:"“";position:absolute;top:-30px;left:8px;font:160px/1 Georgia,serif;color:rgba(255,213,138,.16)}
 .qt{font:500 21px/1.45 Georgia,"Times New Roman",serif;position:relative;margin:8px 0 10px}
-.qo{font:italic 15px/1.4 Georgia,serif;color:#e8cf8f;margin:-4px 0 10px}
-.qa{color:#e0b44c;font-weight:700}
+.qo{font:italic 15px/1.4 Georgia,serif;color:#b9cbea;margin:-4px 0 10px}
+.qa{color:#ffd58a;font-weight:700}
 .qs{font-size:12.5px;opacity:.75}
 .qq{border-top:1px solid rgba(255,255,255,.15);margin-top:12px;padding-top:10px;font-size:14.5px}
-.qq b{color:#e0b44c}
+.qq b{color:#ffd58a}
 .quote .row button{background:rgba(255,255,255,.12);color:#fff;padding:9px 12px}
 .yourq{font-size:13px;opacity:.75;font-style:italic;margin-bottom:4px}
-.deck{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:#14213a;background:#e0b44c;border-radius:6px;padding:2px 7px}
+.deck{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:#24160a;background:#ffd58a;border-radius:6px;padding:2px 7px}
 .day{border:1px solid var(--gold)}
 .day .t{font:500 17px/1.45 Georgia,serif}
 .item{padding:10px 0;border-bottom:1px solid var(--line)}.item:last-child{border:0}
 .item .t{font:15.5px/1.4 Georgia,serif}
 .empty{text-align:center;color:var(--muted);padding:20px 8px}
 #res{scroll-margin-top:120px}
+.hd{display:flex;gap:11px;align-items:center}.hd img{width:46px;height:46px;border-radius:10px;border:1px solid #5a432c}
+header h1{font:600 18px/1.2 Georgia,"Times New Roman",serif;color:#ffd58a}
+.hero{height:168px;border-radius:14px;margin-bottom:12px;background:linear-gradient(180deg,rgba(11,7,6,0) 45%,rgba(11,7,6,.92)),url(hero.jpg) center 35%/cover;border:1px solid var(--line);display:flex;align-items:flex-end;padding:12px 14px;font:italic 18px/1.3 Georgia,serif;color:#ffd58a}
+#splash{position:fixed;inset:0;z-index:50;background:#050302;display:flex;align-items:center;justify-content:center;transition:opacity .7s;cursor:pointer}
+#splash img{max-width:100%;max-height:100%;object-fit:contain}
+#splash.off{opacity:0;pointer-events:none}
+@media (prefers-reduced-motion:reduce){#splash{transition:none}}
 .fade{animation:fade .6s ease}@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-<header><h1>🦉 Κέρμα Σοφίας</h1><p>Κάνε την ερώτησή σου, γύρνα το κέρμα, πάρε το ρητό σου</p><p style="font-size:11.5px;opacity:.65;margin-top:3px">Created by George Barbaris</p></header>
+<div id="splash"><img src="cover.jpg" alt="Εξώφυλλο: Ο Σωκράτης στο διηνεκές του χρόνου"></div>
+<header><div class="hd"><img src="icon-192.png" alt=""><div><h1>Ο Σωκράτης στο διηνεκές του χρόνου</h1><p>Κάνε την ερώτησή σου, γύρνα το κέρμα, πάρε το ρητό σου</p><p style="font-size:11.5px;opacity:.65;margin-top:3px">Created by George Barbaris</p></div></div></header>
 <main>
 
 <section class="view on" id="v-coin">
+ <div class="hero">Ένα ταξίδι με τον Σωκράτη</div>
+ <div class="card" id="inst" hidden></div>
  <div class="card">
   <h2>Τι θέλεις να μάθεις;</h2>
   <textarea id="q" placeholder="Γράψε μια πρόταση — π.χ. «Να δεχτώ τη νέα θέση;», «Γιατί με θυμώνει τόσο;», «Τι να κάνω με το βιβλίο μου;»"></textarea>
@@ -90,11 +101,11 @@ nav button.on{color:var(--gold)}
 
 <section class="view" id="v-add">
  <div class="card">
-  <h2>📘 Ο Σωκράτης στο διηνεκές του χρόνου</h2>
+  <h2>✍️ Γράψε τα δικά σου ρητά</h2>
   <p class="muted" id="diinInfo"></p>
-  <p>Επικόλλησε ρητά από το βιβλίο — <b>ένα σε κάθε γραμμή</b>. Αν θέλεις, βάλε στο τέλος της γραμμής <code>|</code> και το κεφάλαιο.</p>
-  <textarea id="bulk" style="min-height:140px" placeholder="Η αλήθεια δεν είναι λιμάνι· είναι πορεία. | Κεφ. 3"></textarea>
-  <div class="row" style="margin-top:8px"><button id="impD">➕ Πρόσθεσε στο «Διηνεκές»</button><button class="ghost" id="impM">➕ Στα «Δικά μου»</button></div>
+  <p>Γράψε ή επικόλλησε — <b>ένα ρητό σε κάθε γραμμή</b>. Αν θέλεις, βάλε στο τέλος της γραμμής <code>|</code> και από πού είναι.</p>
+  <textarea id="bulk" style="min-height:140px" placeholder="Το δικό μου ρητό | από πού είναι"></textarea>
+  <div class="row" style="margin-top:8px"><button id="impM">➕ Πρόσθεσε στα «Δικά μου»</button></div>
  </div>
  <div class="card"><h2>✍️ Τα δικά μου ρητά</h2><div id="mine"></div></div>
  <div class="card"><h2>Αντίγραφο ασφαλείας</h2><p class="muted">Τα ρητά που προσθέτεις μένουν μόνο σε αυτό το κινητό.</p>
@@ -116,7 +127,7 @@ nav button.on{color:var(--gold)}
    <li><b>🦉 Ελληνική σοφία</b> — Σωκράτης (μέσα από Πλάτωνα και Ξενοφώντα), Ηράκλειτος, Δημόκριτος, Επίκουρος, Επίκτητος, Μάρκος Αυρήλιος, Αριστοτέλης, οι Επτά Σοφοί, Σενέκας κ.ά. Το αρχαίο κείμενο, όπου υπάρχει, φαίνεται με πλάγια· η νεοελληνική απόδοση είναι δική μας.</li>
    <li><b>🪷 Ανατολή</b> — Λάο Τσε, Ντάμαπαντα (Βούδας), Κομφούκιος — σε δική μας απόδοση.</li>
    <li><b>🪷 Στο πνεύμα του Osho</b> — οι βασικές ιδέες του (επίγνωση, τώρα, αγάπη χωρίς δέσιμο, γέλιο, διαλογισμός) <b>σε δικά μας λόγια</b>. Δεν είναι αυτούσια αποσπάσματα: τα κείμενα του Osho προστατεύονται από πνευματικά δικαιώματα.</li>
-   <li><b>📘 Ο Σωκράτης στο διηνεκές του χρόνου</b> — του Γεώργιου Μπαρμπαρή (Εκδ. ΔιαΠύλον, 2026). Προσθέτεις τα ρητά από το 📘 Πρόσθεσε.</li>
+   <li><b>📘 Ο Σωκράτης στο διηνεκές του χρόνου</b> — του Γεώργιου Μπαρμπαρή (Εκδ. ΔιαΠύλον, 2026). <b id="nBook"></b> ρητά: τα μότο των κεφαλαίων και φράσεις μέσα από τους διαλόγους, με το κεφάλαιό τους. Οι διάλογοι είναι φανταστικοί, γι’ αυτό οι φράσεις τους έχουν το όνομα του συγγραφέα. Τα μότο άλλων προσώπων είναι όπως τα δίνει το βιβλίο.</li>
    <li><b>✍️ Δικά μου</b> — ό,τι γράφεις εσύ.</li>
   </ul>
   <p class="muted">Το κέρμα δεν προβλέπει το μέλλον. Είναι ένας τρόπος να σταματήσεις για ένα λεπτό και να ακούσεις μια φωνή σοφίας πάνω στο ερώτημά σου.</p>
@@ -127,10 +138,11 @@ nav button.on{color:var(--gold)}
 <nav>
  <button data-v="coin" class="on"><b>🪙</b>Κέρμα</button>
  <button data-v="fav"><b>⭐</b>Δικά μου</button>
- <button data-v="add"><b>📘</b>Πρόσθεσε</button>
+ <button data-v="add"><b>✍️</b>Πρόσθεσε</button>
  <button data-v="help"><b>📖</b>Οδηγός</button>
 </nav>
 
+<script src="book.js"></script>
 <script>
 // Θέματα: L αγάπη/φιλία · F φόβος/θάρρος · M χρήματα/αρκετό · W δουλειά/προσπάθεια · K γνώση/αλήθεια · S εαυτός · C αλλαγή/χρόνος · P γαλήνη/άγχος · H ευτυχία · A θυμός/συγχώρεση · D απόφαση/δρόμος · X θάνατος/απώλεια/πόνος
 const TH={L:"αγαπ,ερωτ,σχεσ,φιλ,συντροφ,γυναικ,αντρα,γαμ,παιδι,οικογεν,μοναξ",F:"φοβ,θαρρ,τολμ,ρισκ,αγωνι,δειλ,κουραγ,τρακ",M:"χρημ,λεφτ,πλουτ,φτωχ,μισθ,χρε,αγορασ,πουλ,πωλησ,οικονομ,αρκει",W:"δουλει,εργασ,θεσ,καριερ,προσπαθ,κουρασ,στοχ,επιτυχ,αποτυχ,βιβλι,γραψ,εταιρ,αφεντικ,πλοι,ναυπηγ",K:"αληθει,γνωσ,μαθ,ξερω,καταλαβ,σοφ,ψεμ,γιατι,νοημα",S:"εαυτ,ποιος ειμαι,ταυτοτ,εγω,αξιζ,χαρακτηρ,αυτοπεποιθ",C:"αλλαγ,χρον,μελλ,παρελθ,αυριο,γερνα,ηλικ,νεα αρχ,μετακομ",P:"αγχ,στρες,ηρεμ,γαληνη,ανησυχ,ησυχ,ενταση,υπν",H:"ευτυχ,χαρα,νοημα,γιορτ,ικανοπ,γελ",A:"θυμ,οργ,νευρ,συγχωρ,εκδικ,αδικ,μισ,ζηλ,προδοσ",D:"αποφασ,επιλογ,δρομ,πορει,να κανω,να δεχτ,διλημ,ποιο",X:"θανατ,πεθαν,χασ,απωλει,πενθ,αρρωστ,πον,τελος"};
@@ -299,9 +311,10 @@ const norm=s=>s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/�
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 let user=store.get("rt_user",[]),favs=store.get("rt_favs",[]),hist=store.get("rt_hist",[]),recent=store.get("rt_recent",[]),deck=store.get("rt_deck","all");
 const id=q=>q.id;
+const BK=BOOK.map((q,i)=>({id:"b"+i,t:q[0],a:q[1],s:(q[5]?"μότο · ":"")+"«"+q[2]+"»",o:q[3],th:q[4]+themes(q[0]).join(""),d:"d"}));
 function pool(){
  const base=Q.map((q,i)=>({id:"q"+i,t:q[0],a:q[1],s:q[2],o:q[3],th:q[4],d:q[5]}));
- return base.concat(user.map(u=>({id:u.id,t:u.t,a:u.d==="d"?"Γεώργιος Μπαρμπαρής":"Εγώ",s:u.d==="d"?(u.s?"Ο Σωκράτης στο διηνεκές του χρόνου · "+u.s:"Ο Σωκράτης στο διηνεκές του χρόνου"):(u.s||""),o:"",th:u.th||"",d:u.d})));
+ return base.concat(BK,user.map(u=>({id:u.id,t:u.t,a:u.d==="d"?"Γεώργιος Μπαρμπαρής":"Εγώ",s:u.d==="d"?(u.s?"Ο Σωκράτης στο διηνεκές του χρόνου · "+u.s:"Ο Σωκράτης στο διηνεκές του χρόνου"):(u.s||""),o:"",th:u.th||"",d:u.d})));
 }
 function themes(q){const t=" "+norm(q)+" ";return Object.entries(TH).filter(([k,v])=>v.split(",").some(r=>t.includes(norm(r)))).map(x=>x[0]);}
 const rnd=n=>{try{const a=new Uint32Array(1);crypto.getRandomValues(a);return a[0]%n}catch(e){return Math.floor(Math.random()*n)}};
@@ -313,6 +326,8 @@ function pick(face,q){
  else if(deck==="e")cand=P.filter(x=>x.d==="e"||x.d==="o");
  else cand=P.filter(x=>x.d===deck);
  if(!cand.length)cand=P.filter(x=>x.d!=="m");
+ // το βιβλίο έχει πολλά ρητά: στο «Όλα» μοιράζεται 50-50 με την ελληνική σοφία, για να μη χάνονται τα παλιά
+ if(deck==="all"&&face==="owl"){const half=rnd(2)?cand.filter(x=>x.d==="d"):cand.filter(x=>x.d!=="d");if(half.length)cand=half;}
  let fresh=cand.filter(x=>!recent.includes(x.id));if(fresh.length<3)fresh=cand;
  const th=themes(q);
  if(th.length&&rnd(10)<6){const m=fresh.filter(x=>th.some(k=>x.th.includes(k)));if(m.length)fresh=m;}
@@ -351,7 +366,7 @@ $("coin").onclick=toss;$("go").onclick=toss;
 
 function drawDecks(){$("decks").innerHTML=Object.entries(DK).map(([k,v])=>`<button class="chip${deck===k?" on":""}" data-deck="${k}">${v}</button>`).join("");}
 $("decks").onclick=e=>{const b=e.target.closest("[data-deck]");if(!b)return;deck=b.dataset.deck;store.set("rt_deck",deck);drawDecks();
- if((deck==="d"||deck==="m")&&!user.some(u=>u.d===deck))$("hint").textContent=deck==="d"?"Δεν έχεις βάλει ακόμα ρητά από το «Διηνεκές» — πάτα 📘 Πρόσθεσε. Μέχρι τότε, το κέρμα φέρνει από όλα.":"Δεν έχεις γράψει ακόμα δικά σου — 📘 Πρόσθεσε.";
+ if(deck==="m"&&!user.some(u=>u.d==="m"))$("hint").textContent="Δεν έχεις γράψει ακόμα δικά σου — ✍️ Πρόσθεσε.";
  else $("hint").textContent=deck==="all"?"Πάτα το κέρμα — 🦉 Ελληνική σοφία · 🪷 Ανατολή & Osho":"Πάτα το κέρμα";};
 
 function drawDay(){
@@ -369,7 +384,7 @@ function drawFav(){
 }
 function drawAdd(){
  const nd=user.filter(u=>u.d==="d").length;
- $("diinInfo").textContent=nd?`Έχεις ${nd} ρητά από το βιβλίο σου στο κέρμα.`:"Ακόμα κανένα ρητό από το βιβλίο σου. Επικόλλησέ τα εδώ — ή στείλε το PDF στο Claude να τα βγάλει και να τα βάλει μόνιμα.";
+ $("diinInfo").textContent=`Τα ${BK.length} ρητά του βιβλίου είναι ήδη μέσα στο κέρμα. Εδώ βάζεις τα δικά σου.`;
  const M=user.slice().reverse();
  $("mine").innerHTML=M.length?M.map(u=>`<div class="item"><div class="t">${esc(u.t)}</div><div class="muted">${u.d==="d"?"📘 Διηνεκές":"✍️ Δικό μου"}${u.s?" · "+esc(u.s):""}</div><button class="ghost" style="padding:5px 10px;margin-top:6px" data-del="${u.id}">🗑️ Σβήσε</button></div>`).join(""):`<div class="empty">Τίποτα ακόμα.</div>`;
 }
@@ -380,8 +395,8 @@ function importLines(d){
   if(!user.some(u=>u.t===clean))user.push({id:"u"+Date.now().toString(36)+rnd(1e6).toString(36),t:clean,s:s||"",d,th:themes(clean).join("")});});
  store.set("rt_user",user);$("bulk").value="";drawAdd();drawDay();alert(L.length+" ρητά μπήκαν στο κέρμα ✓");
 }
-$("impD").onclick=()=>importLines("d");$("impM").onclick=()=>importLines("m");
-$("exp").onclick=()=>{const b=new Blob([JSON.stringify({user,favs},null,1)],{type:"application/json"});const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="kerma-sofias.json";a.click();};
+$("impM").onclick=()=>importLines("m");
+$("exp").onclick=()=>{const b=new Blob([JSON.stringify({user,favs},null,1)],{type:"application/json"});const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="sokratis-rita.json";a.click();};
 $("impF").onchange=e=>{const f=e.target.files[0];if(!f)return;f.text().then(t=>{try{const j=JSON.parse(t);(j.user||[]).forEach(u=>{if(!user.some(x=>x.t===u.t))user.push(u)});(j.favs||[]).forEach(x=>{if(!favs.includes(x))favs.push(x)});}catch(_){$("bulk").value=t;return}
  store.set("rt_user",user);store.set("rt_favs",favs);drawAdd();alert("Έγινε ✓");});};
 
@@ -389,7 +404,7 @@ document.addEventListener("click",e=>{
  const t=e.target.closest("[data-fav],[data-share],[data-del]");if(!t)return;
  if(t.dataset.fav){const i=t.dataset.fav;favs=favs.includes(i)?favs.filter(x=>x!==i):[...favs,i];store.set("rt_favs",favs);
   document.querySelectorAll(`[data-fav="${i}"]`).forEach(b=>b.textContent=favs.includes(i)?"★":"☆");if($("v-fav").classList.contains("on"))drawFav();}
- if(t.dataset.share){const x=find(t.dataset.share);if(!x)return;const txt=`«${x.t}»\n— ${x.a}${x.s?" ("+x.s+")":""}\n\n🦉 Κέρμα Σοφίας`;
+ if(t.dataset.share){const x=find(t.dataset.share);if(!x)return;const txt=`«${x.t}»\n— ${x.a}${x.s?" ("+x.s+")":""}\n\n🏛️ Ο Σωκράτης στο διηνεκές του χρόνου`;
   if(navigator.share)navigator.share({text:txt}).catch(()=>{});else{try{navigator.clipboard.writeText(txt);t.textContent="✓"}catch(_){}}}
  if(t.dataset.del){if(confirm("Να σβηστεί;")){user=user.filter(u=>u.id!==t.dataset.del);store.set("rt_user",user);drawAdd();}}
 });
@@ -397,7 +412,18 @@ document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>show(b.dataset.
 function show(v){document.querySelectorAll(".view").forEach(x=>x.classList.toggle("on",x.id==="v-"+v));document.querySelectorAll("nav button").forEach(x=>x.classList.toggle("on",x.dataset.v===v));
  if(v==="fav")drawFav();if(v==="add")drawAdd();scrollTo(0,0)}
 try{const qq=new URLSearchParams(location.search).get("q");if(qq)$("q").value=qq;}catch(e){}
-drawDecks();drawDay();
+drawDecks();drawDay();$("nBook").textContent=BK.length;
+{const sp=$("splash"),off=()=>{sp.classList.add("off");setTimeout(()=>sp.remove(),800)};sp.onclick=off;setTimeout(off,1900);}
+// Οδηγία εγκατάστασης — μόνο όταν ανοίγει στον browser, όχι από το εικονίδιο
+let bip=null;
+function drawInst(){
+ const c=$("inst");if(matchMedia("(display-mode:standalone)").matches||navigator.standalone||store.get("rt_inst",0)){c.hidden=true;return}
+ const ios=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
+ c.hidden=false;c.innerHTML=`<h2>📲 Βάλε την εφαρμογή στο κινητό σου</h2>${ios?`<ol style="margin:0;padding-left:20px"><li>Πάτα <b>Κοινοποίηση</b> (το τετράγωνο με το βελάκι) στο Safari.</li><li>Διάλεξε <b>Προσθήκη στην οθόνη Αφετηρίας</b>.</li><li>Πάτα <b>Προσθήκη</b>.</li></ol>`:bip?`<button data-inst="go">Εγκατάσταση</button>`:`<p style="margin:0">Άνοιξε το μενού του browser <b>⋮</b> και πάτα <b>Προσθήκη στην αρχική οθόνη</b> ή <b>Εγκατάσταση εφαρμογής</b>.</p>`}
+ <p class="muted" style="margin:8px 0">Μετά ανοίγει και χωρίς internet.</p><button class="ghost" style="padding:7px 12px" data-inst="x">Εντάξει, κλείσ’ το</button>`;}
+addEventListener("beforeinstallprompt",e=>{e.preventDefault();bip=e;drawInst()});addEventListener("appinstalled",()=>{$("inst").hidden=true});
+$("inst").onclick=e=>{const b=e.target.closest("[data-inst]");if(!b)return;if(b.dataset.inst==="go"&&bip){bip.prompt();bip=null}else{store.set("rt_inst",1)}$("inst").hidden=true};
+drawInst();
 if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
 </script>
 </body>
