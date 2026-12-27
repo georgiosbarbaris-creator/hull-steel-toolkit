@@ -1,0 +1,287 @@
+42.5917,19.6859,1,0,
+42.5830,19.7471,2,0,
+42.5466,20.0657,1,5,Bashkimi
+42.5349,20.0273,1,0,Wild camp
+42.5342,19.7234,1,125,Camp Hotel Alpini
+42.5321,19.6505,1,0,Wild Campsite without water
+42.5290,19.7264,1,0,Camping Lepushe
+42.5215,19.5939,1,12,
+42.5027,19.9665,1,0,Wild camp
+42.5012,19.9658,1,0,Small wild camp
+42.5005,19.9229,1,0,Wild camping. Water from the locals huts 100m up
+42.4975,19.9640,1,0,
+42.4843,19.9599,1,0,Flat area for Wild camping
+42.4838,19.9599,1,0,Bunker could camp or shelter here
+42.4826,19.9605,1,0,Wild camping
+42.4768,19.9629,1,0,Possible wild camping depends on tent size
+42.4749,19.9632,1,0,Wild camping
+42.4680,19.8154,2,4,wild camping spot
+42.4673,19.8897,1,0,
+42.4648,19.9474,1,0,Wild Camping Spot for a 2P tent
+42.4618,19.7926,1,0,Wild Camping
+42.4597,19.9222,1,0,
+42.4578,19.7732,2,4,
+42.4557,19.7990,1,0,
+42.4525,19.8922,1,0,
+42.4481,19.8863,1,0,Camping
+42.4481,19.8864,1,0,Kamping Imer Selimaj
+42.4446,19.8822,1,0,Valbona Eco Camping
+42.4332,19.8789,1,0,Campsite (wild camping spot)
+42.4305,19.8721,1,0,Camping Krojet e Rrogamit
+42.4288,19.8722,1,0,
+42.4270,19.7942,1,0,Amazing wild camp for 2-3 tents
+42.4268,19.7612,1,0,Camping
+42.4200,19.8655,1,0,large place for tents
+42.4149,19.7599,1,0,free camping
+42.4110,19.8197,1,0,Wild camping
+42.4105,19.8228,1,0,
+42.4102,19.8391,1,0,
+42.4101,19.8373,1,0,Leka
+42.4100,19.7659,2,0,Free camping
+42.4026,19.7562,1,4,Camping Freskia
+42.4020,19.7704,1,0,
+42.4018,19.7880,1,0,Wild Camp
+42.4017,19.7902,2,0,
+42.4014,19.7898,1,0,Wild camping with shade
+42.3998,19.6477,1,252,Boga Alpine Resort
+42.3989,19.6480,1,252,Camping Tradicional
+42.3981,19.7755,0,205,B&B Basecamp Theth
+42.3960,19.7740,1,0,Camping
+42.3940,19.7770,1,252,Kamping "Zorgji"
+42.3928,19.7964,1,0,Wild Camping
+42.3888,19.7827,1,4,
+42.3877,19.7804,0,48,Bujtina "Lek Gerla"
+42.3877,19.7841,0,1,
+42.3876,19.7841,1,5,Pashko
+42.3861,19.7822,1,0,Shpella Garden
+42.3810,19.7876,1,0,Free camping
+42.3705,19.7887,1,0,Campsite (wild camping spot)
+42.3675,19.7886,1,0,
+42.3673,19.7435,1,0,Camping
+42.3622,19.8750,1,4,Lumi e Plans
+42.3541,19.7667,1,4,Camping Gjyshit
+42.3465,19.9139,1,4,
+42.2792,19.3889,1,0,
+42.2643,20.0094,1,1,
+42.2498,20.2994,1,0,Camping Helsan
+42.2383,19.7438,1,0,Kamping
+42.2370,19.7984,1,4,
+42.2355,19.4804,1,0,
+42.1984,19.8082,1,132,
+42.1966,20.1421,1,0,
+42.1914,19.4206,1,5,Camping Culaj
+42.1891,20.4547,1,0,Kampingu ne Bjeshkën e Krumës
+42.1891,20.4547,1,0,
+42.1564,19.4453,1,112,Hysaj Agroturizëm Camping
+42.1388,19.4669,1,252,Lake Shkodra Resort
+42.1381,19.4670,1,4,Lake Shkodra Resort (outer camp)
+42.0996,19.8159,1,0,Bujtina "Kulla e Vjetër"
+42.0992,19.8172,1,0,Natura
+42.0849,20.1580,1,0,
+42.0799,19.5126,1,0,Camping Bandula
+42.0726,19.3960,1,0,Camping
+42.0720,19.7422,1,0,Wooden Villas Karme
+42.0713,19.6905,1,0,Ledi's Place
+42.0696,19.4942,1,13,Windmill Shkodra Gesthouse Camping
+42.0687,20.4317,1,0,Kukes Camping
+42.0683,19.6861,1,0,Albanien, Koman, Agora Farmhouse
+42.0508,19.4843,1,128,Camping Taraboshi
+42.0470,19.6525,1,0,
+42.0468,19.4858,1,128,Camping Buna Park
+42.0431,19.4886,1,252,Kamping Legjenda
+42.0426,19.5007,1,0,Campsite (wild)
+42.0423,19.4955,1,0,Shkodra Castle Camping
+42.0378,19.5011,1,0,River Camping
+42.0348,20.4618,1,0,
+42.0311,19.4745,1,125,Camping Ergi
+42.0262,19.4603,1,125,Eco-social Farm
+42.0206,19.6609,1,0,Camping Principata
+42.0180,19.4661,1,77,Camping Australia
+42.0018,19.6485,1,0,
+41.9388,19.5440,1,196,Camping Gardenland
+41.8677,19.4046,1,0,velipoj
+41.8639,19.4128,0,0,
+41.8636,19.4109,1,61,Camping Familja
+41.8633,19.4422,0,69,Kamping - Laguna e Vilunit
+41.8630,19.4177,0,0,
+41.8627,19.4055,1,128,KAMPI VEROR
+41.8615,19.4468,1,57,Kalaj
+41.8607,19.4653,1,0,Eco Camping Emotione
+41.8593,19.4677,2,132,Clandestino Camping
+41.8348,20.3305,1,0,Biofarma camping
+41.8344,20.3304,1,0,Biofarm Reci
+41.8295,19.6265,1,0,On my way
+41.8200,19.5642,0,0,
+41.8185,20.5265,1,0,
+41.8147,19.5694,1,0,camping
+41.8138,20.4879,0,0,
+41.8137,20.4867,1,0,
+41.8047,19.8714,2,22,Real Park Mirditë Free Camping
+41.7808,19.6034,1,1,Kompleksi Veror "Sunrise
+41.7799,19.6042,1,128,Camp Torino
+41.7787,19.6050,1,0,Kompleksi Turistik "Leonardo"
+41.7737,19.6028,1,0,DEMI Camping
+41.7720,19.8702,1,0,Nikos Café
+41.7713,19.8712,1,0,Camping GJERGJ ARANITI
+41.7677,19.5990,1,0,Laguna Park
+41.7675,20.3876,1,0,Dibra Camping
+41.7663,19.6434,1,253,Camping Ishull Lezhe
+41.7615,19.8896,1,0,Camping Lakoza
+41.7404,20.5032,1,0,Korabi Mountain Camping
+41.6980,19.5843,1,0,Camping
+41.6938,19.7965,1,0,
+41.6927,19.8025,1,0,
+41.6920,19.8344,1,0,
+41.6909,19.5820,1,0,
+41.6898,19.6407,1,0,Agri Camping italiano Eucalyptus
+41.6858,20.4386,1,4,Camping Kapxhiu
+41.6492,20.5059,1,0,Bjeshket e FIDALLARVE
+41.6362,19.5898,1,0,Pata Camping
+41.6285,20.4618,1,0,Camping Erebar stone
+41.5724,20.0524,1,0,Albania Oasi Alla Chiesa - Burrel Suc
+41.5704,19.4583,1,0,
+41.5698,19.4875,1,0,Camping Saint Michell
+41.5685,20.4449,1,124,Natyra
+41.5321,19.7171,1,0,Free camping
+41.5265,20.4297,1,0,Vila Murra
+41.5217,19.7853,1,4,Krujë Camping
+41.5177,19.7833,1,0,Mali Camping Kruja
+41.5161,19.7929,1,0,Camping Ledinga
+41.5156,19.8038,2,0,
+41.5059,19.7831,1,116,Kruja Vista Camping
+41.4895,19.5244,0,193,Me Plan
+41.4875,19.7679,1,0,Bar Restorant Oaz
+41.4707,19.6987,1,0,Nord Park
+41.4281,19.9340,1,0,Tirana
+41.4163,19.4594,0,65,Camper Park Durazzo
+41.3801,19.7316,0,0,
+41.3716,19.8593,1,124,Camping Dajti
+41.3614,19.6525,1,0,great campspot
+41.3422,19.8137,1,0,Parking Camper Family
+41.3382,19.7070,0,16,Camping Tirana
+41.3047,19.5201,1,5,Wonderful Camping
+41.2953,19.8294,1,0,Campingplatz Tirana
+41.2856,19.5102,1,0,Camping Scoturk
+41.2856,19.5102,1,0,Scoturk
+41.2670,19.9852,1,0,
+41.2669,19.9900,1,0,
+41.2629,19.9746,1,0,
+41.2527,19.5206,1,5,Camping at beach
+41.2518,19.8739,1,0,Persqopi Camping
+41.2475,19.9566,1,5,
+41.2329,19.5173,1,0,Mali i Robit
+41.2046,19.4907,1,0,Camping Sunset
+41.1816,19.4769,1,245,Pa Emër
+41.1302,20.1349,1,128,Camping Fridolin
+41.1043,19.4580,1,0,Dennalbo
+41.1006,20.0284,1,0,Landi
+41.0682,20.6297,1,1,Lin
+41.0516,20.6413,0,0,Camping Beach Erlin
+41.0513,20.6416,1,0,Camping Beach Erlin
+40.9988,20.6361,0,144,Camping Rei
+40.9862,19.4999,1,0,Laguna camping
+40.9745,19.4802,1,4,Piccolo Paradise
+40.9668,20.6427,1,0,Peshku Ohrid Lake
+40.9344,20.6411,1,0,Camping Redstone
+40.9331,20.6410,1,0,
+40.9010,20.7099,1,0,Arbi
+40.9006,20.7002,1,0,Idi
+40.9002,20.6989,0,65,Fabio
+40.8980,20.6978,1,0,Bio Kamping Pogradec
+40.8495,19.8521,0,0,
+40.7873,19.8116,1,0,Wild Camping
+40.7783,19.8578,1,0,Berat Caravan Camping
+40.7206,19.9494,1,5,Camping Castle Berat
+40.7167,19.4627,1,245,Camping Apollonia
+40.7121,19.9464,0,0,Taverna Lazaro
+40.7119,19.9464,1,0,Camping La Taverna Lazaro
+40.7063,19.9355,1,117,River Side Camping
+40.7048,19.9406,1,0,Villa Juri
+40.7024,19.3580,0,0,Etuale camping
+40.7022,19.9437,1,112,Camping Veno
+40.7011,19.9561,0,0,Berat
+40.6999,19.9327,0,0,Old town camping
+40.6882,19.9693,1,0,Natyra e Qetë
+40.5914,20.7719,1,0,To Relax and Enjoy
+40.5715,20.7521,1,0,Vila Verde
+40.5594,19.9778,1,0,CP1.2
+40.5282,20.7094,1,0,Spiecapag Korça Camp
+40.5011,19.4312,1,117,Eco Camping Valona
+40.4903,20.0173,1,0,cp3
+40.4800,20.2506,0,0,Camp Kanionet
+40.4427,20.6691,1,113,Sofra Kolonjare
+40.3780,19.4794,1,0,Camping Vlora
+40.3711,20.2909,1,0,Petulla camping site
+40.3502,19.9870,1,38,
+40.3424,19.4795,1,0,Baro Beach Campsite
+40.3411,19.4771,0,0,
+40.3281,19.4581,1,76,SHTEPIA E PESHKUT
+40.3065,20.2099,1,0,Vjosa
+40.2668,20.2928,1,0,
+40.2601,20.2999,1,0,Camping Rafting Restaurant “Mulliri i Bënjës“
+40.2404,20.4292,1,253,Vjosa Explorer
+40.2402,20.4289,1,21,Neta&Shpetimi Camping & Restaurant
+40.2389,19.9116,2,0,Camp Nivica
+40.2372,20.6456,1,0,Wild camping spot
+40.2328,20.4229,1,0,Camping Mulliri Benjes
+40.2288,20.2117,1,0,Good place to camp
+40.2260,20.6612,1,5,Vila Gjermeni Jorgo
+40.2194,20.3817,1,57,Albturist Përmet
+40.2166,19.5657,1,0,
+40.2155,19.9593,1,0,Camping Lekdushi
+40.2148,20.6463,1,5,Farma Sotira
+40.2097,19.5780,1,0,Camping Hamiti Llogara
+40.1949,19.9564,1,0,
+40.1786,20.6474,1,53,Camping Farm Shelegur
+40.1739,19.6106,1,0,Flat place for tent
+40.1584,19.6060,1,0,ECO Camping
+40.1574,19.6115,1,0,Sea Turtle Camping
+40.1563,19.6177,1,0,Adventure camping Dhermi
+40.1553,19.6151,1,0,Kamping Totoreto
+40.1537,19.6156,1,0,Polo camping
+40.1534,19.6161,1,0,Paradise
+40.1450,19.6311,1,0,Bungalow TONEDA
+40.1378,19.6959,1,0,Shkolla Camp
+40.1347,19.6600,1,0,Black Goat Campground
+40.1272,19.6714,1,0,
+40.1266,19.6704,1,4,Gjiri i Gjipes
+40.1208,19.7022,1,0,
+40.1190,19.7030,1,0,Jalë
+40.1141,19.7217,1,0,Camping Himara
+40.1099,19.7229,1,0,Camping Moskato - Camping & parking all year open
+40.1097,19.7254,1,5,Camping Ion
+40.1096,19.7247,1,0,Camping livadh
+40.1078,19.7276,1,0,Blue Camping
+40.1078,19.7281,1,1,Freddie's Bungalows
+40.1076,19.7274,1,116,Camping Kranea
+40.1065,19.7291,1,0,Nashos Camping & Restaurant
+40.1015,20.1506,1,124,Kamping Gijrokaster
+40.0996,19.7401,1,116,The Sea Cave Camping
+40.0991,19.7390,1,116,Pine Side Camping
+40.0966,19.7544,1,0,Himarä camping
+40.0946,19.7585,1,0,Olive Camping
+40.0939,20.1491,1,124,Family
+40.0898,20.1380,1,5,Green Park Camping Gjirokastra
+40.0891,20.1386,1,252,Ora RV Camping
+40.0863,20.1414,0,17,Camping Late
+40.0855,20.1492,1,0,Camping Riverside Drinos
+40.0549,19.8220,1,244,Camping Qeparo
+40.0546,19.8258,1,0,StarCamp
+40.0531,19.8191,1,0,Kemping M2
+40.0516,19.8135,1,0,Wildcamping Nähe Qeparo
+40.0486,19.8445,1,1,Borsh BeachCamp
+40.0248,19.8753,1,0,Welcome to the jungle
+40.0068,19.8910,1,0,Bunec Beach Resort
+40.0052,19.8928,1,0,Camping Parknight Bunec
+39.9959,19.8965,1,0,
+39.9876,19.9028,1,116,Gate to Horizon-Bio Camping Lukove
+39.9875,19.9027,1,0,Gate to Horizon
+39.9849,20.2638,1,0,Life on the Farm
+39.9337,19.9775,1,0,
+39.8501,20.0210,1,0,Ecuador
+39.8471,20.0261,1,4,Saranda Camping Riverside
+39.7823,20.0069,1,0,Neasden Camping With Tents
+39.7808,20.0074,1,4,Finns Camping Caravan 14€
+39.7781,20.0059,1,125,Ksamil Caravan Camping
+39.7773,20.0070,1,0,Camping Gaci
+39.7677,19.9929,0,1,

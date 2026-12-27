@@ -7,8 +7,8 @@ android {
         applicationId = "gr.barbaris.overland"
         minSdk = 26
         targetSdk = 36
-        versionCode = 2
-        versionName = "1.0"
+        versionCode = 3
+        versionName = "1.1.1"
     }
     // Περιεχόμενο = docs/overland όπως το βγάζει το content.js + η native γέφυρα
     sourceSets { getByName("main") { assets.setSrcDirs(listOf("build/content", "../shared")) } }

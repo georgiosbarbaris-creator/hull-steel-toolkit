@@ -22,6 +22,13 @@ function edit(f, head, fn) {
 /* ---------- SOS: μένουν τα τηλέφωνα, η θέση και τα σήματα ---------- */
 wr('index.html', cut(rd('index.html'), ' <h3>🩹 Πρώτες βοήθειες, τα βασικά</h3>', '`;upd()}', '', 'SOS'));
 
+/* ---------- Καρτέλα ανάγκης (αλλεργίες, φάρμακα, παθήσεις): ιατρικά στοιχεία, φεύγει όλη ---------- */
+fs.rmSync(path.join(OUT, 'ice.js'));
+let ix = sub(rd('index.html'), '<script src="ice.js"></script>\n', '', 'ice script'); ix = sub(ix, "if(a==='ice'&&typeof icPage==='function')return icPage(b);", '', 'ice route');
+wr('index.html', cut(ix, " ${typeof icPage==='function'?`<button class=\"row\" onclick=\"go('ice')\">", ' <button class="row" onclick="go(\'phr\')">', '', 'ice row'));
+
+wr('sw.js', sub(rd('sw.js'), '"ice.js",', '', 'sw ice'));
+
 /* ---------- Λίστες εξοπλισμού ---------- */
 let d = cut(rd('data.js'), '/* ---------- SOS: πρώτες βοήθειες', '/* ---------- Ακαδημία', '', 'AID');
 d = cut(d, " {id:'med',", " {id:'nav',", " {id:'med',e:'🦺',n:'Ασφάλεια',i:['Φαρμακείο αυτοκινήτου','Θερμική κουβέρτα']},\n", 'λίστα med');
@@ -74,6 +81,7 @@ edit('equip-data.js', 'const EQD=', Q => {
   T('packs_family', 'el', 'Φαρμακείο με παιδικά αντιπυρετικά, θερμόμετρο, τσιμπιδάκι για κρότωνες', 'Φαρμακείο');
   T('packs_family', 'en', '"First aid kit checked with the paediatrician for doses",', ''); T('packs_family', 'el', '"Φαρμακείο ελεγμένο από τον παιδίατρο για δοσολογίες",', '');
   T('packs_order', 'en', 'a first aid course, ', ''); T('packs_order', 'el', 'μάθημα πρώτων βοηθειών, ', '');
+  T('comms_phonesos', 'en', '"Fill in Medical ID and emergency contacts"', '"Fill in your emergency contacts"'); T('comms_phonesos', 'el', 'το Ιατρικό προφίλ (Medical ID) και ', '');
   T('packs_essentials', 'en', 'First aid kit with your personal medicines', 'First aid kit'); T('packs_essentials', 'el', 'Φαρμακείο με τα προσωπικά σου φάρμακα', 'Φαρμακείο');
 });
 let ti = rd('tool-img.js'); wr('tool-img.js', sub(ti, "comms_firstaid:[eR('c12_first')],", '', 'tool-img'));
@@ -86,14 +94,17 @@ edit('walk-guide.js', 'const WKGUIDE=', W => { W['4_3'] = {
   el: { what: 'Κάθε αυτοκίνητο έχει φαρμακείο.', how: '• Κοίτα ότι είναι στη θέση του και σφραγισμένο.<br>• Κοίτα την ημερομηνία λήξης στο κουτί.', ok: 'Στη θέση του, στεγνό, σε ισχύ, εύκολα προσβάσιμο.', bad: 'Λείπει, είναι ληγμένο ή κανείς δεν ξέρει πού είναι.', act: 'Αντικατάστησέ το πριν φύγεις.' },
   en: { what: 'Every car carries a first aid kit.', how: '• Check that it is in its place and sealed.<br>• Check the expiry date on the box.', ok: 'In its place, dry, in date, easy to reach.', bad: 'Missing, out of date, or nobody knows where it is.', act: 'Replace it before you leave.' } }; });
 
+/* ---------- Κείμενα που γράφουν «iPhone» ενώ ισχύουν και εδώ ---------- */
+let pn = sub(rd('pnr.js'), 'Το iPhone δεν δίνει', 'Το κινητό δεν δίνει', 'pnr el'); wr('pnr.js', sub(pn, 'iPhone gives no GPS', 'The phone gives no GPS', 'pnr en'));
+
 /* ---------- Λεξικό: φεύγουν οι μεταφράσεις κειμένων που δεν υπάρχουν πια ---------- */
 const all = fs.readdirSync(OUT).filter(f => /\.(js|html)$/.test(f) && f !== 'en-ui.js').map(rd).join('\n');
 const MED = /first.?aid|\bCPR\b|tourniquet|haemostat|antihist|antisep|painkill|medic(?!al assist)|nausea|hospital, 166|\bwound|bleed|^Fracture|sting relief|\bburn (?:oint|gel)|^Burn$|casualty|allerg|^Hypothermia|^Heatstroke|low blood sugar|ibuprof|thermometer|ointment|splint|defibr|compression|breathing/i;
 let gone = 0; edit('en-ui.js', 'const I18N_EN=', D => { for (const k in D) if ((MED.test(D[k]) || medKeys.includes(k)) && !all.includes(k)) { delete D[k]; gone++; } D['Φαρμακείο αυτοκινήτου'] = 'Car first aid kit'; });
 
 /* ---------- Τελικός έλεγχος: τίποτα από οδηγίες πρώτων βοηθειών μέσα στην εφαρμογή ---------- */
-const BAD = /\bCPR\b|ΚΑΡΠΑ|tourniquet|τουρνικέ|haemostat|αιμοστατ|πρώτ(?:ες βοήθειες|ων βοηθειών)|first.aid (?:at once|saves|training|course)|recovery position|θωρακικές|chest compress|antihist|αντιισταμ|αντισταμ|painkill|αναλγητ|παυσίπον|frostbit|κρυοπαγ|adrenaline|αδρεναλίν|burn (?:gel|ointment)|εγκαυμάτων|κορτιζ|survival\/|υποθερμία<\/b>|hypothermia<\/b>|rewarm/gi;
-const left = []; (function walk(p) { for (const f of fs.readdirSync(path.join(OUT, p), { withFileTypes: true })) { const q = path.join(p, f.name); if (f.isDirectory()) walk(q); else if (/\.(js|html)$/.test(f.name)) { const s = rd(q); for (const m of s.matchAll(BAD)) left.push(q + ': …' + s.slice(Math.max(0, m.index - 60), m.index + 60).replace(/\n/g, ' ')); } } })('');
+const BAD = /\bCPR\b|ΚΑΡΠΑ|tourniquet|τουρνικέ|haemostat|αιμοστατ|πρώτ(?:ες βοήθειες|ων βοηθειών)|first.aid (?:at once|saves|training|course)|recovery position|θωρακικές|chest compress|antihist|αντιισταμ|αντισταμ|painkill|αναλγητ|παυσίπον|frostbit|κρυοπαγ|adrenaline|αδρεναλίν|burn (?:gel|ointment)|εγκαυμάτων|κορτιζ|survival\/|υποθερμία<\/b>|hypothermia<\/b>|rewarm|icPage|\bAIDS\b|Medical ID|Ιατρική ταυτότητα|Καρτέλ(?:α|ες) ανάγκης|redcross\.org|sja\.org|resus\.org|nhs\.uk/gi;
+const left = []; (function walk(p) { for (const f of fs.readdirSync(path.join(OUT, p), { withFileTypes: true })) { const q = path.join(p, f.name); if (f.isDirectory()) walk(q); else if (/\.(js|html)$/.test(f.name) && !/^lib\//.test(q)) { const s = rd(q); for (const m of s.matchAll(BAD)) left.push(q + ': …' + s.slice(Math.max(0, m.index - 60), m.index + 60).replace(/\n/g, ' ')); } } })('');
 for (let i = left.length; i--;) if (/['#]cpr/.test(left[i])||/id="cpr"/.test(left[i])) left.splice(i, 1); // το πεδίο «κόστος ανά άτομο» λέγεται cpr
 if (left.length) die(left.length + ' σημεία με πρώτες βοήθειες:\n' + left.join('\n'));
 const c = vm.createContext({}); vm.runInContext(rd('data.js') + rd('academy-data.js') + ';globalThis.n=LESSONS.length+ACAD.lessons.length', c);

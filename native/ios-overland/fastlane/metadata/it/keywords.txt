@@ -1,0 +1,1 @@
+overlanding,camper,sosta,campeggio,sterrato,mappa,offline,gpx,verricello,pressione,inclinometro

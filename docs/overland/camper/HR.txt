@@ -1,0 +1,600 @@
+46.4988,16.3301,1,121,Vinski kamp Hažić
+46.3241,16.6045,1,0,
+46.3201,16.7341,2,2,
+46.2448,16.9238,1,4,Kamp odmorište Aquaterra
+46.2433,16.6128,1,112,My Little Swan
+46.1584,16.9598,1,0,Bed and Bike
+46.1530,16.8424,0,192,
+46.1192,17.0716,1,0,Camping Ivančan
+46.1022,16.8031,1,0,Sunčano Selo
+46.0656,15.7866,1,0,Camp Vita
+46.0279,17.2483,1,0,Ethno Village Karlovčan
+45.9882,16.2148,2,0,
+45.9819,15.9541,1,252,Kamp Terme Jezerčica
+45.9252,16.8957,0,0,Kamp Vinia
+45.8785,16.0957,0,253,Val-Travel
+45.8100,15.7389,1,124,Vugec plac
+45.8018,15.8274,1,196,Kamp Zagreb
+45.7854,18.7822,1,0,Camping Suza Baranje
+45.7821,15.9770,0,0,
+45.7524,15.7077,1,4,Etno kuća pod Okićem
+45.5984,18.7845,1,0,Family Camp Kopačevo
+45.5748,18.6389,1,0,
+45.5644,15.3938,1,0,
+45.5588,15.5191,0,0,Two rivers
+45.5206,16.6155,1,253,SEOSKI TURIZAM BISTRIČKI, AUTOCAMP
+45.5202,16.6158,1,252,Camping Osekovo
+45.5172,14.6706,1,0,Robinzonski smještaj Hrib
+45.5170,17.8583,1,0,
+45.5028,13.5037,1,69,Tramontana
+45.4965,13.5011,1,125,Veli Jože
+45.4904,13.4926,1,125,Lighthouse
+45.4874,13.5604,1,196,Camping Kanegra FKK
+45.4862,13.4938,1,0,Camping Savudrija
+45.4746,17.6573,1,108,Camp Duboka
+45.4709,13.5107,0,1,Zak Mobile Homes
+45.4521,13.5225,1,44,Stella Maris
+45.4496,13.5204,0,1,
+45.4225,13.6774,1,161,San Servolo Wellness Camping
+45.4205,15.4843,1,253,Camp Slapić
+45.4198,15.4822,1,0,Camping Brig
+45.4188,14.6905,1,181,Kamp Park - Crni Lug
+45.4174,16.6284,1,4,Tradicije Čigoč
+45.4041,13.6931,1,0,Eco gecko
+45.3974,13.9756,1,0,La Vita Camping
+45.3972,14.0393,1,124,Vela Stina Camping
+45.3951,16.6275,1,0,Appartment Camp Vitkovic
+45.3927,13.5398,1,4,Finida
+45.3921,16.6811,1,0,Turizam Ravlić
+45.3916,18.1899,1,0,Kamp Borovik
+45.3876,15.6138,1,124,Camping Radonja
+45.3692,13.5419,1,36,Park Umag
+45.3654,16.7250,1,101,Zelen-gaj
+45.3651,15.4104,1,21,Robinson camp Leskar
+45.3629,15.6895,1,60,Camping Bogata Šuma
+45.3603,14.7227,1,52,Kamp Lokve
+45.3547,19.0111,1,0,
+45.3524,13.5383,1,0,
+45.3416,13.5472,1,49,Aminess Maravea Camping Resort
+45.3352,13.8251,1,253,Motovun Camping
+45.3151,13.5783,1,253,Sirena
+45.3108,13.6039,1,0,Happy Dog Premium Village
+45.3086,14.2842,1,253,Camping Opatija
+45.3066,13.6976,1,109,Natura Camp Karli
+45.3056,13.5937,1,0,Marbello Premium Village
+45.3032,13.5943,1,0,Lanterna
+45.2971,13.5945,1,0,Camping Lanterna - Recepcija
+45.2882,13.5860,1,0,Solaris
+45.2881,13.6058,1,53,Boutique Camping Santa Marina
+45.2711,14.5635,1,4,Camping Oštro
+45.2707,14.2659,1,252,Autocamp Medveja
+45.2576,13.5815,1,252,Camping Ulika
+45.2544,15.4124,2,4,Etno Park Slap
+45.2541,15.5452,1,4,Destination Korana
+45.2463,13.5963,1,0,Boutique Camping Materada Beach
+45.2398,14.2513,2,0,
+45.2391,14.2503,1,252,Autocamp Draga
+45.2364,14.5498,1,253,Camp Omišalj
+45.2346,19.2839,1,0,Kapitenovo camping
+45.2303,15.2344,1,253,Kamp Odmorište Sabljaci
+45.2250,13.9533,1,252,Vita Mia
+45.2203,13.6063,0,65,
+45.2203,13.7289,0,0,Farm Pino
+45.2032,14.6522,1,0,Camp Kačjak
+45.1934,13.5883,1,128,Autocamp Zelena Laguna
+45.1931,13.6002,1,29,Mini Camping Funtana
+45.1929,15.4351,2,4,Vrela Mrežnice - Robinson kamp
+45.1913,13.6002,1,0,Polidor
+45.1894,13.5943,1,124,Autocamp Bijela Uvala
+45.1873,15.4639,1,4,
+45.1773,13.6010,1,252,Camping Puntica
+45.1748,13.5944,1,188,Istra Premium Camping Resort
+45.1712,14.5454,1,4,Aminess Atea Camping Resort
+45.1667,13.6031,1,124,Kamp Valkanela
+45.1648,13.6076,1,124,Camping Valkanela
+45.1582,13.7672,1,1,Camp Terre Selina
+45.1552,13.6078,1,4,Camping Orsera
+45.1534,14.6172,1,124,Kamp Slamni Klimno
+45.1534,14.7193,1,0,Autocamp Selce
+45.1529,14.7235,1,0,Autocamp Selce
+45.1488,14.6723,1,233,Camp Tiha
+45.1417,13.6033,1,253,Porto Sole
+45.1394,13.6137,0,0,
+45.1363,13.6076,1,4,Koversada Park Camping Resort
+45.1257,13.6286,1,0,Valalta
+45.1205,14.5246,1,109,Autokamp Draga
+45.1181,13.6269,1,124,Val Saline
+45.1166,15.5901,0,201,
+45.1159,15.5808,0,1,Ulaz
+45.1152,14.8158,1,252,Punta Povile
+45.1150,13.6286,1,0,
+45.1077,14.3556,1,124,Camping Brajdi
+45.1067,15.5850,1,245,Camping Puskaric
+45.1051,13.6227,1,252,Amarin
+45.1045,15.5861,1,189,Camp Rastoke
+45.0975,14.8443,1,4,Camp Klenovica
+45.0952,13.6429,1,252,Porton Biondi
+45.0946,14.4413,1,0,Camping Glavotok
+45.0910,14.4374,1,0,Mali Raj
+45.0816,14.1017,1,60,Camp Romantik
+45.0808,14.1457,1,0,
+45.0791,14.1486,1,0,Camping Oliva
+45.0695,13.6708,1,0,
+45.0677,13.6670,1,0,
+45.0667,13.6699,1,0,
+45.0653,13.6756,1,52,Ulika
+45.0638,13.6767,1,20,Oaza Kamp
+45.0584,13.6733,1,252,Polari
+45.0560,14.8713,1,92,Kozica
+45.0523,13.6873,1,0,Veštar
+45.0502,13.6925,1,0,Val Vidal
+45.0495,13.6897,1,4,Mon Paradis
+45.0493,14.4894,1,60,Kamp Marta
+45.0478,14.4816,1,125,Camp Amar
+45.0462,14.8769,1,0,AUTOCAMP AMARIS - SIBINJ
+45.0414,14.4723,1,101,Punta Jerta
+45.0378,14.6313,1,124,Marušina Olive Hills
+45.0333,14.1586,1,252,Marina
+45.0327,14.8818,0,209,Kamp Odmoriste Leso
+45.0297,14.5814,0,248,Camper Area Felix
+45.0259,14.8865,1,0,Camping Bunica IV
+45.0252,14.8865,1,124,Camping Bunica I
+45.0239,14.5607,1,252,Camping Bor
+45.0231,14.5920,1,253,Krk Premium Camping Resort
+45.0201,14.5702,1,252,Camping Ježevac
+45.0179,13.7146,1,0,Mon Perin - Area San Polo
+45.0159,14.6285,0,0,Pila
+45.0147,14.6266,1,253,Camping Pila
+45.0124,13.9747,1,252,Camp Dvor
+45.0088,13.7182,1,0,Mon Perin - Area Colona
+45.0045,13.7236,1,0,Mon Perin - Area Colona
+45.0043,13.7224,0,0,
+44.9945,14.8999,0,113,Kamp Škver
+44.9929,14.6283,1,252,Naturist Camping Konobe
+44.9761,15.4962,1,4,Camping Primavera Plitvice
+44.9756,13.8377,1,89,PAPAFIGO Camping and Glamping
+44.9752,15.4956,1,5,
+44.9738,15.6467,1,4,Plitvice Holiday Resort
+44.9700,14.7698,1,0,Naturist Camp Bunculuka
+44.9690,14.0978,1,188,Tunarica Sunny Camping
+44.9684,14.9224,1,125,Camp Ujča
+44.9658,14.7467,1,125,Mali
+44.9653,14.7460,1,0,Baška Beach Camping Resort
+44.9644,15.6445,1,196,Kamp Korita
+44.9624,14.3951,1,192,Kovačine
+44.9620,14.3951,1,0,
+44.9570,13.7849,1,0,kemp v Peroj
+44.9483,15.6426,1,132,Kamp Korana
+44.9478,15.6369,1,244,BearCamp
+44.9369,13.7966,1,2,Camp Pineta
+44.9334,15.6311,1,4,Camping Plitvice
+44.9263,15.6115,0,9,
+44.9247,14.0307,1,64,Kamp Cvrčak
+44.9169,14.9159,1,0,Camping Rača
+44.9165,13.8088,1,252,Bi Village
+44.9125,14.9154,1,0,Camping
+44.9057,14.0120,1,0,Robinsons Camp Val Kavran
+44.8966,13.8060,1,0,Camp Brioni
+44.8606,15.2669,0,0,Kamp Odmorište Otočac
+44.8570,13.8133,1,253,Arena Stoja
+44.8562,15.3459,1,253,Camping Zelena Dolina
+44.8487,15.4069,2,5,Besplatno kampiranje (donacije dobrodošle)
+44.8485,14.7203,1,73,Zidine
+44.8445,15.4819,1,68,Big Bear Plitvice Camping Resort
+44.8288,13.8430,1,20,Fratarski
+44.8253,13.8489,1,60,Arena Indije Campsite
+44.8248,13.8589,1,125,Kamp Diana
+44.8245,13.8517,1,252,Sidro
+44.8243,13.8539,1,0,Kazalina
+44.8240,13.8519,1,0,Oliva
+44.8240,13.8556,1,0,Kamp Karlo
+44.8237,13.8483,1,0,
+44.8234,13.8485,1,0,Kamp Grand Veles
+44.8232,13.8522,1,48,Brajdice
+44.8228,13.8497,1,52,Piccolo
+44.8224,14.7370,1,252,AC San Marino
+44.8222,13.8512,1,4,Camp Peškera
+44.8222,13.8526,1,0,kamp Piškera
+44.8220,13.8571,1,0,Fuma
+44.8214,13.8574,1,0,Centinera Resort & Camping
+44.8212,13.8792,1,0,Volme Camping
+44.8209,13.8598,1,0,Camp Olga
+44.8207,13.8587,1,52,Širola
+44.8206,14.3408,1,44,Autokamp Slatina
+44.8191,13.9003,1,1,Arena One 99 Glamping
+44.8114,13.9145,1,0,Camping Arena Tasalera
+44.8113,13.9403,1,0,
+44.8088,13.9297,1,60,Camping Medulin
+44.8078,13.9179,1,20,Arena Runke Campsite
+44.8066,13.9176,1,5,Kranjski kamp
+44.8061,13.9469,1,0,
+44.8061,13.9546,1,4,Kažela
+44.7971,13.9174,1,253,Arena Stupice Campsite
+44.7862,14.7091,1,125,Planka
+44.7841,14.7059,1,49,LANDO Reasort
+44.7646,15.6878,1,4,Borje
+44.7580,15.6976,0,2,
+44.7523,14.7739,1,0,Autokamp Padova III
+44.7512,14.7768,1,120,Victoria mobile homes
+44.7239,14.8161,1,244,Kamp Wodenča
+44.7126,15.7434,1,0,Kamp Lička kapa
+44.7047,15.7482,1,44,
+44.6998,14.3950,1,252,Camping Bijar
+44.6918,14.3905,1,125,Autokamp Preko Mosta
+44.6817,14.3971,1,1,Camping Lopari
+44.6635,14.3978,1,108,Rapoća Camping Village
+44.6448,14.7767,1,0,Bena
+44.6285,14.7932,1,61,Camp Škovrdara
+44.6278,14.7966,1,197,Olea Camping
+44.6249,14.8003,1,53,Kamp Dražica
+44.6132,14.5141,1,0,Camping Baldarin
+44.6015,14.8258,0,0,Youvala Beach Resort
+44.5975,14.8347,1,64,Camp Kanić
+44.5793,14.8518,1,241,Terra Park Phalaris
+44.5559,14.4430,1,52,Camping Village Poljana
+44.5394,14.8826,1,0,Kamp Straško
+44.5366,14.4467,1,0,Čikat
+44.5246,15.1809,1,124,Kamp Velebit
+44.5135,14.9597,1,4,Terra Park Spiritos
+44.4954,15.2916,1,20,Ecocamp Rizvan city
+44.4901,14.9052,1,0,Camp Sugar
+44.4881,14.9065,1,204,Prtorić
+44.4655,15.0178,1,0,Big Yellow House
+44.4653,14.9674,1,0,Kamp Šimuni d.o.o.
+44.4621,14.9726,1,0,Kamp Šimuni
+44.4273,15.2130,1,0,Autokamp Zalo
+44.3671,15.3252,1,0,Camping Vrata Velebita
+44.3597,15.1867,1,72,Auto kamp Pere Dinjiška
+44.3493,15.1009,1,252,Mali Dubrovnik
+44.3490,15.1059,1,252,Porat Camping
+44.3467,15.3244,1,1,Camp CTT
+44.3442,15.3287,1,0,Ante Camp
+44.3438,15.3295,1,0,Ventura
+44.3435,15.3302,1,0,
+44.3383,15.3398,1,1,Punta
+44.3379,15.0966,1,244,Aminess Avalona Camping Resort
+44.3375,15.3414,1,253,Camp Šibuljina
+44.3364,15.0972,1,244,
+44.3312,15.3618,1,253,Camp Navis
+44.3226,15.3903,1,0,Stine
+44.3049,15.8640,1,253,Camping Lika
+44.3007,15.4311,1,108,Camping Plantaža
+44.3005,15.2890,1,60,Odmoree Camp & Hostel
+44.2986,15.4311,0,0,Minicamp Michael
+44.2976,15.0973,1,0,Camp Matea
+44.2961,15.1050,1,0,CAMP LUKA
+44.2921,15.3025,1,60,Camping Miočić
+44.2896,15.4490,1,52,Villa POPO
+44.2895,15.4537,1,252,Camp Anica Kuk
+44.2885,15.4457,1,124,Paklenica National Park
+44.2881,15.4466,1,0,Camping Rujno
+44.2870,15.4473,1,52,Paklenica
+44.2867,15.4525,1,124,Autocamp Marko
+44.2858,15.4514,1,0,Autocamp Katinka
+44.2858,15.4526,1,124,Autocamp Vesna
+44.2838,15.4584,1,124,Camp Peko
+44.2837,15.3427,1,0,Camping Puntica
+44.2833,15.4594,1,12,Autocamp Jaz
+44.2833,15.4637,0,0,Kamp Igor
+44.2784,15.3437,1,120,Camping Planik
+44.2751,15.4776,1,252,Autokamp Paron Sime
+44.2728,15.4771,1,52,Autocamp Pisak
+44.2719,15.4775,1,0,Autokemp Marin
+44.2563,15.1258,0,0,Autokamp "Dalmacija"
+44.2508,15.5379,1,0,Autocamp Tamaris
+44.2506,15.1690,1,1,Ninska Laguna 2
+44.2491,15.1324,1,0,Nina
+44.2470,15.1744,1,245,Ninska Laguna
+44.2455,15.1742,1,0,Kamp "Nin"
+44.2403,15.1343,1,0,Autocamp Punta
+44.2397,15.1359,1,0,Autocamp Tabor
+44.2363,15.1664,1,52,Zaton Holiday Village
+44.2303,15.1732,1,0,Autocamp Peros
+44.2240,15.5362,1,252,Autocamp Maslenica
+44.2133,15.4888,1,0,Camping
+44.1976,15.7686,1,33,
+44.1975,15.7686,1,124,Slapovi Zrmanje
+44.1905,15.5482,1,0,Adria Sol Camping
+44.1843,15.6925,1,0,
+44.1780,15.1613,1,196,Camp Pineta
+44.1540,14.8217,1,124,Kargita
+44.1444,15.0834,1,52,Cota
+44.1444,15.0854,1,52,Porat
+44.1436,15.0872,1,52,Autocamp Tomas
+44.1431,15.0876,1,0,Mekelenić
+44.1413,15.6282,0,0,
+44.1405,14.8667,1,4,Mandarino
+44.1364,15.2142,0,212,Premium Camping Zadar
+44.1352,15.0972,1,0,Kamp Batalaža
+44.1283,15.6175,1,253,Kamp Karin
+44.1274,15.1102,1,0,
+44.1273,15.1102,1,0,Stipanić
+44.1270,15.0787,1,0,Pavlešina
+44.1265,15.6299,1,0,OPG Way Camping
+44.1260,15.1199,1,60,Marijo
+44.1236,15.1221,1,0,Činta - kamp Saveza baptističkih crkava u RH
+44.1103,15.1034,1,53,Camping Ugljan Resort
+44.1067,15.1549,1,0,Novi Kamp
+44.1030,15.2471,0,0,Futura Campers
+44.1012,15.7582,2,0,
+44.0876,16.2838,1,0,Stari kamp
+44.0571,15.2891,1,116,Autocamp Kero
+44.0569,15.2907,1,0,
+44.0564,15.2903,1,0,Kamp Dido
+44.0564,15.2908,1,0,Camp Matea
+44.0562,15.2912,1,0,Kamp Punta
+44.0554,15.2923,1,0,Kamp Anđela
+44.0536,15.1115,1,0,Campsite Korinjak
+44.0448,15.3026,1,0,Stela
+44.0441,15.2997,1,0,Podvare
+44.0440,15.3045,1,0,
+44.0432,15.3074,1,0,
+44.0370,15.3284,0,0,Ivana
+44.0369,15.3279,0,0,Malenica
+44.0369,15.3289,0,0,Školjka
+44.0369,15.3302,1,16,
+44.0099,15.2766,0,0,
+44.0051,15.3674,0,0,Filko
+44.0035,15.3673,0,0,Karavany Sveti Petar
+44.0028,15.3675,0,0,Camp Mitar
+44.0018,15.3683,0,0,Camp Sime
+44.0012,15.3682,0,0,Camp Punta
+44.0001,15.3686,1,0,Camp Martin
+43.9960,15.3143,1,0,Autocamp Daleka Obala
+43.9905,15.3245,1,0,Auto Camp Ublog
+43.9760,15.0970,1,0,Kamp Dugi Otok
+43.9738,15.4000,0,0,Antonio
+43.9698,15.4048,0,0,
+43.9678,15.4086,1,0,Kamp Aveto
+43.9662,15.4149,0,0,Nive
+43.9659,15.4123,0,1,Jugo
+43.9656,15.4129,0,1,R&B
+43.9655,15.4131,0,1,Bepo
+43.9649,15.4142,1,0,Camping Cremona
+43.9626,15.3608,1,125,Camp Arboretum
+43.9606,15.4274,0,1,Auto-kamp Đardin
+43.9600,15.4287,1,0,Filip
+43.9599,15.3793,1,228,Camp Skalinada
+43.9599,15.4291,1,0,Moče
+43.9593,15.3784,1,109,Camp Pašman
+43.9589,15.4304,0,1,Camp Livada
+43.9587,15.4314,0,1,Barbarossa
+43.9578,15.3833,1,117,Auto Kamp Lučina
+43.9568,15.4328,1,0,Camp Primorje
+43.9556,15.4343,0,0,Rio
+43.9548,15.4353,0,1,Adria
+43.9344,15.4484,0,1,Mia
+43.9327,15.4527,1,4,Auto Camp Diana & Josip
+43.9304,15.5100,1,0,Camp Vransko jezero Crkvine
+43.9299,15.4688,1,0,Grande Glamping
+43.9296,15.4546,1,0,Camp Soline
+43.9269,15.4537,1,0,Camp Ljutić
+43.9250,15.4127,1,0,Auto camp "BRIST"
+43.9235,15.4559,1,36,Camp Bakija
+43.9134,15.9463,1,61,Camp Europa
+43.9118,15.4995,1,120,Renata-Nina
+43.9111,15.4955,1,120,Pine Beach Pakoštane Adriatic Eco Resort
+43.9103,15.4980,1,56,Camp California
+43.9092,15.4986,0,64,Camping Kozarica Pakoštane
+43.9090,15.4363,1,1,FKK Sovinje
+43.9090,15.5031,1,56,Cuka
+43.9080,15.5009,0,0,Blaž
+43.9072,15.5036,1,0,Punta
+43.9055,15.5156,0,0,Lu-Ka
+43.9051,15.5158,0,68,Nordsee
+43.9051,15.5170,0,0,Zora
+43.9041,16.4459,1,193,Camping Peruca
+43.8994,15.5410,1,0,
+43.8992,15.5244,1,0,Relax Camp
+43.8915,15.8224,1,0,Camping Robeko
+43.8906,15.5350,1,0,Autocamp
+43.8890,15.4491,1,0,FKK-Bucht 'Triluke'
+43.8877,15.5353,0,16,Mario
+43.8861,15.5322,1,177,Camp Oaza Mira
+43.8733,15.5553,1,2,Camp Calimero
+43.8733,15.5593,1,0,
+43.8731,15.5581,1,0,Autokamp Maslina
+43.8726,15.5584,1,0,Autokamp Gentile
+43.8721,15.5595,1,0,Autocamp Paradiso
+43.8715,15.5559,1,1,Camp Roko
+43.8709,15.5594,1,0,Romantika
+43.8708,15.5595,1,0,
+43.8696,15.5583,1,1,Kamp Oaza Lučica
+43.8444,15.6196,1,49,Kamp Kalebić
+43.8439,15.6168,1,0,Prosika
+43.8268,15.6505,1,0,Autocamp Pepe
+43.8244,15.5751,1,0,Veli Vrh
+43.8243,15.9112,0,0,Auto-kamp Skradin-Skorići
+43.8226,15.9210,1,125,Skradinske delicije
+43.8222,15.6579,1,4,Camping Miran Pirovac
+43.8219,15.5747,1,0,Lasatka
+43.8214,15.2512,1,0,Camp Levrnaka
+43.8188,15.6625,1,0,Autokamp Kerido
+43.8184,15.5754,1,252,kamp Slanica
+43.8178,15.5808,0,0,
+43.8169,15.5776,1,0,Kamp Lostura
+43.8163,15.5806,1,0,Kamp Rehut
+43.8163,15.6714,1,0,Autokamp Starine
+43.8156,15.6053,1,0,Marija
+43.8119,15.6228,1,0,Olivia Green Camping
+43.8118,15.6225,1,0,Dalmacija
+43.8091,15.6294,1,0,Autokamp Jazina
+43.8082,15.6082,1,0,Matija
+43.8076,15.5900,1,0,
+43.8065,15.6122,1,0,Autokamp Plitka Vala
+43.8029,15.6548,1,0,
+43.8007,15.6568,0,0,Hostin
+43.8003,15.9415,1,0,Camp Krka
+43.7996,15.9429,1,253,Camp Marina
+43.7978,15.6102,1,5,Autocamp Kosirina
+43.7955,15.9665,1,0,Kamp Vrata Krke
+43.7951,15.6271,1,0,Jezera Village
+43.7916,15.9710,0,0,Camp "Slapovi Krke"
+43.7879,15.6187,1,0,Lunga
+43.7873,15.6188,1,0,Stella Maris
+43.7829,15.6477,1,0,Kamp Levantara
+43.7825,15.6476,1,0,More
+43.7611,15.7818,0,0,Autokamp Ivona
+43.7559,15.7687,1,0,Vodice
+43.7547,15.7688,1,0,Podice
+43.7525,15.7890,1,0,Autocamp Imperial
+43.7494,15.7938,1,0,Camp Roko
+43.7488,15.7971,1,0,Autocamp Dom
+43.7473,15.8004,1,0,Mini-camping Bonaca
+43.7295,15.8793,1,0,
+43.7294,15.8332,1,0,Camping Resort Šibenik
+43.7282,15.7942,1,0,Perla
+43.7219,15.7977,0,0,
+43.7050,15.8687,1,0,
+43.6979,15.8797,1,128,Camping Resort Solaris
+43.6833,15.9182,1,5,Autocamp Verdana
+43.6820,15.9185,1,1,Camp Sani
+43.6782,15.9201,1,0,auto camp"Klaus'
+43.6619,15.9414,1,0,Autocamp More
+43.6509,15.9508,1,4,Kamp Jasenovo
+43.6502,15.9498,0,0,Las nad morzem
+43.6334,15.9668,1,0,Camp Vala
+43.6306,15.9567,1,0,Auto Camp Legend
+43.6305,15.9562,1,0,Avtokamp Ante-Toni
+43.6304,15.9378,1,252,Mini-camping Tomas
+43.6304,15.9386,1,252,Camp Barinica
+43.6171,15.9193,1,241,Camp Horizont
+43.6064,15.9205,1,0,Camping Adriatiq
+43.5934,15.9258,1,0,Minicamp
+43.5913,15.9242,1,1,mini Camp
+43.5722,15.9594,0,0,3
+43.5676,16.3930,1,4,
+43.5496,16.3777,1,1,Camp u Dragana
+43.5429,15.9570,1,0,Mini-Camp Marko
+43.5318,16.1339,1,48,Robinzonski Glamping Kamp Marta
+43.5246,15.9695,1,1,Camp Kopara
+43.5186,16.2244,1,0,Kamp Seget
+43.5184,16.2244,0,0,Camp Seget
+43.5103,16.1924,1,188,Amadria Park Trogir
+43.5051,16.2573,1,252,Camp Rožac
+43.5038,16.5283,1,252,Camping Stobreč Split
+43.4837,16.2443,0,0,Camping Labadusa
+43.4830,16.8403,1,0,Izletiste Kupaliste
+43.4818,16.2451,1,0,Camp Labadusa
+43.4759,16.5640,1,0,Auto Camp Tamaris
+43.4472,16.6909,1,252,Kamp Lisičina
+43.4458,16.6343,1,0,Autocamp Orij
+43.4437,17.2078,1,53,Rock Oak Camping
+43.4414,16.6525,1,0,Kamp "Ivo"
+43.4414,16.6547,1,0,Luka
+43.4413,16.6536,1,0,Diana
+43.4410,16.6566,1,0,Delfin
+43.4409,16.6570,1,0,M1
+43.4408,16.6573,1,0,Ivan
+43.4408,16.6576,1,0,Darko
+43.4408,16.6586,1,108,More
+43.4408,16.6588,1,0,Ljubica
+43.4407,16.6578,1,0,Ante
+43.4407,16.6581,1,0,B
+43.4407,16.6590,1,0,Duće
+43.4407,16.6633,1,0,Mira
+43.4407,16.6801,1,1,Kamp Galeb
+43.4405,16.6592,1,0,Miroslav
+43.4082,16.7569,1,0,Stanić Autocamp Linda
+43.4058,16.7779,1,0,Autocamp Sirena
+43.3977,17.0481,1,68,Autocamp Biokovo
+43.3853,16.4846,1,68,Camp Mlin
+43.3813,16.5782,1,253,Camping Bunja
+43.3812,16.5646,1,68,Waterman Beach Village
+43.3680,16.3520,1,0,Auto-camp Mido
+43.3355,16.8386,1,0,Kamp Antonia
+43.3235,16.9861,1,253,Camp Krvavica
+43.3213,16.4568,1,4,Gea Viva - eko centar & kamp
+43.3072,17.0052,1,124,Camp Makarska
+43.3049,17.0064,1,205,Camp Riviera Makarska
+43.2650,16.6509,1,0,Mario
+43.2648,16.6442,1,0,Kanun
+43.2642,16.6487,1,13,Kamp Kito
+43.2635,16.6101,1,0,Aloa
+43.2629,16.6493,1,0,Meteor
+43.2344,17.0789,1,253,Medora Orbis Camping & Glamping
+43.2016,16.6614,1,0,Kamp Dolac
+43.1920,16.4306,1,4,Camp Vira
+43.1823,16.6873,1,4,Kamp Nudist
+43.1708,17.1966,1,0,Kamp Dole
+43.1706,17.2013,1,0,Camp Boban
+43.1684,16.4581,1,0,Camping Kopito
+43.1681,17.2075,0,193,Camp Male Ciste
+43.1680,17.2089,1,0,Camp Ciste
+43.1677,17.2084,0,0,Camp Ciste
+43.1633,16.7028,1,0,Camp Mina
+43.1624,16.4853,1,0,Auto camp "Mala Milna"
+43.1615,16.7070,1,0,Camp Holiday
+43.1585,16.7111,1,0,Camp Grebišće
+43.1475,16.8845,1,0,Kamp Ivan
+43.1397,17.2808,1,0,Camp Viter
+43.1377,17.1431,1,4,Camp Mlaska
+43.1315,16.6124,1,0,Kamp Lili
+43.1311,17.2873,1,0,Camp Uvala Borova
+43.1264,16.6442,1,117,Auto Camp Paklina
+43.1224,17.3057,1,205,Camp Podaca
+43.1218,16.6813,1,4,Kamp Petarčica
+43.0733,17.4194,1,1,Kamp Baćinska Jezera
+43.0282,17.0309,1,252,Autocamp Lupis
+43.0267,17.0335,1,125,Camping Lovište Paradise
+43.0253,17.0354,1,0,Autocamp Denka
+43.0229,17.1698,1,0,Luka
+43.0164,17.2008,1,0,Divna
+43.0125,17.4699,1,0,Rio
+43.0029,17.2851,1,0,Camping Vrila
+42.9844,16.6711,1,125,Mindel Kamp
+42.9827,17.2055,1,124,Camping Lavanda
+42.9818,17.2000,1,252,Camping Nevio
+42.9808,17.1037,1,0,Liberan
+42.9806,17.1934,1,0,Camping Orebić
+42.9803,17.1044,1,0,Ponta
+42.9801,17.1066,1,68,Maestral Camping
+42.9795,17.1082,1,0,Antony Boy
+42.9792,17.1929,0,65,Camping Mario
+42.9791,17.1915,1,0,Camping Dalmata
+42.9771,17.1291,1,196,Kamp Palme
+42.9770,17.1893,1,0,Camp Trstenica
+42.9767,17.2246,1,0,Camp Ponta
+42.9767,17.2262,1,4,Camp Vala
+42.9762,17.1893,1,0,Camp Glavna Plaža
+42.9760,17.1327,1,196,Kamp Perna
+42.9672,17.0735,1,108,Autocamp Oskorušica
+42.9670,17.2425,1,0,Kamp Paradiso
+42.9643,17.0909,1,0,Tri Žala
+42.9611,17.1020,1,0,Vrbovica
+42.9510,17.1429,1,252,Aminess Planet Camping Port9 Resort
+42.9295,16.6859,1,0,Potirna
+42.9294,16.6855,0,0,Potirna
+42.9218,17.1731,1,124,Vela Postrana
+42.9071,16.7973,1,0,Autocamp Ravno
+42.9040,17.5328,1,132,Camping VrelaCamping Vrela - Brijesta
+42.9035,17.5337,1,0,Brijesta Dubrovnik Camping
+42.8928,17.4549,1,0,Žuljana Sunce campsite
+42.8899,17.4547,1,60,Zuljana campsite
+42.8876,17.4494,1,4,Camping Vučine Žuljana
+42.8182,17.6741,1,0,Autocamp Prapratno
+42.8177,17.7186,1,4,
+42.8030,17.8465,1,60,Budina
+42.7913,17.8848,0,0,Camping Baldo
+42.7860,17.8905,1,0,
+42.7844,17.8765,1,113,Maslina
+42.7843,17.8600,1,0,Autokamp Milic
+42.7825,17.8756,1,116,Auto Kamp Rogač
+42.7753,17.8853,0,192,Auto Kamp Bambo
+42.7743,17.8842,0,0,Auto Kamp Banja
+42.7739,17.4663,1,5,Lovor
+42.7530,17.4607,1,8,Autokamp Marina
+42.7475,16.8147,1,5,Kamp Zaglav
+42.7418,16.8827,1,5,Skriveni
+42.7392,17.5346,1,0,Autokamp Mungos
+42.7141,17.9774,1,252,Camping Trsteno
+42.6997,18.0068,1,0,Auto Camp Peca
+42.6990,18.0055,1,121,Camping Pod Maslinom
+42.6619,18.0701,1,252,Camping Solitudo
+42.6251,18.1886,1,0,Autocamp Kupari
+42.6245,18.1932,0,0,Autocamp Matkovica
+42.6243,18.2080,0,65,
+42.6240,18.2073,1,204,Camping Kate
+42.6074,18.2278,1,124,Laguna Autokamp
+42.6072,18.2277,1,124,Autokamp Paradiso
+42.4535,18.4358,1,0,Autocamp Molunat

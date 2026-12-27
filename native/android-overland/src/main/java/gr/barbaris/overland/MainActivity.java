@@ -109,7 +109,10 @@ public class MainActivity extends Activity {
         s.setAllowFileAccess(false);
         s.setAllowContentAccess(false);
         s.setCacheMode(WebSettings.LOAD_NO_CACHE);
-        s.setUserAgentString(s.getUserAgentString() + " OverlandsHabitApp/Android");
+        // Οι δωρεάν υπηρεσίες χάρτη/καιρού ζητούν όνομα εφαρμογής και δημόσια σελίδα επικοινωνίας
+        String ver = "1";
+        try { ver = getPackageManager().getPackageInfo(getPackageName(), 0).versionName; } catch (Exception ignored) {}
+        s.setUserAgentString(s.getUserAgentString() + " OverlandsHabitApp/" + ver + " (+https://georgiosbarbaris-creator.github.io/hull-steel-toolkit/privacy/overland.html)");
 
         web.setWebViewClient(new WebViewClient() {
             @Override

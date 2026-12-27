@@ -1,0 +1,1 @@
+overlanding,autocaravana,camper,acampar,pista,mapa,gpx,ruta,cabrestante,presión,inclinómetro

@@ -1,0 +1,38 @@
+126.000 Stellplätze, Campingplätze und einfache Zeltplätze in 50 Ländern, auf dem iPhone gespeichert: Europa, USA, Kanada und Australien. Länderkarten mit Regeln zum Wildcampen und Notrufnummern für 51 Länder. Routen von A nach B, die Piste bevorzugen. Und die Werkzeuge, die man mit dem 4x4 braucht, vom Reifendruck bis zur Seilwinde.
+
+Hinweis: Die App selbst ist auf Englisch und Griechisch, nicht auf Deutsch.
+
+Einmal zahlen. Kein Abo, keine Werbung, kein Konto. Werkzeuge, Akademie und gespeicherte Karten funktionieren ohne Internet.
+
+WO CAMPEN
+Stellplätze, Campingplätze und einfache Zeltplätze aus OpenStreetMap, die nächsten zuerst. Allein in Deutschland rund 7.600, in Frankreich 12.600, in Italien 4.000. Wasser, Dusche, Strom und Entsorgung werden angezeigt, wo sie eingetragen sind. Ein Tipp öffnet den Platz in deiner Karten-App. „Is this a good tent spot?“ prüft Neigung, Wasser, Wege und Wetter.
+
+KARTE UND ROUTEN
+Routen von A nach B mit bis zu 12 Zwischenzielen, auf Wunsch mit mehr Piste, mit Asphalt- und Pisten-km, Höhenprofil und GPX-Export. Fahransicht mit nächster Abzweigung, Sprachansage und Umfahrung gesperrter Straßen. Offline-Karten zum Herunterladen, mit Wegen, Höhenlinien, Wasser, Tankstellen und Werkstätten. Track-Aufzeichnung bei eingeschaltetem Bildschirm.
+
+RECHNER
+- Reifendruck nach Gelände und Beladung, mit Hilfe zum Freikommen
+- Seilwinde: Zugkraft, Umlenkrollen, Schrägzug
+- Kriechübersetzung und Steigfähigkeit
+- Dachlast und Seitenneigung
+
+IM GELÄNDE
+Neigungsmesser mit den Grenzwerten deines Fahrzeugs, Wasserdurchfahrt, präzises GPS mit UTM und MGRS, Kompass mit Rückweg, Barometer, Sonnenstand, Knoten, Morsen, rotes Nachtlicht.
+
+PLANUNG
+Über 400 Geländewagen mit Untersetzung (Schätzwerte sind markiert), Zuladung und zulässiges Gesamtgewicht, Reichweite, Wasser, Batterie und Solar, Tourenplan für jemanden zu Hause, Wartung und Reisetagebuch.
+
+LÄNDER UND NOTFALL
+Karten für 51 Länder mit Vignetten, Tempolimits, Wildcamping und Notrufnummern. Notfallsätze in 16 Sprachen. Notfallkarte für jeden Mitreisenden.
+
+WETTER UND AMATEURFUNK
+Vorhersage für bis zu 6 Orte, auf dem iPhone gespeichert. QTH-Locator, Geländeprüfung, Antennenlänge und QSO-Log.
+
+AKADEMIE
+186 Lektionen vom Anfänger bis zum Profi: Sand, Schlamm, Schnee, Fels, Bergung, Camping, Kochen, Sicherheit. Auf Englisch und Griechisch.
+
+Deine Daten bleiben auf deinem iPhone.
+
+Geländefahren, Bergen und Campen sind gefährlich. Die App gibt allgemeine Informationen und Richtwerte. Beachte immer das Handbuch deines Fahrzeugs und die örtlichen Gesetze. Neue Routen, Vorhersagen und Karten-Downloads brauchen Internet. Kartendaten: OpenStreetMap-Mitwirkende. Wetter: MET Norway.
+
+Created by George Barbaris - Adventure is a Habit.
