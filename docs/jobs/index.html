@@ -486,12 +486,18 @@ $("#xPdf").onclick=async e=>{const b=e.currentTarget,tx=b.textContent;b.disabled
     // detail pages: photos start right under the list when they fit (saves paper), then flow over pages
     const CW=(W-2*M-60)/2,CH=430,TOP=130,BOT=H-60;let open=true;y+=10;
     const nb=()=>{if(open)ep(.6);np();open=true;y=TOP;};
-    const ihead=(i,cont)=>{g.fillStyle="#123b3a";g.font=`bold 26px ${Fn}`;g.fillText(fit(`#${i.no}  ${i.en||i.title||""}${cont?"  (cont.)":""}`,W-2*M-40),M+20,y+32);
+    const wrapT=(t,mw)=>{const out=[];String(t||"").split(/\r?\n/).forEach(par=>{const ws=par.split(/\s+/).filter(Boolean);let l="";if(!ws.length){out.push("");return;}
+      for(const w of ws){const tt=l?l+" "+w:w;if(g.measureText(tt).width>mw&&l){out.push(l);l=w;}else l=tt;}if(l)out.push(l);});while(out.length&&!out[out.length-1])out.pop();return out;};
+    const dTxt=i=>{const en=(i.en||"").trim(),de=(i.desc||"").trim();return en&&de&&en!==de?en+"\n"+de:(en||de);};
+    const dLines=i=>{g.font=`17px ${Fn}`;return wrapT(dTxt(i),W-2*M-40);};
+    const hH=i=>66+dLines(i).length*23+16;
+    const ihead=(i,cont)=>{g.fillStyle="#123b3a";g.font=`bold 26px ${Fn}`;g.fillText(fit(`#${i.no}  ${i.title||i.en||""}${cont?"  (cont.)":""}`,W-2*M-40),M+20,y+32);
       if(!cont){g.font=`17px ${Fn}`;g.fillStyle="#555";g.fillText(fit(`${AN[i.area].replace(/^\S+\s/,"")} · ${i.phase} · ${i.resp} · ${i.prio} · Given ${fd(i.given)} · Due ${fd(i.due)} · ${i.st}${i.closed?" "+fd(i.closed):""} · Photos: ${PHL()==="ba"?"before ":""}${i.photos.length}${i.after.length?(PHL()==="ba"?" / after ":" + after ")+i.after.length:""}`,W-2*M-40),M+20,y+60);
-        g.fillStyle="#14231f";g.fillText(fit(i.en||i.desc||"",W-2*M-40),M+20,y+86);y+=104;}else y+=48;};
-    for(const i of [...op,...dn].filter(i=>i.photos.length||i.after.length)){
+        const L=dLines(i);g.fillStyle="#14231f";g.font=`17px ${Fn}`;y+=66;
+        for(const l of L){if(y+30>BOT){nb();}y+=23;g.fillText(l,M+20,y);}y+=16;}else y+=48;};
+    for(const i of [...op,...dn].filter(i=>i.photos.length||i.after.length||dTxt(i))){
       const ph=[...i.photos.map((k,n)=>["BEFORE",n+1,i.photos.length,k]),...i.after.map((k,n)=>["AFTER",n+1,i.after.length,k])];
-      if(!open||y+104+CH>BOT)nb();else{g.strokeStyle="#c9d6d2";g.lineWidth=2;g.beginPath();g.moveTo(M,y);g.lineTo(W-M,y);g.stroke();y+=14;}
+      if(!open||y+Math.min(hH(i),BOT-TOP-CH)+(ph.length?CH:0)>BOT)nb();else{g.strokeStyle="#c9d6d2";g.lineWidth=2;g.beginPath();g.moveTo(M,y);g.lineTo(W-M,y);g.stroke();y+=14;}
       ihead(i,false);
       for(let r=0;r<ph.length;r+=2){if(y+CH>BOT){nb();ihead(i,true);}
         for(let cI=0;cI<2&&r+cI<ph.length;cI++){const [lab,n,tot,k]=ph[r+cI],x=M+20+cI*(CW+20);
