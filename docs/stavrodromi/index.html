@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Σταυροδρόμι</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Σταυροδρόμι">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#2b3a67">
+<style>
+:root{--bg:#f1f3f8;--card:#fff;--ink:#1a2233;--muted:#5c6780;--line:#d8dde8;--pri:#2b3a67;--on:#fff;--acc:#c93f64;--ok:#1d7a46}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1420;--card:#1a2233;--ink:#e6eaf3;--muted:#9aa5bb;--line:#2e3950;--pri:#a9bbf0;--on:#0f1420;--acc:#f07f9c;--ok:#5cc98a}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font:16px/1.45 -apple-system,system-ui,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+header{background:#2b3a67;color:#fff;padding:calc(12px + env(safe-area-inset-top)) 16px 12px;position:sticky;top:0;z-index:5}
+header h1{margin:0;font-size:19px}header p{margin:2px 0 0;font-size:12.5px;opacity:.85}
+.prog{height:5px;background:rgba(255,255,255,.2);border-radius:4px;margin-top:10px;overflow:hidden}.prog i{display:block;height:100%;width:0;background:#ff9db5;transition:width .3s}
+main{padding:14px;max-width:720px;margin:0 auto}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px}
+h2{font-size:18px;margin:0 0 4px}
+.muted{color:var(--muted);font-size:14px}p{margin:6px 0}
+.q{font-weight:600;margin:0 0 10px}.q b{color:var(--acc);margin-right:4px}
+textarea{width:100%;font:inherit;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);min-height:84px;resize:vertical}
+button{font:inherit;border:0;border-radius:10px;padding:12px 14px;background:var(--pri);color:var(--on);font-weight:600;cursor:pointer}
+button.ghost{background:transparent;color:var(--pri);border:1px solid var(--line)}
+button.wide{width:100%;margin-top:8px}
+button:focus-visible,textarea:focus-visible{outline:3px solid var(--acc);outline-offset:1px}
+.sc{display:grid;grid-template-columns:repeat(11,1fr);gap:4px}
+.sc button{padding:0;height:44px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;font-size:15px}
+.sc button.on,.chip.on{background:var(--acc);border-color:var(--acc);color:var(--on)}
+.ends{display:flex;justify-content:space-between;font-size:12.5px;color:var(--muted);margin-top:4px}
+.chips{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:10px}
+.chip{background:var(--bg);border:1px solid var(--line);color:var(--ink);font-weight:500;padding:10px 13px;border-radius:999px;font-size:15px}
+.sc+.ends+textarea{margin-top:10px}
+.lock{display:flex;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);margin-top:8px;padding:6px 0}
+.lock input{width:19px;height:19px;accent-color:var(--acc);margin:0}
+.steps{display:flex;gap:4px;margin-bottom:12px}.steps button{flex:1;min-width:0;height:44px;padding:0;background:var(--card);color:var(--muted);border:1px solid var(--line)}
+.steps button.on{background:var(--pri);color:var(--on)}
+.row{display:flex;gap:8px}.row button{flex:1}
+nav{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);display:flex;padding-bottom:env(safe-area-inset-bottom);z-index:6}
+nav button{flex:1;background:transparent;color:var(--muted);border-radius:0;padding:10px 4px;font-size:12.5px}
+nav button span{display:block;font-size:20px}nav button.on{color:var(--acc)}
+.view{display:none}.view.on{display:block}
+.bar{margin:14px 0}.bar div{display:flex;justify-content:space-between;font-weight:600}
+.bar u{display:block;height:12px;border-radius:6px;background:var(--bg);border:1px solid var(--line);overflow:hidden;margin-top:5px}.bar u i{display:block;height:100%;background:var(--acc)}
+#msg{position:fixed;left:50%;bottom:calc(92px + env(safe-area-inset-bottom));transform:translateX(-50%);background:#1a2233;color:#fff;padding:10px 16px;border-radius:10px;opacity:0;pointer-events:none;transition:opacity .25s;z-index:9;font-size:14.5px;text-align:center}
+#msg.on{opacity:1}
+#paper{display:none}
+@page{size:A4;margin:13mm 14mm}
+@media print{
+ body{background:#fff;color:#1a2233;padding:0;font-size:11pt}
+ header,main,nav,#msg{display:none!important}#paper{display:block}
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .ph{background:#2b3a67;color:#fff;border-radius:10px;padding:12px 16px;margin-bottom:10px}.ph h1{margin:0;font-size:19pt}.ph p{margin:3px 0 0;font-size:10pt}
+ .ps{break-after:avoid;color:#2b3a67;font-size:13pt;border-bottom:2px solid #c93f64;margin:15px 0 7px;padding-bottom:3px}
+ .pq{break-inside:avoid;margin-bottom:11px}.pq p{margin:0 0 5px;font-weight:600}
+ .pc{display:flex;gap:6px}.pc span{width:24px;height:24px;border:1.3px solid #7c879e;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:9.5pt}.pc span.on{background:#c93f64;border-color:#c93f64;color:#fff;font-weight:700}
+ .po{display:flex;flex-wrap:wrap;gap:4px 16px;margin-bottom:3px}
+ .ln{border-bottom:1px solid #aab3c5;height:25px}
+ .pa{white-space:pre-wrap;overflow-wrap:anywhere;border-left:3px solid #d8dde8;padding-left:9px;margin-top:5px}
+}
+</style>
+</head>
+<body>
+<header><h1>🧭 Σταυροδρόμι</h1><p>Μένω, αλλάζω ή φεύγω; 43 ερωτήσεις για τη δουλειά μου</p><p style="font-size:11.5px;opacity:.7">Created by George Barbaris</p><div class="prog"><i id="pg"></i></div></header>
+<main>
+<section class="view on" id="v-q">
+ <div class="card" id="intro"><h2>Πριν ξεκινήσεις</h2><p>Απάντησε μόνη σου, ξεκούραστη και όχι μετά από βάρδια. Δεν υπάρχει σωστό και λάθος. Μπορείς να σταματήσεις και να συνεχίσεις άλλη μέρα, ή να αφήσεις κάτι κενό.</p><p class="muted">Οι απαντήσεις μένουν μόνο σε αυτή τη συσκευή και σώζονται μόνες τους. Ό,τι σημειώσεις με 🔒 δεν μπαίνει ούτε στην αποστολή ούτε στο PDF.</p></div>
+ <div class="steps" id="steps"></div><div id="qs"></div>
+ <div class="row"><button class="ghost" id="prev">← Πίσω</button><button id="next">Επόμενο →</button></div>
+</section>
+<section class="view" id="v-r"><div class="card"><h2>Η εικόνα μου</h2><p class="muted">Μόνο οι βαθμοί που έβαλες. Δεν είναι απόφαση.</p><div id="bars"></div></div></section>
+<section class="view" id="v-s">
+ <div class="card"><h2>Στείλε τις απαντήσεις</h2><p id="cnt"></p><button class="wide" id="share">📤 Αποστολή</button><button class="wide ghost" id="copy">📋 Αντιγραφή</button><button class="wide ghost" id="pdf">📄 PDF με τις απαντήσεις μου</button><p class="muted">Στο iPhone: στην προεπισκόπηση εκτύπωσης πάτα Κοινή χρήση και μετά Αποθήκευση στα Αρχεία.</p></div>
+ <div class="card"><h2>Σε χαρτί</h2><p class="muted">Κενό ερωτηματολόγιο για εκτύπωση και συμπλήρωση με στυλό.</p><button class="wide ghost" id="blank">🖨️ Κενό PDF</button></div>
+ <div class="card"><h2>Από την αρχή</h2><button class="wide ghost" id="wipe">🧹 Καθαρισμός</button></div>
+</section>
+</main>
+<nav><button data-v="q" class="on"><span>✍️</span>Ερωτήσεις</button><button data-v="r"><span>📊</span>Εικόνα</button><button data-v="s"><span>📤</span>Αποστολή</button></nav>
+<div id="msg" role="status"></div><div id="paper"></div>
+<script>
+// s = κλίμακα 0-10 [άκρα], t = κείμενο, c = επιλογές (όλες πολλαπλές)
+const K=["καθόλου","πάρα πολύ"],G=["πολύ άσχημα","πολύ καλά"];
+const S=[["Α","Πώς είμαι τώρα",[
+ {k:"w1",q:"Πόσο με εξαντλεί η δουλειά;",s:K},{k:"w2",q:"Πόσο με βαραίνει η σκέψη ότι αύριο δουλεύω;",s:K},{k:"w3",q:"Πόσο επηρεάζει τον ύπνο, τη διάθεση ή το σπίτι μας;",s:K},{k:"rec",q:"Όταν έχω ρεπό ή άδεια, πόσο συνέρχομαι;",s:K},
+ {q:"Από πότε νιώθω έτσι;",c:["Λίγες εβδομάδες","Μερικούς μήνες","Πάνω από έναν χρόνο","Σχεδόν από την αρχή"],t:1},{q:"Η τελευταία φορά που είπα «δεν πάει άλλο»: τι είχε γίνει;",t:1}]],
+["Β","Τι φταίει",[
+ {q:"Ποια 3 πράγματα με κουράζουν περισσότερο;",c:["Συνάδελφοι","Προϊστάμενοι","Κοινό","Ωράρια και νύχτες","Ευθύνη για τους άλλους","Ένταση","Μισθός","Βαρεμάρα","Κάτι άλλο"],t:1},{k:"safe",q:"Πόσο ασφαλής νιώθω εκεί;",s:K},{k:"resp",q:"Πόσο νιώθω ότι με σέβονται και με εκτιμούν;",s:K},{q:"Τι μου αρέσει ακόμα σε αυτή τη δουλειά;",t:1},{q:"Από τι θέλω να φύγω;",c:["Από αυτό το μέρος","Από αυτό το επάγγελμα","Από τη δουλειά, για λίγο","Δεν ξέρω ακόμα"],t:1}]],
+["Γ","Μπορεί να αλλάξει;",[
+ {q:"Τι από αυτά θα με έκανε να μείνω;",c:["Λιγότερες ευθύνες","Άλλα ωράρια","Λιγότερες ώρες","Άλλο πόστο","Καλύτερος μισθός","Μεγάλη άδεια","Τίποτα"],t:1},{q:"Το έχω ζητήσει; Τι μου απάντησαν;",t:1},{k:"hope",q:"Πόσο πιστεύω ότι μπορεί να αλλάξει κάτι εκεί;",s:K},{q:"Αν έπαιρνα 1-2 μήνες άδεια και γύριζα στο ίδιο μέρος, τι θα γινόταν;",t:1}]],
+["Δ","Τι με κρατάει",[
+ {k:"h1",q:"Ο μισθός και τα ένσημα",s:K},{k:"h2",q:"Η σιγουριά ότι ξέρω τη δουλειά",s:K},{k:"h3",q:"Οι γνωριμίες και οι ευκολίες που έχω εκεί",s:K},{k:"h4",q:"Τα χρόνια που έχω δώσει",s:K},{k:"h5",q:"Οι άνθρωποι που θα αφήσω πίσω",s:K},{k:"unk",q:"Ο φόβος για το άγνωστο",s:K},{q:"Αν ξεκινούσα σήμερα από το μηδέν, θα έπιανα αυτή τη δουλειά; Γιατί;",c:["Ναι","Όχι","Δεν ξέρω"],t:1}]],
+["Ε","Χρήματα και ανεξαρτησία",[
+ {k:"dep",q:"Πόσο με φοβίζει να στηριχτώ οικονομικά στον σύντροφό μου; Τι ακριβώς φοβάμαι;",s:K,t:1},{q:"Τι σημαίνει για μένα να έχω δικά μου χρήματα;",t:1},{q:"Τι θα με έκανε να νιώθω ασφαλής;",c:["Δικά μου χρήματα στην άκρη","Συμφωνημένο ποσό τον μήνα","Ημερομηνία επιστροφής στη δουλειά","Λίγες ώρες δουλειάς"],t:1},{q:"Για πόσους μήνες θα ένιωθα εντάξει χωρίς δικό μου μισθό;",c:["Καθόλου","1-3","4-6","7-12","Πάνω από 12"]}]],
+["ΣΤ","Εμείς οι δύο",[
+ {k:"sup",q:"Πόσο νιώθω ότι με στηρίζει σε αυτή την απόφαση;",s:K},{q:"Τι χρειάζομαι να ακούσω από εκείνον;",t:1},{q:"Τι φοβάμαι ότι μπορεί να αλλάξει ανάμεσά μας αν σταματήσω;",t:1},{q:"Πώς θα θέλαμε να μοιράζονται οι δουλειές του σπιτιού αν μείνω σπίτι;",t:1}]],
+["Ζ","Αν σταματούσα",[
+ {q:"Πόση ξεκούραση θα ήθελα;",c:["1 μήνα","2-3 μήνες","4-6 μήνες","Έναν χρόνο","Δεν ξέρω"]},{q:"Πώς θα ήταν μια καλή μου μέρα, από το πρωί ως το βράδυ;",t:1},{q:"Τι θα μου έλειπε από τη δουλειά;",c:["Οι άνθρωποι","Το πρόγραμμα","Τα δικά μου χρήματα","Να νιώθω χρήσιμη","Τίποτα"],t:1},{k:"void",q:"Πόσο φοβάμαι ότι θα κλειστώ ή θα χαθώ χωρίς δουλειά;",s:K},{q:"Τι θα με κρατούσε ζωντανή μέσα στην εβδομάδα;",c:["Γυμναστική","Μαθήματα","Φίλες και παρέες","Κάτι δημιουργικό","Εθελοντισμός","Ταξίδια"],t:1}]],
+["Η","Το μέλλον",[
+ {q:"Σε τι είμαι καλή; Τι μου ζητάνε οι άλλοι να κάνω;",t:1},{q:"Ποιες 2-3 δουλειές ή σπουδές με τραβάνε, έστω και λίγο;",t:1},{q:"Τι θέλω οπωσδήποτε από την επόμενη δουλειά;",c:["Ηρεμία","Πρωινό ωράριο","Λίγες ώρες","Καλά χρήματα","Δημιουργία","Να βοηθάω κόσμο","Να είμαι αφεντικό του εαυτού μου"],t:1},{k:"y1",q:"Αν σε έναν χρόνο είμαι ακόμα εκεί, πώς νιώθω;",s:G,t:1},{k:"y2",q:"Αν σε έναν χρόνο έχω φύγει, πώς νιώθω;",s:G,t:1},{q:"Αν το έλεγε η καλύτερή μου φίλη για τον εαυτό της, τι θα τη συμβούλευα;",t:1},{q:"Αν δεν φοβόμουν τίποτα, τι θα έκανα;",t:1},{q:"Χωρίς να το σκεφτώ πολύ, τι λέει η καρδιά μου σήμερα;",c:["Μένω","Μένω, αν αλλάξουν πράγματα","Παίρνω άδεια και βλέπω","Ψάχνω και μετά φεύγω","Φεύγω"],t:1}]]];
+let n=0;const Q=[];S.forEach(s=>s[2].forEach(q=>{q.n=++n;Q.push(q)}));
+const $=i=>document.getElementById(i),KEY="stavrodromi_v1";let A={},step=0;
+try{A=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const a=q=>A[q.n]||(A[q.n]={}),has=q=>{const x=A[q.n]||{};return x.s!=null||!!(x.t||"").trim()||!!(x.c||[]).length};
+let warned=false;
+function save(){try{localStorage.setItem(KEY,JSON.stringify(A))}catch(e){if(!warned){warned=true;msg("Δεν γίνεται αποθήκευση εδώ. Στείλε τις απαντήσεις πριν κλείσεις.")}}$("pg").style.width=Q.filter(has).length/Q.length*100+"%"}
+let mt;function msg(t){$("msg").textContent=t;$("msg").className="on";clearTimeout(mt);mt=setTimeout(()=>$("msg").className="",2800)}
+function el(t,c,x){const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function draw(){
+ $("intro").style.display=step?"none":"";const st=$("steps");st.textContent="";
+ S.forEach((s,i)=>{const b=el("button",i==step?"on":"",s[0]);b.setAttribute("aria-label",s[1]);b.onclick=()=>go(i);st.append(b)});
+ const w=$("qs");w.textContent="";const h=el("h2","",S[step][0]+". "+S[step][1]);h.style.margin="4px 2px 10px";w.append(h);
+ S[step][2].forEach(q=>{const x=a(q),c=el("div","card"),p=el("p","q");p.append(el("b","",q.n+"."),q.q);c.append(p);
+  if(q.s){const g=el("div","sc");for(let i=0;i<11;i++){const b=el("button",x.s===i?"on":"",i);b.setAttribute("aria-pressed",x.s===i);b.onclick=()=>{x.s=x.s===i?null:i;[...g.children].forEach((k,j)=>{k.className=x.s===j?"on":"";k.setAttribute("aria-pressed",x.s===j)});save()};g.append(b)}
+   const e=el("div","ends");e.append(el("span","","0 = "+q.s[0]),el("span","","10 = "+q.s[1]));c.append(g,e)}
+  if(q.c){const g=el("div","chips");q.c.forEach(o=>{x.c=x.c||[];const b=el("button","chip"+(x.c.includes(o)?" on":""),o);b.setAttribute("aria-pressed",x.c.includes(o));b.onclick=()=>{x.c=x.c.includes(o)?x.c.filter(k=>k!=o):[...x.c,o];b.classList.toggle("on");b.setAttribute("aria-pressed",x.c.includes(o));save()};g.append(b)});c.append(g)}
+  if(q.t){const t=el("textarea");t.value=x.t||"";t.placeholder=q.s||q.c?"Θέλεις να πεις κάτι παραπάνω;":"Γράψε ό,τι σου έρχεται…";t.setAttribute("aria-label",q.q);t.oninput=()=>{x.t=t.value;save()};c.append(t)}
+  const l=el("label","lock"),k=el("input");k.type="checkbox";k.checked=!!x.p;k.onchange=()=>{x.p=k.checked;save()};l.append(k,"🔒 Μόνο για μένα");c.append(l);w.append(c)});
+ $("prev").style.visibility=step?"visible":"hidden";$("next").textContent=step<S.length-1?"Επόμενο →":"Η εικόνα μου →";save()}
+function go(i){step=i;draw();scrollTo(0,0)}
+function tab(v){document.querySelectorAll(".view").forEach(e=>e.classList.toggle("on",e.id=="v-"+v));document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("on",b.dataset.v==v));if(v=="r")pic();if(v=="s"){const l=Q.filter(q=>has(q)&&a(q).p).length;$("cnt").textContent="Απαντημένες: "+Q.filter(has).length+" από "+Q.length+(l?". Κλειδωμένες 🔒: "+l:"")+"."}scrollTo(0,0)}
+function pic(){const w=$("bars");w.textContent="";const m=(...k)=>{const v=k.map(i=>(A[Q.find(q=>q.k==i).n]||{}).s).filter(z=>z!=null);return v.length==k.length?v.reduce((x,y)=>x+y,0)/v.length:null};
+ const wear=m("w1","w2","w3");[["Φθορά από τη δουλειά",wear],["Πόσο με συνεφέρει η ξεκούραση",m("rec")],["Ελπίδα ότι κάτι θα αλλάξει εκεί",m("hope")],["Τι με κρατάει: μισθός, σιγουριά, ευκολίες, χρόνια, άνθρωποι",m("h1","h2","h3","h4","h5")],["Φόβος για το άγνωστο",m("unk")],["Φόβος να στηριχτώ οικονομικά",m("dep")],["Στήριξη από τον σύντροφό μου",m("sup")],["Σε έναν χρόνο ακόμα εκεί: πόσο καλά νιώθω",m("y1")],["Σε έναν χρόνο έχω φύγει: πόσο καλά νιώθω",m("y2")]].forEach(([l,v])=>{const b=el("div","bar"),d=el("div"),u=el("u"),i=el("i");d.append(el("span","",l),el("span","",v==null?"–":v.toFixed(1).replace(".0","").replace(".",",")));i.style.width=(v||0)*10+"%";u.append(i);b.append(d,u);w.append(b)});
+ if(wear!=null&&wear>=8)w.append(el("p","","Η φθορά που έγραψες είναι μεγάλη. Αξίζει να το πεις και στον γιατρό σου, όποια απόφαση κι αν πάρεις."))}
+function text(){let o="ΣΤΑΥΡΟΔΡΟΜΙ: οι απαντήσεις μου για τη δουλειά\n";S.forEach(s=>{o+="\n"+s[0]+". "+s[1].toLocaleUpperCase("el")+"\n";s[2].forEach(q=>{const x=a(q);let r=[];if(x.p)r=["(το κρατάω για μένα)"];else{if(x.s!=null)r.push(x.s+"/10 (10 = "+q.s[1]+")");if((x.c||[]).length)r.push(x.c.join(", "));if((x.t||"").trim())r.push(x.t.trim())}o+=q.n+". "+q.q+"\n   → "+(r.join(" | ")||"–")+"\n"})});return o}
+async function copy(){try{await navigator.clipboard.writeText(text());msg("Αντιγράφηκε ✔")}catch(e){const t=el("textarea");t.value=text();document.body.append(t);t.select();const ok=document.execCommand("copy");t.remove();msg(ok?"Αντιγράφηκε ✔":"Δεν έγινε αντιγραφή. Δοκίμασε το PDF.")}}
+function paper(blank){const w=$("paper");w.textContent="";const h=el("div","ph");h.append(el("h1","","Σταυροδρόμι"),el("p","","Μένω, αλλάζω ή φεύγω; 43 ερωτήσεις για τη δουλειά μου"));w.append(h);
+ if(blank)w.append(el("p","","Απάντησε μόνη σου, ξεκούραστη και όχι μετά από βάρδια. Στις κλίμακες κύκλωσε έναν αριθμό. Ό,τι δεν θέλεις να μοιραστείς, άφησέ το κενό."));
+ S.forEach(s=>{w.append(el("h2","ps",s[0]+". "+s[1]));s[2].forEach(q=>{const x=blank?{}:a(q),d=el("div","pq");d.append(el("p","",q.n+". "+q.q));
+  if(!blank&&x.p){d.append(el("div","pa","Το κρατάω για μένα."));w.append(d);return}
+  if(q.s){const g=el("div","pc");for(let i=0;i<11;i++)g.append(el("span",x.s===i?"on":"",i));const e=el("small","","0 = "+q.s[0]+", 10 = "+q.s[1]+(blank?"":". Απάντηση: "+(x.s==null?"–":x.s+"/10")));e.style.cssText="align-self:center;margin-left:8px;color:#5c6780";g.append(e);d.append(g)}
+  if(q.c){const g=el("div","po");q.c.forEach(o=>g.append(el("span","",((x.c||[]).includes(o)?"☑ ":"☐ ")+o)));d.append(g)}
+  if(q.t){if(blank)for(let i=0;i<(q.s||q.c?2:3);i++)d.append(el("div","ln"));else if((x.t||"").trim())d.append(el("div","pa",x.t.trim()));else if(!q.s&&!q.c)d.append(el("div","pa","–"))}
+  w.append(d)})})}
+$("prev").onclick=()=>go(step-1);$("next").onclick=()=>step<S.length-1?go(step+1):tab("r");
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>tab(b.dataset.v));
+$("copy").onclick=copy;$("share").onclick=async()=>{if(!navigator.share)return copy();try{await navigator.share({text:text()})}catch(e){if(e.name!="AbortError")copy()}};
+$("pdf").onclick=()=>{paper(false);print()};$("blank").onclick=()=>{paper(true);print()};
+let wt;$("wipe").onclick=()=>{const b=$("wipe");if(b.dataset.y){A={};delete b.dataset.y;b.textContent="🧹 Καθαρισμός";clearTimeout(wt);draw();tab("s");msg("Σβήστηκαν όλα")}else{b.dataset.y=1;b.textContent="Πάτα ξανά για να σβηστούν όλα";wt=setTimeout(()=>{delete b.dataset.y;b.textContent="🧹 Καθαρισμός"},4000)}};
+draw();
+if("serviceWorker" in navigator&&location.protocol.startsWith("http"))navigator.serviceWorker.register("sw.js").catch(()=>{});
+</script>
+</body>
+</html>
