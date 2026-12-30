@@ -92,7 +92,7 @@ body.dragon #phB,body.dragon #phA{outline:3px dashed var(--acc);outline-offset:4
 
 <!-- VESSEL -->
 <section id="v-ves" class="hide">
-  <div class="row" style="margin-top:4px"><button class="btn p" id="wrStart" style="flex:1">🚶 Walk-round</button><button class="btn" id="xPdf">📄 Job Order List</button><button class="btn" id="xPz" title="PDF Tools: compress, merge, photos→PDF">🗜 PDF</button></div>
+  <div class="row" style="margin-top:4px"><button class="btn p" id="wrStart" style="flex:1">🚶 Walk-round</button><button class="btn" id="xPdf">📄 Job Order List</button><button class="btn" id="xDoc" title="Word (.docx) — editable">📝 Word</button><button class="btn" id="xPz" title="PDF Tools: compress, merge, photos→PDF">🗜 PDF</button></div>
   <div class="row" style="margin:6px 0 0;align-items:center;gap:8px"><span class="note" style="white-space:nowrap;font-weight:800">Report title:</span><input id="rpT" style="flex:1;font-weight:700" placeholder="JOB ORDER LIST"></div>
   <div class="row" style="margin:4px 0 0;gap:6px;flex-wrap:wrap" id="rpTq"><button class="btn sm" data-rt="JOB ORDER LIST">Job Orders</button><button class="btn sm" data-rt="SAFETY REPORT">Safety</button><button class="btn sm" data-rt="LSA / FFE REPORT">LSA-FFE</button><button class="btn sm" data-rt="ENGINE REPORT">Engine</button><button class="btn sm" data-rt="DECK REPORT">Deck</button><button class="btn sm" data-rt="NAVIGATION EQUIPMENT REPORT">Navigation</button><button class="btn sm" data-rt="INSPECTION REPORT">Inspection</button><button class="btn sm" data-rt="DRY DOCK REPORT">Dry dock</button></div>
   <div class="row" style="margin:6px 0 0;align-items:center;gap:8px"><span class="note" style="white-space:nowrap">Photo labels in report:</span><select id="phLab" style="flex:1"><option value="num">Number only (1/12)</option><option value="ba">BEFORE / AFTER + number</option><option value="none">No labels</option></select></div>
@@ -550,6 +550,51 @@ const rpPv=()=>{const f=RPF();$("#rpPv").style.fontFamily=f==="sys"?"":f;$("#rpP
 $("#rpF").value=RPF();$("#rpB").checked=RPB();rpPv();
 $("#rpF").onchange=e=>{try{localStorage.setItem("jo_rpf",e.target.value);}catch(x){}rpPv();toast("✔ Saved");};
 $("#rpB").onchange=e=>{try{localStorage.setItem("jo_rpb",e.target.checked?"1":"0");}catch(x){}rpPv();toast("✔ Saved");};
+
+/* ---------- 📝 Word (.docx) export — same content as the PDF, editable ---------- */
+$("#xDoc").onclick=async e=>{const b=e.currentTarget,tx=b.textContent;b.disabled=true;b.textContent="⏳ Word…";
+  try{const v=V(),all=vItems().sort(srt),op=all.filter(i=>i.st!=="Done"),dn=all.filter(i=>i.st==="Done"),te=new TextEncoder();
+    const X=t=>String(t??"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g,"");
+    const fam=RPF()==="sys"?"Calibri":RPF().split(",")[0].replace(/['"]/g,"").trim(),BO=RPB();
+    const rp=(o={})=>`<w:rPr><w:rFonts w:ascii="${X(fam)}" w:hAnsi="${X(fam)}" w:cs="${X(fam)}"/>${(o.b||BO)?"<w:b/>":""}${o.i?"<w:i/>":""}${o.c?`<w:color w:val="${o.c}"/>`:""}<w:sz w:val="${o.sz||20}"/></w:rPr>`;
+    const run=(t,o)=>String(t??"").split("\n").map((l,k)=>`${k?"<w:r><w:br/></w:r>":""}<w:r>${rp(o)}<w:t xml:space="preserve">${X(l)}</w:t></w:r>`).join("");
+    const para=(t,o={},pp="")=>`<w:p><w:pPr>${pp}<w:spacing w:after="${o.after??80}"/></w:pPr>${run(t,o)}</w:p>`;
+    const shd=f=>`<w:shd w:val="clear" w:color="auto" w:fill="${f}"/>`;
+    const cell=(inner,w,f)=>`<w:tc><w:tcPr><w:tcW w:w="${w}" w:type="dxa"/>${f?shd(f):""}</w:tcPr>${inner||"<w:p/>"}</w:tc>`;
+    const brd=`<w:tblBorders>${["top","left","bottom","right","insideH","insideV"].map(x=>`<w:${x} w:val="single" w:sz="4" w:color="C9D6D2"/>`).join("")}</w:tblBorders>`;
+    const imgs=[];let body="";
+    // title band
+    body+=`<w:tbl><w:tblPr><w:tblW w:w="10466" w:type="dxa"/></w:tblPr><w:tr>${cell(para(`${RTT()} — ${v.name}${lTitle()}`,{b:1,sz:34,c:"FFFFFF",after:40})+para(`${fd(today())}  ·  Open ${op.length}  ·  Overdue ${op.filter(i=>stat(i)==="ov").length}  ·  Done ${dn.length}`,{sz:20,c:"FFFFFF",after:40}),10466,"123B3A")}</w:tr></w:tbl>`+para("",{after:120});
+    // summary tables
+    const cw=[450,4200,1700,1000,900,1000,1216],hd=["#","Job","Area","Resp.","Given","Due","Status"];
+    const table=(rows,label)=>{if(!rows.length)return;body+=para(label,{b:1,sz:24,c:"123B3A",after:60});
+      body+=`<w:tbl><w:tblPr><w:tblW w:w="10466" w:type="dxa"/>${brd}</w:tblPr><w:tr>${hd.map((h,k)=>cell(para(h,{b:1,sz:18,c:"123B3A",after:0}),cw[k],"E3EEEC")).join("")}</w:tr>`+
+      rows.map(i=>{const ov=stat(i)==="ov";return `<w:tr>${[i.no,i.title||i.en||"",(AN[i.area]||"").replace(/^\S+\s/,""),i.resp,fd(i.given),fd(i.due)+(ov?" ⚠":""),i.st].map((t,k)=>cell(para(t,{sz:18,after:0,c:ov&&k===5?"C0392B":null}),cw[k])).join("")}</w:tr>`;}).join("")+`</w:tbl>`+para("",{after:120});};
+    PHASES.forEach(ph=>table(op.filter(i=>i.phase===ph),ph));const oth=op.filter(i=>!PHASES.includes(i.phase));table(oth,"Other");table(dn,"Done");
+    // details + photos
+    const dTxt=i=>{const en=(i.en||"").trim(),de=(i.desc||"").trim();return en&&de&&en!==de?en+"\n"+de:(en||de);};
+    const pm=PHL(),EMUW=3000000;
+    const pic=async k=>{const d=await IDB.get(k).catch(()=>null);if(!d)return "";const im=await loadImg(d),sc=Math.min(1,1100/Math.max(im.width,im.height)),cv=document.createElement("canvas");cv.width=Math.round(im.width*sc);cv.height=Math.round(im.height*sc);cv.getContext("2d").drawImage(im,0,0,cv.width,cv.height);
+      const du=cv.toDataURL("image/jpeg",.6),bb=atob(du.split(",")[1]),u=new Uint8Array(bb.length);for(let j=0;j<bb.length;j++)u[j]=bb.charCodeAt(j);const n=imgs.length+1;imgs.push(u);
+      let w=EMUW,h=Math.round(EMUW*cv.height/cv.width);if(h>3400000){w=Math.round(w*3400000/h);h=3400000;}
+      return `<w:p><w:pPr><w:spacing w:after="40"/></w:pPr><w:r><w:drawing><wp:inline distT="0" distB="0" distL="0" distR="0"><wp:extent cx="${w}" cy="${h}"/><wp:docPr id="${n}" name="Photo ${n}"/><a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:nvPicPr><pic:cNvPr id="${n}" name="img${n}.jpeg"/><pic:cNvPicPr/></pic:nvPicPr><pic:blipFill><a:blip r:embed="rIdImg${n}"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${w}" cy="${h}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r></w:p>`;};
+    for(const i of [...op,...dn].filter(i=>i.photos.length||i.after.length||dTxt(i))){
+      body+=`<w:p><w:pPr><w:pBdr><w:top w:val="single" w:sz="6" w:space="6" w:color="C9D6D2"/></w:pBdr><w:keepNext/><w:spacing w:before="120" w:after="40"/></w:pPr>${run(`#${i.no}  ${i.title||i.en||""}`,{b:1,sz:28,c:"123B3A"})}</w:p>`;
+      body+=para(`${(AN[i.area]||"").replace(/^\S+\s/,"")} · ${i.phase} · ${i.resp} · ${i.prio} · Given ${fd(i.given)} · Due ${fd(i.due)} · ${i.st}${i.closed?" "+fd(i.closed):""} · Photos: ${i.photos.length}${i.after.length?" + after "+i.after.length:""}`,{sz:17,c:"555555",after:60});
+      if(dTxt(i))body+=para(dTxt(i),{sz:20,after:100});
+      const ph=[...i.photos.map((k,n)=>["BEFORE",n+1,i.photos.length,k]),...i.after.map((k,n)=>["AFTER",n+1,i.after.length,k])];
+      if(ph.length){let rows="";for(let r=0;r<ph.length;r+=2){let tr="";for(let q=0;q<2;q++){const it=ph[r+q];if(!it){tr+=cell("<w:p/>",5233);continue;}const [lab,n,tot,k]=it,cap=((i.cap||{})[k]||"").trim();
+          const tag=pm==="none"?"":(pm==="ba"?`${lab} ${n}/${tot}`:(lab==="AFTER"?`AFTER ${n}/${tot}`:`${n}/${tot}`));
+          tr+=cell((await pic(k))+para([tag,cap].filter(Boolean).join(" — "),{sz:17,c:lab==="AFTER"?"1D7A46":"14231F",after:0}),5233);}
+          rows+=`<w:tr><w:trPr><w:cantSplit/></w:trPr>${tr}</w:tr>`;}
+        body+=`<w:tbl><w:tblPr><w:tblW w:w="10466" w:type="dxa"/></w:tblPr>${rows}</w:tbl>`+para("",{after:80});}}
+    const doc=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><w:body>${body}<w:sectPr><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="720" w:right="720" w:bottom="720" w:left="720" w:header="360" w:footer="360" w:gutter="0"/></w:sectPr></w:body></w:document>`;
+    const rels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${imgs.map((_,k)=>`<Relationship Id="rIdImg${k+1}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/img${k+1}.jpeg"/>`).join("")}</Relationships>`;
+    const files=[{name:"[Content_Types].xml",data:te.encode(`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Default Extension="jpeg" ContentType="image/jpeg"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>`)},
+      {name:"_rels/.rels",data:te.encode(`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>`)},
+      {name:"word/document.xml",data:te.encode(doc)},{name:"word/_rels/document.xml.rels",data:te.encode(rels)},...imgs.map((u,k)=>({name:`word/media/img${k+1}.jpeg`,data:u}))];
+    const z=makeZip(files);await shareFile(new Blob([z],{type:"application/vnd.openxmlformats-officedocument.wordprocessingml.document"}),`${v.name}${lTitle()}_${rtFile()}_${today()}.docx`.replace(/\s+/g,"_"));}
+  catch(x){toast("Word error: "+(x.message||x));}finally{b.disabled=false;b.textContent=tx;}};
 
 /* report title per vessel + list (Safety, Engine, …) */
 function rtKey(){return `jo_title_${cv}_${cl||""}`;}
