@@ -309,6 +309,21 @@ const VEH2=[
 "pk": "gc_wl"
 },
 {
+"id": "e125",
+"name": "Jeep Cherokee KJ 2.4 (man. 6 NSG370) (2005-2007)",
+"tq": 215,
+"rpm": "4000",
+"g1": 4.459,
+"lo": 2.72,
+"fd": 4.1,
+"tyre": "235/70R16",
+"kg": 2359,
+"curb": 1747,
+"src": "carsales.com.au (215 Nm, 1747/2359 kg, 6-speed); Stellantis media 2006 (NSG370 1st 4.46, low 2.72); jeepkj.com (2.4 axle 4.10)",
+"note": "Manual 6-speed NSG370. 4.10 is the listed axle for the 2.4; not confirmed separately for the 6-speed – check the axle tag.",
+"pk": "cherokee_kj"
+},
+{
 "id": "e123",
 "name": "Jeep Cherokee KJ 3.7 V6 (man. 5 NV3550) (2002-2004)",
 "tq": 319,
