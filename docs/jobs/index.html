@@ -93,6 +93,8 @@ body.dragon #phB,body.dragon #phA{outline:3px dashed var(--acc);outline-offset:4
 <!-- VESSEL -->
 <section id="v-ves" class="hide">
   <div class="row" style="margin-top:4px"><button class="btn p" id="wrStart" style="flex:1">🚶 Walk-round</button><button class="btn" id="xPdf">📄 Job Order List</button><button class="btn" id="xPz" title="PDF Tools: compress, merge, photos→PDF">🗜 PDF</button></div>
+  <div class="row" style="margin:6px 0 0;align-items:center;gap:8px"><span class="note" style="white-space:nowrap;font-weight:800">Report title:</span><input id="rpT" style="flex:1;font-weight:700" placeholder="JOB ORDER LIST"></div>
+  <div class="row" style="margin:4px 0 0;gap:6px;flex-wrap:wrap" id="rpTq"><button class="btn sm" data-rt="JOB ORDER LIST">Job Orders</button><button class="btn sm" data-rt="SAFETY REPORT">Safety</button><button class="btn sm" data-rt="LSA / FFE REPORT">LSA-FFE</button><button class="btn sm" data-rt="ENGINE REPORT">Engine</button><button class="btn sm" data-rt="DECK REPORT">Deck</button><button class="btn sm" data-rt="NAVIGATION EQUIPMENT REPORT">Navigation</button><button class="btn sm" data-rt="INSPECTION REPORT">Inspection</button><button class="btn sm" data-rt="DRY DOCK REPORT">Dry dock</button></div>
   <div class="row" style="margin:6px 0 0;align-items:center;gap:8px"><span class="note" style="white-space:nowrap">Photo labels in report:</span><select id="phLab" style="flex:1"><option value="num">Number only (1/12)</option><option value="ba">BEFORE / AFTER + number</option><option value="none">No labels</option></select></div>
   <div class="row" style="margin:6px 0 0;align-items:center;gap:8px"><span class="note" style="white-space:nowrap">Photo comments in report:</span><select id="phCap" style="flex:1"><option value="below">Below the photo</option><option value="on">On the photo</option></select></div>
   <div class="row" style="margin:6px 0 0;align-items:center;gap:8px"><span class="note" style="white-space:nowrap">Report font:</span><select id="rpF" style="flex:1"><option value="sys">Standard</option><option value="Arial, Helvetica, sans-serif">Arial</option><option value="Verdana, Geneva, sans-serif">Verdana</option><option value="'Trebuchet MS', sans-serif">Trebuchet</option><option value="Georgia, serif">Georgia</option><option value="'Times New Roman', Times, serif">Times New Roman</option><option value="'Courier New', Courier, monospace">Courier</option></select><label style="display:flex;align-items:center;gap:4px;white-space:nowrap;font-weight:800"><input type="checkbox" id="rpB" style="width:22px;height:22px">Bold</label></div>
@@ -259,7 +261,7 @@ $("#vAdd").onclick=()=>{if($("#vNew")){$("#vNew input").focus();return;}const d=
 
 /* ---------- vessel ---------- */
 const FL=[["open","Open"],["pend","🎙 To write up"],["ov","⚠ Overdue"],["soon","In 7 days"],...PHASES.map(p=>["ph:"+p,p]),["hi","High/Critical"],["done","✓ Done"],["all","All"]];
-function rVes(){const v=V();$("#ttl").textContent=v.name+lTitle();const it=vItems(),op=it.filter(i=>i.st!=="Done");
+function rVes(){const v=V();$("#ttl").textContent=v.name+lTitle();rtUi();const it=vItems(),op=it.filter(i=>i.st!=="Done");
   if(cl!=="all"&&!lists(cv).some(l=>l.id===cl))cl="all";
   $("#lsts").innerHTML=`<button data-l="all" class="${cl==="all"?"on":""}">📂 All ${items(cv).length}</button>`+lists(cv).map(l=>`<button data-l="${l.id}" class="${cl===l.id?"on":""}">${esc(l.name)} ${items(cv).filter(i=>(i.lid||"")===l.id).length}</button>`).join("")+`<button data-l="__new">+ New list</button>`;
   $$("#lsts button").forEach(b=>b.onclick=()=>{if(b.dataset.l==="__new"){const n=prompt("New list / task name (e.g. Pre-inspection Vancouver)");if(!n||!n.trim())return;const l={id:uid(),vid:cv,name:n.trim()};S.l.push(l);save();cl=l.id;}else cl=b.dataset.l;flt="open";rVes();});
@@ -457,11 +459,11 @@ $("#impGo").onclick=async()=>{const m=$("#impT").value.match(/#imp=([A-Za-z0-9_-
 $("#bkExp").onclick=()=>shareFile(new Blob([JSON.stringify({app:"jobs-backup",date:today(),data:S})],{type:"application/json"}),`Job_Orders_backup_${today()}.json`);
 
 /* ---------- exports ---------- */
-$("#xTxt").onclick=()=>{const v=V(),op=vItems().filter(i=>i.st!=="Done").sort(srt);let t=`JOB ORDER LIST — ${v.name}${lTitle()} — ${fd(today())}\nOpen: ${op.length}\n`;
+$("#xTxt").onclick=()=>{const v=V(),op=vItems().filter(i=>i.st!=="Done").sort(srt);let t=`${RTT()} — ${v.name}${lTitle()} — ${fd(today())}\nOpen: ${op.length}\n`;
   PHASES.forEach(p=>{const a=op.filter(i=>i.phase===p);if(!a.length)return;t+=`\n${p.toUpperCase()}\n`;a.forEach(i=>t+=`#${i.no} ${i.title}${i.prio!=="Normal"?" ["+i.prio+"]":""}\n   ${AN[i.area]} · ${i.resp} · due ${fd(i.due)}${stat(i)==="ov"?" ⚠ OVERDUE":""}${i.en?"\n   "+i.en:""}${[...i.photos,...i.after].map((k,j)=>i.cap&&i.cap[k]?`\n   📷 ${j<i.photos.length?j+1:"after "+(j-i.photos.length+1)}: ${i.cap[k]}`:"").join("")}\n`);});shareText(t,"Job Orders "+v.name);};
 $("#xCsv").onclick=()=>{const v=V(),rows=[["No","Title","Description (EN)","Description","Area","Phase","Priority","Responsible","Source","Ref","Given","Due","Status","Closed","Spares/PO","Photos before","Photos after","Voice notes"]];
   vItems().sort((a,b)=>a.no-b.no).forEach(i=>rows.push([i.no,i.title,i.en,i.desc,AN[i.area],i.phase,i.prio,i.resp,i.src,i.ref,i.given,i.due,i.st,i.closed,i.spares,i.photos.length,i.after.length,(i.voice||[]).length]));
-  const csv="\ufeff"+rows.map(r=>r.map(x=>{x=String(x??"");return/[",\n]/.test(x)?'"'+x.replace(/"/g,'""')+'"':x;}).join(",")).join("\r\n");shareFile(new Blob([csv],{type:"text/csv"}),`${v.name}${lTitle()}_Job_Orders.csv`);};
+  const csv="\ufeff"+rows.map(r=>r.map(x=>{x=String(x??"");return/[",\n]/.test(x)?'"'+x.replace(/"/g,'""')+'"':x;}).join(",")).join("\r\n");shareFile(new Blob([csv],{type:"text/csv"}),`${v.name}${lTitle()}_${rtFile()}.csv`);};
 function makePdf(pages){const enc=new TextEncoder(),ch=[],off=[];let len=0;const w=x=>{const b=typeof x==="string"?enc.encode(x):x;ch.push(b);len+=b.length;};
   const obj=(i,f)=>{off[i]=len;w(`${i} 0 obj\n`);f();w("\nendobj\n");};const N=pages.length;w("%PDF-1.4\n");obj(1,()=>w("<< /Type /Catalog /Pages 2 0 R >>"));
   obj(2,()=>w(`<< /Type /Pages /Count ${N} /Kids [${pages.map((p,i)=>`${3+i*3} 0 R`).join(" ")}] >>`));
@@ -472,7 +474,7 @@ function makePdf(pages){const enc=new TextEncoder(),ch=[],off=[];let len=0;const
 $("#xPdf").onclick=async e=>{const b=e.currentTarget,tx=b.textContent;b.disabled=true;b.textContent="⏳ PDF…";
   try{const v=V(),all=vItems().sort(srt),op=all.filter(i=>i.st!=="Done"),dn=all.filter(i=>i.st==="Done"),W=1240,H=1754,M=60,Fn=RPF()==="sys"?"system-ui,-apple-system,sans-serif":RPF(),BOLD=RPB(),pages=[];let c,g,y,pn=0;
     const np=()=>{c=document.createElement("canvas");c.width=W;c.height=H;g=c.getContext("2d");if(BOLD){const pr=Object.getPrototypeOf(g),d=Object.getOwnPropertyDescriptor(pr,"font");Object.defineProperty(g,"font",{get(){return d.get.call(g);},set(v){d.set.call(g,/^\s*bold\b/.test(v)?v:"bold "+v);}});}g.fillStyle="#fff";g.fillRect(0,0,W,H);pn++;g.fillStyle="#123b3a";g.fillRect(0,0,W,100);
-      g.fillStyle="#fff";g.font=`bold 34px ${Fn}`;g.fillText(fit(`JOB ORDER LIST — ${v.name}${lTitle()}`,W-2*M),M,50);g.font=`20px ${Fn}`;g.fillText(`${fd(today())}  ·  Open ${op.length}  ·  Overdue ${op.filter(i=>stat(i)==="ov").length}  ·  Done ${dn.length}`,M,82);
+      g.fillStyle="#fff";g.font=`bold 34px ${Fn}`;g.fillText(fit(`${RTT()} — ${v.name}${lTitle()}`,W-2*M),M,50);g.font=`20px ${Fn}`;g.fillText(`${fd(today())}  ·  Open ${op.length}  ·  Overdue ${op.filter(i=>stat(i)==="ov").length}  ·  Done ${dn.length}`,M,82);
       g.fillStyle="#888";g.font=`17px ${Fn}`;g.fillText(`Page ${pn}`,M,H-30);y=140;};
     const ep=(q=.8)=>{const d=c.toDataURL("image/jpeg",q),bb=atob(d.split(",")[1]),u=new Uint8Array(bb.length);for(let i=0;i<bb.length;i++)u[i]=bb.charCodeAt(i);pages.push(u);};
     const fit=(t,mw)=>{t=String(t||"");if(g.measureText(t).width<=mw)return t;while(t&&g.measureText(t+"…").width>mw)t=t.slice(0,-1);return t+"…";};
@@ -512,7 +514,7 @@ $("#xPdf").onclick=async e=>{const b=e.currentTarget,tx=b.textContent;b.disabled
           else if(tag){g.fillStyle="#555";g.font=`15px ${Fn}`;g.fillText(tag,x+4,y+CH-18);}}
         y+=CH;}
       y+=10;}
-    if(open)ep(.6);await shareFile(new Blob([makePdf(pages)],{type:"application/pdf"}),`${v.name}${lTitle()}_Job_Order_List_${today()}.pdf`.replace(/\s+/g,"_"));}
+    if(open)ep(.6);await shareFile(new Blob([makePdf(pages)],{type:"application/pdf"}),`${v.name}${lTitle()}_${rtFile()}_${today()}.pdf`.replace(/\s+/g,"_"));}
   catch(x){toast("PDF error");}b.disabled=false;b.textContent=tx;};
 
 /* ---------- voice + Claude EN (shared key with RISQ app) ---------- */
@@ -548,6 +550,15 @@ const rpPv=()=>{const f=RPF();$("#rpPv").style.fontFamily=f==="sys"?"":f;$("#rpP
 $("#rpF").value=RPF();$("#rpB").checked=RPB();rpPv();
 $("#rpF").onchange=e=>{try{localStorage.setItem("jo_rpf",e.target.value);}catch(x){}rpPv();toast("✔ Saved");};
 $("#rpB").onchange=e=>{try{localStorage.setItem("jo_rpb",e.target.checked?"1":"0");}catch(x){}rpPv();toast("✔ Saved");};
+
+/* report title per vessel + list (Safety, Engine, …) */
+function rtKey(){return `jo_title_${cv}_${cl||""}`;}
+function RTT(){try{return (localStorage.getItem(rtKey())||"").trim()||"JOB ORDER LIST";}catch(e){return "JOB ORDER LIST";}}
+const rtSet=t=>{try{t=(t||"").trim();if(t)localStorage.setItem(rtKey(),t.toUpperCase());else localStorage.removeItem(rtKey());}catch(e){}};
+const rtFile=()=>RTT().replace(/[^\w]+/g,"_").replace(/^_|_$/g,"");
+function rtUi(){const el=$("#rpT");if(!el)return;const t=RTT();el.value=t==="JOB ORDER LIST"?"":t;}
+$("#rpT").onchange=e=>{rtSet(e.target.value);rtUi();toast("✔ Title: "+RTT());};
+$$("[data-rt]").forEach(b=>b.onclick=()=>{rtSet(b.dataset.rt);rtUi();toast("✔ Title: "+RTT());});
 const PHC=()=>{try{return localStorage.getItem("jo_phcap")||"below";}catch(e){return "below";}};$("#phCap").value=PHC();$("#phCap").onchange=e=>{try{localStorage.setItem("jo_phcap",e.target.value);}catch(x){}toast("✔ Saved");};
 $("#phLab").value=PHL();$("#phLab").onchange=e=>{try{localStorage.setItem("jo_phlab",e.target.value);}catch(x){}toast("✔ Saved");};
 
