@@ -88,6 +88,12 @@ const check = (n, ok, x) => { console.log((ok ? 'OK   ' : 'FAIL ') + n + (x !== 
   await ev(async () => { const r = { id: 'rT', n: 'Εγγραφή 27/12 · 5,4 km', pts: [[39.77, 21.18, 1100], [39.78, 21.19, 1120]], wps: [], km: 1.4, up: 20, dn: 0, t: Date.now() }; await DB.put('routes', r); return rGpx('rT'); }); await wait(5000);
   const ls2 = sh(`ls ${dl}`).trim().split('\n'); check('GPX αποθηκευμένης διαδρομής', ls2.length === 2 && ls2.every(x => x.trim().endsWith('.gpx')), ls2.join(' , '));
   execSync('adb shell input keyevent KEYCODE_BACK'); await wait(2000);
+  // πυξίδα όπως στα νέα WebView (151+): υπάρχει requestPermission και δίνει «granted». Πρέπει να δείχνει Βορρά από το απόλυτο σήμα και να γυρίζει.
+  await ev(() => { DeviceOrientationEvent.requestPermission = () => Promise.resolve('granted'); go('home'); }); await wait(700); await ev(() => go('t/compass')); await wait(1500);
+  const mag = (x, y) => { execSync('adb emu sensor set acceleration 0:0:9.81'); execSync(`adb emu sensor set magnetic-field ${x}:${y}:-40`); };
+  mag(0, 25); await ev(() => document.querySelector('#cbtns button').click()); await wait(6000);
+  const h1 = await ev(() => hdg); await shot('72_compass_on'); mag(-25, 0); await wait(6000); const h2 = await ev(() => hdg), tx = await ev(() => document.querySelector('#hd').textContent);
+  check('πυξίδα: δίνει ένδειξη', h1 != null && /^\d{3}°/.test(tx), h1 + ' → ' + h2 + ' · ' + tx); check('πυξίδα: γυρίζει 90°', h1 != null && Math.abs(Math.abs(((h2 - h1 + 540) % 360) - 180) - 90) < 15, h2 - h1);
   // όχημα: μεταξόνιο σε m στη φόρμα, mm στην αποθήκευση
   await ev(() => go('veh/v1')); await wait(700); const wb = await ev(() => document.querySelector('#vf_wb').value); await ev(() => vehSave('v1')); check('μεταξόνιο', wb === '2.79' && await ev(() => veh().wb) === 2790, wb);
 
