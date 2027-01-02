@@ -17,9 +17,17 @@ const w=M.wedge({s:.08,lt:28,b:14,t:1.5,lbp:190});eq("wedge",w.v,.0064*190*14/3,
 const e=M.wedge({s:.190*28/190+1e-9,lt:28,b:14,t:.190,lbp:190}),e2=M.wedge({s:.190*28/190-1e-9,lt:28,b:14,t:.190,lbp:190});eq("wedge continuous",e.v,e2.v,.001);
 // steel coil dunnage, inch examples in mm: 30x8x2 in, 6500 psi, point 2.10 t; 75 mm 4.72 t; distributed 9.44 t
 {const o={w:20,D:1000,B:1600,t:1,k:1,L:762,n:4,b:203.2,d:50.8,F:44.816,s:1,E:8618};const p=M.coil(o);eq("coil 50 soft, point equiv",p.P/p.q,2.10,.01);eq("coil 75 soft",M.coil({...o,d:76.2}).P/p.q,4.72,.01);const u=M.coil({...o,D:2700,d:76.2,w:9.434*4});eq("coil uniform",u.P,9.44,.01);eq("coil uniform deflection",u.def,8.25,.05);eq("min thickness gives 100%",M.coil({...o,d:p.dmin}).u,1,1e-9)}
-// coil stowage by hand: 23/1.6=14 wide, 2 tiers 14+13=27; (26+.15)/1.65=15 rows -> 405
-{const o={L:26,B:23,H:12,g:.15,T:2,p:99,mx:0},a=["A","",20,1600,1500],f=(x,l=[a])=>M.stow({...o,...x},l);eq("stow fill",f({})[0].put,405,0);eq("stow one tier by load: 27*20/34.5=15.7",f({p:15})[0].put,210,0);eq("stow tonnage cap",f({mx:1010})[0].put,50,0);eq("stow too high",f({H:1.5})[0].put,0,0);eq("stow height 2 tiers needs 2.986 m",f({H:2.9})[0].k,1,0);eq("stow height ok",f({H:3})[0].k,2,0);
-const r=f({},[["A",120,20,1600,1500],["B","",12,1300,1250]]);eq("lot A 5 rows",r[0].used,5,0);eq("lot B: 17+16 x 12 rows in 17.75 m",r[1].put,396,0);eq("lot over space",f({},[["A",500,20,1600,1500]])[0].put,405,0)}
+// coil stowage by hand: 23/1.6=14 wide, 2 tiers 27; 26-0.3 m -> 15 rows -> 405
+{const o={L:26,B:23,H:12,g:.15,T:2,p:99,mx:0,s:750,b:200,d:75,l:4,F:45},a=["A","",20,1600,1500],f=(x,l=[a])=>M.stow({...o,...x},l);
+eq("stow fill",f({})[0].put,405,0);eq("stow tonnage cap",f({mx:1010})[0].put,50,0);eq("stow too high",f({H:1.5})[0].put,0,0);eq("stow 2 tiers need 2.986 m",f({H:2.9})[0].k,1,0);eq("stow height ok",f({H:3})[0].k,2,0);
+const r=f({},[["A",120,20,1600,1500],["B","",12,1300,1250]]);eq("lot A 5 rows",r[0].used,5,0);eq("lot B 33 x 12 rows",r[1].put,396,0);
+const g=f({p:24})[0].g;eq("shadow 40/(1.6*1.65)",g[0].v,15.15,.01);eq("shadow limit",g[0].lim,20.4,1e-9);eq("3p limit",g[1].lim,72,0);
+// published P&I examples at 18 t/m2: limit 54 t, 25 t two high, 15 t three high (3p rule)
+const k=(w,t)=>f({p:18,T:3},[["x","",w,1800,2000]])[0];eq("3p limit 54",k(25).g[1].lim,54,0);eq("25 t not 3 high at 18",k(25).k<3?1:0,1,0);eq("15 t 3 high at 18",k(15).k,3,0);
+// unknown tanktop: 10 t 3 high, 15 t 2 high, above 15 t single
+for(const[w,t]of[[10,3],[10.5,2],[15,2],[16,1],[30,1],[31,0]])eq("30 t rule "+w+" t",f({p:0,T:3},[["x","",w,1400,1500]])[0].k,t,0);
+eq("manual governs",f({p:5},[["A","",20,1600,1500,21,3]])[0].k,2,0);eq("manual refuses",f({},[["A","",20,1600,1500,19,3]])[0].put,0,0);eq("manual lines",f({},[["A","",20,1600,1500,21,3]])[0].N,3,0);
+const w=f({})[0];eq("20 t x2 on 75 mm wants 6, capped 4",w.need*10+w.N,64,0);eq("min thickness at 4 lines",w.dmin,90.4,.5);eq("plank pieces 15*4*6",w.pcs,360,0);eq("no plank pieces when refused",f({p:3})[0].pcs,0,0)}
 // every calculator runs with its defaults on the demo ship
 const D=M.demo();for(const k in CA){const C=CA[k],v={};for(const f of C.f){if(f==="-")continue;const x=f[3]===""&&f[4]?f[4](D):f[3];v[f[0]]=x===""?NaN:+x}
  const o=C.run(v,D,C.tbl?C.tbl.d(D).map(r=>r.map((x,i)=>i?(x===""?NaN:+x):x)):null);const t=JSON.stringify(o.r.map(x=>x[1]));if(/–/.test(t)||!o.r.length){bad++;console.log("FAIL defaults",k,t)}else console.log("run ",k,o.r.map(x=>x[1]).slice(0,3).join(" | "),o.n.filter(n=>n.k=="bad").length?"[bad notes]":"")}
