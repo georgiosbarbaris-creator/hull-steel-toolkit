@@ -49,7 +49,7 @@ er:[["Κίνηση πάνω σε logs χωρίς spiked boots και lifeline.",
 up:[["2011 TDC Code αντικατέστησε τον παλιό κώδικα timber deck cargoes, με υπολογισμό lashing ανά ταξίδι.","The 2011 TDC Code replaced the old timber deck code and calculates lashings for the voyage."],
 ["Ανίχνευση θερμότητας κατά μήκος των ταινιών είναι σύγχρονη καλή πρακτική στα self-unloaders.","Heat detection along conveyor belts is modern good practice on self-unloaders."]]},
 
-{id:"cargoes",g:5,bk:"19",t:["Συνηθισμένα φορτία: grain, coal, iron ore, steel, forest","Common cargoes: grain, coal, iron ore, steel, forest"],calc:["grain","coal","tml","coil","dist"],chk:["grain","coal","grpA","steel"],
+{id:"cargoes",g:5,bk:"19",t:["Συνηθισμένα φορτία: grain, coal, iron ore, steel, forest","Common cargoes: grain, coal, iron ore, steel, forest"],calc:["grain","coal","tml","stow","coil","dist"],chk:["grain","coal","grpA","steel"],
 s:["Κάθε φορτίο έχει χαρακτήρα. Το σιτάρι τρέχει σαν νερό. Το κάρβουνο ανασαίνει και ζεσταίνεται. Το μετάλλευμα είναι μικρό και ασήκωτο. Το ατσάλι σκουριάζει από τη μία σταγόνα.","Every cargo has a character. Wheat runs like water. Coal breathes and heats. Ore is small and terribly heavy. Steel rusts from a single drop."],
 th:[["Grain: angle of repose μικρή, μετακινείται. Απαιτήσεις: heel από shift ≤ 12°, residual area ≥ 0,075 m·rad, GM ≥ 0,30 m.","Grain: low angle of repose, it shifts. Requirements: heel from shift ≤ 12°, residual area ≥ 0.075 m·rad, GM ≥ 0.30 m."],
 ["Coal: βγάζει methane (εκρηκτικό 5–16%), αυτοθερμαίνεται και βγάζει CO, τρώει οξυγόνο, κάνει οξύ νερό στα bilges.","Coal: gives off methane (explosive 5–16%), self-heats and gives CO, consumes oxygen, makes acidic bilge water."],
