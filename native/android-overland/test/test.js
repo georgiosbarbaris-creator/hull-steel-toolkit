@@ -94,7 +94,7 @@ const check = (n, ok, x) => { console.log((ok ? 'OK   ' : 'FAIL ') + n + (x !== 
   mag(0, 25); await ev(() => document.querySelector('#cbtns button').click()); await wait(6000);
   const dc = await ev(() => [decA, DEC(), document.querySelector('#decs').textContent]); check('πυξίδα: αυτόματη απόκλιση από το GPS', dc[0] > 4 && dc[0] < 6.5 && dc[1] === dc[0], dc.join(' · '));
   const h1 = await ev(() => hdg); await shot('72_compass_on'); mag(-25, 0); await wait(6000); const h2 = await ev(() => hdg), tx = await ev(() => document.querySelector('#hd').textContent);
-  check('πυξίδα: δίνει ένδειξη', h1 != null && /^\d{3}°/.test(tx), h1 + ' → ' + h2 + ' · ' + tx); check('πυξίδα: γυρίζει 90°', h1 != null && Math.abs(Math.abs(((h2 - h1 + 540) % 360) - 180) - 90) < 15, h2 - h1);
+  check('πυξίδα: δίνει ένδειξη', h1 != null && /^\d{3}°/.test(tx), h1 + ' → ' + h2 + ' · ' + tx); check('πυξίδα: η κόκκινη μύτη δείχνει το Β του δίσκου', await ev(() => { const a = document.querySelector('#ndl').getAttribute('transform'); return !!a && a === document.querySelector('#rose').getAttribute('transform'); })); check('πυξίδα: γυρίζει 90°', h1 != null && Math.abs(Math.abs(((h2 - h1 + 540) % 360) - 180) - 90) < 15, h2 - h1);
   // όχημα: μεταξόνιο σε m στη φόρμα, mm στην αποθήκευση
   await ev(() => go('veh/v1')); await wait(700); const wb = await ev(() => document.querySelector('#vf_wb').value); await ev(() => vehSave('v1')); check('μεταξόνιο', wb === '2.79' && await ev(() => veh().wb) === 2790, wb);
 

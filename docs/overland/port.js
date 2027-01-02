@@ -185,7 +185,7 @@ function compass(){T('Πυξίδα & GPS');const wps=LS.g('wps',[]);
  ${(LANG==='en'?[['N',0,'#e5735a'],['E',90,'#fff'],['S',180,'#fff'],['W',270,'#fff']]:[['Β',0,'#e5735a'],['Α',90,'#fff'],['Ν',180,'#fff'],['Δ',270,'#fff']]).map(c=>`<text transform="rotate(${c[1]}) translate(0,-100)" text-anchor="middle" dominant-baseline="middle" font-size="30" font-weight="900" fill="${c[2]}">${c[0]}</text>`).join('')}
  ${[30,60,120,150,210,240,300,330].map(a=>`<text transform="rotate(${a}) translate(0,-112)" text-anchor="middle" dominant-baseline="middle" font-size="13" fill="#a8a29e">${a}</text>`).join('')}</g>
  <g id="tarr" style="display:none"><path d="M0,-135 L14,-108 L-14,-108 Z" fill="#e8b86d"/></g>
- <path d="M0,-80 L12,0 L0,-12 L-12,0 Z" fill="#d9534f"/><path d="M0,80 L12,0 L0,12 L-12,0 Z" fill="#a8a29e"/><circle r="6" fill="#fff"/>
+ <g id="ndl"><path d="M0,-80 L12,0 L0,-12 L-12,0 Z" fill="#d9534f"/><path d="M0,80 L12,0 L0,12 L-12,0 Z" fill="#a8a29e"/><circle r="6" fill="#fff"/></g>
  <line x1="0" y1="-150" x2="0" y2="-128" stroke="#fff" stroke-width="5"/></svg></div>
  <div class="hd" id="hd">—</div><div class="muted" style="text-align:center" id="hdn">Πάτα μία φορά το κουμπί «Ενεργοποίηση πυξίδας», πάνω. Μετά κράτα το κινητό οριζόντια.</div>
  <div class="box" id="nav" style="display:none"></div>
@@ -223,7 +223,7 @@ function onOr(e){let h=null;if(typeof e.webkitCompassHeading==='number')h=e.webk
  const so=(screen.orientation&&screen.orientation.angle)||window.orientation||0;h=(h+so+DEC()+360)%360;hdg=hdg==null?h:hdg+((((h-hdg)%360)+540)%360-180)*.25;hdg=(hdg+360)%360;upd(1)}
 let lastU=0;
 function upd(fast){const r=$('#rose');if(!r)return;const now=Date.now();
- if(hdg!=null){r.setAttribute('transform',`rotate(${-hdg})`);$('#hd').textContent=`${Math.round(hdg).toString().padStart(3,'0')}° ${card(hdg)}`;const n=$('#hdn');if(n)n.textContent='Η κόκκινη μύτη δείχνει πάντα Βορρά. Η λευκή γραμμή πάνω = προς τα πού κοιτάς.'}
+ if(hdg!=null){r.setAttribute('transform',`rotate(${-hdg})`);const nd=$('#ndl');if(nd)nd.setAttribute('transform',`rotate(${-hdg})`);$('#hd').textContent=`${Math.round(hdg).toString().padStart(3,'0')}° ${card(hdg)}`;const n=$('#hdn');if(n)n.textContent='Η κόκκινη μύτη δείχνει πάντα Βορρά. Η λευκή γραμμή πάνω = προς τα πού κοιτάς.'}
  const w=LS.g('wps',[]),t=tgt!=null?w[tgt]:null,ta=$('#tarr'),nv=$('#nav');
  if(t&&pos){const b=brg(pos,t),d=dist(pos,t);ta.style.display='';ta.setAttribute('transform',`rotate(${hdg!=null?b-hdg:b})`);
   if(!fast||now-lastU>500){nv.style.display='';nv.innerHTML=`<div style="text-align:center"><b>➡️ ${esc(t.n)}</b><div class="hd" style="font-size:2em">${fmD(d)}</div>Πορεία <b>${Math.round(b).toString().padStart(3,'0')}° ${card(b)}</b>${hdg!=null?`<br>${turnTxt(b-hdg)}`:''}<div class="muted">Ακολούθα το κίτρινο βέλος. Απόσταση σε ευθεία γραμμή.</div></div>`}}
