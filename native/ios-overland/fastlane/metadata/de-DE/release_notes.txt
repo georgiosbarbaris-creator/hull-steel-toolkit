@@ -1,6 +1,4 @@
-- Schafft es meiner? Deine Route in Grün, Gelb und Rot für dein Fahrzeug: Steigung, Untergrund, Regen oder Schnee, mit Begründung. Stufen, Auswaschungen und Flüsse sieht die Karte nicht
-- Über 1.000 Fahrzeuge: 4x4 und Allrad ab 2000, mit und ohne Untersetzung, zusätzlich zur bisherigen Liste. Schätzwerte sind mit ≈ markiert
-- Dein Hauptfahrzeug wird in alle 5 Pro-Rechner übernommen und lässt sich dort einzeln ändern
-- 52.000 Berghütten und Schutzhütten weltweit, auf dem iPhone gespeichert
-- Neue 4x4-Zeichnung im Neigungsmesser
-- Links zu Facebook, Instagram und YouTube
+- Kompass: Die rote Nadel dreht sich jetzt mit der Skala und zeigt nach Norden
+- Der Kompass zeigt den geografischen Norden, wie die Karte. Die Korrektur kommt aus deiner GPS-Position, ohne Internet, oder du gibst sie selbst ein
+- Neue Fahrzeuge: Jeep Cherokee / Liberty KJ 2.4 mit 5 und 6 Gängen
+- Pro-Rechner: Einige Fahrzeuge übernahmen Drehmoment und Übersetzungen eines anderen Motors. Behoben

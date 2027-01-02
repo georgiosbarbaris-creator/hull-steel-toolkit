@@ -161,6 +161,8 @@ const VEH3=[
 ["Jeep","Gladiator Rubicon (JT)","2020-",[4,2299,0,282,43.4,20.3,26,0,1.636,1.882,3487],"Stellantis spec sheet 2026","R"],
 ["Jeep","Gladiator Mojave (JT)","2020-",[2.72,2287,0,295,44.7,20.9,25.5,0,1.651,0,3487],"Stellantis spec sheet 2026","P"],
 ["Jeep","Cherokee XJ","1984-2001",[2.72,0,2359],"excel","W"],
+["Jeep","Cherokee / Liberty KJ 2.4 (5-speed)","2001-2004",[2.72,1803,2359,0,0,0,0,0,1.52,1.82,2650],"cars-data.com, carsales.com.au, auto-data.net, Stellantis media 2006","W"],
+["Jeep","Cherokee / Liberty KJ 2.4 (6-speed)","2005-2007",[2.72,1747,2359,0,0,0,0,0,1.52,1.82,2650],"cars-data.com, carsales.com.au, auto-data.net, Stellantis media 2006","W"],
 ["Jeep","Cherokee / Liberty KJ 3.7 V6","2002-2007",[2.72,0,2540],"rockcrawler.com (KK spec, same 3.7), jeepkj.com, carexpert.co.nz","W"],
 ["Jeep","Cherokee / Liberty KJ 2.8 CRD","2002-2007",[2.72,0,2517],"carexpert.co.nz, rockcrawler.com, jeepspecs.com","W"],
 ["Jeep","Cherokee / Liberty KK 3.7 V6","2008-2012",[2.72,0,2505],"rockcrawler.com 2008 Liberty spec, auto-data.net","X"],

@@ -24,13 +24,16 @@ const OH=(()=>{
  function yrs(s){const m=s.match(/(19|20)\d\d/g);if(!m)return null;const open=/(19|20)\d\d\s*[-–]\s*(\)|$)/.test(s);return[+m[0],open?2100:m[1]?+m[1]:+m[0]]}
  const code=t=>/^(\d{2,3}|[a-z]{1,2}\d{1,3}|[a-z]{2})$/.test(t)&&!/^(td|di|hp|wd|kw|at|mt|cr)$/.test(t);
  /* ίδιο όνομα αλλά άλλος κινητήρας ή κιβώτιο: καλύτερα τυπικές τιμές με ≈ παρά λάθος στοιχεία */
- const NO=/^(Ford Ranger \(USA|Ford F-150 4x4|Jeep Cherokee Trailhawk \(2027|Jeep Wrangler 4xe|Land Rover Defender OCTA|Land Rover Discovery 1 3\.9|Mitsubishi Pajero (Mini|Evolution)|Suzuki Vitara AllGrip|Toyota 4Runner|Toyota Land Cruiser (76 wagon 2|79 double|80 4\.2 D|80 4\.5|Prado 70|60 \(FJ|70\/71)|Mazda BT-50 \(2nd|Daihatsu Terios 4WD \(1st)/,JB43=/^Suzuki Jimny JB43/;
+ const NO=/^(Ford Ranger \(USA|Ford F-150 4x4|Jeep Cherokee Trailhawk \(2027|Jeep Wrangler 4xe|Land Rover Defender OCTA|Land Rover Discovery 1 3\.9|Mitsubishi Pajero (Mini|Evolution)|Suzuki Vitara AllGrip|Toyota 4Runner|Toyota Hilux 3\.0 D-4D|Toyota Land Cruiser (76 wagon 2|79 double|80 4\.2 D|80 4\.5|Prado 70|60 \(FJ|70\/71)|Mazda BT-50 \(2nd|Daihatsu Terios 4WD \(1st)/,JB43=/^Suzuki Jimny JB43/;
+ const lit=t=>/^\d\.\d$/.test(t);
  const memo={};
  function match(r){const id=idOf(r);if(id in memo)return memo[id];const nm=nameOf(r);if(NO.test(nm))return memo[id]=null;
   if(JB43.test(nm)){const j=SRC.find(c=>/JIMNY 1999/i.test(c.n));if(j)return memo[id]=j}
-  const mk=tok(r[0]),mt=tok(r[1]),y=yrs(r[2]||''),low=!(CL[r[5]]||{}).awd,main=mt.find(t=>/^[a-z]/.test(t)&&t.length>2)||mt[0],codes=mt.filter(code);let best=null,bs=0;
+  const mk=tok(r[0]),mt=tok(r[1]),y=yrs(r[2]||''),low=!(CL[r[5]]||{}).awd,main=mt.find(t=>/^[a-z]/.test(t)&&t.length>2)||mt[0],codes=mt.filter(code),me=mt.filter(lit);let best=null,bs=0;
   SRC.forEach(c=>{if((c.lo>1.05)!==low||!main||!c.k.includes(main)||!mk.some(t=>c.k.includes(t)))return;
    if(y&&c.y&&(Math.min(y[1],c.y[1])-Math.max(y[0],c.y[0])<0))return;
+   /* άλλος κυβισμός = άλλος κινητήρας: δεν δανειζόμαστε ροπή και σχέσεις */
+   const ce=c.k.filter(lit);if(me.length&&ce.length&&!me.some(t=>ce.includes(t)))return;
    const cc=c.k.filter(code);if(codes.length&&!codes.some(t=>c.k.includes(t))&&(cc.length||!(y&&c.y)))return;
    let s=0;mt.forEach(t=>{if(c.k.includes(t))s+=code(t)||/\d/.test(t)?3:2});if(y&&c.y)s+=Math.min(y[1],c.y[1],2027)-Math.max(y[0],c.y[0])>=1?1:0;
    if(s>bs){bs=s;best=c}});

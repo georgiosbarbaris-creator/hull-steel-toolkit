@@ -1,6 +1,4 @@
-- Il mio ce la fa? Il percorso in verde, giallo e rosso per il tuo veicolo: pendenze, fondo, pioggia o neve, con il motivo. La mappa non vede gradini, solchi o fiumi
-- Oltre 1.000 veicoli: 4x4 e trazione integrale dal 2000, con o senza ridotte, in aggiunta all'elenco esistente. Le stime sono segnate con ≈
-- Il tuo veicolo principale viene inserito in tutti i 5 calcolatori Pro e si può cambiare in ognuno
-- 52.000 rifugi e ripari in tutto il mondo, salvati sull'iPhone
-- Nuovo disegno del 4x4 nell'inclinometro
-- Link a Facebook, Instagram e YouTube
+- Bussola: l'ago rosso ora gira con il quadrante e indica il nord
+- La bussola mostra il nord geografico, come la mappa. La correzione viene dalla posizione GPS, senza internet, oppure la inserisci tu
+- Nuovi veicoli: Jeep Cherokee / Liberty KJ 2.4, 5 e 6 marce
+- Calcolatori Pro: alcuni veicoli prendevano coppia e rapporti da un altro motore. Corretto

@@ -55,7 +55,7 @@ function home(){T(TITLE);const p=phAuto();
  ${hR('learn','🎓','Ακαδημία',`${ALL.filter(l=>done(l.id)).length}/${ALL.length} μαθήματα · quiz · από αρχάριο μέχρι expert`)}
  ${hR('gear','🧰',L2('Εξοπλισμός του overlander','The overlander\'s gear'),L2('σκηνές, ψυγεία, ενέργεια, κουζίνα, άρθρα · τιμές, υπέρ/κατά','tents, fridges, power, kitchen, articles · prices, pros/cons'))}
  ${p!=='pre'&&bkNeed()?bkHomeRow():''}
- ${socHtml()}<footer>Overland’s Habit v1.2 · Created by George Barbaris<br><i>Adventure is a Habit.</i><br>${L2('Τα δεδομένα μένουν μόνο στο κινητό σου.','Your data stays only on your phone.')}<br>${L2('Χάρτες & σημεία','Maps & points')} © OpenStreetMap contributors · OpenTopoMap · OpenFreeMap © OpenMapTiles · Terrain Tiles · Leaflet · MapLibre · ${L2('Καιρός','Weather')} MET Norway</footer>`}
+ ${socHtml()}<footer>Overland’s Habit v1.2.1 · Created by George Barbaris<br><i>Adventure is a Habit.</i><br>${L2('Τα δεδομένα μένουν μόνο στο κινητό σου.','Your data stays only on your phone.')}<br>${L2('Χάρτες & σημεία','Maps & points')} © OpenStreetMap contributors · OpenTopoMap · OpenFreeMap © OpenMapTiles · Terrain Tiles · Leaflet · MapLibre · ${L2('Καιρός','Weather')} MET Norway</footer>`}
 
 /* ===================== ΛΕΙΤΟΥΡΓΙΑ ΟΔΗΓΗΣΗΣ ===================== */
 let DRV={last:null};

@@ -66,7 +66,7 @@ startGeo=function(){if(geoW!==null)return;if(!navigator.geolocation){const g=$('
   const raw={lat:c.latitude,lon:c.longitude,acc:c.accuracy,alt:c.altitude,altAcc:c.altitudeAccuracy,spd:c.speed,hd:c.heading,t:p.timestamp||Date.now()};
   GF.src=nf.src||(gfNat()?'gps':'web');GF.rough=nf.rough?1:0;GF.err='';GF.lastRaw=raw;
   if(!kfStep(raw)){GF.rej++;gfUI();return}
-  pos=Object.assign({},raw,{lat:KF.lat,lon:KF.lon,rlat:raw.lat,rlon:raw.lon,src:GF.src});spdFix(pos);
+  pos=Object.assign({},raw,{lat:KF.lat,lon:KF.lon,rlat:raw.lat,rlon:raw.lon,src:GF.src});spdFix(pos);decCalc();
   altUpd(raw);if(rec)trkAdd(Object.assign({},raw,{spd:pos.spd,hd:pos.hd}));
   gfFix(raw);upd();draw();wxAlt();if(typeof geoHook==='function')geoHook();gfUI()},
  e=>{GF.err=e&&e.code===1?'denied':(e&&e.message==='off'?'off':'');gfUI();const g=$('#gps');if(!g)return;

@@ -1,6 +1,8 @@
-Overland's Habit 1.2 - notes for review
+Overland's Habit 1.2.1 - notes for review
 
-What is new in 1.2 and where to find it:
+1.2.1 is a correction update. Tools > Compass & GPS: the needle turns with the dial, and the heading is corrected to true North from the GPS position (World Magnetic Model, calculated on the phone). Two vehicles were added and some calculator values corrected.
+
+Added in 1.2, unchanged, and where to find it:
 - "Will mine make it?": Map tab > "A to B" > set start and destination > blue button under the route (also on every saved route). It compares terrain slope, road surface and the forecast with the vehicle and colours the route. It is advice only: the screen says that the map cannot see steps, washouts or rivers and that green does not mean safe.
 - Larger vehicle list (4x4 and AWD, with and without low range): Home > Add your vehicle (top of the screen) > choose from the list. Values that are estimates are marked with ≈.
 - The active vehicle is filled in automatically in the five Pro calculators and can be changed inside each one.
