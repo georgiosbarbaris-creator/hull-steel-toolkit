@@ -1,0 +1,4023 @@
+46.9523,11.9179,0,228,Area Sosta Camper Maurlechnhof
+46.9455,12.0638,0,153,Parkplatz Rein
+46.9129,11.9652,1,69,Sandgold Alpine Glamping
+46.8646,12.1100,1,69,Camping Antholz
+46.8493,11.6197,1,241,Naturcamping Lärchwiese
+46.8226,10.5095,0,1,Schöneben - Belpiano
+46.8169,11.2396,1,197,Camping Zögghof
+46.8033,11.1172,1,197,Camping Bergkristall
+46.7951,11.9284,0,1,Stegener Marktplatz - Piazza Mercato di Stegona
+46.7924,11.9250,0,209,City Camping Bruneck - Brunico
+46.7887,11.9549,1,125,Schießstand - Bersaglio
+46.7825,11.2287,0,2,Area Sostas CamperSan Martino in Passiria
+46.7804,11.8988,1,125,Wildberg
+46.7752,12.0364,1,65,Alpen Natur Camping
+46.7700,10.5318,1,252,Camping Thöni
+46.7638,10.5309,0,49,Zum See Piazzole per camper
+46.7637,10.5318,1,124,Camping Zum See
+46.7612,11.6344,1,197,Zum Vahrner See - Al Lago di Varna
+46.7543,10.7836,0,65,Caravanpark Schnals - Caravan Park Senales
+46.7528,12.1133,0,1,Area di sosta Camper a Monguelfo
+46.7398,11.6429,0,0,Griesser Hof
+46.7393,12.3657,0,248,Camperpark Dolomites
+46.7349,12.1939,1,252,Camping Olympia
+46.7347,11.6490,0,249,Stellplatz Löwenhof
+46.7284,11.2026,1,117,Camping Passeier
+46.7270,11.2016,1,69,Camping Radlstadl Saltaus
+46.7260,12.2147,0,1,Area camper Toblach
+46.7064,12.2171,1,253,Camping Lago di Dobbiaco - Toblacher See
+46.7061,11.9297,0,65,Camping Ritterkeller
+46.6942,11.9391,1,69,Al Plan
+46.6842,10.5509,1,69,Camping Mals
+46.6813,11.1143,1,65,Camping Via Claudia Augusta
+46.6777,11.0629,1,65,Camping am Sonnenberg
+46.6761,11.7931,1,0,Kalkofen
+46.6758,11.1668,1,248,Camper-Stellplatz Schneeburghof
+46.6738,10.5697,1,69,Camping Gloria Vallis
+46.6729,10.5705,0,1,Area Sosta Camper Gloria Vallis
+46.6712,11.2033,1,109,Camping Hermitage
+46.6696,11.1497,0,128,
+46.6681,12.3991,1,125,Caravan Park Sexten - Mountain Resort Patzenfeld
+46.6669,12.4001,0,65,
+46.6630,11.0420,0,105,Area Camper Caregnato
+46.6627,11.1582,1,113,Live Merano Camping
+46.6478,11.0061,1,69,Camping Adler
+46.6428,11.5743,0,65,Ansitz Gamp
+46.6426,11.7205,0,192,Zum Gletscher Hons
+46.6423,11.0089,1,253,Waldcamping Naturns
+46.6411,11.5719,0,65,Gamp
+46.6410,11.6916,0,193,Sport Bar Saint Peter
+46.6409,10.8977,0,0,Ob Kastellbell
+46.6409,11.5726,1,253,Ansitz Gamp
+46.6316,11.8547,0,0,San Martino in Badia
+46.6274,10.7860,1,69,Camping Vogelsang
+46.6246,10.5920,1,124,Camping Kiefernhain
+46.6217,10.8653,1,252,Camping Latsch
+46.6175,10.8187,1,253,Camping Goldrain Cevedale
+46.6171,10.5974,1,124,Camping Residence Sägemühle
+46.6160,10.6987,1,252,Camping Badlerhof
+46.6129,12.2927,0,1,Parcheggio Rifugio Auronzo (P1)
+46.6118,11.1678,1,248,Schlosshof
+46.6116,11.1747,1,252,Arquin
+46.6091,12.6301,0,112,Area Camper Gasperina
+46.5989,11.1461,1,252,Naturcamping Völlan;Camping Völlan
+46.5982,11.1507,1,69,Alpin Fitness Waldcamping
+46.5971,12.4787,0,193,Area Camper Padola
+46.5909,12.8605,1,69,Camping Collina
+46.5897,12.9710,0,193,Area Sosta ai Laghetti
+46.5890,11.9006,1,97,Parking Odlina
+46.5883,12.2558,0,129,Area sosta camper Misurina
+46.5877,12.2573,1,196,Camping Alla Baita
+46.5821,12.6250,1,68,Camping Valdisdende
+46.5774,11.1983,1,252,KOMODO Camping Gargazon
+46.5710,12.1153,1,124,Camping Olympia
+46.5699,12.7164,1,213,Eirl Dolomites
+46.5677,11.2236,1,68,Camping Ganthaler
+46.5673,11.3095,1,252,Camping Chalet Salten
+46.5639,12.4099,1,68,Camping Europa
+46.5628,11.1771,1,253,Natur Caravanpark Tisens
+46.5622,12.6800,0,193,Area Camper Sappada
+46.5614,12.5697,1,192,Camping Comelico
+46.5611,12.4189,0,129,Area Camper Auronzo di Cadore
+46.5534,11.9706,1,252,Camping Sass Dlacia
+46.5524,12.1916,0,2,Parcheggio Rio Gere
+46.5502,11.8600,1,252,Camping Colfosco - Calfosch
+46.5479,10.1439,0,65,Camping Pemont
+46.5469,10.1442,0,193,Camping Mansueto
+46.5460,11.4587,1,253,Camping SchartnerAlm
+46.5439,11.2079,0,208,Camper Stop Nals
+46.5434,10.5079,1,197,Camping Trafoi
+46.5389,10.1645,0,129,Trepalle
+46.5334,11.5326,0,1,Seiser Alm
+46.5331,11.5346,1,69,Camping Seiser Alm
+46.5315,10.9636,1,113,
+46.5255,11.2508,0,249,Camper Park Terlan
+46.5234,12.1337,1,125,Camping Rocchetta
+46.5228,13.1254,1,80,Parco Giochi Camping Saletti
+46.5213,12.9228,1,81,Camping Zoncolan
+46.5203,12.1354,1,252,Camping Cortina
+46.5173,12.1360,1,68,Camping Dolomiti
+46.5115,13.0020,0,130,Via Nazionale - Località Ponte di Sutrio
+46.5072,10.1185,1,196,Aquafresca
+46.5063,10.1183,1,197,Palipert
+46.5059,10.1181,0,197,Stella Alpina
+46.5030,11.2991,1,253,Camping Moosbauer
+46.4973,11.8780,0,2,Camper Parking Area Arabba
+46.4963,13.6891,0,0,Area camper Tarvisio
+46.4899,9.3381,0,129,Stellplatz Montespluga
+46.4884,12.4657,0,0,Piccola zona attrezzata sosta camper
+46.4882,10.2852,1,68,Camping Hotel La Pineta
+46.4873,12.8694,0,0,Casa del ciclista
+46.4872,12.8708,1,213,Zoncolan Camping Caravan
+46.4837,10.1045,1,68,Campeggio Letizia Livigno
+46.4835,10.1043,1,65,Al Boscket
+46.4829,10.1040,1,192,Forcola Camping
+46.4813,12.4566,0,2,Lorenzago di Cadore Via Giava
+46.4755,13.0168,0,209,Area Sosta Arta Terme
+46.4739,11.7402,1,125,Campeggio Miravalle
+46.4732,11.3371,0,193,Area camper Bolzano
+46.4729,11.7746,1,61,Campeggio Marmolada
+46.4724,13.6706,0,2,
+46.4656,12.6929,1,69,Campeggio Sauris Zahre Treinke
+46.4635,12.4819,0,128,Lorenzago di Cadore Strada Statale 52 Carnica
+46.4621,10.3719,0,0,Area Bormio 2000
+46.4616,11.8100,2,0,
+46.4588,11.1314,0,193,Belvedere Castelfondo
+46.4516,11.9755,0,0,Area camper Laste
+46.4462,12.4077,1,0,
+46.4439,12.3870,0,193,Area sosta Calalzo di Cadore
+46.4397,11.2820,0,209,Camping Montiggl
+46.4392,11.2821,1,113,Camping Montiggl
+46.4351,12.0999,1,68,Camping Cadore
+46.4305,11.3441,1,124,Camping Steiner
+46.4259,11.6859,1,253,Rosengarten
+46.4258,12.5673,0,1,Forni di Sopra
+46.4257,11.9043,1,68,Malga Ciapela Marmolada
+46.4248,8.4081,0,65,Area Sosta Lago Morasco
+46.4224,11.1387,1,69,Camping Park Baita Dolomiti
+46.4213,11.7064,1,253,Vidor
+46.4205,11.7067,0,201,Area sosta camper
+46.4161,11.4354,1,68,X-Camping Dolomites
+46.4159,10.3531,1,253,Camping Cima Piazzi
+46.4157,12.3386,0,128,Area sosta camper Valle di Cadore
+46.4125,12.0161,0,1,Area comunale Alleghe
+46.4119,9.3442,1,68,Campodolcino Camping
+46.4113,12.8010,0,209,Area Sosta Ampezzo
+46.4075,10.7943,1,229,Area di sosta "Al Plan"
+46.4070,11.5941,1,2,Paolina Camper Park
+46.4029,12.1015,0,192,Area sosta camper Palafavera
+46.4014,12.1035,1,68,Palafavera
+46.3974,12.8660,0,0,Area Sosta Autocaravan
+46.3950,12.0074,1,197,Camping Alleghe
+46.3945,13.2133,0,241,Stazione di Resiutta
+46.3915,12.0989,1,64,Civetta
+46.3851,11.2942,0,192,Area Camper Castel Varco Est
+46.3838,8.4250,0,241,Area Camper Punta Sabbioni
+46.3829,11.2572,0,1,Wohnmobilstellplatz Morandell
+46.3824,11.2580,1,252,Gretl am See
+46.3814,11.6635,0,0,Area Camper Fantolin
+46.3748,8.4241,1,69,Sagersboden
+46.3721,11.2529,1,252,Camping St. Josef am See - Camping San Giuseppe al Lago
+46.3659,13.3248,1,0,
+46.3654,11.6483,0,1,Area Sosta Camper Moena
+46.3614,10.9448,0,217,Area sosta camper Caldes
+46.3604,11.8970,1,68,Campeggio Busin
+46.3589,10.6821,1,196,Val Di Sole
+46.3550,11.8711,0,146,Piazzale dello sport
+46.3519,11.4847,0,0,Area attrezzata per camper - Lavazè
+46.3518,11.6313,0,193,Bar il Giardino Sosta Camper
+46.3505,11.1107,0,193,La Sosta Smarano
+46.3478,11.3012,1,100,Camping Markushof
+46.3478,11.8599,1,68,Eden
+46.3459,8.4267,1,69,Camping Pineta
+46.3434,12.1636,1,245,Camping Al Pez
+46.3398,12.2062,1,124,Le Bocole
+46.3385,12.1581,1,0,
+46.3297,9.4328,1,253,Camping Acquafraggia
+46.3274,10.3325,1,124,Camping Pradella
+46.3257,10.8630,1,245,Camping Dolomiti
+46.3256,13.0640,1,252,Lago 3 Comuni
+46.3253,11.8936,1,0,Camping Lastei
+46.3211,11.2743,0,1,Area Camper Egna
+46.3209,11.1031,0,192,Area Comunale Batuda
+46.3156,10.7736,1,125,Agricampeggio Ai Gaggi
+46.3150,8.2553,1,53,Camping Alpe Devero
+46.3144,9.3962,0,130,Area camper Chiavenna
+46.3123,12.9339,0,192,Area di sosta "Val d'Arzino"
+46.3110,11.6143,0,193,Area Camper Fiemme Predazzo
+46.3107,11.6324,1,69,Camping Valle Verde
+46.3105,10.7367,1,69,Camping I Larici
+46.3103,11.6588,1,69,Club del Sole Val di Fiemme Easy Camping Village
+46.3096,10.7362,1,109,Cevedale
+46.3083,11.8831,0,1,Parcheggio Mandra ai Lach
+46.3050,13.3220,0,130,Rifugio Pian dei Ciclamini
+46.3046,11.2229,1,252,Camping Obstgarten
+46.3015,12.7809,1,192,Peak Area Picnic Sosta camper
+46.2987,12.0102,0,64,Le Grave
+46.2987,12.4426,1,252,Campeggio Bresin
+46.2986,12.0117,0,193,Taibon Agordino
+46.2980,11.4254,1,65,Campeggio Calvello
+46.2973,8.3631,0,197,Area Camper Ale Ste
+46.2928,11.4859,1,213,Agricampeggio Le Perlaie
+46.2917,13.1303,1,124,Camping Ai Pioppi
+46.2909,12.7936,0,130,Il Bosco delle Agane
+46.2895,13.1214,0,217,Stellplatz Hotel Willy
+46.2886,12.4401,0,193,Area camper di Cimolais
+46.2845,11.4728,0,193,Area sosta camper Cermis
+46.2761,13.1375,0,130,Sosta camper Gemona del Friuli
+46.2713,13.2591,0,128,RV Area Pradielis
+46.2695,9.8774,0,193,Area Camper - Pradasc
+46.2692,9.8780,1,244,Campeggio Pradasc
+46.2687,11.7781,0,193,Area Camper Malga Ces
+46.2647,10.5171,0,193,Ponte di legno
+46.2607,8.3147,0,193,Area Camper Alpe Devero
+46.2570,10.5845,0,0,Area Camper Paradiso
+46.2562,10.2496,0,193,Area Camper Mazzo di Valtellina
+46.2560,13.2832,0,128,Villanova delle Grotte
+46.2535,11.8008,0,193,Area Camper Tognola
+46.2510,9.6431,1,125,Ground Jack
+46.2484,10.4739,0,201,Area di sosta Parco degli Orsi
+46.2476,8.3307,0,2,Parcheggio Camper Ristorante Campagna
+46.2455,12.8906,0,130,Are camper Grotta Verde di Pradis
+46.2408,10.4694,1,0,Camping Presanella
+46.2407,10.4691,1,124,Camping Chalet Presanella
+46.2405,9.6140,1,69,Camping Lo Scoiattolo
+46.2370,10.2286,0,193,Area sosta camper Lovero
+46.2345,13.1493,0,130,Artegna Camper Service
+46.2306,9.6350,1,252,Campeggio Sasso Remenno
+46.2293,8.2991,1,69,Campeggio Village Cistella
+46.2204,11.9954,0,193,area sosta camper Lambroi
+46.2148,11.9307,1,0,Vecchio campeggio parrocchia di Altavilla Vicentina
+46.2148,13.2252,0,193,Tarcento Camper Service
+46.2136,10.1570,0,65,Area Camper Tirano
+46.2109,9.4492,0,0,Via al Lido
+46.2103,9.4553,1,68,El Ranchero
+46.2091,12.8139,0,0,Ai Pradons
+46.2035,12.8255,0,130,Area Sosta Camper Toppo di Travesio
+46.2020,13.5410,0,2,
+46.1996,12.1250,0,225,Area Camper Candàten
+46.1991,12.6134,0,145,Area camper di Andreis
+46.1961,11.8657,1,69,Camping Castelpietra
+46.1954,11.6788,0,192,Area Sosta Camper Caoria
+46.1952,12.7748,0,194,Sosta Camper Cavasso Nuovo Bicigrill
+46.1925,11.9407,1,0,Campeggio Parrocchia Altavilla
+46.1922,12.5717,1,245,Campeggio San Francesco
+46.1910,12.0803,1,0,
+46.1905,12.5649,0,209,Area camper di Barcis
+46.1848,10.7804,1,65,Camping Faè
+46.1819,11.8431,0,193,Area di sosta camper Tonadico
+46.1815,12.9499,0,10,Area sosta camper Pinzano al Tagliamento
+46.1799,11.3230,0,241,Area di Sosta Camper Piné
+46.1791,12.2975,2,0,
+46.1786,12.9614,0,192,
+46.1778,12.8154,1,197,Agriturismo Sasso d'Oro
+46.1763,12.7115,0,194,Area camper di Maniago
+46.1758,10.3133,1,116,Adamello
+46.1747,13.4804,1,85,Camping Natisone Pulfero
+46.1739,11.1090,0,209,Navis Camper Stop
+46.1726,13.3176,0,130,Punto Sosta
+46.1717,11.0067,1,69,Andalo
+46.1715,9.3856,1,69,Camping Boothill
+46.1714,11.0664,0,201,Area Camper Orizzonti Fai della Paganella
+46.1713,9.3826,1,69,Camping La Torre
+46.1713,9.3958,0,193,Sosta Camper Sorico
+46.1712,9.3766,1,64,Camping Belvedere
+46.1711,9.3935,1,68,Campeggio Poncione
+46.1710,9.3790,1,252,Camping Au lac de Como
+46.1706,9.3931,1,252,Campeggio La Riva
+46.1679,11.1140,1,69,Camping Moser
+46.1676,9.8635,0,2,Area sosta Camper Sondrio Via Tito Vigoni
+46.1672,9.9375,0,125,Agricampeggio Bellero Green Factory
+46.1662,13.0199,0,130,San Daniele del Friuli Area attrezzata Via Osoppo
+46.1658,10.7496,1,245,Camping Parco Adamello
+46.1652,12.0601,0,1,Area camper Pian Falcina
+46.1651,12.4204,0,194,Area Sosta Campa Mont di Chies d’Alpago
+46.1650,13.1389,0,2,Area Sosta Colloredo di Monte Albano
+46.1648,9.3799,1,252,La Grande Quiete
+46.1606,9.8697,0,194,Area Sosta Sondrio
+46.1602,12.6638,0,130,Area Sosta Camper Montereale Valcellina=Serravalle Designer 
+46.1581,12.3680,0,193,Area Sosta Camper Pieve D’alpago
+46.1574,10.1744,1,64,Camping Aprica
+46.1569,8.3069,0,130,Area sosta camper "Lago Tana"
+46.1567,9.9551,0,194,Area Attrezzata Camper Boffetto di Piateda
+46.1566,13.0135,0,130,Area Camper San Daniele - Via Udine
+46.1560,10.1654,0,193,Sosta Camper Aprica
+46.1543,9.3377,1,69,Le vele
+46.1539,9.3375,1,101,Camping Golden Sheep
+46.1539,11.2862,1,65,Camping Pineta
+46.1536,9.3377,1,69,Camping Solarium
+46.1532,9.3379,1,69,Camping Gefara
+46.1528,11.8120,0,193,Araea Attrezzata Camper a pagamento
+46.1527,11.2868,1,69,Camping Verde blu
+46.1523,9.3372,1,253,Piccolo Camping
+46.1518,9.3373,1,64,Alto Lario
+46.1518,12.4331,1,0,Area Scout 3
+46.1517,9.3366,1,69,North Wind
+46.1516,12.6608,0,193,Area sosta Camper Polisportiva Montereale Valcellina
+46.1513,9.3367,1,69,Camping Gardenia
+46.1512,9.3361,1,68,Camping Italia '90
+46.1508,9.3354,1,65,Camping Deserto
+46.1504,9.3344,1,68,Campo Verde
+46.1499,9.3324,1,117,Paradiso
+46.1491,9.3294,1,197,Camping Madonnina
+46.1490,12.4321,1,0,Area Scout 2
+46.1490,12.4324,1,0,Area Scout 1
+46.1443,11.7991,1,69,Camping Calavise
+46.1438,9.5752,0,193,Area camper Morbegno Valley Camp
+46.1423,9.3749,0,249,L'Ontano camper area
+46.1415,10.9587,0,193,Area Sosta Lago di Molveno
+46.1376,10.9593,1,69,Camping Spiaggia Lago di Molveno
+46.1376,12.2141,0,0,Area camper Belluno Lambioi
+46.1367,8.4810,1,69,Hermitage
+46.1363,9.2933,1,117,Camping Ideal
+46.1360,9.3605,1,76,Camping Lido di Colico
+46.1360,9.3642,1,76,Camping Lido di Colico
+46.1352,8.4470,1,192,Agriturismo Al Piano
+46.1336,8.1949,1,253,Camping Village Yolki Palki
+46.1330,9.2892,1,197,Camping Panorama
+46.1323,9.2893,1,69,Campeggio Alla Vigna del Lago
+46.1319,9.2896,1,197,Magiclake
+46.1315,8.4497,0,193,Area Camper La Pineta
+46.1315,8.4515,1,197,Camping La Pineta
+46.1306,11.3675,0,193,Area Sosta Camperplotz
+46.1283,9.2861,1,116,Miralago
+46.1271,12.4203,0,194,Area Sosta Camper Tambre
+46.1266,11.2536,0,2,
+46.1257,9.2847,1,117,La Breva
+46.1235,9.3476,1,116,Agricampeggio El Logasc
+46.1216,9.3476,1,116,Green Village
+46.1208,11.2612,1,197,Camping Canè in Fiore
+46.1195,12.3519,1,69,Camping Sarathei
+46.1183,9.3463,1,244,Camping Piona
+46.1178,13.4103,1,0,Zucco Hill Valley
+46.1157,13.4801,0,193,Camping Natisone
+46.1151,12.0308,0,0,Area camper località Ligont
+46.1136,11.6181,1,69,Camping Val Malene
+46.1136,13.0769,0,192,Area Camper Fagagna
+46.1119,12.5141,0,209,Area camper Piancavallo
+46.1113,11.0478,1,69,Lamar
+46.1104,13.0832,0,241,Camping Borgo Terra di Fagagna
+46.1100,11.0468,1,69,Agricampeggio Terrazza Paganella
+46.1081,12.9056,0,201,Area Sosta Camper Spilimbergo
+46.1062,11.3034,0,194,Area camper Sant'Orsola Terme
+46.1000,9.2769,1,68,
+46.0994,9.2769,1,68,Laguna Beach
+46.0992,11.0584,1,69,Camping Lillà
+46.0980,12.2763,1,69,Park Camping Nevegal
+46.0970,11.0168,0,253,Agricampeggio da Bery
+46.0961,13.4214,0,209,Area Camper Cividale del Friuli
+46.0957,11.0481,0,2,
+46.0946,13.4361,0,130,
+46.0891,9.2793,1,69,Camping Aurora
+46.0885,11.5982,1,69,Camping Lagorai
+46.0866,10.3692,1,69,Camping Pian della Regina
+46.0810,13.2229,0,130,Area Sosta Camper Udine
+46.0787,11.4479,1,101,Campeggio ai Castagni
+46.0771,8.6940,1,68,Lakeview Cannobio Camping & Resort
+46.0769,13.4428,1,65,Alvearium Glamping Altùris
+46.0765,11.1105,0,129,Area di sosta camper Zuffo
+46.0744,9.2995,1,117,Campeggio Tourisport
+46.0726,10.7204,1,124,Val Rendena
+46.0712,8.6940,1,108,Camping Residence Campagna
+46.0710,9.3029,1,253,Campeggio Europa
+46.0705,8.6947,1,252,Camping Internazionale Paradis
+46.0702,8.6931,1,68,Campeggio Pedro
+46.0697,8.6962,1,252,Camping Riviera
+46.0687,8.6940,1,68,Camping del Fiume
+46.0678,9.2718,1,68,Camping Sole
+46.0677,11.6326,1,197,Casteltesino Camping
+46.0672,12.4028,0,193,Area Sosta Pian Cansiglio
+46.0668,8.6943,1,117,Camping del Sole
+46.0642,11.2468,0,2,Area sosta camper Pergine Valsugana
+46.0623,8.6901,0,0,Cannobio, Casali Masserecci, 7
+46.0608,8.6923,0,209,Area camper Cannobio
+46.0578,8.6756,1,68,Campeggio "Valle Romantica"
+46.0568,8.1083,1,108,Le Betulle
+46.0545,11.4639,0,65,Area sosta camper Borgo
+46.0537,12.5465,1,213,Agriturismo al Ranch
+46.0519,11.7542,0,130,Area sosta camper comunale Lamon
+46.0512,10.5108,0,1,Camper lago Malga Bissina
+46.0502,11.3163,0,1,Area sosta camper Panarotta
+46.0497,11.2344,0,2,Area sosta camper Pergine Valsugana
+46.0487,11.1210,0,209,Area di sosta camper - Via Fersina
+46.0486,11.6525,1,69,Camping Alice
+46.0469,11.4115,1,197,Agriturismo Montibeller
+46.0416,8.7327,1,68,The Camp
+46.0404,9.1697,1,253,Ranocchio
+46.0390,8.7339,1,68,Lagocamp Parkcamping
+46.0383,11.2363,1,69,Caldonazzo Family Collection
+46.0377,10.0102,0,209,Area Sosta Camper Sabiunet
+46.0368,10.8659,0,241,Area sosta Camper Comano
+46.0363,9.0517,0,217,Camping San Rocco
+46.0313,10.5133,0,66,
+46.0309,11.9601,1,65,Campeggio Vincheto
+46.0304,10.0013,1,69,Camping Valbondione
+46.0300,11.8595,0,130,Area Camper gratuita con CS
+46.0295,11.3750,1,4,Sosta Camper Trentino
+46.0283,11.2321,1,68,Punta Indiani
+46.0280,9.1287,1,68,Camping La Sbianca
+46.0268,10.9837,1,249,agricampeggio Calicantus
+46.0257,9.1253,1,68,Camping Darna
+46.0257,9.2385,1,68,Camping Europa
+46.0241,10.3432,0,192,Pitoti Park
+46.0239,10.9428,1,69,Camping Daino
+46.0202,8.6792,1,124,Camping Lido Cannero Riviera
+46.0200,11.9077,0,194,Pra' del Vescovo Area Camper
+46.0162,13.3931,0,194,
+46.0158,13.3369,0,130,Area sosta camper Buttrio
+46.0145,9.1055,1,68,Camping Grotte di Rescia
+46.0125,10.8213,0,1,Area Sosta Camper Paradiso Terrestre
+46.0111,9.6674,0,194,Area sosta camper Mezzoldo
+46.0104,11.1106,1,253,Agricamping Bauer Trento
+46.0104,11.2960,0,193,Area sosta camper La Vecchia Fattoria Levico
+46.0097,11.1141,1,116,Locanda de L'Arguta
+46.0092,8.2922,0,64,
+46.0088,9.3746,1,69,Camping La Fasana
+46.0080,12.1690,1,0,Il Campo Indiano
+46.0078,11.3338,1,245,Agritur Airone Bed and Camping
+46.0076,11.2866,1,252,Lago Levico Camping Village
+46.0074,10.1441,1,5,Alpen Camping
+46.0071,11.2463,1,69,Fleiola
+46.0067,11.2861,0,241,Area sosta camper Lago Levico
+46.0063,11.2465,1,253,Penisola Verde
+46.0057,11.0902,0,193,Area Camper di Garniga Terme
+46.0044,11.2873,1,68,Due Laghi Levico Family Collection
+46.0037,11.2882,0,193,Area 47
+46.0037,13.4770,0,193,Area sosta camper Vencò
+46.0034,11.2614,1,253,Camping Mario Village
+46.0032,11.2604,1,253,Camping Spiaggia
+46.0029,11.2593,1,253,Camping Riviera
+46.0028,11.2581,1,253,Camping Belvedere
+46.0018,11.2563,1,65,Al Pescatore
+46.0017,9.9459,0,193,Area camper n.47
+46.0014,11.2545,1,69,Punta Lago
+46.0006,11.2684,1,76,Agricampeggio ai Prati
+45.9995,10.9244,1,253,Agricampeggio Paolino
+45.9993,8.3319,0,130,Area camper Premosello-Chiovenda
+45.9981,12.8605,0,194,
+45.9965,8.6534,0,241,Area Camper Oggebbio
+45.9962,8.7242,0,209,Area Camper Germignaga
+45.9962,9.7024,1,117,Camping Piazzatorre
+45.9949,10.0929,0,193,Area sosta camper Presolana
+45.9948,8.3692,0,0,Area Sosta La Bourguignonne
+45.9913,8.7194,0,193,Area Sosta Camper Germignaga
+45.9910,10.2272,0,193,Area Camper L'ozio
+45.9910,12.2329,1,68,Camping Riva D'Oro
+45.9907,10.9478,1,252,Camping le Marocche
+45.9898,8.1431,0,193,
+45.9895,13.4392,0,130,Area Attrezzata Di Sosta Camper Via Dei Pini
+45.9868,9.6050,0,193,Area sosta camper Cusio
+45.9862,8.1291,1,121,Camping Monte Rosa
+45.9853,13.4846,0,0,
+45.9841,9.7532,1,69,Camping San Simone
+45.9833,12.2279,1,69,Camping al Lago di Lago
+45.9828,9.4276,0,193,Area Camper Primaluna
+45.9783,9.3152,2,14,San Pietro
+45.9769,8.6339,1,124,Camping Valdora
+45.9732,10.5538,2,0,
+45.9726,8.7528,0,65,Area Camper Luino
+45.9723,12.6434,0,130,Area Sosta Camper Pordenone
+45.9722,8.6119,1,64,Incanti
+45.9716,10.9395,0,0,Parcheggio Camping Resort Drena
+45.9715,10.9406,1,65,Camping Resort Drena
+45.9711,9.2538,1,64,Luxury Lodge
+45.9702,7.9534,0,193,Area Sosta Camper Macugnaga
+45.9694,9.1925,1,253,Camping La' Vedo
+45.9682,10.9279,0,0,Camping Maso Trenti
+45.9681,11.7651,1,125,Camping Gajole
+45.9672,10.9133,0,193,Benuzzi-Oberhofer
+45.9668,13.4734,0,194,Area Attrezzata Camper Cormons
+45.9655,7.9789,1,68,Natural Camping
+45.9631,11.7594,1,68,Camping al Lago
+45.9626,13.4955,0,2,
+45.9618,8.4432,0,193,Area Camper Mergozzo
+45.9611,8.4567,1,253,Camping Lago delle Fate
+45.9604,8.8633,1,196,International Camping
+45.9591,9.0733,1,108,Camping ai Colli Fioriti
+45.9575,11.0318,0,138,Area sosta Bellaria
+45.9566,12.4968,0,129,Area camper Sacile
+45.9533,8.4777,1,125,Camping La Quiete
+45.9509,11.2583,1,0,Villaggio Santa Cristina
+45.9502,8.4790,1,196,Continental Camping Village
+45.9490,12.1223,0,2,Area sosta camper Follina
+45.9470,9.6684,0,65,Area sosta camper Piazza Brembana
+45.9469,13.0087,0,193,Parking Camper
+45.9466,13.5118,0,193,Area Camper Capriva del Friuli
+45.9465,9.4139,2,6,
+45.9459,13.6166,0,130,
+45.9457,13.5454,0,66,
+45.9445,10.2296,0,193,Area Camper ossimo
+45.9419,11.2364,1,69,Neve e Sole
+45.9416,10.1788,0,1,Area Camper Adventure Land
+45.9412,9.6747,0,193,"CampToGo" Lenna
+45.9393,10.1781,1,197,Camping Village Boscoblù
+45.9389,12.0923,0,130,Area sosta camper Miane
+45.9384,8.5016,1,252,Isolino
+45.9369,8.4888,1,253,Camping Lido Toce
+45.9363,11.2594,1,197,Lago di Lavarone
+45.9359,8.4873,1,68,Conca d'Oro
+45.9356,11.2715,0,65,Area sosta camper Prà Grando
+45.9345,10.8125,0,193,Area sosta camper lago di Tenno
+45.9343,10.8111,1,69,Camping Lago di Tenno
+45.9339,8.4847,1,64,Conca d'Oro
+45.9334,8.4828,1,68,Camping Orchidea
+45.9331,10.8934,1,253,Camping Zoo
+45.9321,9.9278,0,193,Area Sosta Camper Orobie
+45.9316,10.2908,0,129,Area Sosta Camper Bienno
+45.9312,8.5526,0,65,Area Verbania
+45.9277,8.4707,1,64,Campeggio Piano Grande
+45.9273,11.2842,1,69,Magnifiko Camp
+45.9257,10.8917,1,252,Camping Arco
+45.9253,9.2709,1,68,Campeggio Madonna del Ghisallo
+45.9246,10.0727,1,68,Camping International Patrice
+45.9215,9.2884,1,253,Camping La Fornace
+45.9214,9.3126,1,116,Camping Continental
+45.9203,9.4375,1,197,Camping Grigna
+45.9190,8.8186,1,197,Campin Trelago
+45.9184,9.3156,0,129,Area Camper "Cima"
+45.9162,11.9490,0,209,Area Camper Segusino
+45.9151,10.8787,0,129,Sosta camper San Pancrazio
+45.9150,9.2922,1,68,Camping Oliveto
+45.9140,10.0739,0,194,Area Sosta camper Dorga
+45.9126,8.5055,1,68,Camping Parisi
+45.9124,10.8663,1,252,Arco Bed&Camping
+45.9124,12.8658,0,193,San Vito al Tagliamento
+45.9121,8.4896,1,64,Campeggio Tranquilla
+45.9121,13.3171,0,194,Area Camper Attrezzata di Via Risorgimento
+45.9118,10.8672,1,252,
+45.9104,10.8822,1,113,Agricamp Altogarda
+45.9103,8.7922,0,0,Area parcheggio camper
+45.9103,10.8827,0,241,Agricamp Altogarda
+45.9095,9.7947,1,64,Camping Arera
+45.9058,8.0524,1,97,Area Attrezzata Le Giare
+45.9052,10.8576,0,249,Verdepiano Bed & Camping
+45.9049,11.1833,1,65,Camping Essenza Alpina
+45.9047,10.8577,1,252,Verdepiano Bed & Camping
+45.9024,11.0370,0,241,Area Camper Quercia
+45.9006,12.1289,0,64,Area sosta camper Farra di Soligo
+45.9000,10.9421,0,130,Area Sosta Camper Santa Barbara
+45.8995,9.3910,1,64,
+45.8994,9.3904,1,64,Camping La Meridiana ai Piani Resinelli
+45.8988,10.7198,0,129,Area Camper a Bezzecca
+45.8981,10.9743,0,225,Area Camper La Baita Bordala
+45.8977,9.2136,1,68,Camping Alpe Fuin
+45.8976,10.0015,1,69,Campeggio Don Bosco
+45.8973,9.3314,1,252,Camping Spiaggia
+45.8965,8.6382,1,68,Icaro 2000
+45.8958,8.7290,0,64,
+45.8951,10.8884,0,5,Agrisalus agricampeggio ad Arco
+45.8909,10.1919,0,193,Area Camper Darfo Boario Terme
+45.8905,9.7995,1,69,Camping Zambla
+45.8894,13.0669,1,69,
+45.8893,9.9582,0,130,Area camper comunale Clusone
+45.8878,8.5265,0,129,Area Sosta Camper Stresa
+45.8858,13.4953,0,138,Area di Sosta Camper Gradisca d’Isonzo
+45.8847,10.7321,1,69,Camping Azzurro
+45.8843,7.9277,1,4,rifugi monterosa campground
+45.8842,11.0116,0,2,
+45.8831,9.7762,0,0,Area Sosta Conca dell'Alben
+45.8829,10.7322,1,69,Camping Al Lago
+45.8817,10.4512,1,68,Remal
+45.8813,10.8622,1,69,Camping Brione
+45.8812,9.9888,0,194,Area sosta camper – Songavazzo
+45.8804,10.8610,1,69,Camping Garda
+45.8797,10.8550,1,253,Camping Bavaria
+45.8797,10.8584,0,185,Area Sosta Camper Brione
+45.8793,10.8558,1,196,Camping Al Lago
+45.8787,8.4559,0,2,
+45.8784,11.7208,1,117,Camping 5T
+45.8780,10.7659,1,69,Camping Al Sole
+45.8778,12.3017,0,241,Campeggio Club Conegliano
+45.8777,10.8976,1,253,Camping Grumèl
+45.8768,10.8670,1,253,Camping Bellavista
+45.8767,11.2123,0,1,Area sosta camper Passo Coe
+45.8765,9.9286,1,80,Area sosta Clusone Pineta
+45.8758,10.8687,1,253,Campeggio Maroadi
+45.8757,8.4995,1,64,Camping 7 Camini
+45.8751,10.7683,1,68,Best Ledro Camping
+45.8750,9.9312,1,69,Campeggio Clusone Pineta
+45.8745,10.8682,1,69,Arco Lido
+45.8731,9.9157,0,0,Area sosta camper Busgarina
+45.8727,10.8716,0,241,Camperstop Torbole
+45.8718,10.8713,1,253,Camping Europa
+45.8716,10.8731,1,252,Camping Al Porto
+45.8710,10.8731,1,69,Camping Al Cor
+45.8645,7.3978,0,1,
+45.8637,7.3971,0,193,Area Sosta Camper Lac Lexert
+45.8635,8.3986,0,209,Area Camper Lago d'Orta Omegna
+45.8633,7.3967,1,197,Camping Lac Lexert
+45.8633,7.3993,1,0,
+45.8623,7.6126,1,108,Camping Glair
+45.8601,8.0652,1,85,Il laghetto
+45.8591,11.5528,1,69,Camping Ekar
+45.8575,9.3694,0,0,
+45.8574,12.1658,0,128,Le grave
+45.8563,7.8135,0,193,Tschaval
+45.8548,11.0979,0,241,
+45.8534,11.3323,1,64,Camping Amabile
+45.8529,10.9389,1,193,Agricampeggio L'albero delle mele
+45.8524,8.2257,0,209,Area sosta camper Piano delle Fate
+45.8474,8.6202,1,68,Camping Lido di Monvalle
+45.8473,7.9405,1,117,Campeggio Alagna
+45.8461,12.8129,0,65,
+45.8400,7.0025,1,108,Tronchey
+45.8394,8.7206,0,209,Area Sosta Camper - Gavirate
+45.8383,7.7310,0,0,
+45.8360,7.6042,1,197,Camping Cervino
+45.8350,9.0610,0,193,Area Sosta Camper - Tavernola
+45.8344,10.0493,1,117,EcoCampeggio Placàt
+45.8343,7.9561,0,193,Area camper Riva Valdobbia
+45.8327,6.9909,1,64,Camping Grandes Jorasses
+45.8315,9.4080,0,128,Area Sosta Camper Lecco
+45.8304,8.3964,1,253,Camping Punta di Crabbia
+45.8292,11.8546,0,0,
+45.8287,13.4315,0,0,
+45.8268,8.6259,1,77,International Camping Ispra
+45.8266,7.7164,0,129,Area Sosta Camper Champoluc
+45.8253,7.3307,1,69,Gran Combin
+45.8248,9.5924,0,194,Area sosta camper Brembilla
+45.8239,9.5318,0,194,area camper a Corna Imagna
+45.8239,9.7050,1,0,
+45.8234,8.2123,1,68,Campeggio Valsesia
+45.8230,8.4147,1,253,Camping Royal
+45.8227,10.0873,0,249,Area sosta camper di Costa Volpino
+45.8211,7.2090,1,68,Camping del Mulino
+45.8211,9.4153,1,69,Rivabella
+45.8202,7.2029,1,196,Camping Pineta
+45.8193,9.4175,1,0,
+45.8189,8.4049,1,69,Allegro
+45.8184,7.2295,1,64,Camping Tunnel International
+45.8183,8.2494,0,1,Area Sosta Camper Varallo
+45.8179,12.1451,0,0,Area camper al Parco Santi Angeli
+45.8172,9.3426,1,117,Campeggio 2 Laghi
+45.8162,9.5653,0,0,
+45.8152,8.5500,1,192,Camping Solcio
+45.8152,10.9558,0,193,Area sosta camper “Al Zengio” Brentonico
+45.8124,10.5201,0,241,Ostello Lago
+45.8120,10.5222,1,68,Campeggio Pian d'Oneda
+45.8119,7.5891,0,128,Area Attrezzata Camper a Pagamento
+45.8118,10.8524,2,0,Wild camping spot
+45.8114,8.4109,1,197,Verde Lago
+45.8101,10.5250,0,217,Ostello sul lago
+45.8100,11.7623,1,68,Santa Felicita
+45.8098,10.3719,1,117,Camping Maniva
+45.8093,10.8514,1,68,Camping Baitone Alpino
+45.8091,8.1253,1,113,Campeggio Ai Dinelli
+45.8080,10.8477,1,117,Hotel Camping Bommartini
+45.8072,10.0504,0,74,Pianico
+45.8064,10.1036,1,69,Camping Eden
+45.8063,6.9248,1,124,Montebianco La Sorgente
+45.8060,13.4898,0,208,Camper Club La foce dell'Isonzo
+45.8059,10.7890,1,68,Park Garda
+45.8053,12.8844,0,0,Area camper Fratta Nord
+45.8042,7.5555,0,1,
+45.8040,12.8883,0,0,
+45.8040,13.0757,0,202,
+45.8034,8.7835,0,217,Area Camper Schiranna
+45.8029,9.0916,0,129,Parcheggio Ippocastano
+45.8029,9.3563,1,64,Campeggio Quattro Stagioni
+45.8027,10.5349,1,253,Camping Miralago
+45.8017,8.4213,1,69,Camping Orta
+45.8006,10.7850,1,252,Camping Nanzel
+45.8005,6.9241,1,252,Campeggio Aiguille-Noire
+45.7984,6.9214,1,69,Hobo Camping
+45.7983,10.8382,1,125,Camping Navene
+45.7981,8.4201,1,69,Camping Cusio
+45.7979,9.2531,1,68,Camping Class
+45.7977,8.4150,0,1,Area camper Orta San Giulio
+45.7966,8.0317,1,113,Il Gatto e la Volpe
+45.7956,11.9135,0,193,Area sosta camper Asolo
+45.7954,9.4166,0,193,Piazza 18 agosto 1909
+45.7948,7.6859,1,197,Camping Sole e neve
+45.7946,8.8746,1,68,La Famiglia
+45.7944,8.5901,0,217,Agricampeggio Lago Maggiore
+45.7943,8.3830,0,2,
+45.7916,10.1761,0,4,Area Camper Val Palot
+45.7907,11.2652,0,0,
+45.7904,10.8275,1,69,Camping Azzurro
+45.7898,8.3724,0,130,Area camper di Madonna del Sasso
+45.7896,10.8261,1,68,Camping Martora
+45.7889,10.9208,1,69,Camping Ciclamino
+45.7888,9.9455,1,69,Camping La Tartufaia
+45.7886,8.3861,0,2,
+45.7881,10.8240,1,68,Camping Claudia
+45.7873,10.8227,1,124,Camping Campagnola
+45.7866,7.6034,1,69,Dalai Lama Village
+45.7847,9.0570,0,241,Area Parking Como Sud
+45.7847,10.8214,1,252,Lombardi
+45.7838,7.6986,1,65,Camping Monte Rosa
+45.7836,10.8195,1,64,Tonini
+45.7828,8.6758,1,69,Camping Lago di Monate
+45.7819,7.6964,1,69,Camping Deans
+45.7814,7.5452,0,194,Area Camper "Champlong" - Verrayes
+45.7810,10.9456,1,193,Camping Polsa
+45.7800,7.2965,1,197,Camping Europa
+45.7799,9.1587,1,109,Camping Montorfano
+45.7794,8.6971,0,130,Area Sosta Ternate
+45.7773,13.5299,1,108,Marina Julia Family Camping Village
+45.7766,9.4525,0,65,Area sosta Monte Marenzo
+45.7758,9.0514,0,65,Happy Holiday
+45.7755,10.8144,0,1,Parcheggio Retelino
+45.7754,13.3719,1,252,Aquileia
+45.7745,13.5237,1,0,Centro Vacanze Marina Julia Kinderfreunde
+45.7731,8.4324,1,69,Miami
+45.7724,12.0464,0,129,Parcheggio Largo Dieci Martiri
+45.7718,8.0924,1,69,Camping La Genziana
+45.7715,13.6238,1,252,Camping Village Mare Pineta
+45.7713,7.5609,0,193,Area Sosta Camper Plau - Saint Denis
+45.7703,10.0359,1,125,Trenta Passi
+45.7683,7.8309,1,69,Camping Margherita
+45.7661,10.4959,1,68,Camping Pilù
+45.7660,10.8106,1,116,Villaggio Turistico Priori
+45.7652,7.7099,0,193,
+45.7641,7.7126,0,193,Area di sosta camper Brusson
+45.7636,11.4888,2,0,Isolon
+45.7635,8.4271,0,2,
+45.7635,10.4950,1,81,Lake Idro Glamping Boutique
+45.7633,8.2670,0,130,Area Sosta camper Quarona
+45.7628,7.0106,1,85,Arc en Ciel
+45.7625,10.4922,0,2,Area Camper Anfo
+45.7624,6.9892,0,129,Area Camper Semana
+45.7624,13.6530,1,245,Camping Agrituristico Carso
+45.7620,10.3059,0,193,Area Camper Vaghezza
+45.7617,7.0041,1,197,Camping du Parc
+45.7617,8.7000,1,68,Camping La Madunina
+45.7602,7.8354,0,193,Parcheggio Weissmatten
+45.7602,11.1948,0,1,Area sosta camper Valli del Pasubio
+45.7589,8.5849,1,68,Città di Angera
+45.7583,11.7314,0,193,Area Sosta Camper Gerosa
+45.7582,7.0293,0,2,Camper area sportiva Morgex
+45.7557,10.5847,0,209,Chalet San Rocco
+45.7547,10.4987,1,116,Azur Camping Rio Vantone
+45.7545,10.4955,1,252,Camping Vantone Pineta
+45.7532,10.1197,1,69,Campeggio Val Tress
+45.7532,10.4948,1,252,Camping Belvedere
+45.7528,12.2588,1,68,Terrebio
+45.7525,11.3244,1,197,Camping Club Cerbaro
+45.7518,10.1180,0,193,Area Camper Val Tress
+45.7492,7.6391,1,68,Prima Luce Village
+45.7490,8.5959,1,196,Camping Okay
+45.7489,7.6241,0,193,Perolle
+45.7468,13.1022,1,0,Glamping agriturismo Tenuta Regina
+45.7465,9.6249,0,192,
+45.7461,7.0663,1,192,Camping Mont Blanc
+45.7439,11.6521,0,2,Parcheggio Vecchio Ospedale
+45.7433,10.9692,0,192,Erta Area attrezzata
+45.7418,7.3926,1,252,Lazy Bee Camping Village
+45.7399,10.4679,1,125,Venus
+45.7398,10.1153,0,241,Area sosta Madonna della Rota
+45.7392,7.3541,0,2,Area camper Saint Christophe
+45.7386,7.4899,0,17,Parcheggio Castello di Fénis
+45.7379,8.5776,1,64,Camping Lago Azzurro
+45.7370,7.4835,0,1,Area Camper Clavalite Fenis
+45.7370,8.5779,1,64,Camping Röse
+45.7363,9.7201,0,130,
+45.7361,7.3301,0,209,Area Camper Aosta
+45.7351,8.5774,1,65,Camping Village Lago Maggiore
+45.7337,9.7423,0,128,
+45.7325,12.6779,0,194,Area camper San Stino di Livenza
+45.7314,10.0931,1,124,Camping Riva di San Pietro
+45.7311,10.7865,1,116,Camping Panorama
+45.7310,8.5794,1,252,Camping Eden
+45.7300,10.7850,1,244,Bellavista
+45.7296,10.0947,1,68,Camping Vela
+45.7295,13.4033,1,69,Belvedere Pineta
+45.7290,8.6202,1,68,La Sfinge
+45.7290,10.7823,0,241,Camping Punto Verde
+45.7288,7.7442,1,245,Camping La Grolla
+45.7239,8.6024,1,68,Camping La Quercia
+45.7235,8.6115,1,68,Italia Lido
+45.7227,13.3776,1,124,Isola del Paradiso
+45.7226,8.6150,1,68,Camping 2000
+45.7222,8.6171,1,68,Camping Lido Verbano
+45.7219,8.5857,1,68,Camping Smeraldo
+45.7215,7.2711,1,69,Camping International Touring
+45.7212,8.2730,0,130,Area camper Borgosesia
+45.7210,10.7797,1,68,Aquacamp
+45.7198,10.7780,1,68,Monja
+45.7167,7.2619,1,237,Camping Monte Bianco
+45.7155,11.3464,0,193,Campers Schio
+45.7130,9.7023,0,225,Area camper Città dei Mille Bergamo
+45.7129,9.4186,0,193,Area camper Sartirana
+45.7119,8.6559,1,196,Il Gabbiano
+45.7119,10.7687,1,64,Holiday Denis
+45.7085,6.9527,0,193,Area camper Grand Assaly
+45.7083,7.2241,0,130,Area sosta camper Saint Pierre
+45.7069,6.9536,1,197,Camping Rutor
+45.7066,10.6852,1,69,Paradiso Camping
+45.7046,11.2290,0,193,Area sosta camper Recoaro Terme
+45.7043,7.3180,1,69,Camping Soleil et Neige
+45.7039,7.8796,1,0,
+45.7037,10.7640,1,68,Primavera
+45.7036,13.4655,1,253,Camping Tenuta Primero
+45.7034,11.1652,1,64,Campeggio Malga Lora
+45.7032,7.8787,1,69,Camping La Pineta Gaby
+45.7030,13.4621,0,0,
+45.7025,7.1656,1,125,Camping Arvier
+45.7019,10.9681,1,69,Al Faggio
+45.7013,13.8304,1,69,Camping Excelsior
+45.7012,7.2393,0,129,Area sosta camper Aymavilles
+45.7006,9.6519,0,209,Parking Conca D'Oro
+45.6992,10.7595,1,196,Baldo
+45.6950,13.4576,1,253,Villaggio Europa
+45.6942,8.4566,0,192,Area sosta comunale
+45.6932,13.4539,1,253,Punta Spin
+45.6884,10.1029,0,241,Area Sosta Camper Gerolo
+45.6883,10.7563,1,68,Relax agricampeggio
+45.6879,13.0725,1,253,Girasole
+45.6875,7.2337,1,64,Campeggio La Pineta
+45.6866,10.6397,1,64,Camping Giglio Roberto Piccinni
+45.6865,10.7583,1,125,Agricampeggio Le Terrazze sul Garda Relais
+45.6862,13.4396,1,120,Ca' Laguna
+45.6839,8.1817,0,130,Area camper Granero
+45.6826,11.2246,1,68,Campeggio Fanton
+45.6822,13.4129,0,201,Sacca dei Moreri 1
+45.6810,13.1246,1,252,Camping Sabbiadoro
+45.6809,13.7729,0,0,
+45.6800,13.4121,0,9,Sacca dei Moreri 2
+45.6799,10.0040,1,116,Camping Eurovil
+45.6794,13.7853,1,197,Campeggio Obelisco
+45.6791,10.0766,1,69,Camping Cave
+45.6788,13.7866,0,0,
+45.6787,13.4222,1,253,Al Bosco
+45.6781,10.0762,1,253,Camping Pilzone
+45.6781,10.8547,0,65,Area Sosta Camper Ferrara di Monte Baldo
+45.6778,10.7422,1,252,Camping Le Maior
+45.6774,10.7440,1,68,Agrocampeggio Paradiso
+45.6764,10.7404,1,68,Camping San Zeno
+45.6762,10.0762,1,68,Camping Olivella
+45.6744,12.2130,0,0,
+45.6740,11.0641,1,124,Campeggio Branchetto
+45.6700,12.2578,0,130,Area camper Omobono Tenni Treviso
+45.6695,11.9168,0,193,Area di sosta di Via Valsugana
+45.6681,10.6501,1,237,Campeggio Lefà
+45.6677,12.2638,0,2,Area Sosta Camper Treviso Fiera
+45.6674,10.0677,1,109,Camping Covelo
+45.6660,10.0646,1,69,Camping Quai
+45.6656,9.9890,1,68,Camping Girasole
+45.6654,9.9862,1,116,Camping Sebino
+45.6653,9.9961,1,117,Belvedere Clusane
+45.6644,10.0574,1,65,Camping Iseo
+45.6642,8.0704,0,241,Punto sosta Bielmonte Piazzale 2
+45.6639,10.0796,1,69,AgriCamping La Tesa
+45.6627,7.6939,0,129,Area Camper Verrès
+45.6614,10.6427,1,69,Camping Chiaro Di Luna
+45.6586,10.0330,1,117,Sassabanek
+45.6572,10.0380,1,245,Camping del Sole
+45.6566,10.7239,1,68,Camping Da Maria
+45.6558,11.7782,0,113,Area camper Cittadella
+45.6524,10.0446,0,2,Parcheggio Camper Iseo
+45.6495,13.0991,1,252,Camping Village Pino Mare
+45.6494,7.1516,1,116,Camping Val di Rhêmes
+45.6464,11.0936,0,193,
+45.6446,7.7173,0,130,Area camper Arnad
+45.6422,8.6170,1,68,Safari Park
+45.6400,10.8694,0,193,Area Di Sosta Brentino
+45.6397,12.1566,0,193,Quinto Camper Resort
+45.6396,13.7758,0,0,
+45.6393,13.8128,0,1,
+45.6378,13.7967,0,0,
+45.6376,12.5427,0,0,Sensaltro Camper Service
+45.6372,13.7690,0,1,Park Camper “Von Bruck”
+45.6368,7.8487,1,69,Camping Mongenet
+45.6367,10.6147,1,68,Toscolano
+45.6346,10.6149,1,68,Villaggio Turistico La Foce
+45.6345,13.0372,1,69,Villaggio Turistico Internazionale
+45.6340,10.6141,1,196,Riviera Camping
+45.6336,10.7028,1,116,Camping Spiaggia d'Oro
+45.6332,10.6141,1,68,Camping Promontorio
+45.6329,10.8758,1,68,Agriturismo Revena
+45.6328,13.0154,1,253,Dune
+45.6327,10.7021,1,64,Camping San Felice
+45.6325,13.0168,1,125,Il Tridente
+45.6322,10.6147,1,64,Villaggio Turistico Maderno
+45.6309,9.2884,0,130,Parcheggio Palarovagnati
+45.6304,13.0013,1,69,Camping Lido
+45.6290,12.9897,1,69,Capalonga
+45.6287,11.1535,1,68,Campeggio Stella Alpina
+45.6284,11.0883,1,68,Campeggio Camposilvano
+45.6280,7.9766,0,241,Area Camper di Oropa
+45.6265,7.0625,0,65,Area camper Mondanges
+45.6251,13.7871,0,193,Mamaca Park
+45.6246,8.0449,0,194,Area Camper Sagliano Micca
+45.6244,9.0247,0,2,Saronno Camper
+45.6242,13.8112,0,0,
+45.6238,12.9553,0,57,Vallevecchia
+45.6234,13.8210,0,65,Area camper "Le Piane"
+45.6216,7.6106,0,129,Area Camper Champorcher
+45.6211,13.7883,0,2,
+45.6199,7.0599,0,217,Area camper Beauregard
+45.6166,12.0493,1,68,Bike Park km 99
+45.6163,12.9072,1,69,Camping Village Laguna
+45.6162,12.9088,1,253,Punta Falconera Camping & Village
+45.6161,11.2503,0,130,Area Camper Altissimo
+45.6155,12.9044,1,69,Camping Village Laguna
+45.6148,10.1079,0,66,
+45.6142,12.9050,1,125,Sole Camping Village
+45.6137,11.1380,0,130,Area sosta camper Selva di Progno
+45.6120,7.3484,1,193,Campeggio Vallée de Cogne
+45.6118,10.1188,0,209,Agricampeggio Al Rocol
+45.6116,7.7326,0,193,Area attrezzata sosta Camper "Le Raffòr"
+45.6106,8.3540,0,193,Alicamper Gattinara
+45.6084,7.3588,0,217,Area Camper Revettaz - Cogne
+45.6078,13.8525,0,73,Rosandra Park
+45.6060,12.8848,0,241,Camper Caorle
+45.6021,10.6866,1,64,Campeggio Oliveti
+45.6002,10.6866,1,68,San Remo Camping
+45.5985,10.5487,1,68,Camping Eden
+45.5981,13.7822,0,0,
+45.5970,13.7259,1,196,Camping San Bartolomeo
+45.5964,7.3875,0,193,Lillanz Camper site
+45.5963,10.5237,0,209,Parcheggio Paradiso
+45.5961,10.0982,0,2,
+45.5959,10.5331,1,253,Weekend Glamping Resort
+45.5957,10.1068,0,0,
+45.5949,8.2923,0,128,Roasio area sosta camper
+45.5939,7.2072,0,129,Area Camper Dégioz
+45.5930,7.3896,1,69,Les Salasses
+45.5930,11.2100,0,193,Area Camper Bolca
+45.5926,10.7192,0,0,Agriturismo Agricamping Garda Natura
+45.5920,7.3897,1,69,Al Sole
+45.5876,7.3433,1,125,Lo Stambecco
+45.5871,10.7763,1,0,Agricampeggio Casetta American
+45.5855,10.5678,1,68,Camping Fornella
+45.5854,8.0053,0,241,Area camper Parco Burcina
+45.5838,10.5633,1,192,Camping Mos
+45.5831,10.1510,0,193,Area Camper Gussago
+45.5830,9.1964,0,2,Area Camper Nova milanese
+45.5829,7.3410,1,252,Grand Paradiso
+45.5824,8.1386,1,61,Agricamping Piantaroej
+45.5822,10.5598,1,65,Vacanze Glamping Boutique
+45.5795,7.1240,0,241,Il Gepeto
+45.5792,10.5560,1,68,Ideal Molino
+45.5784,7.8494,1,85,Camping & Agriturismo Nosy
+45.5772,7.2120,1,125,Camping Grivola
+45.5771,12.8280,1,116,Camping Marelago
+45.5767,10.7144,0,129,Park Preite
+45.5767,10.7151,0,129,Park Preite - Garda
+45.5758,10.7102,0,129,Area Sosta Camper Via Don Gnocchi Garda...
+45.5750,10.5511,1,68,Piccola Gardiola
+45.5749,10.6769,0,1,
+45.5743,10.5491,1,252,Europa Silvella
+45.5738,12.8031,1,77,Camping Altanea
+45.5726,10.5469,1,68,Camping Sanghen
+45.5717,12.8152,1,101,Camping Pra' delle Torri
+45.5700,10.5481,1,124,Onda Blu Resort
+45.5689,11.5361,0,1,Area camper Parco della Pace Vicenza
+45.5686,10.5479,1,69,Camping Romantica a Lago
+45.5674,10.5492,1,69,Romantica
+45.5665,10.7701,0,245,Agricampeggio Le Corniole
+45.5661,7.8163,1,124,Camping Mombarone
+45.5651,10.5678,1,68,Camping San Biagio
+45.5650,10.7126,1,117,Camping La Rocca
+45.5648,12.7957,1,68,San Francesco
+45.5647,10.5529,1,124,Florida
+45.5638,10.5519,1,253,Garden Tourist
+45.5636,11.5469,0,129,Area Camper Park Cricoli Vicenza
+45.5630,10.5578,1,68,Camping Rio Ferienglück
+45.5628,10.5540,1,68,Il Faro
+45.5627,10.5553,1,68,Baia Verde
+45.5624,10.5654,1,68,Camping La Rocca
+45.5621,10.5632,1,64,Belvedere
+45.5618,7.9572,0,130,Santuario di Graglia
+45.5615,10.7148,0,137,Park Camper Serenella
+45.5603,10.5534,1,68,Camping Rolli
+45.5593,10.7161,1,65,Family Camping Serenella
+45.5582,7.9396,0,66,
+45.5570,11.5734,0,193,Area Camper Agriturismo Villa Corona
+45.5568,10.7176,1,69,Camping Continental
+45.5568,10.7246,0,241,Agricampeggio Terra e Sogni
+45.5539,10.7177,1,69,Campino San Nicolo
+45.5530,12.0685,0,0,
+45.5529,12.7696,1,65,Portofelice Camping Village
+45.5511,10.7486,1,0,La Casetta Agricamping
+45.5508,12.7612,0,153,Park Fiori
+45.5485,7.2133,1,69,Camping Gran Paradiso
+45.5460,8.1163,0,129,Area camper Lago del Ricetto di Candelo
+45.5423,11.5580,0,0,
+45.5420,10.7248,1,124,Camping Europa
+45.5390,10.5571,1,253,Camping Zocco
+45.5370,7.8418,0,193,Miglio 608 Area camper
+45.5322,10.5265,1,117,Campeggio Trevisago Iris Park
+45.5315,9.5999,0,2,Area camper Treviglo
+45.5306,12.7229,1,249,Village Waikiki
+45.5295,10.5539,1,68,Camping Sereno
+45.5290,12.7017,1,252,Cigno Bianco
+45.5283,12.7204,1,120,Jesolo Mare Camping Village
+45.5277,7.9092,0,209,Area camper "Fabrizio De André"
+45.5274,12.6971,1,69,Parco Capraro
+45.5265,10.7314,1,68,Camping San Vito
+45.5254,8.0058,0,193,Area camper Mongrando
+45.5254,12.6905,0,201,Area sosta Albatros
+45.5252,10.5438,1,69,Camping Fontanelle
+45.5241,10.7292,1,0,Cisano Camping Village
+45.5240,7.5483,0,129,
+45.5240,10.5422,1,69,Camping Le Brede
+45.5234,10.5403,1,68,Camping Porto
+45.5233,12.6921,1,252,BoscoPineta
+45.5231,12.7002,1,248,Malibu Beach
+45.5229,12.6885,0,69,Don Bosco
+45.5225,12.6873,0,209,Area Sosta Camper dei Dogi
+45.5224,7.2013,1,252,Pont Breuil
+45.5218,10.5366,1,69,Camping Bruno
+45.5197,12.6878,1,120,Villaggio Marzotto
+45.5191,10.5331,1,69,Camping San Michele
+45.5186,11.6012,1,68,Camping Vicenza
+45.5181,10.5322,1,69,Campeggio delle Rose
+45.5180,10.5299,1,197,Camping Piantelle
+45.5168,10.2346,0,193,Area sosta camper Brescia
+45.5129,10.5254,1,69,Camping La Cà
+45.5108,9.1614,0,241,New Park Milano
+45.5088,10.7322,1,117,Campeggio Comunale di Lazise
+45.5086,10.7500,1,116,Agricamping Est Garda
+45.5061,10.7721,0,241,Tre Colline Agri Camping
+45.5035,8.7248,1,69,Playa di Valverde
+45.5008,7.9686,1,69,Future is nature
+45.5007,11.4249,0,193,Area Sosta Camper Montecchio Maggiore
+45.4998,10.7351,1,64,Camping Du Parc
+45.4987,10.7374,1,0,Du Parc
+45.4982,7.9502,1,69,Camping della Serra
+45.4964,10.7355,1,245,Camping Spiaggia d'Oro
+45.4949,7.7764,0,194,Area Camper Vico Canavese
+45.4934,10.5132,1,68,Villaggio turistico dei Tigli
+45.4920,10.7331,1,245,Camping La Quercia
+45.4914,12.2783,0,193,Venice Utility Park
+45.4900,10.7295,1,117,IdeaLazise Camping and Village
+45.4900,10.7319,1,244,Delle Rose
+45.4871,10.5210,0,193,La Spiaggia Area Sosta Camper
+45.4838,10.7269,1,253,Piani di Clodia
+45.4837,11.5412,1,125,Agriturismo Il Lago
+45.4834,12.2838,1,125,Camping Rialto
+45.4827,12.5877,1,252,Camping Jesolo International
+45.4807,11.6200,0,0,
+45.4804,10.7230,1,68,Camping Fossalta
+45.4804,11.2904,0,194,Area sosta camper Roncà
+45.4801,12.5793,1,100,Camping San Marco
+45.4798,12.5815,1,69,Villa al Mare
+45.4796,10.7262,1,252,Camping Amici di Lazise
+45.4795,10.7471,1,68,Agriturismo Le Caldane
+45.4793,12.5750,1,69,Residence Village
+45.4792,10.7215,1,68,Belvedere
+45.4787,12.5669,1,69,Camping Klaus
+45.4781,8.8878,0,130,Area Camping Sport Magenta
+45.4779,12.5689,1,85,Camping Silva
+45.4770,10.7305,1,196,Agricamping Oasi del Garda
+45.4770,12.5645,1,252,Camping Garden Paradiso
+45.4753,8.5847,0,112,Area parcheggio Novara Ovest
+45.4748,12.5554,1,69,Sant’Angelo Village
+45.4739,10.7200,0,193,Al Bor
+45.4735,9.0852,1,68,Camping Milano
+45.4724,12.2119,1,65,hu Venezia camping in town
+45.4724,12.5498,1,64,Europa Camping Village
+45.4710,10.6082,0,1,Aree camper Piazzale John Lennon
+45.4708,10.7185,1,252,Lido Lazise
+45.4701,10.6099,1,68,Camping Sirmione
+45.4701,10.7504,0,193,Agriturismo La Vigna
+45.4700,12.5458,1,237,Village Camping Joker
+45.4685,7.7584,0,194,Area Camper Rueglio
+45.4679,10.7500,0,201,Parking Parco Termale
+45.4679,12.2791,0,209,Caravan Park San Giuliano
+45.4668,12.5343,1,125,Italy Camping Village
+45.4664,10.5976,1,64,The Garda Village
+45.4664,10.7155,1,68,Eurocamping Pacengo
+45.4657,10.5940,1,69,Camping Village San Francesco
+45.4651,10.7136,1,64,Le Palme
+45.4649,12.5269,1,124,Camping Union Lido
+45.4635,7.8764,0,129,Area Camper La Dora
+45.4618,10.5966,1,69,Garda Agri Camper
+45.4615,12.1858,0,65,AladinCamp
+45.4607,10.6339,0,241,Camper Park Sirmione
+45.4586,12.5106,1,253,Villaggio San Paolo
+45.4585,10.7168,1,0,Garda Di Vino
+45.4576,10.7168,0,241,Area Camper Lazise
+45.4576,12.4673,1,64,AgriCamping Ca' Bodi
+45.4575,7.7741,1,69,Campeggio Valchiusella
+45.4572,12.5057,1,69,Vela Blu
+45.4567,10.7183,0,241,Agricamping Corte Pianton
+45.4566,10.6413,0,1,Parcheggio Camper Tiglio
+45.4562,12.0339,0,193,Area sosta Camper Il Graticolato
+45.4560,11.1719,0,194,Area sosta camper “Paolo Zaffani”
+45.4559,12.5007,1,124,Camping Village Cavallino
+45.4551,12.4951,1,229,Camping Enzo Stella Maris
+45.4544,12.1840,0,253,Serenissima
+45.4542,10.7004,1,124,Gasparina
+45.4542,12.4853,1,68,Darisi
+45.4541,11.3451,0,194,Area camper Sorio
+45.4539,11.8550,1,69,AgriCamping Padova
+45.4539,12.4921,1,125,Ca' Pasquali
+45.4538,12.1838,1,253,Camping Serenissima
+45.4538,12.4884,1,69,Scarpiland
+45.4534,10.9580,1,253,Il Parco Dell'Adige
+45.4529,11.3785,0,129,Area sosta camper Montebello Vicentino
+45.4526,12.4851,1,197,Mediterraneo
+45.4525,12.4790,1,69,Santin
+45.4519,10.6662,1,69,Wien
+45.4512,12.4781,1,96,Al Boschetto Camping Village
+45.4507,10.6701,1,125,Camping Bergamini
+45.4506,12.4748,1,0,Military
+45.4504,11.0041,1,253,Camping Castel San Pietro
+45.4490,7.1987,1,69,Camping Piccolo Paradiso
+45.4488,12.4728,1,253,Dei Fiori
+45.4484,10.6517,1,69,Camping Da Giovanni
+45.4484,12.4587,0,193,Portobello
+45.4483,10.6978,1,68,Campeggio del Garda
+45.4481,10.6720,1,253,San Benedetto-Vecchio Mulino
+45.4480,10.8633,0,241,Il Giogo agricampeggio
+45.4476,10.5848,1,69,Agricamping Mabellini
+45.4472,10.7001,1,64,Del Garda Village
+45.4470,10.8340,1,253,El Bacan
+45.4469,12.4659,1,245,Camping Ca' Savio
+45.4464,10.9186,0,240,Agricamping Corte Finiletto
+45.4464,11.0485,1,1,Agricampeggio Oro Verde
+45.4452,10.6964,1,0,
+45.4452,10.6964,1,196,Butterfly Camping Village
+45.4448,12.4585,1,101,Valdor Camping
+45.4447,9.1395,0,209,Nuovorimessaggio
+45.4445,10.6774,1,197,Bella Italia
+45.4444,12.4578,1,197,Campeggio del Sole
+45.4441,10.6825,1,69,Cappuccini
+45.4439,12.4398,1,253,Agricampeggio da Scarpa
+45.4436,12.3064,0,1,Area Sosta Camper - Venezia
+45.4425,11.8886,0,193,Area Sosta Camper Padova
+45.4424,12.4232,1,69,Al Bateo
+45.4412,12.4215,0,193,Area Sosta Camper Parking Dante Alighieri
+45.4411,7.2093,1,69,Camping Villa
+45.4404,12.4226,1,197,Miramare
+45.4395,8.9470,0,241,Agricampeggio Cascina Riazzolo
+45.4394,12.4456,1,245,Marina di Venezia
+45.4391,7.2727,1,65,Ai Laghetti Camping
+45.4391,10.6840,0,241,Area Camper Peschiera
+45.4358,12.4397,1,245,Marina di Venezia
+45.4348,12.4284,1,197,Agricampeggio Mose
+45.4341,7.2279,0,193,Area camper Lungolago
+45.4339,10.9783,0,129,Area Camper Verona "Porta Palio"
+45.4336,11.1816,0,129,Area Camper Colognola ai Colli
+45.4323,8.0317,0,129,Area camper Piverone Anzasco
+45.4322,7.7592,0,193,Area Camper Vidracco
+45.4316,12.3845,1,245,Camping San Nicolò
+45.4314,7.2530,1,68,Campeggio Casa Bianca ***
+45.4310,7.2422,1,4,Club Alpinistico Cuorgnatese
+45.4308,10.6755,0,225,Area Camper Frassino
+45.4282,8.0254,1,69,Camping Plein Soleil
+45.4238,11.0376,2,61,La Folaga Rossa
+45.4235,11.2450,0,193,Area sosta camper Soave
+45.4221,10.9945,1,68,Corte agricola monro'
+45.4217,7.6005,0,193,Area Sosta Camper Pont canavese
+45.4206,8.0579,0,18,
+45.4206,12.2577,1,252,Camping Fusina
+45.4180,11.0829,0,130,Area sosta camper San Martino Buon Albergo
+45.4172,8.0491,1,69,Camping La Rocca
+45.4142,7.4634,1,69,Area Attrezzata Camping Nusiglie
+45.4115,8.1102,0,16,
+45.4097,8.0550,0,225,Area sosta camper Nautica Tarello
+45.4082,11.5398,0,130,Area sosta camper Barbarano Vicentino
+45.4057,7.7421,0,130,Area camper Baldissero Canavese
+45.4057,8.0321,1,69,Camping Haway
+45.4052,8.0532,1,69,Camping internazionale del Sole
+45.4020,8.0396,0,1,Area camper “Acqua del Lago” Viverone
+45.4017,9.1823,1,196,Podere Ronchetto Agriturismo
+45.4001,11.7116,1,253,Agricampeggio La Buona Terra
+45.3979,9.8655,0,65,Area camper Soncino
+45.3951,11.3902,0,0,
+45.3947,10.7154,1,0,Altomincio Family Park
+45.3927,10.6652,0,0,Area sosta Chiusa
+45.3926,10.9942,1,253,Camping Verona Village
+45.3904,10.6934,0,209,Area sosta camper Monzambano
+45.3884,10.7261,1,85,Agricampeggio Maiella del Garda
+45.3880,7.8639,0,194,Area sosta camper Romano Canavese
+45.3872,7.7577,0,2,Piazzale Villalfonsina
+45.3872,10.9187,0,221,Agricampeggio Corte Comotto
+45.3862,10.7534,0,84,Al cielo stellato
+45.3761,12.1342,1,0,Agriturismo La Chioccia
+45.3753,10.6829,1,64,Agricampeggio Seregner
+45.3711,10.5463,1,117,Cascina Le Volpi Agriturismo
+45.3692,7.2777,0,209,Area Camper Pialpetta Groscavallo
+45.3650,7.3327,0,193,Area camper Chialamberto
+45.3607,10.5145,0,241,Agriturismo Pozzo Fiorito di Maria Rodella
+45.3584,10.7220,1,252,Agricamping Borghetto
+45.3552,10.7194,0,193,Camper Parking Visconteo
+45.3550,9.6756,0,130,Area Sosta Camper Crema
+45.3530,10.7191,0,225,Area sosta camper Virgilio
+45.3518,11.7571,0,113,Hotel-Camping Terme Mamma Margherita
+45.3493,7.3714,1,69,Camping La Roccia
+45.3423,11.7978,1,0,Union Lido Terme
+45.3355,11.9211,1,68,Agricampeggio SanPio X
+45.3342,8.4187,0,130,Area sosta camper Vercelli Via Trento
+45.3333,8.7656,0,193,Area sosta Camper Parco dei tre laghi
+45.3279,8.4133,0,194,Area camper Vercelli
+45.3141,10.5814,0,192,
+45.3123,9.5164,0,129,Area Camper Lodi
+45.3121,8.8665,0,193,Area Sosta Camper Vigevano
+45.3090,8.4419,0,193,Le terre d'acqua
+45.3048,10.7088,0,193,Area Attrezzata Pozzolo Mincio
+45.2920,11.7741,0,193,Area camper Battaglia Terme
+45.2767,7.4774,0,194,Area camper di Lanzo
+45.2684,7.4947,1,197,Camping Luigi Bergera
+45.2609,10.3992,0,10,Parco del Moro
+45.2601,11.4314,1,196,Colombara Camp & Lodge
+45.2570,9.1409,0,209,Certosa Park
+45.2490,11.2635,1,0,CicloRifugio Associazione Radici in Movimento
+45.2326,7.2212,0,193,Area Camper Usseglio
+45.2271,12.2981,1,69,Camping Tropical
+45.2264,12.2982,1,0,Bagni MiniCamping
+45.2250,12.2978,1,117,Al Porto
+45.2238,12.2970,1,69,Grande Italia
+45.2237,11.7044,1,252,Agricampeggio Alba
+45.2228,12.2955,0,241,Area Sosta camper al Padoan
+45.2218,12.2957,0,241,Area Sosta Camper 2 Palme
+45.2183,7.6082,0,130,
+45.2115,12.2967,1,64,Europa
+45.2085,7.1443,1,2,
+45.2084,7.5479,0,0,
+45.2078,12.2775,0,201,Area Sosta Camper Chioggia
+45.2045,12.2984,1,69,Camping Adriatico
+45.1970,7.4746,0,193,Area Camper Varisella
+45.1953,12.3036,1,69,Tredue
+45.1944,9.1197,1,245,Camping Ticino
+45.1930,12.3041,1,69,Atlanta Mediterraneo
+45.1917,8.2996,0,0,
+45.1903,12.3040,1,69,Miramare
+45.1888,12.3051,1,69,Village Internazionale
+45.1887,7.5167,1,117,Area Camping La Cassa
+45.1870,12.3073,1,69,Campeggio Paradiso
+45.1866,7.5129,1,69,Naturista Le Betulle
+45.1852,7.8936,0,130,Area Camper Chivasso
+45.1821,8.1318,1,0,Bikestop/non official camping area
+45.1819,12.3095,1,69,Camping Oasi
+45.1813,12.3132,1,69,Camping Smeraldo
+45.1737,12.3193,0,65,Parcheggio Auto camper
+45.1736,12.3212,1,68,La Conchiglia
+45.1644,10.8121,0,249,Area camper Sparafucile
+45.1644,10.8177,0,1,Area camper Lunetta
+45.1630,12.3286,1,197,Camping Adige
+45.1529,10.6921,0,196,Area sosta camper Grazie di Curtatone
+45.1523,7.4488,0,194,Aree sosta camper Val della Torre
+45.1502,10.3125,0,68,Motoclub Torre
+45.1495,11.8455,1,245,Agricampeggio Pane e Bellezza
+45.1421,7.5724,0,193,La Sosta del Re
+45.1418,8.0369,0,65,Area sosta Camper Santa Fede
+45.1408,7.1661,0,209,Area Sosta Camper - Chianocco
+45.1408,7.6239,0,193,Area Camper "Relax and Go"
+45.1396,12.3246,1,69,Rosapineta Camping Village
+45.1387,7.0540,0,193,Area di sosta camper Susa
+45.1360,10.8010,0,65,Paddock
+45.1354,9.9828,0,65,Paddock MC Cremona
+45.1337,11.7557,0,194,Area Comunale - Stanghella Padova Veneto
+45.1333,7.1829,1,101,Campeggio Tizianella
+45.1268,7.5578,1,68,Camping Bella Torino
+45.1251,8.3982,0,65,Agricampeggio dal Barbalando
+45.1248,10.0086,1,117,Camping Parco al Po
+45.1237,12.3242,1,64,Rosolina Mare Club
+45.1202,7.0698,0,2,Punto sosta Camper - Meana
+45.1168,7.2956,0,116,Area Camper del Gravio
+45.1167,12.3268,1,68,Campeggio Vittoria
+45.1155,8.2140,0,65,Monferrato Camper Stop
+45.1137,7.2240,0,1,Area Camper Villar Focchiardo
+45.1031,7.1641,1,4,
+45.1031,7.3303,0,65,Area camper Chiusa di San Michele
+45.1021,7.4809,1,68,Mill Park Camping
+45.1013,8.3744,0,2,Area camper Ozzano Monferrato
+45.1000,7.9479,0,194,Area sosta camper Berzano di San Pietro
+45.0882,7.4069,0,193,Dora Riparia
+45.0827,7.9123,1,5,Gardensharing "da Ale e Jean"
+45.0804,11.1314,1,0,Agricampeggio Il glicine
+45.0800,11.6001,0,130,Area sosta camper Comune di Lendinara
+45.0782,10.9707,1,253,San Leone Paradise
+45.0763,8.3651,0,194,Area Camper Sala Monferrato
+45.0733,7.3904,0,192,Area Camper Laghi di Avigliana
+45.0714,7.4631,0,66,Area Camper Rosta
+45.0673,7.3651,1,197,San Michele
+45.0636,7.0371,1,12,Campeggio Pian dell'Alpe
+45.0619,6.8674,1,253,Camping Gran Bosco
+45.0601,9.4390,0,130,Area Sosta Camper Castel San Giovanni
+45.0586,8.5098,0,193,Area Camper Occimiano
+45.0566,9.7029,0,65,Area sosta camper Piacenza
+45.0552,7.9867,0,0,
+45.0511,6.6725,1,253,Pian del Colle
+45.0507,6.6668,1,249,Valle Stretta
+45.0499,9.3525,1,114,Possessione Sparano Capelli
+45.0479,12.0613,0,194,Area camper Adria
+45.0447,7.9663,0,130,Area sosta Camper Castelnuovo don Bosco
+45.0437,11.0924,0,64,Area camper Pieve di Coriano
+45.0431,6.7662,1,97,Camping Beaulard
+45.0429,10.9342,0,130,Area sosta comunale San Benedetto Po
+45.0417,6.9857,0,0,Il capriolo
+45.0417,7.0225,0,65,Area di sosta Lago di Laux
+45.0415,7.3610,0,0,Piazzale operatori di pace
+45.0413,6.9850,0,64,Magic Forest
+45.0407,6.9814,1,117,Magic Forest
+45.0403,6.8390,1,64,Pra Vey
+45.0400,8.6071,1,125,Terme di Monte Valenza
+45.0393,9.2591,0,194,
+45.0391,7.0456,0,130,
+45.0390,6.8221,1,64,Villaggio Pra Löng
+45.0387,7.0441,1,68,Camping Serre Marie
+45.0371,7.0500,0,193,Area Camper Casermette Fenestrelle
+45.0307,7.2373,1,69,I Pianas
+45.0297,8.5293,0,130,Area Camper Mirabello Monferrato
+45.0286,7.6405,0,209,Caio Mario parking area
+45.0285,11.6464,0,130,Area sosto camper Fratta Polesine
+45.0273,8.0717,0,0,
+45.0257,9.1664,0,193,Area Camper Torricella Verzate
+45.0225,11.5351,0,193,Area sosta comunale Castelguglielmo
+45.0217,6.9480,1,69,Villaggio Gofree
+45.0217,6.9490,0,225,Area Camper Villaggio Gofree
+45.0200,9.2341,0,2,Ferrari Vini
+45.0197,10.9756,0,145,Agriturismo Corte Medaglie d'Oro Sosta Camper
+45.0153,10.2314,1,0,
+45.0152,6.9450,0,193,Kinka
+45.0144,7.8325,0,130,Area Sosta Camper Chieri
+45.0139,11.3108,0,130,Area di sosta camper a Castelmassa
+45.0120,8.3996,0,193,Area sosta Vignale Monferrato
+45.0093,7.6725,1,245,Grinto Urban Eco Village
+45.0074,8.2588,0,64,Area Camper di Via Cavour
+45.0064,6.9351,0,2,
+44.9953,7.3203,1,196,Verna
+44.9944,10.4887,0,128,Area Sosta Camper Sabbioneta
+44.9941,10.4130,0,130,Area camper Casalmaggiore
+44.9888,8.5668,0,194,Area camper - San Salvatore Monferrato
+44.9883,8.0568,1,5,Villaggio del Sole
+44.9880,8.1991,0,193,Area Camper Val di Treu
+44.9868,9.0031,0,0,
+44.9831,9.0163,0,0,Area camper La Palazzina
+44.9820,6.9225,0,0,
+44.9774,10.0494,0,193,Area Camper “Don Camillo e Peppone”
+44.9756,12.0736,0,192,
+44.9733,6.8977,1,69,Camping Chisonetto
+44.9670,8.4268,0,226,"La Valle" - Fubine Monferrato
+44.9648,6.8812,0,193,Area Camper Sestriere
+44.9629,11.7660,1,0,
+44.9534,7.1812,0,65,Area Pace e Libertà
+44.9530,10.0722,0,18,Parcheggio Roncole Verdi
+44.9489,12.3337,0,192,
+44.9476,11.4756,0,2,Area sosta comunale Gaiba
+44.9454,8.8967,1,117,Soulfarm Elilu
+44.9431,6.7972,0,193,Area camper Cesana Torinese
+44.9410,9.2759,0,130,Area camper Colli Verdi
+44.9403,11.4197,1,77,Lucciole nella Nebbia (Village ecosostenibile)
+44.9386,8.2027,0,245,Agripassione
+44.9378,7.1131,0,69,Area camper Perrero
+44.9367,10.9157,0,192,Area Sosta Camper Moglia
+44.9267,9.9721,0,194,Area Camper Chiaravalle della Colomba
+44.9235,10.6514,0,192,Area Sosta Camper Guastalla
+44.9233,12.2345,0,202,
+44.9222,8.0774,0,245,Area Camper Comunale Castellero
+44.9217,8.2042,1,65,Camping Umberto Cagni
+44.9210,8.6265,0,130,
+44.9195,9.1851,0,2,Area camper di Fortunago
+44.9186,11.5786,0,2,Area Sosta Camper Occhiobello
+44.9182,9.5989,1,248,Agriturismo L'Urteia
+44.9165,12.3651,1,117,Agriturismo Caprissio
+44.9082,8.9213,0,0,
+44.9077,9.5931,1,69,River Camping
+44.9070,7.4282,0,0,Area Piscina nord
+44.9067,7.4295,0,0,Area Piscina sud
+44.9056,10.5608,0,113,River Passion
+44.9032,10.5146,0,2,Area Camper Brescello
+44.9007,8.2257,0,130,Piazza Cosma Manera (già Piazza d'Armi)
+44.8990,10.5506,0,130,Area sosta camper - Boretto
+44.8987,7.2360,0,193,Area camper Le Querce Rosse
+44.8979,11.0619,0,210,Area Camper Comunale Mirandola
+44.8944,6.9193,0,0,Parcheggio Clot D'la Batua
+44.8902,9.6988,1,116,Camping Cascinotta
+44.8893,7.3514,0,194,Area Camper Pinerolo
+44.8800,7.0401,1,125,Campeggio Lago Verde
+44.8775,10.1716,0,209,Vagabond Camper Fontanello
+44.8683,12.2489,0,0,Oasi Park
+44.8646,7.2689,0,193,Area Camper Prarostino Porto di Montagna
+44.8573,12.2444,0,1,Area sosta Bosco della Mesola
+44.8571,9.8720,0,0,Castell’Arquato Parcheggio P5
+44.8552,8.1581,0,65,Revyland
+44.8522,10.0652,0,0,Area di sosta Camper
+44.8508,8.0737,1,0,Cascina Piana
+44.8461,12.4637,0,0,
+44.8455,12.4607,1,69,Villaggio Barricata
+44.8409,8.0500,0,241,Agriturismo GranCollina Area Camper
+44.8346,11.6343,0,0,Parcheggio Camper Rampari di San Rocco
+44.8295,8.3299,0,194,Area camper Belveglio
+44.8273,8.0025,0,130,Cucia
+44.8220,8.2822,0,194,Area Camper Mombercelli
+44.8219,7.2194,1,69,Camping Cairo
+44.8210,8.6336,1,193,Agriturismo Merlanetta
+44.8202,9.9900,0,138,Area sosta Salsomaggiore Terme
+44.8194,9.8284,0,193,Area Camper Lugagnano d'Arda
+44.8182,12.3514,0,85,
+44.8160,8.9292,1,117,La Campeggia
+44.8133,7.2399,0,193,Area Attrezzata - Vecchio Bersaglio
+44.8090,7.1568,1,113,Camping Pino Blu
+44.8090,10.2842,0,241,Area Sosta Camper Parma
+44.8085,7.1639,1,68,Camping Val Pellice
+44.8065,7.1182,0,201,Area Camper Bobbio Pellice
+44.8060,10.0079,1,252,Arizona
+44.8052,7.1507,0,129,Parco Flissia
+44.8036,7.1171,1,68,Camping La Roccia
+44.7975,9.2805,0,65,Area camper il ristorante “La Tana del Lupo
+44.7974,9.8293,0,2,Area sosta camper di Vernasca
+44.7970,8.2426,1,197,Le Fonti
+44.7959,9.4176,1,69,Ponte Barberino
+44.7890,7.3762,0,225,Area sosta camper Cavour
+44.7865,8.1783,0,138,Costigliole d'Asti
+44.7839,10.8680,0,128,
+44.7825,8.9890,1,69,Camping Emaieu
+44.7757,9.2540,1,116,Campeggio Alta Valle Staffora
+44.7731,10.4707,0,249,Agriturismo Arco Antico
+44.7711,8.3535,0,193,Area Sosta Camper Nizza Monferrato
+44.7676,10.7742,0,138,Area Sosta Camper Correggio
+44.7671,8.2242,1,5,Agriturismo Eden
+44.7667,7.3165,0,130,Area Sosta Camper Bagnolo Piemonte
+44.7655,9.1537,1,197,Camping Val Curone
+44.7638,7.0397,2,0,
+44.7620,9.3840,0,193,Area camper Bobbio
+44.7511,9.3817,1,117,Camping Pontegobbo
+44.7431,11.9699,1,1,Vallette di Ostellato
+44.7430,7.0725,2,0,1 tent
+44.7353,8.8402,0,2,Serravalle Designer Outlet
+44.7333,8.1814,1,69,Da Maurizio
+44.7316,12.2297,1,252,Camping Village Tahiti
+44.7312,7.3203,0,130,Area sosta camper Barge
+44.7285,11.2968,0,130,Parcheggio Piazzale 7 Fratelli Govoni
+44.7263,12.2389,1,68,Camping Village I Tre Moschettieri
+44.7261,12.2248,0,80,Ariaperta Comacchio
+44.7240,12.2384,1,101,Vigna sul Mar Camping Village
+44.7238,9.1493,1,117,Camping Lino
+44.7228,9.7961,0,193,Area Camper Bore
+44.7134,9.5593,1,68,Camping Le Rossane
+44.7130,10.6472,0,128,Area di sosta Camper
+44.7096,10.6246,0,194,Area Sosta Foro Boario
+44.7084,10.2320,0,194,Area Sosta Camper Sala Baganza
+44.7028,10.8463,0,194,Area Camper Campogalliano Ovest
+44.7025,12.1691,0,193,Sosta Camper Cavallari
+44.7007,7.1170,0,193,Area Sosta Camper Rifugio Pian della Regina
+44.7007,12.2380,1,69,Holiday Village "Florenz"
+44.6992,12.2378,1,69,Camping Ancora
+44.6984,7.9239,0,193,Az. Agricola Fratelli Rabino sosta dei camper
+44.6975,7.1601,0,1,Area Camper Crissolo
+44.6964,9.2606,1,68,Agriturismo Sulla Via Del Sale
+44.6943,7.2979,1,69,Agriturismo L'ciabot
+44.6922,12.2382,1,244,Holiday Park "Spiaggia e Mare"
+44.6920,7.3665,1,69,Agriturismo Cit Cabiot
+44.6912,12.1853,0,0,
+44.6894,8.1469,0,193,Area camper Azienda Agricola La Trava
+44.6838,8.0121,1,245,Alba Village
+44.6830,7.2708,0,65,Un Po di sosta ai piedi del Monviso
+44.6786,7.2744,1,117,Valle Po
+44.6722,12.2419,0,1,Parcheggio per camper Lido degli Estensi
+44.6719,12.2462,0,0,
+44.6715,9.3614,1,69,Camping Le Piane
+44.6654,8.4716,0,209,Area camper Acqui
+44.6603,8.5901,0,130,Area comunale Trisobbio
+44.6597,12.2282,0,0,Area Sosta Camper Residenza le Le Saline
+44.6553,7.9895,0,2,Area Camper Grinzane Cavour
+44.6544,10.8672,1,68,Camping International Modena
+44.6543,12.2463,1,252,Mare e Pineta
+44.6510,10.7307,1,197,Agricampeggio La Prateria
+44.6495,7.3208,0,130,Area camper Sanfront
+44.6487,7.8547,0,194,Area sosta camper Cherasco
+44.6485,7.3486,0,64,Area Camper in realizzazione
+44.6423,10.6192,0,241,Area Sosta La Razza
+44.6412,10.3849,0,65,Area Camper Traversetolo
+44.6403,8.6501,0,194,Parcheggio comunale Ovada
+44.6378,7.4925,0,66,Area sosta camper Saluzzo
+44.6377,7.9283,0,193,Il laghetto
+44.6364,9.4904,1,197,Rocca dei Folli Village
+44.6349,10.8050,1,69,Caravan Camping Club
+44.6335,8.7326,0,194,Area sosta camper Casaleggio Boiro
+44.6331,8.7141,0,193,Area Camper Lerma-AL
+44.6309,7.9589,1,69,Agricamping La Rosa nel Borgo
+44.6302,11.8112,0,0,
+44.6265,12.2579,1,108,Spina Camping Village
+44.6253,10.1009,0,64,area bardone
+44.6250,9.8645,1,116,Villaggio turistico Il falco
+44.6247,8.8428,0,130,Area sosta camper Voltaggio
+44.6232,8.8429,0,0,Area sosta Voltaggio
+44.6225,7.9738,0,130,Area Camper Castiglione Falletto
+44.6221,7.4415,0,193,Area camper Castellar
+44.6213,7.0279,0,193,Area Camper Libac
+44.6208,7.0273,1,69,Campeggio Libac
+44.6208,7.0294,1,101,Camping Montano Luigi Bergera
+44.6186,8.0524,0,193,Area camper Montelupo Albese
+44.6136,10.9436,0,113,Camper Club Mutina
+44.6126,11.8396,0,0,Argenta
+44.6119,7.9219,1,197,Camping Sole Langhe
+44.6075,10.6137,0,113,Lavandeto Antico Casale
+44.6010,8.0224,0,193,Area Sosta Camper Sinio
+44.6009,7.4875,0,2,
+44.5984,10.6822,0,194,Area camper Scandiano
+44.5911,7.9280,0,130,Area sosta camper Novello Piazza Monviso
+44.5911,8.2692,0,193,Area camper Roccaverano
+44.5892,10.5354,0,194,Area sosta camper "Matildica"
+44.5877,7.2075,1,69,Cianabie
+44.5875,10.2378,0,81,Area Camper Salumificio La Perla
+44.5864,11.4222,0,2,Parcheggio camper Lovoleto
+44.5831,9.2734,1,69,Camping le Fontanelle
+44.5816,7.0249,1,0,
+44.5792,7.1551,1,69,Camping Narciso
+44.5790,10.9082,0,138,Area camper Montale Rangone
+44.5772,7.1860,1,101,Val Varaita
+44.5708,7.2786,0,145,Area Sosta Camper Strada del Varaita
+44.5701,8.3362,0,0,
+44.5700,7.2755,1,69,Camping I Tigli
+44.5624,7.3175,0,241,Area sosta camper Midori Melle
+44.5589,12.2774,1,68,Camping Adria
+44.5538,9.8849,1,5,Granara
+44.5492,9.4552,0,0,Area sosta camper "La Piscinella"
+44.5491,12.2787,0,192,Area di sosta camper "Mare e Parco"
+44.5483,12.1328,1,68,Prato Pozzo
+44.5461,7.4365,2,117,Agricampeggio Bio Monviso
+44.5447,8.1803,1,0,Erika
+44.5408,12.2790,1,68,Pineta
+44.5407,10.8267,0,193,Area sosta camper Fiorano Modenese
+44.5349,12.2780,1,117,Camping Reno
+44.5305,7.9431,0,65,Area Camper
+44.5293,12.2773,1,68,Romea
+44.5276,8.7179,0,1,Area Camper Agriturismo Gli Orti di Bertin
+44.5246,11.3751,1,252,Centro Turistico Città di Bologna
+44.5243,10.5602,1,112,Agricampeggio Rio delle Castagne
+44.5241,11.3338,0,193,Camperopoli
+44.5183,7.3767,1,4,Agricamping La Meyra
+44.5172,7.3562,1,213,Area attrezzata Pian Pietro Dusman
+44.5151,9.0404,1,69,Camping Castello dei Fieschi
+44.5120,9.9987,1,252,Camping Village IL POGGIO
+44.5114,9.9861,0,241,Area sosta camper Berceto
+44.5101,9.6292,1,117,Camping Monte Pelpi
+44.5077,10.7339,0,0,
+44.5040,9.4092,1,0,
+44.5029,8.5720,1,68,Vallescura
+44.4998,10.8738,0,209,Area Camper Torre Maina Maranello
+44.4996,12.2774,1,196,Villaggio del Sole
+44.4974,6.9197,1,68,Camping Campo Base
+44.4961,8.5277,1,68,Campeggio Naturista Costalunga
+44.4957,12.2800,0,217,Ancora Blu
+44.4948,10.6092,0,2,Parcheggio panoramico
+44.4941,7.1002,1,117,Camping Park Valle Maira
+44.4891,8.3475,1,0,Tenuta Squaneto
+44.4861,9.7662,1,116,Camping Europa
+44.4802,12.2718,0,128,Sosta Marina di Ravenna
+44.4761,6.9851,0,130,Area Camper Acceglio
+44.4750,7.2873,0,193,Area sosta Cartignano
+44.4731,6.9390,1,53,Camping Mistral
+44.4719,10.1826,1,85,Campeggio di Schia "La via dei monti"
+44.4719,12.2824,1,68,Rivaverde
+44.4714,7.9602,0,64,
+44.4710,7.9605,1,245,Agricampeggio Cascina Zanot
+44.4679,7.3645,0,130,Camper service Dronero
+44.4654,12.2843,1,68,Piomboni
+44.4627,8.1683,0,66,Area camper Gottasecca
+44.4576,7.0899,1,197,Camping Lou Dahu
+44.4558,10.5163,0,194,Area Camper Carpineti
+44.4527,7.9790,1,0,Camping Caravan Le Terrazze
+44.4488,7.8930,1,197,La Cascina
+44.4485,11.1127,0,65,Fattoria Porca Vacca
+44.4447,8.4360,0,241,Area Sosta Camper Pontinvrea
+44.4425,8.0741,1,68,Camping Viora
+44.4404,8.8285,1,65,Glamping Verde Mare by SMART-HOME
+44.4335,12.2948,1,252,Adriano Camping Village
+44.4322,12.2985,1,0,Marina Camping Village
+44.4321,9.4931,0,194,Santa Maria del Taro
+44.4316,8.8136,0,245,Camping Villa Doria
+44.4315,12.3010,1,12,Pini Boutique Resort
+44.4313,8.7875,0,0,
+44.4305,12.2094,0,2,
+44.4283,10.3984,0,129,Area Camper Castelnovo ne Monti
+44.4254,7.7556,0,193,Area sosta camper L'Airone
+44.4216,9.8543,1,112,Camping Federico Farm
+44.4188,7.8541,0,130,Area Camper - Mondovicino Outlet Village
+44.4144,8.7058,0,193,Caravan Park La Vesima
+44.4143,12.1884,0,0,
+44.4141,8.7058,1,69,Caravan Park La Vesima
+44.4085,7.3271,1,125,Campeggio Roccastella
+44.4057,11.2622,0,201,area sosta camper Sasso Marconi
+44.4034,8.9305,0,0,Area Marina Park
+44.3978,11.5931,0,2,Area camper Castel San Pietro Terme
+44.3968,8.6372,1,117,Camping Osservatorio
+44.3937,10.3233,1,117,Camping Le Fonti
+44.3934,9.0077,0,201,Area sosta caravan - Pons Caravan
+44.3887,12.2479,1,116,Agriturismo Bio Camping
+44.3886,11.0728,0,130,Parcheggio camper Savigno
+44.3886,12.3140,0,64,Area Sosta Camper Lido di Dante
+44.3854,7.5520,0,193,Area camper Parco Fluviale
+44.3849,6.9642,0,209,Area Sosta Camper Bersezio
+44.3844,10.2758,1,117,Camping Il Faggio
+44.3843,10.2748,1,69,Campeggio Calamone
+44.3836,12.3193,1,69,Camping Ramazzotti
+44.3828,12.3166,1,69,Classe
+44.3820,6.9656,1,69,Argentera
+44.3813,9.0730,1,252,Genova Est
+44.3808,8.5019,1,69,Dolce Vita
+44.3793,11.2783,2,68,Il Balcone di Lali Garden Sharing & Giamping
+44.3786,8.0785,1,69,Camping Horse
+44.3780,12.2350,0,9,
+44.3765,9.5913,0,2,
+44.3686,8.5252,1,69,Camping Gameragna
+44.3681,11.2912,1,4,Le Nocciole degli Dei
+44.3679,10.1027,2,6,Area campeggio libero Lago Ballano
+44.3672,10.1382,1,196,Campeggio Alta Val d'Enza
+44.3643,7.5152,1,69,Campeggio Bisalta
+44.3634,8.5931,1,197,Camping Sole
+44.3633,7.5135,0,0,
+44.3607,7.6459,0,2,
+44.3589,11.6251,0,74,Area Camper Dozza
+44.3585,9.2128,0,1,Parcheggio Via San Pietro
+44.3576,9.2106,1,64,Miraflores
+44.3571,9.1996,1,69,Camping Rapallo
+44.3571,9.2004,0,0,
+44.3518,7.3943,0,0,Piazzale Pietro Rosso
+44.3512,9.3557,1,0,Parco vacanze Paradiso
+44.3507,9.5548,1,68,RioRequesa
+44.3505,10.5063,1,64,Lo Scoiattolo
+44.3491,8.5569,0,128,Parcheggio camper Via Natta
+44.3488,7.0184,0,209,Area Camper Pontebernardo
+44.3473,8.4907,0,129,Area camper Gaino
+44.3471,8.3016,0,129,Area camper Vispa di Carcare
+44.3451,7.0313,1,69,Cento Sentieri
+44.3433,10.8335,0,193,Area sosta camper Pavullo nel Frignano
+44.3418,9.1750,0,1,
+44.3405,11.3038,1,12,Circolo Monte Adone
+44.3381,7.0729,0,193,Area sosta Sambuco
+44.3363,9.1948,0,129,Area camper comunale Santa Margherita Ligure
+44.3347,8.5327,1,64,Campeggio Columbus
+44.3336,12.2690,0,129,Area sosta Mirabilandia
+44.3328,10.9800,1,69,Camping Montequestiolo
+44.3319,8.5254,1,68,Parco per le vacanze Anita
+44.3296,12.3355,1,197,Camping Lido di Classe
+44.3274,7.4021,0,241,Stura River Village
+44.3265,12.3264,0,0,Area Camper Lido di Classe
+44.3258,7.6065,1,192,Il Melo
+44.3242,7.7997,1,69,Campeggio Bucaneve
+44.3225,7.2917,1,197,Il Sole
+44.3172,11.2796,1,4,Garden Sharing Arcobaleno
+44.3166,7.2681,1,61,Agricampeggio Mac a pè
+44.3166,10.4185,0,0,Area Sosta Monte Orsaro
+44.3164,7.7212,1,69,Camping Bellavita
+44.3160,7.7309,1,69,Camping Valbella
+44.3140,7.2733,1,197,Camping Piscina Demonte
+44.3135,7.6954,1,68,Pian Bosco Nord e Sud
+44.3113,11.4644,1,245,
+44.3112,11.1968,0,0,Parcheggio Il Poggiolo
+44.3109,11.4644,0,0,
+44.3105,7.3558,1,69,Valle Stura Outdoor
+44.3096,9.3558,0,65,Area Camper Lavagna
+44.3083,7.2954,1,69,La Sorgente
+44.3065,9.9941,0,0,Azienda Agricola del Lupo
+44.3064,7.2486,1,68,Il Castagneto
+44.3049,7.1714,1,68,Campeggio dei Forti
+44.3037,12.3415,1,69,Nuovo International Camping
+44.3027,7.7069,0,130,Area Camper Lurisia
+44.3017,9.3592,1,68,Lo Scoglio
+44.3010,11.1869,1,69,Camping Naturista Ca' le Scope
+44.3000,10.2284,1,117,Camping Rio Bianco
+44.2996,7.7927,1,69,Campeggio La Genzianella
+44.2993,12.3450,1,253,Camping Romagna
+44.2988,10.2397,0,2,Parcheggio Palaghiaccio
+44.2981,11.4358,1,196,Oasi termale di Zello FKK
+44.2961,10.5671,1,68,Camping La Fontanina
+44.2960,10.4311,1,69,Camping Febbio 2000
+44.2959,11.1251,0,2,Azienda Agricola Ca' Nova 123
+44.2941,8.2986,0,130,Area sosta Mallare
+44.2931,10.4664,1,80,Agricamping Primo Sole
+44.2920,11.2203,1,69,Riva del Setta
+44.2900,8.4514,1,68,Camping Charly
+44.2896,9.4266,1,117,Camping Santa Vittoria
+44.2872,7.0750,0,133,Area sosta Vinadio
+44.2868,10.6555,1,112,Camping Piane di Mocogno
+44.2866,7.0730,1,253,Campeggio Rio Strepeis
+44.2857,8.4478,1,64,Stella Marina
+44.2847,8.4476,1,124,Camping Vittoria
+44.2838,7.8851,1,68,Yoghi e Bubu
+44.2831,7.8045,1,0,
+44.2826,7.8083,1,68,Monte Moro
+44.2822,9.3913,1,69,SantAnna Camping al Mare
+44.2817,8.4454,1,68,Camping La Pergola
+44.2780,8.4412,0,65,Area Sosta Camper Le Traversine
+44.2744,9.5918,1,52,Agriturismo Ca du Chittu
+44.2740,7.3988,0,0,
+44.2737,9.4233,1,68,Camping Fossa Lupara
+44.2736,7.9576,0,0,
+44.2732,11.7212,0,194,Area Sosta Camper Riolo Terme
+44.2730,7.3965,1,0,
+44.2720,9.4268,1,69,Tigullio Camping & Resort
+44.2697,11.2707,1,0,Centro sportivo L.Bacci di Monzuno
+44.2697,11.2707,0,0,
+44.2674,7.4581,1,69,I Funtanil
+44.2666,9.4346,1,69,Campeggio Trigoso
+44.2662,10.9447,0,194,Area Camper Montese
+44.2642,9.4420,1,69,Camping Mare Monti
+44.2634,10.3015,1,1,Villaggio Anemone
+44.2619,7.3791,1,1,Realpark
+44.2586,9.4990,1,68,Il Bracco Intereuropa
+44.2579,9.4331,1,68,La Pineta
+44.2579,9.4915,1,69,camping oasi
+44.2561,10.9336,1,68,Ecochiocciola
+44.2558,7.7790,0,2,
+44.2513,7.7825,0,193,Area camper "Stalle Lunghe"
+44.2497,7.3894,1,69,Valle Gesso
+44.2489,11.2274,1,68,Camping Le Querce
+44.2476,12.3580,1,69,Camping Adriatico
+44.2463,10.7124,1,117,Campeggio Parco dei Castagni
+44.2453,7.5317,0,193,Area sosta Camper Vernante
+44.2450,7.3256,1,69,
+44.2450,7.3260,0,193,Area Camper Centro Alpino di Sant’Anna di Valdieri
+44.2430,7.6607,0,0,Area Camper Certosa di Pesio
+44.2409,9.5032,1,68,Agriturismo Le Grigue
+44.2401,9.4854,1,68,Camping La Secca
+44.2400,12.3583,0,2,Camper Parking
+44.2391,12.3666,1,69,Camping Safari
+44.2390,9.4782,1,117,Smeraldo
+44.2389,10.1280,0,194,Area Camper Fivizzano
+44.2380,8.1208,1,196,Camping Laghetti
+44.2375,7.4080,1,68,Il Bosco
+44.2371,8.4345,0,129,Area Sosta Camper Merello
+44.2357,9.4757,0,0,
+44.2341,9.6615,1,245,Campeggio Bracchetto Vetta
+44.2338,7.3971,0,193,Area Camper Piscina di Entracque
+44.2335,12.3721,1,252,Campeggio Pinarella
+44.2323,9.4974,1,117,Il Rospo
+44.2301,7.1064,0,2,Area Camper Sant’Anna di Vinadio
+44.2290,9.5342,1,196,Camping Arenella
+44.2273,11.6315,0,2,
+44.2273,11.7376,1,5,
+44.2268,8.4087,1,196,Rustia
+44.2268,9.5510,1,108,Camping La Sfinge
+44.2263,10.7763,1,69,Camping Sestola
+44.2256,9.5521,1,68,Camping Costabella
+44.2240,9.5512,1,68,Valdeiva
+44.2238,8.4106,1,68,Camping Leo
+44.2225,11.6195,0,64,Area sosta camper Casola Valsenio
+44.2221,8.2535,1,116,AgriBike Camping
+44.2200,11.3590,1,5,Campeggio "La Martina"
+44.2200,11.7817,0,130,
+44.2199,10.3528,0,129,Casini di Corte
+44.2178,10.7319,1,69,Agriturismo La Cervarola
+44.2171,12.3822,1,68,Cesenatico Camping Village
+44.2164,9.5209,1,125,Degli Ulivi
+44.2164,11.5042,0,2,Area Sosta Camper Castel del Rio
+44.2163,10.6956,1,253,Area sosta camper "Rio delle Ghiaie"
+44.2160,10.6935,1,244,Camping Le Polle - Riolunato
+44.2155,8.3552,1,109,Le Terrazze
+44.2151,8.3313,1,101,Base Camp Cucco
+44.2145,9.5195,1,196,Camping Fornaci
+44.2129,11.5067,1,125,Campeggio Alidosi
+44.2107,9.5245,1,253,Camping Framura
+44.2106,7.3834,0,16,
+44.2090,7.2743,0,1,
+44.2082,7.5729,1,69,Luis Matlas
+44.2081,10.6042,1,68,Camping Fra Dolcino
+44.2079,11.2484,1,112,Agriturismo Fattoria Cà di Sole
+44.2074,12.3897,1,69,I Bazzarri Camping Cesenatico
+44.2068,10.2358,1,253,Camping Argegna
+44.2067,12.3884,0,193,Sosta Camper Cesenatico
+44.2066,8.0175,0,66,Area comunale Garessio
+44.2056,7.2687,0,193,
+44.2054,7.2693,0,145,Area camper Terme Valdieri
+44.2050,9.9482,0,2,
+44.2050,10.3695,1,44,Refugio de Isera
+44.2023,10.6167,1,252,Camping Rio Verde
+44.2020,10.7937,1,69,Eco Day
+44.2014,10.0590,0,64,Area Camper Rometta
+44.2009,11.2610,1,48,Area sosta Albergo Poli
+44.1994,8.0260,0,66,Area sosta communale Garessio
+44.1994,10.1732,1,113,ASD Camping La Traìna
+44.1960,8.3895,1,197,Camping Terre Rosse
+44.1918,10.5359,1,116,Camping Poggiolo
+44.1910,8.1285,0,194,Area camper Bardineto
+44.1889,8.3765,1,252,Camping San Martino - Le Manie
+44.1889,12.4150,0,129,Area Camper ATR
+44.1852,8.3074,1,69,FinaleFreeride Outdoor Village
+44.1846,8.3532,1,252,Il Villaggio di Giuele
+44.1825,11.9499,0,200,Area Camper Castrocaro
+44.1823,10.6469,0,193,Area sosta camper Casalino
+44.1819,10.9755,0,66,Area CamperSilla
+44.1814,9.5842,0,9,
+44.1777,7.3866,1,68,Camping Sotto il Faggio
+44.1758,8.3494,1,124,Tahiti
+44.1754,9.6225,1,117,Camping Albero d'oro
+44.1754,9.6338,1,244,San Michele
+44.1747,9.6239,1,253,Pian di Picche
+44.1743,9.6181,0,129,Area Camper Levanto
+44.1741,9.6253,1,252,Camping 5 Terre Levanto
+44.1737,8.3503,1,68,Campeggio del Mulino
+44.1701,10.1563,0,138,Area Camper di Equi Terme
+44.1676,10.8509,1,0,Azienda agrituristica Cà Gabrielli
+44.1674,11.2120,1,196,Camping Relax
+44.1662,12.4338,1,117,Villaggio Camping delle Rose
+44.1660,9.6141,1,117,Acquadolce
+44.1656,12.4401,1,68,Camping Rubicone
+44.1655,7.5514,0,0,Area sosta camper Limonetto
+44.1651,8.3378,0,177,Area Camper Caprazoppa
+44.1649,8.2774,0,193,Aloha
+44.1649,11.8596,1,0,La Luna sul Trebbio
+44.1648,8.2776,0,192,Aloha area camper
+44.1642,11.8605,0,0,
+44.1631,12.4421,1,68,Camping Green
+44.1615,8.3134,1,69,Park Mara
+44.1610,12.4491,1,197,Happy Camping Village
+44.1594,10.2469,1,125,Camping Lago Apuane
+44.1584,7.6728,2,0,
+44.1569,8.2820,0,2,Pietra Ligure parcheggio camper
+44.1550,9.6594,0,193,Parcheggio Camper "Il Poggio"
+44.1544,8.2836,0,225,Area Camper Pietra Ligure
+44.1521,10.7749,1,4,
+44.1510,10.9805,0,65,Area sosta Gruppo Casio
+44.1507,10.4282,1,132,Wild Camping Paladini
+44.1506,8.2692,1,253,Pian dei Boschi
+44.1483,8.2701,0,209,Area Camper La Pietra e L'Ulivo
+44.1481,8.2670,1,252,Dei Fiori
+44.1455,12.2282,0,0,
+44.1449,11.9176,0,0,
+44.1440,10.6646,0,1,Area Sosta Camper Selletta
+44.1422,7.9057,0,193,Area Sosta Camper Via Orti Città di Ormea
+44.1421,11.5783,1,0,Campeggio La Giraffa
+44.1417,11.4477,0,6,Area sosta camper Lido Serena
+44.1403,11.2478,0,2,
+44.1393,10.6962,1,68,Camping Bucaneve
+44.1373,12.1020,0,0,
+44.1372,8.2469,1,68,Holiday
+44.1340,10.6316,0,193,Area Sosta Camper Val di Luce
+44.1340,11.7338,1,0,Agriturismo Santa Reparata
+44.1338,10.8209,0,2,Area camper Laghetto del Cavone
+44.1325,10.0172,0,2,Area sosta camper Fosdinovo
+44.1318,10.1998,1,124,Campeggio Val Serenaia
+44.1296,8.2447,1,196,Camping Ideal
+44.1288,10.7512,1,0,Agricampeggio Il Paradiso
+44.1278,11.0306,1,125,Bar Pineta Camping del Lago
+44.1274,12.4878,0,241,Parking delle Robinie
+44.1272,12.4882,0,193,Rio Pircio Parking
+44.1267,7.7265,1,69,Saradin
+44.1267,12.4875,0,241,L'Adriatico Parking
+44.1266,11.1125,0,209,La Guardata
+44.1248,11.0345,1,124,Palasubra Suviana Camping (MISTRAL)
+44.1234,12.4915,0,193,Il Pellegrino
+44.1230,10.3997,0,0,
+44.1227,12.4913,0,209,La Cardania
+44.1227,12.4926,1,197,Camping Riccardo
+44.1223,12.4930,0,193,Porto Mario - Family Village
+44.1211,10.4205,1,4,Camping Agriturismo la Piella
+44.1205,11.0457,0,0,La Spiaggetta
+44.1181,10.6873,1,0,Camping Il Pinguino
+44.1167,11.5352,1,68,Le Sorgenti
+44.1164,11.3738,0,194,Le Fornaci Firenzuola
+44.1164,12.4983,0,193,Mare d'Inverno
+44.1155,8.2357,0,0,Val Vartella Agri Camper Park
+44.1152,12.2647,2,2,
+44.1145,10.4030,0,128,Castelnuovo di Garfagnana
+44.1131,12.3311,0,128,
+44.1107,8.2378,1,64,Camping Pfirsich
+44.1106,11.5493,0,194,Area Sosta Camper Palazzuolo sul Senio
+44.1093,9.8616,0,241,Camper Park La Spezia
+44.1086,11.9823,0,130,Area Sosta Predappio
+44.1059,10.7458,1,68,Camping Le Betulle
+44.1038,9.8599,0,0,
+44.1037,9.9068,1,76,Oasi del Belvivere
+44.1023,11.7906,1,0,Rive
+44.1020,10.0029,1,65,Agricampeggio Ca' Romeo
+44.1007,7.8729,1,64,Hotel-Campeggio Alpino Nava
+44.0999,7.8732,0,193,Area camper Alpino
+44.0997,12.4994,0,193,La Valletta Sosta Verde
+44.0988,10.7545,0,65,Area sosta Cutigliano
+44.0980,11.2677,1,244,Camping La Futa
+44.0954,12.1494,1,85,Agriturismo La Stadera
+44.0942,9.9521,1,68,Da Gianni
+44.0936,7.8741,1,196,Campeggio La Fattoria
+44.0908,11.1624,0,210,Area Sosta Montepiano
+44.0875,7.8732,0,2,
+44.0867,8.2161,1,97,Caravelle Camping village
+44.0847,8.2094,1,117,Bella Vista
+44.0825,8.2257,1,117,Delphis
+44.0818,9.9126,0,0,Parking Vallata
+44.0814,8.2171,1,116,Camping Baciccia
+44.0807,8.1731,1,69,La Pineta
+44.0796,8.2254,1,252,Pineta Aurelio
+44.0785,10.4797,0,225,La Cantina del Vino Barga
+44.0783,11.2806,1,68,Camping Il Sergente
+44.0765,9.9723,1,253,River
+44.0763,11.4204,0,0,Molino di Moscheta
+44.0760,11.4205,1,2,Molino di Moscheta
+44.0756,8.2252,1,68,Pineo mare
+44.0756,9.9804,1,69,Parco vacanze Iron Gate Marina 3B
+44.0750,12.5688,0,0,Marina di Rimini
+44.0742,11.7323,0,0,
+44.0742,12.3258,0,138,
+44.0737,11.7318,1,116,Campeggio Le Volte
+44.0731,8.2249,1,253,Agricamping Oasi
+44.0728,11.6111,0,194,Area Sosta Marradi
+44.0723,10.4816,0,193,Area di sosta attrezzata camper San Cristoforo
+44.0716,10.8521,1,69,Campeggio Foresta del Teso
+44.0671,8.2162,1,0,Rimessaggio
+44.0670,10.5299,1,69,Campeggio Pian D'Amora
+44.0626,9.9763,1,0,Agrituristica / Agri Camping
+44.0618,11.8459,0,0,
+44.0617,8.2243,1,68,Lionetta
+44.0615,9.9312,1,69,Gianna
+44.0609,12.3354,1,125,Agricampeggio Family Farm Gobbi
+44.0609,12.5781,0,193,Parcheggio attrezzato in via Roma
+44.0593,8.2236,1,65,Camping Mauro
+44.0588,12.4489,0,0,
+44.0585,10.3560,2,125,a'Zania Camping
+44.0582,10.3566,1,0,
+44.0578,12.4474,0,192,Santarcamper
+44.0553,10.3597,1,0,
+44.0541,10.7944,0,194,Area Camper San Marcello Pistoiese
+44.0537,8.2243,1,117,Piccolo Paradiso
+44.0528,8.2220,0,241,Agricampeggio Ca' de Michè
+44.0528,8.2237,1,245,Green Village
+44.0456,10.0200,1,69,The Beach Camping Village
+44.0446,10.0221,0,193,Area Camper Lunezia - Carrara
+44.0444,8.1137,1,68,C'era una Volta
+44.0440,8.2234,1,116,Dei Fiori
+44.0434,8.2228,1,245,Roma
+44.0418,11.6876,1,0,
+44.0417,8.2180,1,69,Capo Lena
+44.0417,8.2199,1,69,Gallinara
+44.0399,8.2165,1,117,Parco Vacanze Riviera
+44.0383,8.2142,1,120,Parco Vacanze L'isola
+44.0362,8.2105,1,117,Camping Sole
+44.0360,8.2085,1,245,Camping Delfino
+44.0328,10.0690,1,68,Campeggio La Quiete
+44.0328,10.0712,1,116,Camping Linus
+44.0322,8.2021,1,116,Monti e Mare
+44.0319,10.0709,1,68,Campeggio Il Cucciolo
+44.0314,10.0758,1,116,Camping Calatella
+44.0310,8.1005,1,116,La Villa
+44.0308,10.0763,1,0,Camping Oasi
+44.0306,10.0700,1,197,Sogno
+44.0304,10.0739,1,117,Camping Taimì
+44.0297,10.0685,1,196,Campeggio Italia
+44.0294,10.0730,1,244,Nuovo
+44.0290,10.0809,1,64,Camping Apuano
+44.0288,10.0724,1,229,Dal Pino
+44.0288,10.0819,1,69,Camping Dolce Sole
+44.0284,10.0789,1,116,Parco Vacanze Edera
+44.0281,10.0708,1,196,Partaccia 1
+44.0281,10.0798,1,0,
+44.0279,10.0759,1,68,Camping Il Prato
+44.0278,10.0742,1,69,Camping Verde Mare
+44.0276,12.6245,1,69,Camper Park Rimini Two
+44.0273,10.0706,1,113,Camping Luna
+44.0273,10.0774,1,69,Camping Lilly Moderno
+44.0268,12.6264,1,253,Camper Park Rimini
+44.0262,12.6244,1,0,
+44.0259,10.0745,1,253,Camping Giardino
+44.0249,10.0783,1,197,Campeggio Lilly Pineta
+44.0237,10.0817,1,68,Camping Casone
+44.0220,10.0798,1,69,Campeggio Souvenir
+44.0207,8.1904,1,117,La vedetta
+44.0097,10.5707,0,130,
+44.0046,10.5625,0,66,Area Sosta Camper Chifenti
+44.0030,10.5524,0,194,Area camper Fornoli Piazzale Europa
+43.9966,10.8963,0,0,Agricamper "Podere Campofossato"
+43.9950,7.7609,0,144,
+43.9901,12.6779,1,125,Camping Adria
+43.9891,11.2415,0,193,Area Sosta Camper Bilancino
+43.9855,12.6867,1,117,Riccione Easy Camping Village
+43.9847,12.6800,1,125,Riccione
+43.9828,11.6858,1,252,Camping Acquacheta
+43.9823,11.7810,1,69,Camping Alto Rabbi
+43.9817,12.4253,0,130,Area Camper comunale - Verucchio
+43.9762,10.5409,0,136,Borgo a Mozzano
+43.9752,10.2731,0,0,Piazzale Anna Pardini
+43.9739,11.7725,0,210,Fontanalda
+43.9737,12.7108,1,124,Misano Adriatico International
+43.9735,8.1576,1,68,San Sebastiano
+43.9723,8.1584,0,1,Camping San Sebastiano
+43.9716,12.3683,0,2,Parking camper
+43.9693,10.2517,1,2,
+43.9680,12.7214,0,1,
+43.9661,8.1638,1,117,Camping Capo Mele
+43.9654,12.1988,0,66,Area Sosta camper Mercato Saraceno
+43.9644,12.7762,1,117,Camping Gabicce Monte
+43.9629,12.7320,0,1,
+43.9608,11.3114,1,237,Mugello Verde
+43.9598,12.8012,1,69,Pesaro Paradiso
+43.9575,8.1454,0,241,Flipper
+43.9434,12.2150,1,181,Agriturismo Clorofilla
+43.9411,12.8461,1,69,Panorama
+43.9391,10.8066,1,0,Agricampeggio Le Carbonaie
+43.9383,10.3091,0,130,
+43.9302,11.4644,1,64,Camping Vecchio Ponte
+43.9289,10.2250,0,144,Parcheggio camper
+43.9276,10.2230,0,144,Parcheggio camper
+43.9259,8.1007,1,113,Eden Park
+43.9240,11.9814,0,72,Area Sosta Camper Spinello
+43.9235,8.1112,1,85,Camping Miramare
+43.9233,8.1092,1,253,Lino
+43.9225,8.0985,1,125,Camping Rosa
+43.9223,12.9068,0,0,
+43.9222,8.1087,1,117,Camping del Mare
+43.9192,8.0808,0,241,Agricampeggio Al Roseto
+43.9183,8.0843,1,112,Agricampeggio Solo Blu
+43.9173,11.7889,1,244,Corniolo Wood Camping
+43.9108,11.7993,0,193,Area sosta camper Corniolo
+43.9086,8.0702,1,117,Camping Edy
+43.9083,12.9002,0,90,Area Camper Pesaro Centro
+43.9080,10.2246,1,0,Camping Versilia Mare
+43.9077,10.2192,0,193,Area sosta Camper Parkamaiore
+43.9066,8.0708,1,253,Oasi camping
+43.9063,8.0751,1,112,Camping Marino
+43.9056,10.2204,0,0,Park Camper Kennedy
+43.9013,11.3098,1,68,Poggio degli Uccellini
+43.8978,10.6533,0,193,Area camper Collodi
+43.8970,8.0798,1,117,Angolo di Sogno
+43.8966,12.2432,1,68,Tenuta Perticara
+43.8964,8.0769,1,0,Wild camping spot
+43.8960,12.3498,0,0,
+43.8948,7.6478,1,253,Camping Delle Rose
+43.8867,12.6118,0,193,Area Camper Montefiore Conca
+43.8851,11.8337,1,116,Campeggio Sostenibile di Ridracoli
+43.8848,7.9225,1,117,Agricampeggio Le Sorbe
+43.8846,12.9576,1,125,Camping Norina
+43.8845,7.5130,2,217,Remolipark
+43.8824,12.9607,1,125,Camping Marinella
+43.8787,11.7195,0,2,Pian del Fangacci
+43.8778,7.9865,1,69,Campeggio Piani
+43.8761,12.0411,0,0,Area di sosta gratuita - Selvapiana
+43.8743,12.0403,0,0,Area di sosta e picnic gratuita per campeggiatori
+43.8741,7.9955,0,192,Area Camper Il Girasole
+43.8735,7.6113,1,5,Agricamping Ponte Raggio
+43.8732,12.8031,0,2,Parcheggio Borgo Santa Maria
+43.8729,7.9961,0,201,La Curva
+43.8727,8.0006,1,77,La Pineta
+43.8716,8.0033,1,252,Eucalyptus
+43.8695,7.9975,1,253,De Wijnstok
+43.8665,10.4813,0,253,Agricampeggio Ai Linchi
+43.8663,12.9832,0,217,Sosta camper Il Rospo
+43.8658,7.9638,1,68,Il Persiano
+43.8656,11.6185,1,68,Campo all'Oca
+43.8641,12.2051,0,194,Area camper di Sant'Agata Feltria
+43.8624,11.5757,0,10,parcheggio di Gorazzaio
+43.8589,11.1090,0,130,Parcheggio Scambiatore Piazzale del Museo
+43.8585,12.6858,0,0,Parcheggio Montegridolfo
+43.8585,12.6860,0,0,
+43.8576,11.9949,1,37,Camping Alto Savio
+43.8564,7.5026,1,64,
+43.8550,7.9603,0,225,Il Pozzo
+43.8550,10.2436,0,241,Sosta camper La Sirenetta
+43.8548,12.9539,1,5,Agricampeggio Vita da Pacos
+43.8513,10.2674,1,125,Camping La Pineta
+43.8510,12.9967,0,209,Agriturismo Prato dei Grilli
+43.8506,10.4865,0,245,Area Attrezzata Camper Il Serchio
+43.8504,10.2603,1,117,Camping Viareggio
+43.8501,10.4833,1,245,Agricampeggio Al Bersaglio 2
+43.8498,10.2643,1,117,Camping Paradiso
+43.8483,12.0659,1,68,Camping Cascata
+43.8457,13.0106,0,130,
+43.8440,7.9083,0,193,Camper Village Santo Stefano al Mare
+43.8430,11.9686,0,2,Area Camper di Bagno di Romagna
+43.8424,13.0312,0,1,Sassonia
+43.8417,11.1774,0,193,Antica Etruria
+43.8411,10.9127,1,116,Barco Reale
+43.8399,10.4884,0,129,Parcheggio Luporini
+43.8377,10.9203,1,0,
+43.8371,7.9061,0,1,Area sosta Santo Stefano al Mare
+43.8326,13.0484,1,69,Camping Mare Luna
+43.8312,10.2725,1,124,Camping Europa
+43.8303,11.7007,1,117,Camping Falterona
+43.8296,10.2730,1,124,Club del Sole
+43.8274,10.2741,1,116,Camping dei Tigli
+43.8267,10.4256,1,252,Agricampeggio la valle
+43.8266,13.0590,1,69,Camping Fano
+43.8264,12.2500,1,68,Camping Marecchia
+43.8213,10.2788,1,108,Camping Burlamacco
+43.8209,10.2755,1,69,Campeggio Bosco Verde
+43.8207,10.6534,0,2,
+43.8172,10.2609,0,1,
+43.8116,12.2780,1,96,Agriturismo La Concia
+43.8102,13.0768,1,69,Camping Mare Blu
+43.8079,13.0821,0,241,Area di sosta Adriatico
+43.8070,11.3062,1,101,Camping Village Panoramico Fiesole
+43.8070,13.0832,1,69,Camping Metauro
+43.8058,13.0848,1,68,Camping Verde Luna
+43.8053,13.0855,0,120,Campo Nunzia
+43.8050,13.0879,1,69,Camping Torrette
+43.8048,13.0863,1,69,Camping La Mimosa
+43.8041,11.7028,0,193,Canto alla Rana-Stia
+43.8040,13.0786,1,69,Agricampeggio Filippetti
+43.8036,7.6715,1,116,Agricampeggio A Bunda
+43.8026,7.7482,0,0,
+43.8017,7.7455,1,124,Villaggio dei Fiori
+43.8002,11.8662,1,117,Campeggio Capanno
+43.8001,12.8211,1,69,Podere Sei Poorte
+43.7988,13.0959,1,197,Camping Stella Maris
+43.7962,11.2483,0,1,Firenze Rifredi Flog
+43.7959,12.3395,1,196,Camping Cippo
+43.7939,7.6008,1,252,Camping Roma
+43.7932,7.5640,1,253,Por La Mar
+43.7862,11.8194,1,117,Camping Camaldoli
+43.7856,7.6316,1,252,Helios
+43.7850,7.6338,1,121,Camping Vallecrosia
+43.7849,7.6327,1,252,Camping Rose&Mare
+43.7839,11.7212,0,193,Area sosta camper Capodarno
+43.7838,10.9226,0,130,Via Cerretana di Vinci
+43.7838,12.0811,1,117,Camping Tiber
+43.7827,10.9868,1,112,Camping Village San Giusto
+43.7809,12.3406,0,194,Area Sosta Camper Carpegna
+43.7807,13.1214,1,108,Camping del Gabbiano
+43.7806,10.9284,0,130,Area Sosta Camper Vinci
+43.7782,12.3270,1,69,Camping Paradiso
+43.7694,10.4280,1,113,Il Pruno Glamping Sosta Camper
+43.7652,12.6018,1,117,Agriturismo Pronto Campi
+43.7651,11.3170,1,244,Firenze Camping in Town
+43.7646,12.3366,1,68,Campeggio Pian dei Prati
+43.7635,13.1488,1,69,Camping Marotta
+43.7623,11.2088,0,65,Florence Park Scandicci
+43.7610,13.1533,0,97,Il Picchio Marotta
+43.7524,11.2449,0,145,Parcheggio Gelsomino
+43.7515,13.1695,1,69,Campeggio Cesano
+43.7456,13.0836,1,68,Camping Village Mar Y Sierra
+43.7439,11.7815,1,117,La Pineta
+43.7436,10.3880,0,65,Fattoria Olmetto
+43.7400,11.6208,0,130,Area sosta camper Montemignaio
+43.7365,11.0047,0,138,Parcheggio e Area camper comunale
+43.7343,11.5564,0,64,Area Camper Vallombrosa
+43.7340,13.0800,1,124,Agricampeggio Azienda Agricola Bertolacci
+43.7315,11.3008,0,0,Area sosta Bagno a Ripoli
+43.7272,10.5171,0,193,Area Camper Calci
+43.7252,11.4576,0,2,
+43.7250,10.3824,1,253,Camping Village Torre Pendente
+43.7241,11.2176,1,245,hu Firenze Certosa camping in town
+43.7239,12.6347,0,1,Piazza Mercatale
+43.7218,10.4203,0,193,Via Pratale
+43.7196,11.7655,0,194,Area camper "La Crocina" Poppi
+43.7112,12.1460,1,69,Oasi Cocchiola
+43.7107,11.2728,0,0,Sosta Camper Bio & Brado
+43.7059,10.5001,0,0,
+43.7049,13.2372,0,9,
+43.7035,13.2367,1,69,Summerland
+43.7018,13.2448,1,69,Camping Domus
+43.6979,11.9246,1,117,La Verna
+43.6979,13.2518,1,69,Camping Holiday
+43.6963,10.6993,0,128,Area camper Santa Maria a Monte
+43.6962,13.2490,1,69,Green Camping
+43.6962,13.2547,1,101,Camping Liana
+43.6951,13.2563,1,0,Campeggio Raggio di Luna
+43.6945,13.2574,1,65,Campeggio Plaia
+43.6942,13.2579,1,69,Onda blu
+43.6932,13.2595,1,69,Campeggio Mare Verde
+43.6931,12.8183,0,130,Fossombrone Area di sosta
+43.6914,10.9762,0,2,Agricampeggio Montaioncino
+43.6914,13.2624,1,65,Camping Mare Verde
+43.6902,10.5831,0,130,Area Camper Vicopisano
+43.6901,13.2645,1,69,Camping Spiaggia di velluto
+43.6874,13.2694,1,68,Camping Cortina
+43.6845,13.2748,1,69,Blu Fantasy
+43.6806,11.1119,1,100,Agricampeggio Cipollatico
+43.6794,12.5129,0,194,Area camper – Barco Ducale
+43.6787,12.6427,0,2,Area Camper Fermignano
+43.6780,10.2791,0,193,Marina di Pisa - Viale d’Annunzio
+43.6776,12.9615,0,193,Area Camper Mondavio
+43.6768,10.7520,1,117,Toscana Village
+43.6741,11.4466,0,241,Valle del Sole
+43.6732,10.7523,0,128,Area Sosta Camper A. Vespucci
+43.6732,13.0434,1,69,Terre del Piano
+43.6710,13.2980,1,197,Oasi di Lulù
+43.6659,12.5225,0,66,Area Camper Fosso del Maltempo
+43.6640,11.8806,0,130,Area camper Chitignano
+43.6587,13.3292,0,192,Chalet Village Area Camper
+43.6579,10.2811,0,1,Area di sosta Marina di Pisa 2
+43.6551,11.1882,0,0,
+43.6497,10.2868,1,69,Campeggio internazionale
+43.6473,12.0599,1,69,La Civetta
+43.6473,12.3341,0,194,Area camper Mercatello sul Metauro
+43.6461,10.2971,1,69,International Camping Saint Michael
+43.6458,13.0493,0,194,L’area per la sosta dei camper a Corinaldo
+43.6366,11.9878,1,1,Michelangelo campeggio
+43.6358,12.7001,0,245,Area Sosta Abbazia Furlo
+43.6356,10.3652,1,113,Agricamping le tamerici
+43.6350,13.0964,1,53,Colverde Perticaroli
+43.6300,13.3887,0,0,
+43.6255,12.2590,0,194,Area camper Borgo Pace
+43.6109,11.4466,1,68,Camping Norcenni Girasole
+43.6098,12.9777,0,0,
+43.6096,13.1542,1,197,Camping 'L Pré
+43.6056,11.7063,1,4,Fonte allo Squarto
+43.6007,13.4851,0,0,
+43.5997,13.4860,0,0,Area sosta camper via Sanzio Blasi
+43.5982,11.1771,1,68,Agricamping Romita
+43.5915,10.3012,1,64,Camping Pineta
+43.5907,11.3135,0,130,Area Sosta Camper Greve in Chianti
+43.5902,10.6748,0,193,Area Camper Capannoli
+43.5870,10.2981,1,196,Camping Mare e Sole
+43.5860,12.5097,0,192,Area Camper Piobbico
+43.5823,10.9702,2,30,Simoncini Bike Hub
+43.5817,11.1384,1,69,Panorama del Chianti
+43.5699,12.1368,0,130,Area sosta camper Sansepolcro
+43.5646,13.5941,1,69,Conero Camping
+43.5621,10.6558,1,16,Agricampeggio Yuptala
+43.5599,11.7023,1,125,Agricampeggio Borgo Agna
+43.5551,12.1238,1,117,Podere Violino
+43.5465,11.0461,0,130,Area camper Certaldo
+43.5447,11.0612,1,65,Agricampeggio Poggio ai Pini
+43.5422,12.8853,1,69,Camping Sensazione
+43.5388,12.0531,0,130,Parcheggio camper Anghiari
+43.5375,11.4135,1,68,Camping Village Orlando
+43.5374,12.0512,0,36,Agriturismo Val Della Pieve
+43.5314,11.2627,1,125,Agricampeggio L'Apicorno
+43.5297,13.6129,0,1,Parcheggio Vallone
+43.5296,11.7769,0,2,Parcheggio Camper Fattoria La Vialla
+43.5269,11.7647,0,2,Area Castiglion Fibocchi
+43.5266,10.6128,0,65,Area Camper Casciana Terme
+43.5253,13.3858,0,130,Polverigi
+43.5243,13.6215,1,68,Camping Club Internazionale
+43.5239,13.4367,0,65,Area sosta camper Offagna
+43.5196,13.6165,1,196,Tobacco Road camping club Sirolo
+43.5190,13.6195,1,69,Camping Reno
+43.5189,13.2418,0,1,Camper Club Vallesine Jesi
+43.5185,13.6168,1,65,Green Garden Camping Village
+43.5179,13.6155,0,241,Area Sosta Camper Sirolo
+43.5167,12.6177,1,68,Area Attrezzata Monte Petrano
+43.5149,12.7369,1,116,Il Cinisco
+43.5139,10.3247,0,65,Parco del Mulino
+43.5122,13.6181,1,69,Camping Riviera Village
+43.5035,12.8444,1,84,Campeggio Casa Tartufo
+43.5007,10.3217,0,2,
+43.4986,13.1560,0,0,
+43.4973,13.0916,1,0,Agriturismo Sant Anna
+43.4923,13.3134,0,64,
+43.4916,12.7711,0,0,Camper Service Serra Sant'Abbondio
+43.4858,11.3755,0,1,Area camper Radda in Chianti
+43.4829,13.4850,0,74,Area Camper Osimo
+43.4814,10.3325,1,252,Miramare
+43.4801,13.6361,1,101,Camping Village Conero Azzurro
+43.4755,13.6316,1,68,Camping Village Numana Blu
+43.4741,13.0363,0,241,LOC NO LOC
+43.4732,11.2880,0,1,Parcheggio Il Colombaio
+43.4728,11.8833,0,0,Parcheggio camper Tarlati Arezzo
+43.4721,13.6410,1,252,Bellamare
+43.4720,11.8875,0,1,Area comunale Arezzo
+43.4711,13.6415,0,217,Bellamare Camping
+43.4707,13.5550,0,193,Area Camper a la Fisarmonica
+43.4706,13.6428,0,201,Area camper Scossicci
+43.4683,11.4317,0,65,Area di sosta temporanea caravan
+43.4660,13.5558,0,130,
+43.4660,13.6445,1,77,Camping La Medusa
+43.4636,13.6462,0,0,Area camper stop
+43.4627,13.6468,1,252,Camping Adriatico
+43.4617,11.1459,0,2,Area Camper Poggibonsi
+43.4606,11.6273,1,116,Agricampeggio Madonna Di Pogi
+43.4591,12.2345,0,2,Area camper Città di castello
+43.4563,13.0831,1,36,Casa Aurora
+43.4550,11.0360,0,0,Stellplatz Via di Castell San Gimignano
+43.4544,11.8788,0,65,Arezzo, 72 Localita' Torcella
+43.4541,11.0540,1,68,Boschetto di Piemma
+43.4524,12.2221,1,69,Umbria Camp
+43.4520,11.0558,0,1,P5 Santa Lucia
+43.4496,11.7892,1,197,Camping Le Ginestre
+43.4457,13.6567,0,241,Area Sosta Caravan Porto Recanati
+43.4443,11.6175,1,69,La Chiocciola
+43.4417,13.6144,0,241,Area Sosta Camper Loreto
+43.4394,12.4451,1,118,Agriturismo Il Palazzetto
+43.4390,13.1758,0,64,Salmagina
+43.4378,10.4884,0,193,Area Sosta Camper Macchia Verde
+43.4377,12.1592,1,68,Luna del Monte camping
+43.4360,12.2496,0,128,Area sosta camper Garavelle
+43.4313,12.8541,0,202,Area Camper Sassoferrato
+43.4296,10.3980,0,64,Area Camper Il Fortullino
+43.4270,11.2677,0,225,Area camper Vallechianti
+43.4227,12.8516,1,117,Area Camper Sentinum
+43.4201,13.6614,1,69,Camping Paradise
+43.4157,13.6735,1,196,Camping Pineta
+43.4129,10.8517,1,253,Camping Le Balze
+43.4116,13.6755,0,0,Campeggio Regina 2
+43.4107,10.4270,1,192,Agriturismo de Santis
+43.4041,13.6784,1,196,Regina Camping
+43.4039,13.5510,0,193,
+43.4032,10.8645,0,193,Docciola Volterra
+43.4001,11.2479,1,69,Luxor
+43.3994,12.6681,0,64,Area Camper comunale Scheggia
+43.3985,10.4284,0,1,
+43.3974,11.4228,0,241,Azienda Agricola La Montanina
+43.3961,13.1438,1,117,La Pineta
+43.3901,10.7384,0,0,
+43.3898,11.1373,0,0,Area sosta VF
+43.3873,11.0805,1,4,Piro e More
+43.3859,11.2281,0,249,Area Sosta Camper La Posta
+43.3840,10.4326,0,1,
+43.3762,13.2095,0,65,Balcone delle Marche
+43.3698,13.1999,1,116,Camping Sparaceto
+43.3689,10.6325,1,1,Le Tegole Resort & Glamping
+43.3641,13.0252,0,0,sosta
+43.3638,13.5498,0,128,
+43.3619,12.7173,0,0,
+43.3618,13.6928,0,240,Sosta Camper Attrezzata
+43.3557,12.7675,1,129,Area Val di Ranco
+43.3549,13.1090,1,0,Camping Vista San Vicino
+43.3528,11.2932,0,241,Il Sambuco
+43.3525,10.4511,0,1,ASD Vada Camper parking
+43.3508,12.5651,0,3,
+43.3503,12.6840,1,69,Rio Verde
+43.3494,13.7028,1,69,Camping Lido Asola
+43.3491,13.7001,1,69,Costa Verde Camping
+43.3473,12.5676,0,0,Aera Sosta Camper Gubbio
+43.3468,12.9164,0,1,Area Camper Fabriano
+43.3443,11.1154,1,64,Casale
+43.3440,10.4571,1,68,Tripesce
+43.3433,13.0584,1,229,Elmo Camping
+43.3430,13.5708,0,0,
+43.3400,10.4583,1,68,Rada Etrusca
+43.3391,12.9105,0,193,Sosta camper comunale Fabriano
+43.3361,11.3307,1,69,Colleverde
+43.3339,10.4624,1,68,Camping Village Baia del Marinaio
+43.3339,10.4675,1,68,Campo Dei Fiori
+43.3323,10.4647,1,252,Camping Toscana Bella
+43.3321,10.4592,1,68,Camping Village Molino a Fuoco
+43.3307,11.7228,0,241,Spazio Fossatello
+43.3285,10.4600,0,129,
+43.3266,13.1325,1,65,Camping Il tramonto
+43.3262,10.5997,0,241,Agricampeggio La Serra del Pino
+43.3247,13.7054,1,69,Camping Centro Turistico Belvedere
+43.3179,10.4735,1,65,Mareblu
+43.3178,10.5528,1,197,Camping Village Montescudaio
+43.3169,10.5527,0,0,
+43.3152,13.5846,0,194,Area sosta camper Morrovalle
+43.3151,11.3170,0,129,Parcheggio Il Fagiolone
+43.3133,10.4883,1,68,Agricampeggio Ippocampo
+43.3126,10.4829,1,69,Le Gorette
+43.3114,12.8575,1,229,Olly farm
+43.3095,13.3130,0,0,
+43.3089,10.4873,1,69,Bocca di Cecina
+43.3040,10.4867,1,69,Bocca di Cecina
+43.3034,10.8477,1,160,Agricampeggio Il Colono
+43.3011,10.5013,0,1,
+43.2997,10.8691,0,241,Area Camper del Comune di Pomarance
+43.2994,10.5797,1,69,Valle Gaia
+43.2957,11.6035,0,0,
+43.2950,13.7081,0,193,Area Camper Civitanova Marche
+43.2947,10.9036,1,252,Agricampeggio Podernuovo
+43.2928,10.5115,1,68,Le Tamerici
+43.2919,11.6086,0,129,Area Sosta Rapolano Terme
+43.2876,10.5556,1,113,Agricamper Gioia Selvaggia e Fabio
+43.2866,13.7440,1,120,Camping La Risacca
+43.2817,11.2196,1,69,Camping "La Montagnola"
+43.2808,11.9643,0,194,Area Camper Cortona Il Molino
+43.2770,11.7455,0,194,Area Camper Lucignano
+43.2762,12.0387,1,69,Burciano di Sotto
+43.2742,13.7517,1,121,Camping Holiday Family Village
+43.2730,11.9876,0,1,Sosta Camper Cortona
+43.2703,13.1613,1,69,Le Farfalle
+43.2691,11.7229,1,70,La Lappola Agriturismo
+43.2648,13.3462,0,0,
+43.2640,12.9788,1,85,Faranghe!
+43.2600,12.8145,1,197,Camping Valsorda
+43.2589,11.0437,0,202,Il Pianetto
+43.2565,12.8148,0,65,Area Camper Valsorda
+43.2530,10.5331,1,69,FreeTime
+43.2529,10.5533,1,69,Le Capanne
+43.2524,10.5342,1,65,Arcobaleno Camping
+43.2510,10.5296,1,116,Free Beach
+43.2503,13.7661,0,1,Frontemare Parking
+43.2498,10.5346,0,193,Barsotti
+43.2498,10.5359,1,69,Camping Le Palme
+43.2495,12.1460,0,194,
+43.2494,10.5259,1,108,Le Esperidi
+43.2492,10.5309,1,68,Camping La Rosa dei venti
+43.2483,10.5321,1,69,Camping i Melograni
+43.2474,10.5265,1,69,Casa di Caccia
+43.2443,12.9994,0,130,
+43.2429,10.5299,0,1,Piazza dei Ciclamini
+43.2382,13.7742,1,116,Le Mimose
+43.2365,10.5301,1,125,Il Capannino
+43.2359,10.5348,1,196,Il Gineprino
+43.2354,10.5337,1,69,Campeggio del Forte
+43.2352,10.5358,1,64,Camping Village Il Gineprino
+43.2351,12.7654,0,0,Parcheggio centro commerciale Porta Nova
+43.2332,10.5343,0,1,
+43.2329,13.7775,0,113,
+43.2316,12.7801,0,2,Area camper Piazzale Federico II di Svevia
+43.2289,13.7797,0,1,
+43.2268,11.7985,0,2,Area Camper Outlet Valdichiana
+43.2268,13.7801,1,124,Tre Archi
+43.2257,13.7805,1,64,Residence Mare
+43.2228,12.9303,0,128,Area di sosta camper di Palazzo
+43.2217,13.7818,0,0,Baia dei Gabbiani
+43.2199,13.4072,0,193,
+43.2026,13.7878,0,225,Onda Verde park
+43.2017,13.7882,1,64,Camping 4 Cerchi
+43.2003,13.0544,0,0,
+43.2000,13.7890,1,5,Camping Valentina
+43.1998,13.7862,0,193,Area sosta camper Valentina
+43.1934,10.5418,0,129,Area camper Via del Seggio Marina di Castagneto
+43.1886,10.5412,1,69,International Camping Village Etruria
+43.1847,12.1454,0,193,Area Sosta Camper L'Airone Passignano
+43.1834,12.9349,0,145,Al Ponte
+43.1832,12.1494,1,68,La Spiaggia
+43.1831,12.1507,1,196,Kursaal
+43.1804,12.9743,0,1,Il Buchetto
+43.1802,12.1640,1,68,Camping Trasimeno
+43.1795,12.0170,1,68,Badiaccia
+43.1751,10.5419,1,253,Belmare
+43.1717,10.5422,1,253,Continental
+43.1672,10.8665,0,128,
+43.1645,10.6161,1,64,Camping Village Le Pianacce
+43.1645,11.7718,0,66,Area Camper Torrita di Siena
+43.1635,13.8082,0,240,La Perla dell'Adriatico
+43.1633,13.8071,1,117,Villaggio La Capannina
+43.1618,13.7231,0,192,Area Camper -Fermo
+43.1602,13.8095,1,68,Camping Gemma
+43.1592,13.8103,1,101,Camping Johnny
+43.1589,13.4159,1,52,Camping44
+43.1586,13.8091,1,113,Centro Vacanze Camping Spinnaker
+43.1559,13.7598,1,69,Agriturismo Camping Vista Fermo
+43.1557,10.5598,0,193,Donoratico Camper
+43.1545,10.5496,1,65,Podere Pianetti Agriclamping
+43.1544,13.7937,1,5,Agricampeggio Azienda Agricola Abruzzetti
+43.1510,13.8131,0,240,Area camper 2004
+43.1503,10.7365,0,65,Agriturismo Tenuta Sant'Agnese
+43.1482,10.8607,0,202,
+43.1472,12.1699,1,69,Camping Village Cerquestra
+43.1472,12.9460,0,0,
+43.1470,13.2271,0,0,
+43.1458,11.5819,1,116,Camping Il Treccolo
+43.1455,11.6925,0,194,Area Camper Petroio
+43.1452,13.2252,0,193,Area Camper Caldarola
+43.1448,13.8162,1,69,Camping Verde Mare
+43.1419,13.8186,1,69,Camping Paradiso
+43.1413,13.1906,0,65,Valleverde
+43.1407,13.6967,1,0,Agricamping Tramonto Rosso
+43.1393,13.8201,1,101,Eco Family Village Girasole
+43.1368,13.0668,0,224,
+43.1349,12.0435,1,68,Listro
+43.1333,12.0457,0,1,
+43.1307,11.4834,0,0,
+43.1250,12.1665,1,68,Camping Riva verde
+43.1250,13.8246,1,68,Centro Vacanze Mirage
+43.1235,12.0505,0,193,Area Camper La finestra sul lago
+43.1228,12.1662,1,68,Villaggio Parco dei Pini
+43.1194,11.2357,1,69,Le Fontanelle
+43.1174,13.8317,1,204,Camping Riva Verde
+43.1148,12.1708,0,193,
+43.1141,11.9100,0,241,Agricamping "I Chiari"
+43.1109,12.3272,1,245,Camping Il Rocolo
+43.1068,13.5777,1,85,Casale Al Fiume
+43.1022,11.7392,0,194,La Buca Vecchia
+43.1011,10.5617,0,225,Agrisosta Camper Santissima Annunziata
+43.1008,13.8287,1,245,Camping Garden River
+43.0982,11.9166,0,193,Area sosta Al Lago Montepulciano
+43.0982,12.3834,0,194,Piazzale Bove
+43.0957,11.7879,0,177,Parcheggio P5 Montepulciano
+43.0929,11.7104,0,0,
+43.0883,12.1553,1,64,Trasimeno Glamping Resort
+43.0880,13.0046,0,0,
+43.0855,11.5512,0,130,Area Sosta Camper di Torrenieri
+43.0826,12.1414,1,69,Polvese
+43.0813,11.7111,1,252,Podere il Casale
+43.0799,11.6733,0,2,Parcheggio Madonnina - Pienza
+43.0785,11.6802,0,1,Parcheggio Mencatelli - Pienza
+43.0781,13.5676,1,0,Foresta Camping
+43.0778,12.6010,0,0,Area Sosta Ponte San Vittorio
+43.0775,13.3448,1,69,Camping Le Marche & Villa Ti Amo
+43.0772,12.5946,0,192,Agriturismo Il Girasole
+43.0754,12.5744,1,69,Camping Village Assisi
+43.0736,12.9559,0,193,Area camper comunale Serravalle di Chienti
+43.0732,13.6511,0,194,Area Camper Petritoli
+43.0669,10.6117,1,121,Il Castagno Toscana
+43.0661,13.0850,0,193,Area Camper Pievebogliana
+43.0659,12.5983,0,193,All'Antica Mattonata
+43.0643,12.6326,1,69,Fontemaggio
+43.0594,13.6259,1,69,Camping San Procolo
+43.0592,12.5879,0,129,Parcheggio Stazione
+43.0573,10.6068,1,69,Campeggio Blucamp Blue Camp
+43.0560,11.6067,0,129,San Quirico d'Orcia
+43.0537,11.5591,1,84,Podere Cancelli
+43.0533,13.1702,1,100,Natura Camping
+43.0524,11.8427,0,18,Parcheggio Antico Frantoio Toscano La Macina
+43.0506,11.9580,1,244,Area sosta camper Il Chiaro
+43.0498,10.5446,1,0,Elite
+43.0491,11.4877,0,129,
+43.0476,13.2801,1,69,Antica Dimora
+43.0476,13.3929,1,69,Villa Valente
+43.0471,10.8782,1,0,Massa Vecchia
+43.0465,13.8545,1,69,Calypso
+43.0454,10.8903,0,161,area camper Monacelle
+43.0433,11.8184,0,1,Area sosta camper Chianciano Terme
+43.0428,13.8507,1,68,Il Frutteto
+43.0421,13.8555,1,69,Led Zeppelin Camping Villaggio
+43.0406,13.1663,1,100,R&B Camping
+43.0392,13.0887,0,64,Area Camper Fiordimento Valfornace
+43.0377,13.1676,0,1,
+43.0370,10.5996,0,129,Area camper Caldana
+43.0353,13.1643,0,65,Area Camper Boccioni
+43.0342,13.3003,0,82,Area Camper
+43.0329,13.8556,1,68,Camping Terrazza sul Mare
+43.0295,11.6250,0,0,
+43.0294,12.8912,0,193,Area sosta camper Colfiorito
+43.0290,12.4384,0,128,Area Torgiano
+43.0285,12.1015,0,194,Area Camper Panicale
+43.0275,13.5570,1,5,Agricamp Picobello
+43.0261,10.5400,1,65,Camping Village Park Albatros
+43.0247,13.6152,0,128,Area camper
+43.0177,13.2835,1,101,Camping Villaggio Quattro Stagioni
+43.0175,11.9390,1,113,Chiusi in Camper
+43.0158,10.5259,0,64,Agricampeggio Oasi
+43.0148,10.5272,1,116,Agricampeggio L’Aloe
+43.0103,10.5516,1,68,BNatural Naturism&Glamping
+43.0070,13.5309,1,69,Agricamping T'Asteria
+43.0026,11.6157,0,130,Area camper Castiglione d'Orcia
+42.9990,12.4273,0,0,
+42.9980,10.5286,1,196,Agricampeggio Baratti
+42.9971,11.2870,0,241,Area Camper Civitella Marittima
+42.9968,13.0570,0,0,
+42.9960,10.5383,0,0,
+42.9960,11.5201,0,2,
+42.9935,12.6675,0,129,Area Camper Spello
+42.9930,10.5224,1,196,Agricampeggio Podere Etrusco
+42.9917,10.5285,1,245,Agricampeggio La Piaggia
+42.9885,13.2287,1,69,Base Camp 1070
+42.9861,11.8641,1,69,Parco delle Piscine
+42.9837,12.9642,0,192,
+42.9832,10.6794,0,193,L'Orticillo
+42.9767,12.8651,1,0,
+42.9759,13.3532,0,49,Area Sosta Sibillini Romantici
+42.9734,12.5876,1,0,il Giardino Degli Elfi
+42.9721,13.8766,1,197,Don Diego
+42.9719,10.6356,1,197,Vento Etrusco Agricampeggio
+42.9696,10.6620,0,193,Agricampeggio "Rio Verde"
+42.9671,13.8769,0,192,Area Camper Parallelo 43
+42.9663,10.5369,1,68,Agricampeggio Princess
+42.9661,10.6492,1,68,Campo al Fico
+42.9582,10.6675,1,108,Agricamping Ioniti
+42.9572,10.6344,1,241,Calips agricampeggio
+42.9565,10.5201,1,240,Agricamping Giro di Boa
+42.9564,10.6732,0,193,Agricamping Isolotto
+42.9564,12.8614,0,2,
+42.9559,10.6789,1,245,Podere Mortelliccio
+42.9553,10.6294,0,1,Perelli 3
+42.9539,10.6674,0,225,Camper Oasi
+42.9520,12.0069,0,194,Area Sosta Camper Comunale
+42.9514,12.6915,0,0,Sosta per camper
+42.9509,10.6839,0,129,Parcheggio Carbonifera
+42.9497,10.7034,0,225,Agricamping Agricoccinella
+42.9477,11.0127,1,68,Agricampeggio Podere Mulinaccio
+42.9472,10.6928,0,1,Torremozza 2
+42.9445,13.3396,1,116,Camping Sibilla
+42.9437,10.7110,1,68,Parco Vacanze Il Veliero
+42.9431,13.1359,0,0,sosta camper Ussita
+42.9418,13.1552,1,4,Camping Colorito
+42.9376,13.6236,0,194,Area sosta comunale Castignano
+42.9349,10.7272,1,68,Campeggio Tahiti
+42.9346,12.6063,0,129,Piazzale dell'Accoglienza
+42.9312,13.0914,0,66,Area Camper Visso
+42.9282,10.7887,0,193,Area camper Agriturismo Dal Pastore
+42.9252,10.5431,0,17,Area Sosta Camper ALVIN Piombino
+42.9237,13.8946,0,193,Sosta Camper Riviera delle Palme
+42.9212,10.9132,1,0,Campeggio La Finoria
+42.9188,11.9099,1,68,Camping Cetona
+42.9149,13.3187,1,125,La fattoria dei sibillini
+42.9135,12.5847,1,69,Camping Pian di Boccio
+42.9126,10.7705,1,69,Pineta del Golfo
+42.9107,10.8435,1,197,Camping Village il Fontino
+42.9105,10.7750,1,68,Campeggio Riva dei Butteri
+42.9043,12.3371,0,0,
+42.9014,11.6829,0,193,Agri Camper Trefossata
+42.9003,13.4586,0,0,Area sosta Camper Palmiano capoluogo
+42.8964,12.6479,1,5,Maneggio Fattoria Giorgetti
+42.8945,11.7751,0,130,
+42.8923,12.6480,0,193,Area sosta comunale
+42.8908,10.7880,1,69,Camping Piper
+42.8900,13.1525,0,66,Area camper Castelsantangelo sul Nera
+42.8877,13.0145,1,252,Il Collaccio
+42.8871,13.0152,1,0,
+42.8864,13.1551,0,194,Area sosta camper – Località Nocelleto
+42.8841,11.5356,1,84,Amiata
+42.8829,11.4760,1,68,Lucherino
+42.8811,13.9189,1,117,Duca Amedeo
+42.8800,13.9184,1,64,Duca Amedeo Area B
+42.8794,13.0413,0,225,Area Camper Borgo Garibaldi
+42.8785,13.9202,1,69,Riva Nuova
+42.8759,11.6912,1,0,Agrisosta Fabbrini
+42.8759,12.0392,0,0,Caravan Service
+42.8755,12.0463,0,2,Piazzale F. Parri
+42.8724,11.1454,1,4,La Brada
+42.8699,11.8783,0,0,
+42.8656,12.1091,0,65,Camper Service Venere Verde
+42.8654,11.8739,0,65,Area Camper San Casciano dei Bagni
+42.8599,13.9249,1,69,Villa Elena
+42.8573,12.8082,1,0,Campeggio A&S
+42.8553,10.4234,0,0,
+42.8544,10.4222,0,96,Area camper Cavo
+42.8535,10.4185,1,0,Elbadoc Camping Village
+42.8522,13.5823,0,65,Parcheggio Seminario
+42.8482,13.0945,0,64,
+42.8403,10.7778,1,85,Punta Ala Camp & Resort
+42.8388,13.3296,1,229,Camping Vettore
+42.8355,10.7774,1,69,Baia Verde
+42.8354,11.5837,0,194,Area sosta Camper Santa Fiora
+42.8304,12.0685,0,0,
+42.8263,13.5792,1,0,
+42.8247,10.3805,1,69,Sole e Mare
+42.8244,10.2707,1,116,Camping Enfola
+42.8224,10.2812,1,252,La Sorgente
+42.8215,10.2864,1,69,Acquaviva Village Camping
+42.8213,13.9302,1,69,Eucaliptus
+42.8123,11.9755,0,192,Area camper Allerona
+42.8104,12.2114,1,0,
+42.8051,13.1950,0,2,
+42.8038,10.2708,1,69,Camping Scaglieri
+42.8020,10.3678,1,197,Rosselba le Palme
+42.7949,10.4187,1,69,Camping Village Canapai
+42.7891,10.2484,0,208,la Perla
+42.7861,13.2592,0,0,sosta Forca di Presta
+42.7847,10.2989,1,68,Le Piane Agriglamping
+42.7826,13.9512,1,116,Camping Salinello
+42.7797,10.8043,1,68,Le Rocchette Camping & Village
+42.7793,13.9527,1,117,Camping Carouan
+42.7791,13.9528,1,117,Adriatico
+42.7790,10.7918,1,116,Stella del Mare
+42.7789,10.7951,1,69,Baia Azzura Club camping village
+42.7785,13.9536,1,117,Camping Oasi
+42.7774,13.9548,1,77,Villaggio Holiday
+42.7766,10.8097,1,69,Camping Santapomata
+42.7726,10.4055,1,5,Camping il Gabbiano
+42.7724,10.4156,1,252,Camping Reale
+42.7723,10.8428,1,69,Maremma Sans Souci
+42.7708,10.4091,1,249,Camping Arrighi
+42.7700,10.4066,1,69,Camping Da Mario
+42.7689,10.8929,0,129,Paduline
+42.7671,13.1019,1,196,Agricamping Brandimarte
+42.7664,10.8684,0,2,Parcheggio camper Castiglione della Pescaia
+42.7646,10.3113,0,0,Orti di mare
+42.7643,10.2346,0,193,Elba Camper Park
+42.7641,10.3092,1,68,Orti di mare
+42.7634,10.3239,1,252,Agricampeggio La Riccia
+42.7612,10.3567,1,245,Camping Lido
+42.7611,10.3583,1,245,Camping Europa
+42.7609,10.3027,1,244,Camping Valle Santa Maria
+42.7609,10.3086,0,193,Parco delle Dune
+42.7604,10.3006,1,69,Tallinucci
+42.7595,13.2095,0,0,Colle le Cese
+42.7592,10.3139,1,69,Camping Lacona Pineta
+42.7590,10.3157,1,68,Camping Lacona
+42.7585,10.2973,1,69,Laconella
+42.7579,10.9020,1,69,Etruria
+42.7574,10.3599,1,108,Le Calanchiole
+42.7573,10.3135,1,5,Camping Stella Mare
+42.7558,10.3134,1,252,Camping Village Stella Mare
+42.7555,11.5351,1,0,Sasso Corbo
+42.7549,12.5285,1,197,Orsini
+42.7528,10.2406,0,193,Area camper Isola d'Elba
+42.7518,13.0151,1,213,Il Drago
+42.7516,10.2469,1,100,Ville degli Ulivi
+42.7514,10.2443,1,124,Camping del Mare
+42.7498,10.2461,1,68,La Foce
+42.7472,10.9498,1,68,Le Marze
+42.7451,12.7390,0,1,Area camper la vecchia ferrovia
+42.7446,10.4087,1,197,Area Sosta Ferrato
+42.7424,12.8385,0,136,Castel s Felice
+42.7418,12.8410,1,68,Agriturismo Zafferano e Dintorni
+42.7400,10.9591,0,241,Area Parking Canova
+42.7371,13.9802,1,121,Stork Family Collection
+42.7370,12.7425,0,129,Ponzianina
+42.7354,13.9791,1,245,Agricamping Il Gatto e la Volpe
+42.7352,10.9744,0,197,Area Sosta La Pampa
+42.7351,13.9792,0,97,Sosta camper Gulliver
+42.7342,13.9819,1,1,Camping Villaggio Europa
+42.7332,10.3754,1,69,Camping Croce del Sud
+42.7329,13.9826,0,112,Area sosta Il Paradiso
+42.7307,13.9830,1,1,Agricampeggio "Mare e sole RO.SI."
+42.7303,13.9832,0,241,Magalipè
+42.7299,13.9833,1,125,Agricampeggio Mare Nostrum
+42.7295,10.9807,1,69,Camping Eden
+42.7281,13.9843,1,193,Agricamping Noara Beach
+42.7279,10.9930,0,193,Oasi di Maremma
+42.7277,13.9846,1,225,Agricamping Marino
+42.7273,10.9727,1,68,Camping Rosmarina
+42.7271,13.9851,1,197,Agricampeggio Albachiara
+42.7263,13.9853,1,126,Agricampig Garden Beach
+42.7259,13.9261,1,0,
+42.7253,12.1265,0,0,
+42.7253,13.9858,1,125,Camping Stella Maris
+42.7251,13.9859,1,1,Camping Nino
+42.7247,13.9867,0,1,Area Camper Paradise
+42.7226,13.9798,0,240,Area Sosta Camper Romeo
+42.7224,12.1169,0,0,
+42.7217,12.2593,1,197,Tevere Green Village
+42.7200,11.7621,1,117,Il Vecchio Fienile
+42.7193,13.0167,0,0,
+42.7184,12.0555,1,117,Camping Sossogna Orvieto
+42.7166,10.9949,1,69,Camping Il Sole
+42.7154,12.9597,0,0,
+42.7118,11.0052,1,69,Camping Village Cieloverde
+42.7068,12.2915,1,125,Il Falcone
+42.7050,11.0044,1,69,Campeggio Principina
+42.7029,13.2336,1,68,Alta Montagna Bio
+42.7012,13.2407,0,193,Agricamping e Camper Il Casale Accumoli
+42.7003,13.9978,0,0,Villaggio turistico Lido d'Abruzzo
+42.7001,12.2478,1,69,Scacco Matto
+42.6999,14.0000,1,64,Villaggio camping Gilda
+42.6994,14.0003,1,68,Camping La Playa
+42.6989,14.0007,1,69,Camping Surabaja
+42.6933,12.2494,1,0,Casa & Glamping Sorriso
+42.6891,11.3251,1,69,Agricampeggio Gli Olmi
+42.6775,14.0061,0,0,Verdechiaro Village Sport & Relax Campi Sportivi
+42.6707,11.1041,0,193,Alberese Camper Park
+42.6673,11.5041,0,0,
+42.6658,13.4642,1,69,Camping Il Ceppo
+42.6619,14.0303,0,0,Camper Club Roseto Mare Blu
+42.6590,13.7167,0,130,Area di sosta camper Teramo
+42.6572,14.0335,1,69,Camping Arcobaleno
+42.6566,14.0255,0,0,
+42.6559,14.0334,1,69,Easy camping village
+42.6554,13.8953,0,128,Area Camper comunale - Notaresco
+42.6552,11.5041,0,209,Alveare dei Pinzi
+42.6534,11.9306,1,64,Camping Park Valdisole
+42.6526,11.9444,1,68,Massimo Camping e Appartamenti
+42.6524,11.9460,1,64,Camping La Cappelletta
+42.6485,11.9087,1,69,Camping Mario
+42.6448,11.9771,1,236,Pineta Camping
+42.6423,14.0454,1,0,
+42.6413,14.0442,1,0,Villaggi degli angeli
+42.6382,11.9843,1,228,Camping il Lago
+42.6373,11.6798,0,129,Parcheggio camper Pitigliano
+42.6367,11.7078,1,1,Il Grillo Parlante
+42.6364,11.8854,1,252,La Grata
+42.6352,12.1047,0,208,Area camper comunale Lubriano
+42.6312,11.9954,1,252,Blu International Camping
+42.6292,14.0529,1,197,Heliopolis
+42.6269,11.9927,1,124,Lido Camping Village
+42.6267,14.0545,1,197,Heliopolis
+42.6255,13.3190,0,253,Agricamper Amatrice
+42.6249,14.0559,1,65,Pineto Beach
+42.6204,11.7106,1,5,Agricampeggio Poggio del Castagno
+42.6121,12.5437,0,0,
+42.6057,11.8669,1,69,Camping Vallegara
+42.6012,12.7694,1,69,AgriCampeggio Valnerina River
+42.5970,11.8642,1,118,Tre Gradini
+42.5887,14.0836,1,65,Agricampeggio Cilli
+42.5815,13.6262,0,0,
+42.5800,14.0941,1,229,International Camping Torre Cerrano
+42.5751,12.3341,0,0,
+42.5662,12.6360,0,192,Area Comunale Terni
+42.5659,11.1393,1,196,Camping Village Talamone
+42.5638,11.1551,0,1,
+42.5611,11.9955,1,68,Agricamping Monterontondo
+42.5575,12.7220,0,193,
+42.5561,11.8888,1,68,La Perla del Lago
+42.5519,12.7179,1,100,Camping Le Marmore
+42.5460,11.1750,1,69,Camping Ideal
+42.5433,13.6464,0,65,
+42.5382,11.9875,1,69,Camping Amalasunta
+42.5368,11.1816,1,117,Campeggio Acapulco
+42.5350,11.1832,1,69,Camping Hawai
+42.5341,11.9466,1,192,Agriturismo Kornos
+42.5340,12.7730,1,100,Campeggio Lago di Piediluco
+42.5336,11.1841,1,69,Camping Campo Regio
+42.5333,11.9335,0,192,Al porto di Marta
+42.5333,12.0427,0,193,Est Est Est Area Camper Cantina di Montefiascone
+42.5325,11.1847,1,69,Camping Il Gabbiano
+42.5299,11.1866,1,69,Camping Africa
+42.5269,11.1878,1,69,Village Camping Voltoncino
+42.5265,13.3913,1,0,
+42.5247,11.1886,1,69,Marina Chiara Camping
+42.5199,11.1912,1,69,Camping Village Oasi
+42.5192,13.3282,1,245,Agricampeggio Cardito
+42.5175,13.6687,0,0,Incanto Natura
+42.5091,11.1956,0,113,Nomad Argentario
+42.5074,13.6977,0,0,
+42.5007,11.1936,1,197,Camping Bocche d'Albegna
+42.4987,12.6594,0,2,Area camper Stroncone
+42.4984,12.2361,0,0,
+42.4965,11.1931,1,100,Argentario Camping Village
+42.4909,13.4448,1,0,Masseria Cappelli-Area Camping del Chiarino
+42.4878,12.1310,0,0,Ferento
+42.4874,13.2339,1,0,
+42.4850,12.5150,1,100,Camping Monti Del Sole
+42.4814,12.7172,1,69,Camping L’aurora
+42.4811,13.4558,1,0,
+42.4751,13.8288,1,13,Mini camping Rocca di Sotto
+42.4713,12.1724,0,193,Area sosta camper Vitorchiano
+42.4702,13.6598,1,0,Bivacco piane del fiume
+42.4680,11.1875,0,1,Parcheggio Giannella
+42.4630,11.1870,1,253,Orbetello Camping Village
+42.4593,12.0667,0,0,Bagnaccio Terme
+42.4570,12.9616,1,68,Ski Caravan Club
+42.4565,11.1839,1,69,Giannella Camping
+42.4531,12.9870,0,0,Area Sosta Camper Terminillo Campoforogna
+42.4331,11.1598,0,209,Parco Sosta Lanini
+42.4252,13.5272,1,68,Camping Funivia del Gran Sasso
+42.4249,11.6268,0,2,Parco archeologico Vulci
+42.4239,13.7408,1,36,Camping Fonte Vetica
+42.4225,11.8755,0,2,
+42.4196,11.3173,1,112,Capalbio Campeggio Rurale
+42.4174,11.2043,0,193,Area Sosta Camper Le Miniere
+42.4148,11.2064,0,241,Ciro Park
+42.4146,11.2070,0,241,Area sosta camper Da Renzo
+42.4103,11.2086,1,117,Camping Feniglia
+42.4090,12.4616,1,69,Camping Capitello
+42.4079,13.7453,0,2,Ristoro Mucciante
+42.4057,13.7439,0,2,Ristoro Giuliani
+42.4055,14.3170,1,245,Camping Francavilla al Mare
+42.3952,12.8644,0,64,Sosta Camper Rieti
+42.3921,12.8249,0,64,
+42.3854,11.1710,0,0,Area Sosta Attrezzata
+42.3798,11.4483,1,68,Campeggio di Capalbio
+42.3792,14.3701,1,69,Camping L'Arcobaleno
+42.3791,14.3710,1,113,Camping Borghetti
+42.3779,14.3717,1,69,Camping Onda Azzurra
+42.3757,14.3745,1,69,Torre Mucchia
+42.3739,10.8833,1,197,Baia del Sole
+42.3734,11.4852,1,244,Agriturismo/Agricampeggio L'olmo
+42.3719,12.0595,0,0,
+42.3695,14.3925,1,197,Camping Ripari di Giobbe
+42.3688,11.5086,1,68,Agriturismo - Agricampeggio "La Sosta"
+42.3681,11.4895,1,68,Club Degli Amici
+42.3666,11.4942,0,240,Area di sosta La Pineta
+42.3643,11.4987,0,193,Area Sosta Camper Il Prato
+42.3632,13.1858,0,192,Area Camper comunale - Sella di Corno (AQ)
+42.3530,13.4070,0,130,
+42.3419,13.6479,0,2,Parcheggio Camper e Bus
+42.3417,13.3959,0,0,5 days free
+42.3342,12.2052,1,245,Camping Natura
+42.3302,11.5780,0,0,
+42.3291,11.5854,0,1,
+42.3272,13.4471,0,0,Camping L'Aquila
+42.3261,11.5829,1,69,Camping Pionier Etrusco
+42.3067,14.4420,1,117,Villaggio Camping Costa d'Argento
+42.3027,11.6248,1,117,California camping village
+42.2957,11.6364,1,69,Camping Village Europing
+42.2956,11.6424,1,0,Campeggio Vigili del Fuoco
+42.2948,13.6253,1,68,Area Hestia
+42.2867,11.6469,1,197,Camping Village Riva dei Tarquini
+42.2833,12.2165,0,192,Area Camper "Raffaele Soldini"
+42.2769,14.4923,1,0,
+42.2765,13.6361,1,108,Camping 7 Fonti
+42.2708,13.0644,0,64,Area sosta camper "Il Ghiro"
+42.2682,13.8456,1,52,Campo Base Corvo
+42.2580,13.7864,1,100,Tenuta Il Guerriero - Agricampeggio Capestrano
+42.2505,11.7386,1,245,Agriturismo Agricampeggio Il Poderino
+42.2492,12.0611,0,2,Bandita
+42.2484,13.0855,1,0,Camping Isola del Salto
+42.2481,13.1004,0,0,Sostacamper
+42.2456,12.5022,2,0,
+42.2451,12.6913,0,10,
+42.2445,14.1013,1,68,Camping Kokopelli
+42.2351,13.8160,1,0,Parco Equituristico A.S.D. Cavalcando la Valle del Tirino
+42.2344,14.1266,0,193,Are camping Montepiano
+42.2343,14.5439,1,253,Sun Beach
+42.2341,14.3915,0,154,Area di sosta camper Lanciano
+42.2321,11.6999,1,196,Camping Tuscia Tirrenica
+42.2318,13.4985,0,240,L'Oasi di Kilian
+42.2257,11.9338,2,0,
+42.2249,11.9303,2,0,
+42.2148,11.7112,0,1,Area sosta Lido di Tarquinia
+42.2094,12.9501,0,64,
+42.2074,14.5934,1,68,Verdemare Camping
+42.2057,12.9764,1,0,Centro pesca turano - carp zone
+42.2056,14.5989,1,117,Camping Belvedere
+42.2033,14.5989,1,121,Camping Le Morge
+42.2009,14.0480,1,244,Dimore Montane
+42.2003,14.6091,1,69,Camping Vacanze Santo Stefano
+42.1874,14.2186,0,138,
+42.1838,12.1329,1,53,Lacastellina15
+42.1826,14.6588,1,68,Camping Oasi Punta Aderci
+42.1660,12.1401,0,194,Area camper Stazione Oriolo Romano
+42.1611,14.0080,0,217,
+42.1609,13.8227,0,0,
+42.1595,12.2264,1,193,Blue Lake Camper
+42.1580,14.0058,0,0,
+42.1542,14.7174,1,69,Grotta del Saraceno Village
+42.1513,14.0164,1,196,Agri campeggio Caramanico "da Nicola Sanelli"
+42.1455,12.2685,1,252,Camping Internazionale
+42.1393,12.2851,1,65,Camping Smeraldo
+42.1302,12.1736,1,68,Roma Flash
+42.1213,12.2827,1,252,Parco del Lago
+42.1197,12.1756,1,69,Camping Azzurro
+42.1180,14.0234,1,124,Agricampeggio Colle dei Lupi
+42.1163,14.7036,0,0,
+42.1089,12.1782,0,193,Le Mimose
+42.1059,12.1873,1,68,Camping Porticciolo
+42.1048,12.8266,0,0,
+42.1015,13.3512,1,244,Agriturismo il TImo
+42.0962,12.9078,0,192,
+42.0853,14.7390,1,69,Camping e Residence "Il Pioppeto"
+42.0824,14.7434,1,124,Camping Internazionale Free Beach Residence
+42.0822,12.2286,0,0,Il Pioppo Parcheggio
+42.0803,12.2351,1,69,Camping Vigna di Valle
+42.0785,14.7499,1,124,Camping Europa
+42.0722,14.7624,0,73,Poseidon beach Village
+42.0668,14.7809,1,69,Centro Vacanze Molise
+42.0666,14.7818,1,196,Sabbia d'Oro
+42.0656,14.7916,0,193,Area Sosta Camper Costa Verde
+42.0654,14.7922,1,197,Villaggio Camping Costa Verde
+42.0643,14.7930,1,197,Camping Maronda
+42.0640,13.2833,1,228,Camping Velino
+42.0597,12.4786,1,65,Agriturismo Montecaminetto
+42.0569,13.3069,0,0,Sosta Roulotte Casale le Crete
+42.0563,13.1955,1,69,Europing
+42.0533,13.9235,0,192,
+42.0501,12.9933,0,18,Area attrezzata Pratarea
+42.0482,13.9875,0,10,Pacentro
+42.0420,14.1821,1,228,Maia Camping
+42.0325,14.8583,0,65,Tolo Beach
+42.0307,13.1293,2,0,
+42.0264,14.8809,0,96,Area sosta camper Le Marinelle
+42.0254,14.8844,0,192,Sosta Camper da Cesare
+42.0247,14.8870,0,240,Area sosta Saracenia
+42.0235,14.8905,0,81,Area Sosta Camper La Torre
+42.0205,13.6680,1,6,Rifugio Silone
+42.0177,14.5428,0,192,
+42.0159,14.9226,1,69,Villaggio Azzurra
+42.0132,14.2605,1,68,Camping Maiella
+42.0119,12.5085,0,241,Area Camper Roma Nord
+42.0101,12.5071,1,69,Tiber Village
+42.0064,14.0303,1,69,Camping Orsa Minore
+42.0036,12.4524,1,69,Happy Village
+41.9999,13.8097,0,193,
+41.9935,12.4161,1,116,Seven Hills
+41.9850,15.0177,0,65,Rio Vivo Camper Park
+41.9829,13.1684,2,0,
+41.9792,12.7038,0,192,Camper Park Jubileum
+41.9593,12.4801,1,253,Village Flaminio
+41.9578,12.0511,0,241,Sosta Camper Riva di Ponente
+41.9573,12.0532,1,65,Camping Gotha Beach
+41.9565,13.6421,0,194,
+41.9530,15.0615,1,69,Smeraldo Camping Village
+41.9522,15.0626,1,69,Camping Happy Days
+41.9455,16.0490,1,116,Baia di Manaccora
+41.9454,16.0110,0,224,Area Camper Dattoli
+41.9453,16.0068,1,68,Villaggio Camping Bellariva
+41.9451,16.0056,0,192,Sosta Camper Marina Piccola
+41.9448,16.0033,1,197,Villaggio Ialillo
+41.9447,16.0309,1,121,Camping Baia San Nicola
+41.9444,16.0437,1,116,Camping Valle Olivo
+41.9443,16.0055,0,192,Sosta Camper Baia di Peschici
+41.9434,16.0338,1,121,Centro Touristico San Nicola
+41.9419,15.9834,0,241,Area Camper Lido Azzurro
+41.9415,13.1440,1,117,Luisiana Camping
+41.9414,16.0090,1,116,Parco degli ulivi
+41.9408,16.0738,1,69,Camping village Internazionale Manacore
+41.9403,15.9784,1,117,Baia Calenella
+41.9395,16.0487,1,68,Camping La Gemma
+41.9391,15.0824,1,125,La Pineta
+41.9381,15.0848,1,125,Camping Viillage Corrado
+41.9375,15.0866,1,109,Marinelle
+41.9358,13.0001,1,4,Agri Camping Terre Eque
+41.9340,15.9560,1,64,Camping Villaggio Internazionale
+41.9324,16.0895,1,116,Grotta dell'Acqua
+41.9321,12.6755,0,241,Area sosta Mira Lago Roma Est
+41.9311,16.0957,1,101,Camping Holiday Village
+41.9294,16.0963,1,64,Camping Village San Michele
+41.9267,15.8737,1,64,Frontemare
+41.9255,15.8582,1,68,Villaggio Ripa
+41.9245,16.1080,1,68,Capo Vieste
+41.9243,15.8427,0,64,Sosta Camper Sole
+41.9243,15.9622,1,69,Camping Valle D'oro
+41.9242,15.6137,0,80,Area Attrezzata Camper Sant'Elia
+41.9239,15.8423,1,68,Isola Bella Sosta Camper
+41.9234,15.6125,1,197,Camping Johnny
+41.9233,15.6120,1,196,Little Camping
+41.9233,15.8397,1,68,Stella del Sud
+41.9228,15.8355,1,116,Jamaica
+41.9226,15.8435,1,116,Siesta Villaggio Vacanze
+41.9223,13.8562,0,0,
+41.9219,15.8312,1,116,Serenella
+41.9215,16.1104,1,64,Baia Lombardi
+41.9212,15.8298,1,116,Lido del Mare
+41.9211,15.8288,1,69,Camping Lido del Gargano
+41.9210,15.8178,1,116,La Perla del Gargano
+41.9205,15.8214,1,0,
+41.9199,16.1117,1,68,Campeggio Spiaggia Lunga
+41.9161,15.3339,0,1,Lido Rosa
+41.9161,16.1172,1,68,Umbramare
+41.9160,15.7887,1,116,Viola Club Village
+41.9157,14.3151,0,0,
+41.9151,16.1148,1,68,Villaggio Merino
+41.9143,15.7660,1,116,Camping Uria
+41.9141,15.3296,1,125,Agricampeggio La Pineta
+41.9139,16.1214,1,68,Terrazza sul mare
+41.9134,13.8783,0,0,Scanno Sosta Camper
+41.9131,16.1199,1,68,Centro vacanze Oriente
+41.9130,16.1242,1,197,Le Diomedee
+41.9129,15.7487,1,240,Mecca Club
+41.9129,16.1223,1,229,Camping Village Touring
+41.9126,15.3257,1,117,Area Camper Caravan Lido Mirage
+41.9122,16.1344,1,68,Scialmarino
+41.9117,16.1291,1,68,Villaggio Oasi
+41.9114,16.1359,1,68,Camping Village Baia Falcone
+41.9114,16.1384,1,68,Baia della Tufara
+41.9108,15.9216,1,77,Naturist Club Parco del Gargano
+41.9106,16.1250,1,229,Vieste Marina
+41.9105,16.1268,1,64,Villaggio San Pablo
+41.9103,16.1295,1,240,Casa Vacanze Fusillo Rosina
+41.9101,14.9147,0,64,
+41.9100,16.1376,0,0,SostaCamper Zoe
+41.9099,15.3279,1,0,Villaggio Albatros
+41.9080,16.1498,1,69,Camping Molinella
+41.9051,15.3533,1,0,Camping lido sabbie d’oro
+41.9040,16.1506,1,68,Villaggio La Giara
+41.8997,13.2988,1,117,Camping Fiumata
+41.8995,16.1525,1,69,Camping Punta Lunga
+41.8937,15.3452,0,0,In Laguna
+41.8876,12.4058,0,1,Camping Village Roma Capitol
+41.8868,12.4061,1,69,hu Roma camping in town
+41.8864,12.4052,0,1,Roma Camping in Town
+41.8821,13.1761,1,0,
+41.8808,13.8887,0,65,Agriturismo Pizzuto
+41.8771,16.1754,1,117,Camping Apeneste
+41.8753,12.5549,0,240,LGP
+41.8693,16.1743,0,32,Baia Pizzomunno
+41.8685,12.5382,0,241,Area Sosta Camper Romae
+41.8667,14.0661,0,2,Punto Sosta Camper Rivisondoli
+41.8644,15.3577,0,73,Oasi
+41.8640,16.1722,1,64,Village del Sole & Camping del Turco
+41.8633,12.4967,0,193,Area sosta camper Park Colombo
+41.8629,16.1430,1,85,Agriturismo Passione Natura
+41.8628,16.1745,0,1,Ghironda Beach Sosta Camper
+41.8608,16.1743,1,65,Camping Piccolo Paradiso
+41.8599,16.1744,1,193,Camping Eden Blu
+41.8595,16.1745,1,69,Camping Villaggio Arizona
+41.8589,16.1745,1,69,Camping Adriatico
+41.8584,16.1745,0,240,Sunlove
+41.8578,16.1746,1,68,Verde mare Camping
+41.8565,16.1751,1,65,Camping Euro 92
+41.8502,13.4123,1,244,Camping Lo Schioppo
+41.8361,16.1835,1,244,Camping Lama le Canne
+41.8321,14.2646,0,0,
+41.8312,14.2689,0,128,Area Camper Capracotta
+41.8195,14.0623,1,0,
+41.8153,16.1933,1,69,Campeggio Villaggio Baia e Cala Campi
+41.8149,13.7646,0,0,Pescasserolandia
+41.8113,14.3782,0,0,
+41.8091,12.5281,0,193,Area sosta camper Prato Smeraldo
+41.8087,13.7719,1,244,Camping La Panoramica
+41.8066,14.3796,0,0,
+41.8060,13.7783,0,0,
+41.7993,13.7917,0,240,Area Camper Sant'Andrea
+41.7991,13.7911,1,117,Camping Sant'Andrea
+41.7975,13.7830,1,0,
+41.7972,13.7917,1,0,Campeggio Alto Sangro
+41.7958,13.7904,1,0,Villaggio Camping L'Aquila Reale
+41.7957,14.6551,0,241,
+41.7903,12.2234,2,0,
+41.7843,13.8313,1,244,Camping Le Foci
+41.7800,12.3968,1,125,Fabulous Village
+41.7790,13.8628,1,228,Il Vecchio Mulino
+41.7758,13.3753,1,113,Adventure Camp Resort Monti Ernici
+41.7735,13.9367,1,252,Camping Natura Le Quite
+41.7704,14.3317,1,0,
+41.7682,13.9510,0,128,Parcheggio Oasi del Lago
+41.7670,14.0925,1,116,Oasi del Sangro
+41.7660,13.9461,1,253,Wolf Camping
+41.7615,13.9876,0,192,Area Sosta Camper Barrea
+41.7613,16.1593,1,196,Vignanotica Residece Camping
+41.7580,12.6513,0,1,Spiaggia del Lago
+41.7580,13.9754,1,245,Camping Colle Ciglio
+41.7494,13.9922,1,101,Camping La Genziana
+41.7450,12.3202,1,68,BoHo Garden
+41.7420,12.3158,1,69,Camping Capitol Roma
+41.7386,14.8497,0,0,Area Casacalenda
+41.7328,16.1157,1,69,Fontana delle Rose
+41.7106,16.0723,0,209,Sosta Camper da Francesco
+41.7087,16.0688,1,69,Villaggio Riccio
+41.7079,16.0669,1,197,Degli Ulivi
+41.7071,15.6979,0,192,Area Camper Lo Chalet del Gargano
+41.7062,16.0660,1,197,Camping Funni
+41.7061,16.0679,0,225,Eden Park
+41.7055,15.6963,0,0,
+41.7054,12.3406,1,125,Camping International Castel Fusano
+41.7049,16.0674,1,245,Mattinata Camping
+41.6995,13.6407,0,192,Area di sosta Broccostella
+41.6976,16.0638,0,240,Elianti Mare
+41.6955,15.7042,0,249,Area sosta Coppa cicuta San Giovanni Rotondo
+41.6691,16.0087,1,5,Area sosta camper e Parcheggio Mare Azzurro
+41.6595,13.9293,0,0,
+41.6582,12.9902,2,0,
+41.6502,13.6193,1,65,I Giardini dell'Acropoli
+41.6466,14.0483,1,101,Parco Turistico Oasi Delle Mainarde
+41.6459,14.0476,0,144,
+41.6454,14.2424,0,210,
+41.6002,14.4539,0,64,
+41.5930,13.0912,1,117,Agricamping Agrifoglio del Ciroletto
+41.5661,12.5303,1,69,Onda Camping Village
+41.5633,14.6521,0,0,Parcheggio Camper Via Sant'Antonio Abate
+41.5554,15.8940,1,245,Lido Salpi
+41.5439,12.9891,0,0,Area sosta camper Sermoneta
+41.5412,12.5481,1,68,Mini Camping Le Capanne
+41.5411,12.5514,1,68,Camping Ai Tucul
+41.5323,12.5571,1,64,Camping CCR Club Campeggiatori Romani
+41.5289,12.5642,1,196,Camping Village Parco della Gallinara
+41.5277,13.3703,0,74,San Sosio
+41.5211,12.6575,1,69,Sunset
+41.5102,14.9116,0,0,Area Camper
+41.5101,12.6636,1,69,Isola Verde Camping Village
+41.5100,15.9136,1,100,Campeggio Ippocampo
+41.4874,15.2593,0,65,
+41.4830,13.8375,0,144,Parking Europa
+41.4829,13.8219,0,64,
+41.4653,13.8053,0,0,
+41.4621,15.9508,0,197,Sosta Camper La Risaia
+41.4572,15.9616,0,193,Zapponeta Beach
+41.4441,12.9852,0,0,
+41.4241,16.0256,0,113,Tamerigi Village
+41.4198,15.5578,0,0,Puglia camper
+41.4148,12.8111,1,69,Camping Poseidon
+41.4137,14.8664,1,117,Agricampeggio Laghetto Basilone
+41.4134,12.8542,1,69,Camping Tirreno
+41.4129,12.8543,1,197,Camping Pontino
+41.4129,12.8552,1,0,Camping Sole Azzurro
+41.4121,12.8573,1,69,Camping Stella Mare
+41.4112,12.8605,0,224,Area camper Alta Marea
+41.4098,14.3843,0,0,
+41.4043,14.4372,1,244,Agriturismo Falode
+41.3927,12.9457,0,0,
+41.3862,12.9151,1,68,Camping Rio Martino
+41.3858,13.5335,0,0,
+41.3837,16.1380,1,197,Millennium Salt Village
+41.3666,16.1735,0,0,Lido Moby Dick Sosta camper
+41.3648,16.0822,0,0,Ola Kala Sosta Camper
+41.3617,15.3063,0,210,Area attrezzata comunale Campo Fiera
+41.3249,16.2682,0,193,Parcheggio Zona Mare
+41.3183,13.0039,1,68,Camping Sant' Andrea
+41.3147,13.0007,1,253,Camping Sabaudia
+41.3125,16.2812,0,225,Parcheggio Zona Centro
+41.3051,13.5933,1,0,Area sosta Bellavista
+41.2999,13.2855,1,101,Camping Torre Canneto
+41.2989,13.2949,1,69,Anxur Village
+41.2988,13.2799,1,69,Dora Camping
+41.2988,13.2809,1,69,Camping Barchi
+41.2976,13.2769,1,69,Campeggio Europa
+41.2968,13.2722,1,65,Blumen Camping
+41.2963,13.3076,1,64,Hippocampus
+41.2952,13.2671,1,245,Costa Azzurra
+41.2945,13.3206,1,68,Settebello
+41.2922,13.3683,1,5,Orange Village
+41.2896,13.3487,1,68,Camping Sant'Anastasia
+41.2876,13.3559,1,0,Holliday Vilage
+41.2874,15.8440,0,0,
+41.2871,13.6270,0,0,
+41.2841,14.7845,1,0,Agricampeggio T3rra
+41.2838,13.2016,1,196,Blue Camping
+41.2827,13.3740,1,69,Tahiti Club Fondi
+41.2824,13.1983,1,64,Dream Camping
+41.2818,16.4101,0,81,Camper Park Trani
+41.2817,16.4063,0,1,
+41.2816,13.1956,1,68,Campeggio Vida Loca
+41.2813,13.3815,1,117,Le Dune
+41.2811,13.1842,1,68,Camping Marina di Ulisse
+41.2726,13.4163,1,69,Agrimare Camping
+41.2707,13.4068,1,69,La Califfa
+41.2698,14.3149,1,68,Don Ciccio Rest & Ride
+41.2692,13.0301,1,68,Villaggio Turistico Lilandá
+41.2692,13.1498,1,228,International Camping Circeo
+41.2599,13.6386,1,0,Spiaggia pubblica
+41.2595,13.6420,1,0,Spiaggia pubblica
+41.2557,16.4815,1,69,Cala Batteria Camping
+41.2547,9.4033,0,241,Abbatoggia (Camping)
+41.2547,13.4451,1,69,Camping Nord Sud
+41.2546,13.6703,1,117,Lorygiordi Park Gianola
+41.2529,9.4036,1,116,Camping Abbatoggia
+41.2374,13.4863,1,69,Campeggio Lo scarpone
+41.2372,13.4868,0,96,L'Ancora Area sosta camper
+41.2371,13.4869,0,248,Eldorado
+41.2369,13.4869,0,49,Copacabana
+41.2358,16.4386,0,241,Area Sosta Camper - Tenuta Pupetta
+41.2357,13.4898,0,240,Area sosta Internazionale
+41.2345,14.5440,0,74,
+41.2329,14.2407,1,0,Le Campole
+41.2309,13.4979,1,0,Riviera di Gaeta
+41.2306,16.5342,0,241,Autoparco Valente Giulio
+41.2303,16.5372,1,69,Brezza Tra Gli Ulivi
+41.2298,13.5000,0,217,Quirino Area Sosta Camper
+41.2298,13.7528,1,84,Camping Chalet Azzuro
+41.2287,13.7543,1,68,Camping Golden Garden
+41.2280,13.7552,1,68,Camping Marina
+41.2265,16.4996,0,248,Area Camper Olimpiadi Centro Sportivo
+41.2252,9.4278,1,69,Camping Maddalena
+41.2245,16.5254,1,21,Kilometro zero agri
+41.2206,15.2770,0,18,
+41.2204,9.4289,1,229,Area Camper camping Il Sole
+41.2118,13.5727,0,1,Area di Parcheggio - Sosta Camper
+41.2069,13.7890,1,196,Camping Villaggio Baia Domizia
+41.1992,9.3195,1,69,Isola dei Gabbiani
+41.1989,9.3205,0,0,
+41.1923,9.1921,1,69,Agricamping Petra di Cossu
+41.1911,16.6576,1,245,La Baia
+41.1866,9.3769,1,196,Camping Acapulco
+41.1817,16.6843,1,69,Camping Campofreddo
+41.1811,9.1778,1,69,La Liccia
+41.1792,9.3932,1,197,Saraceno
+41.1610,9.4054,1,197,Camping Capo D'Orso
+41.1537,16.7513,0,89,Daniele Autolavagaggio a mano e sosta camper
+41.1330,9.4426,1,252,Centro Vacanze Isuledda
+41.1312,14.7895,0,193,Area sosta Sannio camper club
+41.1269,9.0729,1,252,Camping Village Saragosa
+41.1261,9.0628,0,0,Oasi Gallura
+41.1259,9.0672,1,69,Camping Village Baia Blu La Tortuga
+41.1163,16.8849,0,193,Hobby Park Wash
+41.1142,16.4905,0,193,Sosta camper via Minghetti
+41.1110,16.4878,0,193,Area Camper Via Scarlatti
+41.1057,16.8499,0,193,Parking Santa Fara
+41.1042,14.3266,1,0,Oasi WWF
+41.1032,16.9257,0,232,Autoparco CamperLife
+41.0960,9.4353,1,69,Villaggio Camping Golfo di Arzachena
+41.0949,14.3710,0,0,
+41.0899,16.2751,0,0,Montegusto
+41.0873,14.2478,0,0,
+41.0801,16.2751,0,1,L"alto villaggio
+41.0768,16.2755,0,1,
+41.0701,16.7861,1,68,Orto Sociale Magia
+41.0655,14.3302,0,241,Area sosta "Feudo di San Martino"
+41.0437,15.7810,0,193,Area camper Lavello
+41.0435,14.3978,0,0,
+41.0305,15.7749,1,0,Casa di Leo
+41.0075,14.7275,2,5,Casa Vacanze
+41.0054,9.5071,1,69,Villaggio Camping Cugnana
+40.9860,16.4333,0,0,
+40.9680,8.8556,1,69,Baia Paradiso
+40.9601,15.8268,0,69,Area Camper Venusia
+40.9569,15.7944,0,0,
+40.9561,8.2215,1,0,
+40.9390,9.5664,0,1,Mama Beach
+40.9346,8.8177,1,196,Camping Villaggio La Foce
+40.9333,8.8143,1,0,Raggazi Camp
+40.9271,9.5471,0,0,
+40.9269,15.6071,1,69,Guarda esterni Parco Naturale Europa
+40.9260,17.3338,1,69,Camping Santo Stefano
+40.9235,8.7969,1,253,International Camping Valledoria
+40.9231,8.7941,1,0,ruf ferienclub
+40.9215,8.7918,0,65,Area Camper Punto Maragnani
+40.9148,15.9499,1,69,Campeggio Makumba
+40.9130,17.3428,1,65,Residence Camping Atlantide
+40.9035,8.2353,0,0,
+40.9011,14.0354,1,0,Partenope Village
+40.8983,14.0374,1,16,Varca d'Oro Napoli Village
+40.8978,16.8333,0,202,SOSTA CAMPER ACQUAVIVA DELLE FONTI
+40.8940,17.3793,1,0,Bylla Bong
+40.8937,9.1047,0,65,Area Camper tempio Pausania
+40.8856,17.1569,0,130,Area Sosta Camper
+40.8851,14.9216,0,0,Area sosta Camper Volturara Irpina
+40.8756,14.0464,1,69,Ideal Camping
+40.8752,17.3963,1,0,La Corte Pools
+40.8745,17.1519,0,1,P1
+40.8727,9.6267,0,193,Area di Sosta Camper Porto San Paolo
+40.8697,14.1217,0,0,
+40.8697,14.2462,0,240,Parcheggio IPM
+40.8686,8.2371,1,192,Area di sosta attrezzata La Pineta
+40.8680,14.2056,0,192,Area attrezzata sosta camper "Parco dei Camaldoli"
+40.8604,15.3373,0,0,Area sosta camper Conza della Campania
+40.8596,9.6432,0,0,
+40.8589,9.6443,1,68,Camping Tavolara
+40.8573,17.1100,0,0,
+40.8556,8.8169,0,193,Area sosta Camper Sedini
+40.8535,17.4438,0,113,Forcatella Camper
+40.8533,15.2480,0,0,
+40.8523,16.7764,0,0,Agriturismo Fasano
+40.8516,9.1523,0,0,Vallicciola
+40.8435,17.4635,0,121,Il Privilegio
+40.8424,8.5922,1,0,
+40.8290,14.1378,1,245,Campeggio Internazionale Vulcano Solfatara
+40.8287,14.3555,0,241,Area di sosta Ercolano-Portici
+40.8274,14.4814,1,125,Vesuvio Eco Camping
+40.8273,16.5639,0,1,Area Camper Frantoio oleario perniola
+40.8271,14.3513,0,193,Bellavista Camper
+40.8259,16.4108,0,0,
+40.8251,17.4853,1,68,Villaggio Le Dune
+40.8243,8.5447,1,0,Domo Sabino
+40.8242,8.5447,1,69,Camping Villaggio Li Nibari
+40.8194,17.4986,1,76,Camping Lido Tavernese
+40.8175,8.4850,1,69,Golfo dell'Asinara Camping Resort
+40.8162,8.3775,0,208,
+40.8156,8.4647,0,193,Area sosta camper Campsite International
+40.8136,16.9301,0,2,Parcheggio camper e caravan
+40.8057,14.3634,1,240,Agricamping Stone Vesuvio
+40.8042,17.5406,1,68,Il Pilone Camping Villaggio
+40.8038,14.3486,0,1,Parcheggio camper Ercolano
+40.8022,15.1020,0,0,Sosta per Camper
+40.8014,17.2510,1,196,Dei Trulli
+40.7987,16.9108,0,0,Area sosta Hotel Svevo
+40.7882,14.3622,0,1,Parcheggio Torre Amarea H24
+40.7882,14.4063,1,64,Branditos
+40.7868,17.5887,0,249,Parking Getsemani
+40.7818,9.6719,1,69,Campeggio San Teodoro La Cinta
+40.7799,9.5572,1,0,
+40.7755,17.6406,1,68,Villaggio Costa Merlata
+40.7722,9.6801,1,197,Camping Cala D'Ambra
+40.7706,17.2360,1,116,Camping Bosco Selva
+40.7692,17.6618,1,68,Torre Pozzelle Camping Village
+40.7655,17.6793,1,68,Camping Villaggio Lamaforca
+40.7649,17.6507,1,64,Campeggio Cala dei Ginepri
+40.7612,14.4914,1,249,Agricamper La Giuliana
+40.7607,14.4919,1,113,La Terrazza di Hermès
+40.7596,14.5035,1,0,Agricampeggio Tenuta Lura
+40.7542,14.4973,0,193,Area di Sosta della Famiglia Ametrano
+40.7532,17.3371,0,0,
+40.7513,17.3360,0,208,Camping Camper - Valle d'Itria
+40.7499,14.4800,1,116,Zeus
+40.7464,14.4839,1,253,Spartacus
+40.7463,8.8196,0,0,
+40.7463,14.4846,1,117,Fortuna Village
+40.7462,14.4852,1,117,Camping Pompei
+40.7445,17.4276,0,138,
+40.7443,14.4839,0,129,Sosta In Camper Da Ciro
+40.7424,8.6764,0,0,AA Osilo
+40.7399,17.7354,1,116,Villaggio Camping Pineta al Mare
+40.7376,14.4878,0,192,Agricamper Vivi Natura
+40.7374,17.7419,0,0,
+40.7354,13.9474,1,0,InternCamp
+40.7327,17.5816,0,129,
+40.7326,13.9415,1,69,Camping Paluba Ischia
+40.7255,17.7588,1,65,Meditur Village
+40.7205,9.7095,1,0,
+40.7015,9.7158,1,69,Pedra & Cupa
+40.6998,14.6954,0,2,Area Camper comunale
+40.6990,17.3452,0,202,
+40.6972,16.5303,0,113,Agriturismo Le Matinelle
+40.6804,16.6210,0,112,Area Camper Matera
+40.6801,16.6246,0,225,Kartodromo
+40.6767,9.7485,1,245,Camping Sa Marina
+40.6754,16.6460,0,241,Agriturismo Nonna Rosa
+40.6712,16.6315,0,240,Area Camper Masseria Radogna
+40.6701,15.1173,1,69,Il Brigante
+40.6682,16.5895,0,0,
+40.6661,14.7889,0,201,Area di sosta Lungomare Marconi
+40.6590,14.4190,1,125,Camping Sant'Antonio
+40.6554,8.2173,1,0,Agricampeggio Saride
+40.6545,14.6295,1,69,Agriturismo il Campanile
+40.6525,16.6067,0,249,Pantaleone
+40.6484,17.2256,0,0,Foresteria
+40.6480,17.2253,1,64,Foresteria Bosco delle Pianelle
+40.6439,8.1914,1,69,Camping Glamping Village Torre del Porticciolo
+40.6426,8.1913,1,116,Porticciolo
+40.6414,17.5003,1,0,
+40.6361,14.4162,1,69,I Pini
+40.6322,17.9479,0,194,Parcheggio Camper Spalato
+40.6320,9.7395,1,197,Ermosa
+40.6312,14.4189,1,0,Villaggio Fiori d'Arancio
+40.6287,14.3582,1,69,Santa Fortunata
+40.6260,14.3416,0,0,
+40.6256,14.3661,1,116,Nube d’Argento
+40.6250,14.3677,0,1,Ulysse
+40.6250,14.5619,1,0,Biwak
+40.6246,14.5664,1,245,Beata Solitudo Campeggio
+40.6237,14.4221,1,0,Agricampeggio Oasi Verde
+40.6201,14.5283,1,1,Faro degli Dei glamping
+40.6196,16.1455,0,66,Area camper Tricarico
+40.6192,16.8091,0,2,
+40.6169,14.8507,1,121,Camping California
+40.6158,14.8557,1,252,Camping Rubinya
+40.6066,8.2748,0,0,I Platani
+40.6035,14.8640,0,65,Camper Stop Italy
+40.6020,17.9563,0,192,Area Sosta Freeland
+40.6002,9.7500,0,1,
+40.5976,8.2850,1,117,Il Villaggio e Campeggio Nurral
+40.5958,8.2926,1,253,Laguna Blu
+40.5954,14.8706,1,65,Camping Lido di Salerno
+40.5925,9.7569,0,0,
+40.5905,8.2564,0,216,Park Paradise
+40.5879,16.7711,0,97,Allegra fattoria delle Murge
+40.5850,14.3595,1,5,Villaggio Turistico Syrenuse
+40.5827,14.3538,1,117,Villaggio Nettuno
+40.5799,9.7751,1,69,La Mandragola
+40.5793,9.4209,1,5,Agricampeggio Ertila
+40.5786,9.7731,1,252,Selema Camping
+40.5785,8.3125,1,69,La Mariposa
+40.5785,17.5410,1,0,Giardini di Marzo
+40.5728,16.7611,0,200,Piazzale Padre Pio
+40.5696,9.7861,1,197,Cala Pineta
+40.5695,14.8924,1,69,Baia dei delfini
+40.5689,9.7872,1,0,Amfibie Treks
+40.5674,14.8942,1,69,L'oasi del cigno
+40.5611,14.8990,1,197,Miramare Beach Village
+40.5596,14.8998,1,253,Central Camping
+40.5589,14.9004,1,124,Maldive
+40.5537,14.9033,1,69,Camping Lido Mediterraneo
+40.5537,14.9057,0,64,Camperstop Lagomare
+40.5519,15.3180,1,64,Di Palma Glamping
+40.5509,15.1752,1,4,Campeggio Area Picnic Sant'Agata
+40.5504,14.9069,1,69,Camping Rising Sun
+40.5495,15.1746,1,4,Green Park fiume Calore
+40.5491,14.1986,2,0,wild camping
+40.5482,15.6344,0,0,19 Strada Comunale Campo di Rato 85050 Satriano di Lucania
+40.5478,14.2556,2,0,wild camping
+40.5467,14.2284,1,0,
+40.5457,8.3209,0,0,
+40.5423,15.1797,1,21,Ischia di Pietra Marotta park-camping area
+40.5226,17.1060,1,69,Campeggio Verde Mare
+40.5165,17.0221,1,85,Camping Green Village Marziotta
+40.4986,14.9416,1,69,Agricampeggio Casina Rossa
+40.4928,15.2057,1,84,Area pic nic Ischia di Pietra tonda
+40.4921,14.9457,1,252,Paestum
+40.4913,15.2057,1,212,Agricampeggio Pugliese
+40.4868,15.7126,1,4,
+40.4843,16.1600,0,0,Area camper Accettura
+40.4835,18.1475,1,125,Torre Rinalda Camping Village
+40.4809,14.9444,1,69,Camping La Foce dei Tramonti
+40.4795,14.9447,1,69,Camping Villaggio Victoria
+40.4675,17.2743,0,0,Area Camper Mascherpa
+40.4633,17.3294,0,64,Parking Service 24
+40.4612,14.9644,1,253,Camping Desiderio
+40.4465,14.9702,1,69,Villaggio Nettuno
+40.4450,9.7912,1,244,Camping Cala Ginepro
+40.4438,15.3099,1,0,free camp place along the river
+40.4401,9.7817,1,69,Sa Prama
+40.4294,9.7732,1,101,Camping & Bungalows Porto Sosàlinos
+40.4293,14.9814,1,245,Camping Athena
+40.4265,14.9833,1,197,Camping Villaggio Ulisse
+40.4249,15.0078,1,73,Eolo Sosta Camper
+40.4236,14.9861,1,125,Mare Pineta
+40.4175,14.9918,1,120,Camping Poseidonia
+40.4147,15.0042,0,0,
+40.4132,14.9904,1,253,Villaggio Dei Pini
+40.4113,14.9928,1,124,Camping La Giara
+40.4109,14.9939,1,113,Camping Wild Paestum - Camper Park
+40.4102,17.2175,1,241,Sun Bay
+40.4056,16.8664,0,240,Amici nella Natura
+40.4041,9.6943,1,0,Camping Shambala
+40.3966,8.7298,0,128,
+40.3923,16.5251,0,218,Area Sosta Camper Agriturismo Il Calanco
+40.3887,15.0013,1,69,Camping La Riva
+40.3812,15.8684,0,72,Area sosta camper Montagna Grande Viggiano
+40.3812,17.2899,1,69,Santomaj
+40.3785,17.3841,1,213,Monticchio Resort
+40.3749,16.8404,1,101,Camping Julia
+40.3732,16.8390,1,68,Riva dei Greci
+40.3702,17.3108,1,221,Camping Porto Pirrone
+40.3674,16.8415,1,101,
+40.3672,9.2968,0,0,Agriturismo Costiolu
+40.3668,15.2525,1,0,Oasi Gole del Calore
+40.3638,16.8380,1,253,Parco Vacanze Olympus
+40.3633,17.3235,0,193,Sosta Camper Baia d'argento
+40.3621,18.1676,0,0,
+40.3610,15.1261,1,0,Vaccilento
+40.3584,16.8345,1,69,Internazionale
+40.3567,17.3549,0,241,Sosta Camper con servizi H24
+40.3560,16.8313,1,69,Villaggio Kammel
+40.3504,9.6226,1,213,Agricamping Su Nuragheddu
+40.3504,15.8985,0,200,AREA SOSTA CAMPER VIGGIANO
+40.3502,17.7230,0,0,
+40.3492,9.5384,1,117,Agriturismo Agripaules
+40.3448,9.6875,0,209,Osalla Beach Garden
+40.3403,14.9875,0,197,Trentova Camping Park
+40.3375,9.6543,1,125,Agriturismo Vistamare
+40.3369,9.5263,0,0,Agricamper Iloghe
+40.3338,15.3272,0,0,
+40.3312,17.6142,1,68,Villaggio Tiziana
+40.3266,8.6948,1,205,Nuragh'Elighe
+40.3177,9.3307,0,0,
+40.3149,8.4651,0,209,S'Abba Druche
+40.3136,8.4654,1,1,S'Abba Druche
+40.3130,16.2286,0,130,Sosta Camper Aliano
+40.3126,8.5308,1,69,Agricamping Su'e Lentu
+40.3114,8.5282,1,68,Agricampeggio Mattagiana
+40.3079,17.6777,0,192,La Marina camper
+40.3078,17.7040,1,5,Camping Aurora
+40.3071,17.6556,0,249,Sosta La Specchia
+40.3056,17.6943,0,65,Area Camper Holiday
+40.3049,17.6915,0,73,Brezza di Mare
+40.3035,17.6219,0,73,Mary Giù Salento
+40.3024,17.7238,1,113,Agricampeggio Monaci
+40.3015,17.7263,0,241,Area Sosta Camper La Salina
+40.3003,14.9485,0,192,Campo dei Rocchi
+40.2971,17.8171,1,197,Shadak
+40.2923,17.7659,0,193,Area Sosta Camper Il Saraceno
+40.2921,18.4185,0,112,La Zolfara Area Camper
+40.2919,17.8275,1,93,Porto cesareo Camping
+40.2918,17.8686,0,240,Area di sosta Camper Santa Chiara
+40.2905,17.8189,1,236,Torre Castiglione
+40.2866,9.5128,1,2,Su Gurrothone
+40.2854,9.6327,1,253,Campeggio Cala Gonone
+40.2845,8.4833,0,0,
+40.2803,15.9055,1,84,Agriturismo Parco Verde
+40.2795,9.6293,0,1,Palmasera
+40.2783,18.4151,0,113,Parco camper La Torre
+40.2769,18.4047,0,224,Area Camper Gran Pashà
+40.2747,8.4846,0,0,
+40.2727,14.9413,0,0,
+40.2710,17.8893,1,197,Le radici
+40.2636,9.4174,1,5,S’Enis Monte Maccione
+40.2624,9.6165,1,60,Agriturismo Camping Nuraghe Mannu
+40.2555,18.4434,0,113,I Faraglioni Area Camper
+40.2552,18.4366,0,89,Oasi del Camperista
+40.2527,18.4174,1,68,Agricampeggio Malapezza
+40.2474,16.7488,1,69,Camping Le Due Barche
+40.2442,15.8659,0,194,Area camper Moliterno
+40.2360,14.9520,1,68,Camping Soleado
+40.2347,14.9487,0,0,lo scoglio
+40.2342,14.9541,0,0,
+40.2317,18.4588,1,69,
+40.2234,8.9173,0,0,Area Camper di Noragugume
+40.2095,18.2531,0,130,Punto sosta camper Zollino
+40.2061,9.3566,0,0,
+40.2006,8.5031,0,0,La Rosa dei venti
+40.1974,18.4540,0,240,Area Camper Belmonte
+40.1946,15.0198,1,65,L'Iscamare
+40.1923,9.3494,1,125,Area di sosta SUPRAMONTE
+40.1921,16.7172,1,117,Policoro Village
+40.1921,18.4568,1,245,Agriturismo Fontanelle
+40.1913,18.4561,0,193,Area sosta camper attrezzata Due Palme
+40.1880,16.7137,0,241,Area Camper Policoro Autog Manolio
+40.1753,8.7725,1,197,Campeggio Nuraghe Ruju
+40.1724,15.1312,0,1,
+40.1709,8.9275,0,0,Area Camper di Sedilo
+40.1704,16.5218,0,128,
+40.1678,18.4767,1,68,Camping Mulino D'Acqua
+40.1605,15.1484,1,197,Alba
+40.1594,15.1497,1,68,Camping Torre di Velia
+40.1531,9.5113,1,53,Camping Silana
+40.1530,9.5106,0,209,
+40.1492,18.4730,1,65,Camping L'Uliveto
+40.1488,18.4717,1,65,Agriturismo La Carcara
+40.1478,18.4806,0,1,Nelson Parl
+40.1463,16.0976,0,240,Area Sosta Lungo le vie del tartufo
+40.1453,15.1632,0,0,
+40.1440,18.4954,1,97,Baia dei Micenei
+40.1386,18.4888,1,217,Área Sosta Oasy Park
+40.1336,8.5971,1,117,Agricampeggio Elighes Uttiosos
+40.1329,18.4893,0,0,Torre Pinta
+40.1323,8.8874,0,0,
+40.1277,16.6538,0,64,Area Sosta Camper Siris Nova Siri
+40.1209,16.2063,0,193,AREA CAMPER CHIAROMONTE
+40.1171,15.9773,1,0,
+40.1131,16.1743,0,248,AREA CAMPER FARDELLA
+40.1081,8.8929,0,0,
+40.0944,15.3591,0,0,
+40.0943,18.0146,0,0,La Sosta
+40.0931,15.8057,0,200,AREA SOSTA CAMPER LAGO SIRINO
+40.0924,16.0124,0,137,AREA CAMPER LATRONICO
+40.0922,15.8067,0,0,
+40.0894,18.4863,0,0,Tenuta L'Alba di Monte Matino
+40.0878,18.4873,1,69,Agriturismo Grotta dei Cervi
+40.0856,15.2592,1,69,Costa del mito
+40.0833,9.6790,1,0,
+40.0819,18.0103,1,124,Camping Village La Vecchia Torre
+40.0795,15.5796,1,68,Camping Acapulco
+40.0794,15.5751,1,196,Europa Unita Camping Village
+40.0782,15.3995,1,0,Area Campeggio
+40.0754,18.0091,1,68,La Masseria Camping
+40.0749,15.5379,1,64,Camping & Villaggio turistico 3G
+40.0731,15.6120,1,252,Elayon Club Residence
+40.0731,18.0067,1,64,Glamping Area Luxury Tents
+40.0728,18.0074,1,125,AgriCampeggio & Glamping Torre Sabea
+40.0727,15.6132,1,125,Camping Residence Oliveto
+40.0719,8.4910,1,69,Camping Bella Sardinia
+40.0714,8.4872,1,197,Camping Is Arenas
+40.0713,8.4847,1,253,Campeggio Nurapolis
+40.0699,15.5060,0,0,Reginella Sosta Camper
+40.0680,18.4798,0,0,
+40.0481,15.2958,1,69,Camping Del Verde
+40.0477,15.2851,1,116,Camping Saline
+40.0460,15.8328,0,0,Area sosta Camper
+40.0453,15.2861,1,68,Camping Amanti del mare
+40.0453,15.4867,1,121,La Francesca Sud
+40.0430,8.3964,0,2,
+40.0414,15.2882,1,68,Camping Maddalena
+40.0384,18.0236,0,64,Agricamping Parco degli Ulivi
+40.0377,15.3129,1,117,Campeggio Sosta Camper Palorcio
+40.0367,15.3045,0,240,
+40.0361,15.3100,1,125,Marbella Club
+40.0346,15.3070,1,117,Arco Naturale Club
+40.0344,15.3146,1,117,Le Ninfe del Mare
+40.0340,15.3104,1,117,River Sea
+40.0330,18.4471,1,124,Camping Porto Miggiano
+40.0328,15.3123,1,69,Campeggio Mingardo
+40.0309,18.4410,1,68,La Scogliera Camping Village
+40.0305,15.3197,1,253,Camping Pineta
+40.0258,15.3260,1,252,Camping Nessuno
+40.0255,16.1398,0,193,Area attrezzata Sottozero
+40.0240,15.3266,1,252,Odissea
+40.0020,15.3691,0,241,Area sosta attrezzata - El Colombiano
+40.0019,15.3855,1,68,Camping Lentiscella
+40.0015,18.0324,0,74,Area Sosta Camper "Nuovi Orizzonti"
+40.0014,15.3870,1,68,Villaggio Romano
+40.0009,15.3774,0,1,Playa El Flamingo
+40.0005,18.0299,1,76,Baia di Gallipoli Camping Resort
+39.9969,8.8133,0,64,Area Camper Comunale Fordongianus
+39.9929,18.4116,0,0,
+39.9835,9.6857,0,217,Camper Service Costa Orientale
+39.9798,9.6849,1,197,Camping Mare Blu
+39.9776,9.6857,1,69,Camping Solemar
+39.9709,15.9885,1,196,River Tribe
+39.9697,9.6848,1,69,Camping Le Cernie
+39.9679,9.6835,1,69,Camping Cavallo Bianco
+39.9640,9.6834,1,69,Camping Iscrixedda
+39.9621,8.4024,1,76,Agricampeggio Murtas
+39.9613,15.9797,1,196,Pollino Rafting
+39.9601,9.6787,1,197,Camping Girasole
+39.9588,16.3757,0,200,Alessandria del Carretto - Via Difisella - Area camper a pag
+39.9503,16.6173,1,125,Campeggio La Terrazza sul mare
+39.9495,8.4072,1,69,Camping Is Aruttas
+39.9364,16.0478,1,53,Agricampeggio Lo Scoiattolo
+39.9356,16.0478,0,0,Dolce Dormen Campeggio
+39.9349,15.7534,1,64,Mara Ranch
+39.9293,15.7545,0,64,Area Camper Riva Riva
+39.9287,15.7548,0,192,Balai BeachClub Maratea
+39.9265,15.7577,1,64,Villaggio Camping Maratea
+39.9237,9.7085,1,69,Telis
+39.9208,9.6924,1,69,Campeggio Sos Flores
+39.9159,18.3915,1,68,Campeggio Il Ponte
+39.9117,15.9203,0,0,
+39.9111,18.3903,0,0,
+39.9108,18.3903,1,116,Agri Campeggio Salento D'Arare
+39.9085,8.5189,1,4,Torregrande
+39.9075,9.6806,1,253,Camping Cigno Bianco
+39.9065,9.6810,1,109,Camping Village Orri
+39.9032,9.6815,0,0,Tanca Orri‘
+39.9030,8.5295,1,245,Spinnaker
+39.8926,18.1222,1,192,Agriturismo Palese
+39.8926,18.1358,0,249,Area Camper Pista Salentina
+39.8864,18.1214,0,245,Area Camper Rivamare
+39.8828,15.7874,0,129,Sunsea Area Sosta Camper
+39.8815,15.7865,1,252,International Camping Village
+39.8760,8.6091,0,201,Area Camper Santa Giusta
+39.8715,8.9485,0,0,Area Camper di Asuni
+39.8709,18.1423,1,68,Riva di Ugento
+39.8701,9.6815,0,0,
+39.8696,9.3978,1,0,Caserma Ula
+39.8691,9.6813,0,1,Area Attrezzata Camper Baia Cea Tortolì
+39.8690,9.6798,0,1,Area attrezzata Rocce Rosse
+39.8689,15.7898,0,193,Nuova Playa
+39.8647,9.2256,0,0,Helga's agricampeggio
+39.8634,16.3811,0,193,Cerchiara di Calabria
+39.8564,9.0515,0,0,
+39.8417,9.6829,1,124,Camping Marina
+39.8409,16.1373,0,128,Area Camper Morano Calabro
+39.8313,9.6781,0,253,Area Sosta Camper Torre di Bari Sardo
+39.8240,18.3679,1,68,Camping Santa Maria di Leuca
+39.8237,8.9714,0,0,Area Camper di Nureci
+39.8205,9.6713,1,68,Camping La Pineta
+39.8183,8.5542,1,253,Camping S'Ena Arrubia
+39.8183,9.6731,1,69,Camping L'Ultima Spiaggia
+39.8171,9.4572,1,0,
+39.8138,9.4931,1,68,Camping Theleme
+39.8129,9.2755,0,0,
+39.8098,18.3219,1,116,Camping Villa Paradiso
+39.8002,18.3629,1,0,Area Sosta Camper La Cornula
+39.7996,15.7910,0,249,Martina Beach
+39.7963,15.7917,0,241,Sosta Camper Dolce Vita
+39.7954,15.7919,0,193,Lido Zio Tom
+39.7906,15.7929,1,252,Camping Moby Dick
+39.7884,15.7933,1,252,Il Gabbiano
+39.7848,9.6292,1,125,PIUMA Campsite & more
+39.7838,9.6685,0,129,Area Sosta Camper Mare Blu
+39.7832,15.7945,1,252,Campeggio Scalea Mare
+39.7814,16.4861,0,193,Camping Pineta di Sibari
+39.7802,16.4826,1,197,Pineta di Sibari
+39.7798,16.4862,0,0,
+39.7785,15.7952,1,68,Campeggio Lao
+39.7587,8.8757,0,0,
+39.7540,9.6712,0,0,Sosta Cardedu OG
+39.7493,8.9028,0,0,Area Camper di Sini
+39.7472,15.8060,0,201,Sosta camper Manuel
+39.7427,15.8072,1,252,Villaggio Camping Orchidea
+39.7413,8.9247,0,0,Area Camper di Genuri
+39.7291,15.8101,1,69,Campeggio internazionale Cirella
+39.7278,9.6733,1,69,Campeggio Coccorrocci
+39.7266,8.7547,0,0,
+39.7260,15.8104,0,81,Area Camper Tritone
+39.7241,15.8106,0,113,Sosta Camper Il Peperoncino
+39.7228,8.8982,0,222,Area sosta camper Baradili
+39.7228,15.8108,0,205,Area Camper Ulisse
+39.7218,15.8107,0,217,Lido Alexander
+39.7040,16.5255,1,252,Onda Azzurra
+39.7024,9.6675,1,117,Villaggio Camping Tesonis Beach
+39.6986,15.8120,0,217,Lido delle Sirene
+39.6962,9.1239,0,64,Area Attrezzata
+39.6934,9.6577,0,192,Area Sosta Camper Foxi Manna
+39.6909,15.8155,0,240,Lido Tropical
+39.6896,16.5228,1,69,Camping Village Thurium
+39.6787,8.7719,0,201,
+39.6766,16.5239,1,69,Due Elle
+39.6314,8.8750,0,193,Area camper Tramontana Villanovaforru
+39.6281,15.8488,1,0,The Camping Calanco
+39.6192,16.6798,1,117,Camping Pitagora
+39.6185,16.6281,1,116,Oriental Park
+39.6167,16.6506,1,69,Marina di Rossano Village Club
+39.6135,16.7311,1,68,Vagamundo Camping Life
+39.6126,8.8192,0,0,Piazza Olivio Podda
+39.5862,16.4177,0,0,Camper-Service
+39.5734,16.6317,0,130,Sosta Camper Rossano
+39.5569,8.5705,0,2,Area Camper Miniera Montevecchio
+39.5496,16.8480,1,117,Irene
+39.5330,15.9117,0,201,Oasi Lampetia
+39.5257,8.4718,1,69,Camping Sciopadroxiu
+39.5241,16.8995,1,65,Villaggio da Mario
+39.5217,15.9305,1,69,Lido dei Pini
+39.4860,16.3915,1,192,Bici & Caravan Park
+39.4446,15.9976,1,5,Camping Lago
+39.4441,15.9976,1,69,Campeggio Internazionale
+39.4429,9.6358,1,0,Camping Village Porto Corallo
+39.4410,8.4230,1,69,Camping Ortus de Mari
+39.4405,15.9968,0,201,Lido Tropical
+39.4377,9.6331,0,113,Bellavista
+39.4306,16.8121,1,0,
+39.4228,9.5757,0,224,Camper Park Service Paolo
+39.4181,8.4114,0,1,Area Camper San Nicolò
+39.4018,8.4014,0,241,Sosta Camper Buggerru
+39.3980,17.1370,0,240,Villaggio Le Casette
+39.3902,16.5503,1,4,Hotel Camping Cecita Sul Lago
+39.3850,17.1444,1,253,Centro Vacanze Punta Alice
+39.3760,16.0254,0,73,Un Posto al Sole
+39.3750,9.5997,1,1,Quattro Mori
+39.3717,8.3829,0,0,
+39.3664,9.5961,1,69,Campeggio Torre Salinas
+39.3597,16.4413,1,192,Camping La Fattoria
+39.3580,16.4866,1,4,Rifugio Dei Peccatori Di Gola
+39.3515,17.1283,1,117,Torrenova
+39.3373,17.1094,0,193,
+39.3300,16.0432,0,192,
+39.3169,9.6041,0,1,Spiaggia di Feraxi
+39.3160,9.5200,1,61,Azienda BLE
+39.3141,16.2353,0,0,Autolavaggio Cavalcante
+39.2988,9.6207,1,4,
+39.2909,9.6004,1,69,Tiliguerta
+39.2855,8.6372,1,65,Agricampeggio Donne Rurali
+39.2635,9.5069,1,0,Camping S'Argilloni
+39.2597,9.1840,0,0,
+39.2501,16.5111,1,245,Camping Lorica
+39.2454,16.5329,1,196,Camping Arvo
+39.2417,9.5697,1,69,Capo Ferrato
+39.2361,9.5194,0,0,
+39.2110,9.3222,1,52,garden sharing Officina Equestre
+39.2104,9.1270,0,217,Camper Cagliari Park
+39.1960,16.6547,1,4,Acqua Club Ampollino
+39.1952,16.6530,0,64,Acqua Club Ampollino
+39.1793,9.3649,0,0,Is Canaleddus
+39.1764,8.6764,0,0,Camper Area Parco Monte Atzei
+39.1595,17.1215,0,112,Area Camper Gabella
+39.1530,17.1185,0,0,
+39.1529,17.1194,1,0,
+39.1421,17.1154,1,0,Mamma Tonia
+39.1395,17.1136,0,112,Cogobay Beach
+39.1294,9.5272,0,240,Area Sosta Campersimius
+39.1222,9.5116,1,69,Villaggio Camping Spiaggia del Riso
+39.1221,17.0824,0,0,
+39.0960,8.3615,1,69,Camping Le Saline
+39.0874,8.3922,0,192,Area di Sosta Vittoriano
+39.0851,16.0861,1,196,The Garden Park
+39.0833,17.1251,0,0,
+39.0667,16.0911,0,0,
+39.0443,8.9822,1,65,Agricampeggio Tenuta Naturale
+39.0237,17.1942,1,69,Baia dei Greci
+39.0229,17.1894,1,0,Poseidonia Club
+39.0204,17.1859,1,68,Azienda Agrituristica Torre Scifo
+39.0131,16.1173,1,124,Torre Casale
+39.0131,17.1802,1,197,Campeggio Alfieri
+39.0066,8.3868,1,253,Tonnara Camping
+38.9836,16.1405,0,193,Lido Berardelli
+38.9834,17.1593,1,69,Villaggio Camping Marinella
+38.9821,17.1587,1,0,Camping Le Mimose
+38.9770,8.6250,0,241,Agricamping Il Ruscello
+38.9665,8.9771,1,253,Camping Flumendosa
+38.9648,8.5969,0,193,Area camper comunale Porto Pino
+38.9644,16.1517,0,0,
+38.9639,8.6009,0,1,Sardegna
+38.9579,8.9682,1,69,Camping Cala D'Ostia
+38.9460,16.5068,0,192,Area camper Tiriolo
+38.9419,17.1401,1,245,Fico d'India
+38.9365,16.9342,0,241,Area Sosta Camper Sole & Mare
+38.9303,17.1314,1,197,Camping Poker
+38.9240,17.1256,1,117,Pizzo Greco
+38.9206,17.0452,1,245,Another Beach Project
+38.9205,17.1206,1,69,San Paolo
+38.9192,17.1189,1,68,Camping Due Mari
+38.9189,17.0073,1,68,Camping Dell'Uva
+38.9164,17.0295,0,241,Area camper Sun Bay
+38.9157,17.0283,1,69,Costa Splendente
+38.9154,16.2230,1,68,Camping Ulisse
+38.9096,16.2233,1,0,La Vela
+38.9085,16.8097,1,117,Camping Lugomare
+38.9076,16.8069,1,69,Mare Azzuro
+38.8987,8.8853,1,69,Camping Torre Chia
+38.8952,17.0921,1,69,Camping Il Faro
+38.8917,16.7647,1,65,Costablu Residence
+38.8895,8.8643,0,241,Area Camper Chia
+38.8062,16.6003,1,121,Cammello Grigio
+38.7932,16.5898,1,69,Camping Calabrisella
+38.7797,16.5779,0,0,
+38.7186,16.0760,1,0,Baia di Trainiti
+38.7136,16.0755,1,68,Eden
+38.7099,15.9715,1,68,Camping Calabria Verde
+38.7087,15.9703,1,96,Il Calabriano
+38.7068,15.9688,1,100,Sambalon
+38.7026,16.5362,1,5,Glauco Beach Club, villaggio campeggio.
+38.6994,16.4616,1,0,Dharma house camp / Taharia eco stay
+38.6801,15.9152,0,240,Borgo sul Porto camper
+38.6784,15.8941,1,228,Marina dell'Isola
+38.6784,15.8947,0,240,Da Ciccio Parking
+38.6778,15.8931,1,116,Marina del Convento
+38.6670,15.8652,1,68,Villaggio Marco Polo
+38.6598,15.8503,1,69,Villaggio Formicoli
+38.6580,15.8487,0,0,Camper Stop Formicoli
+38.6461,15.8385,1,65,Camping Fuego
+38.6389,15.8345,1,69,Costa Verde
+38.6351,15.8328,1,68,Villaggio Camping Fiorina
+38.6264,15.8297,1,85,Villaggio Camping La Scogliera
+38.6210,15.8371,1,116,Camping Uliveto
+38.6161,15.8378,1,1,Quattro Scogli
+38.6060,16.5648,1,117,Mimosa Camping
+38.5901,16.5686,1,5,Camping Aquilia
+38.5884,16.5673,1,245,La Rocca
+38.5817,16.5680,1,69,Camping Oasi
+38.5629,14.8695,0,0,
+38.5467,16.5709,1,69,Poseidon Villaggio Camping
+38.5112,15.9223,1,117,Villaggio Camping Mimosa
+38.5102,15.9221,1,69,MARIS Campig Village
+38.5092,15.9214,1,244,La Ginestra Club
+38.4939,15.9178,1,116,Porta del Sole
+38.4854,14.9679,1,64,Baia Unci
+38.4823,15.9289,0,0,
+38.4705,16.5812,1,0,Faro Punta Stilo
+38.4217,14.9563,1,68,Togo Togo
+38.4174,16.5612,0,225,Area Sosta Camper I Bronzi
+38.4163,14.9504,1,0,Parco Eden
+38.4099,15.8760,1,117,Villaggio camping Anna
+38.4064,15.8696,1,117,Villaggio turistico La Quiete
+38.4037,15.8671,0,0,
+38.4014,15.8662,0,64,Summerland Palmi
+38.3931,15.8630,0,240,Area attrezzata Prajola
+38.3622,16.4983,1,64,Camping Koku's
+38.3545,16.4840,1,101,Villaggio Camping Calypso
+38.3393,16.4611,1,244,Camping Afrodite
+38.3255,15.8401,0,113,Area camper Il Tracciolino
+38.2712,15.6401,0,224,Area sosta camper Capo Peloro
+38.2640,16.2203,0,1,Area Camper Gerace
+38.2619,15.2443,1,101,Riva Smeralda
+38.2558,16.2837,0,97,Camping Caravan Sud
+38.2520,15.7021,0,65,Area di sosta Pacì
+38.2129,15.2400,0,209,Garage delle Isole
+38.2049,13.2818,0,241,Malica
+38.2043,16.2362,0,0,
+38.2003,13.3242,0,65,Enjoy Camping Mondello
+38.1978,13.2810,1,117,Camping degli ulivi
+38.1966,13.2449,1,197,La Playa Camping
+38.1903,15.2247,1,229,Agricampeggio ed Area camper Il Gelsomino Ritrovato
+38.1881,14.9122,1,68,Camping Gioiosa
+38.1870,14.9103,1,245,Camping Tirreno
+38.1728,12.7411,1,197,Camping Sole e Mare
+38.1726,13.1021,0,0,area sosta camper stazione di servizio in azienda agricola
+38.1717,12.7483,1,124,La Pineta
+38.1693,14.9489,1,64,Il Cicero
+38.1692,14.8846,1,68,Calanovella
+38.1685,14.9484,1,196,Il Cicero Residence camping
+38.1684,15.4117,0,0,
+38.1666,12.7368,0,193,Area di sosta Camper da Francesca
+38.1623,12.7375,0,193,Area Sosta Camper Giovanni
+38.1578,14.9626,0,80,Saliceto Sosta Camper
+38.1557,14.9637,0,192,Area di Sosta Camper Villa Pisani
+38.1551,14.9637,0,0,Villa Pisani
+38.1521,12.7326,1,117,El Bahira
+38.1494,15.4995,1,0,
+38.1483,13.3521,0,225,IDEA VACANZE -PALERMO
+38.1442,15.5172,0,0,
+38.1420,15.8090,1,0,Città Sopraelevata
+38.1408,15.8114,1,0,Fuoco alla Fantasia
+38.1406,15.8093,1,0,Survive
+38.1395,15.1465,0,193,Area Attrezzata - Sosta Camper Trinacria
+38.1382,15.1417,1,100,Camping Salicà
+38.1337,15.0542,1,68,Villaggio Marinello
+38.1326,15.1241,0,241,Sosta Camper Tonnarella
+38.1322,13.3321,0,193,Parking Giotto
+38.1273,15.0583,1,196,Baia del Principe
+38.1172,14.7001,1,205,Agricampeggio Alessandra
+38.1102,13.3431,0,241,Parcheggio Auto Camper
+38.0977,13.5326,1,69,Campeggio Olimpo
+38.0950,16.1530,1,117,Villaggio Jonio Blu
+38.0820,14.6509,0,240,Area 51
+38.0820,14.6524,0,2,
+38.0783,14.6492,0,201,Justyna Parking
+38.0696,12.6313,1,125,Camping Lido Valderice
+38.0674,12.8173,1,125,Agricampeggio Scopello
+38.0545,12.8430,0,65,Area Fontana Andrea
+38.0462,12.8337,1,116,Camping Lu Baruni
+38.0327,14.0092,0,1,Parcheggio Central Park Cefalú
+38.0324,14.0084,0,1,Oasi
+38.0282,13.9835,1,252,Camping Costa Ponente
+38.0281,13.9822,1,69,Camping Sanfilippo
+38.0250,12.8904,0,217,Area Attrezzata Playa Time
+38.0244,12.8925,1,253,camping Nausicaa
+38.0239,14.1530,1,252,Camping Rais Gerbi
+38.0199,15.6371,0,121,Area CAMPER 1 NewKiteZone
+38.0198,15.6364,0,121,Area CAMPER 2 NewKiteZone
+38.0180,15.6365,1,5,FreeSpirits
+38.0123,14.3282,0,225,Oasi park
+38.0100,14.2304,1,125,Lo Scoglio
+38.0098,12.5309,0,0,
+38.0098,13.9124,1,245,Camping Praia Mare
+38.0063,13.9034,0,112,Sosta Camper Baia del Sole 55
+37.9973,13.8799,1,196,Camping Roccella Mare
+37.9894,14.9144,1,245,Camping Agatos
+37.9828,12.5308,0,240,Area di sosta Le Saline
+37.9805,15.3969,1,69,Area Attrezzata Camper Park Ionio
+37.9796,12.5198,0,0,Sole Mare Sale
+37.9727,15.6627,1,68,Villaggio Turistico Magna Grecia
+37.9694,12.5152,0,241,B&B Isola del sale
+37.9540,15.2865,1,4,A'Naca
+37.9526,14.1410,1,117,Agricampeggio Gole di Tiberio
+37.9459,12.4930,0,193,Villa Maria
+37.9370,14.0945,0,2,
+37.9339,13.6611,0,130,Area Sosta Camper Caccamo
+37.9314,15.3548,0,217,Triscell - Area Attrezzata e Sosta Camper
+37.9311,15.3556,1,64,Camping La Focetta Sicula
+37.9295,14.9387,1,0,Camping Area Santa Maria del Bosco
+37.9250,12.3423,1,0,
+37.9243,12.3423,1,192,Campeggio Villaggio Egad
+37.9236,16.0236,1,68,Camping Doccica
+37.9102,12.4613,0,193,AA NAUTISUB - TP
+37.9088,15.1433,0,0,Aree Attrezzate Maremonti
+37.9075,15.3369,1,253,Camping Forza d'Agrò Mare
+37.9072,12.7823,1,4,Porto di Terra
+37.8956,15.3252,1,197,Paradise
+37.8887,15.1034,1,5,Cantu u Ciumi (Alcantara Eco Project)
+37.8853,15.3045,1,0,Eco-Project La Tana di Tano
+37.8822,14.6602,1,0,Free forest camping
+37.8813,15.3024,1,65,EuroCamping Marmaruca
+37.8792,15.1766,0,5,Area CAmper Goel Alcantara
+37.8770,15.1774,0,0,Agripark
+37.8751,14.0187,0,0,
+37.8731,15.1942,1,69,Camping-Glamping Gole Alcantara Lanternavacanze
+37.8658,12.4869,0,224,Al Mulino
+37.8609,15.2937,0,209,Area di sosta camper Sant’Antonio
+37.8538,15.2767,0,65,Parcheggio Decima
+37.8441,12.4652,0,0,Mamma Colette
+37.8219,15.2671,0,249,Area Attrezzata Camper Lagani
+37.8189,15.2642,0,208,Aurora Parking
+37.8187,15.2530,0,0,
+37.8160,15.2546,0,0,Villaggio Alkantara
+37.8092,14.0112,0,0,
+37.8056,15.2450,1,244,Camping Almoetia
+37.8028,15.2510,0,0,
+37.8002,15.2461,0,80,Oasi San Marco Area Sosta Camper Park
+37.7919,14.2099,0,0,
+37.7645,15.1410,0,0,Puntalazzo Jazz Festival
+37.7494,15.2065,1,68,Mokambo
+37.7485,12.4969,1,65,Lylibeo Village
+37.7166,14.5369,0,2,Area Camper comunale
+37.7031,12.9391,0,0,Terme Acqua Pia
+37.7012,12.4783,1,69,Camping Biscione
+37.6994,15.0004,0,1,
+37.6989,15.1148,0,113,Area attrezzata Spuligni
+37.6782,12.5991,1,245,Vacanze EMaMè
+37.6661,12.5782,1,69,Giardino degli Emiri
+37.6652,15.1189,0,0,Il Pigno
+37.6623,14.4685,1,0,Oliven Onkel Entry Campingground
+37.6530,13.1145,0,0,Aree di sosta camper a Sambuca di Sicília
+37.6367,12.6193,1,253,Sporting Club Village
+37.6081,14.9974,1,252,Mons Gibel Camping Park
+37.5955,12.8427,1,124,Camping Athena
+37.5813,12.7702,1,125,Helios Camping
+37.5740,12.6800,1,69,Pozzitello Village
+37.5641,12.9634,1,197,Camping La Palma
+37.5638,15.0981,0,201,Eolo Village
+37.5622,14.2795,0,2,Area sosta comunale
+37.5322,15.1202,1,124,Camping Jonio
+37.5244,13.7295,0,130,
+37.5149,14.3890,0,176,Azienda agrituristica Paparanza
+37.5108,13.5209,0,194,Area sosta camper comunale
+37.5105,14.3210,0,193,
+37.5055,13.0765,0,0,Area sosta camper Parcheggio a Sciacca
+37.4914,15.0620,0,0,Autoparco Ghidara
+37.4894,14.0456,0,138,Guastaferro
+37.4430,15.0869,0,0,
+37.4377,13.2461,1,124,Kamemi Camping Village
+37.4147,14.4413,0,0,
+37.3928,13.2841,1,125,Eraclea Minoa Village
+37.3871,14.3678,0,201,PIAZZiAmoci alle ANTICHE MURA
+37.3764,13.3130,1,0,Free camping place
+37.3761,13.3219,0,0,Agriturismo Torre Salsa
+37.3403,14.3879,1,64,Agriturismo Casale
+37.3365,13.3925,1,68,Campeggio Canne
+37.3311,15.0891,0,1,Nelly
+37.3019,14.3965,0,0,Agriturismo Valle dell’Elsa
+37.2950,13.4536,0,193,Nodo Ammare Sosta Camper
+37.2916,13.4737,0,241,Parkingland
+37.2892,13.4783,0,145,Parking Scala dei Turchi
+37.2890,13.4932,0,65,Punta Piccola Park
+37.2692,13.5843,1,125,Camping Valle dei Templi
+37.2654,14.6787,0,64,Bikepark Sicily
+37.2484,13.6090,0,112,Albachiara
+37.2437,13.6136,1,253,Camping Nettuno Agrigento
+37.2419,14.5025,0,193,Area Camper Hoffman
+37.2398,14.5069,0,128,Parcheggio San Giovanni
+37.2365,13.9788,0,69,
+37.1690,14.5807,1,0,Sicily Ranch
+37.1210,13.9572,0,0,Mare e Collina
+37.1127,15.2241,0,217,Caravan Garden
+37.1088,14.0381,1,245,Eurocamping Due Rocche
+37.0999,13.9417,0,96,Area Sosta Camper - Gli Oleandri
+37.0768,15.2887,0,1,Von Platen
+37.0729,15.2763,0,0,Parking Paradise
+37.0719,15.2328,0,0,Claud Car
+37.0708,15.2612,0,0,Ippocamper
+37.0614,14.9084,0,2,
+37.0505,14.9003,1,0,Villaggio Turistico La Torre
+37.0384,15.2500,1,69,Camping Rinaura
+37.0098,15.2898,0,1,
+36.9637,15.0933,1,53,Raw Sicily Trip
+36.9607,15.2007,0,0,Agricamping Terra del Sole
+36.9393,15.1782,1,196,Paradiso del Mare
+36.9359,15.1758,1,68,Sabbiadoro
+36.9169,14.4187,1,81,Baia Dorica Camping Village
+36.9161,15.1510,0,0,Tremoli Parking
+36.9150,15.1488,0,0,Oasi Pacaru
+36.8940,14.4376,1,253,Kamarina Pit Stop
+36.8836,15.0851,0,0,Noto Parking
+36.8703,15.1276,0,209,Oasi Park Falconara
+36.8616,15.1200,0,0,Il Canneto
+36.8596,15.1146,0,0,Airone
+36.8594,14.4502,0,113,Sosta Camper Il Camperista
+36.8170,14.4611,1,101,Camping Rocca dei Tramonti
+36.8169,14.4658,1,65,Camping Luminoso
+36.8164,14.4671,1,125,Camping Scarabeo
+36.8161,15.0988,0,0,Area Parcheggio Calamosche
+36.8155,14.4686,1,76,Camping Baia dei Coralli
+36.7936,14.4889,1,196,Agricampeggio Capo Scalambri
+36.7887,14.5667,0,0,Tanto per Camper
+36.7883,14.5467,0,217,Area attrezzata sosta camper il Carrubo
+36.7853,14.5647,0,0,Marina Caravan
+36.7812,14.9231,0,0,Agricamper
+36.7536,14.9593,0,0,Area Camper Re Carrubo
+36.7477,14.6635,1,192,Piccadilly
+36.7477,15.0988,1,68,Sunseabeach Camping
+36.7434,15.1098,1,69,Il Forte
+36.7371,15.0953,0,0,AgriCamping Sophia
+36.7355,14.6841,1,192,Flintstones Park
+36.7318,14.8896,1,68,The King's Reef
+36.7312,14.8629,0,217,Il giardino di Epicuro
+36.7274,15.1204,0,0,Dragomar
+36.7209,14.7330,1,252,La Spiaggetta
+36.7162,14.8220,1,116,Salvamar
+36.7052,14.7822,1,68,Campeggio Di Vita Vera
+36.7004,15.0277,0,0,Venere
+36.6973,14.9863,0,1,Porto Ulisse
+36.6938,14.9744,0,0,
+36.6768,15.1218,1,68,Camping Residence Capo Passero
+36.6764,15.1161,1,68,Camping del Capo
+36.6596,15.0776,1,68,Camping Carratois
+36.6525,15.0788,1,69,Captain

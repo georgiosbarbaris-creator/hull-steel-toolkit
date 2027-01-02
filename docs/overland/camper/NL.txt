@@ -1,0 +1,3484 @@
+53.4850,6.1604,1,124,Camping Seedune
+53.4777,6.1976,1,52,De Oorsprong
+53.4763,6.1791,1,60,Kampeerboerderij De Branding
+53.4555,5.7707,1,53,Camping Duinoord
+53.4550,5.8025,1,52,De Kiekduun
+53.4545,5.8176,1,0,
+53.4533,5.8096,1,0,Vakantiepark Klein Vaarwater
+53.4531,5.7675,1,44,Duinoord Zuid Little Canvas Escape
+53.4523,5.7550,1,4,Middelpolle
+53.4514,5.6886,1,69,Roosdunen
+53.4503,5.6438,1,52,Parc Koudenburg
+53.4390,5.7093,1,252,Tussen Wad en Strand
+53.4322,6.5843,1,125,Basecamp Noordpolderzijl
+53.4223,6.7466,1,0,Camping Lentemaheerd
+53.4198,6.6796,0,112,Camperplek Oal Dyck
+53.4055,5.3844,1,0,Camping & Appartementen De Duinkant Terschelling
+53.4055,6.2002,0,1,Lauwersmeerplezier
+53.4038,6.2116,1,253,Siblu Camping Lauwersoog
+53.4036,6.4298,1,4,Klein Deikum
+53.4020,6.0820,1,4,Recreatie Meinsma
+53.4009,5.3504,1,4,Natuurkampeerterrein Hoorn
+53.4002,5.3515,1,52,Natuurkampeerterrein Aaster Uiltje
+53.4001,5.3475,1,0,Dennedune
+53.3988,6.6738,1,52,Camping Maarlandhoeve
+53.3987,6.4517,1,0,Camping Boet'n Toen
+53.3986,6.0396,1,0,Natuurkampeerterrein De Hocht
+53.3985,6.4867,1,0,Camping Maereheerd
+53.3958,5.3146,1,0,Natuurkampeerterrein Lies
+53.3946,5.3418,1,0,Kamperen bij Boer Vis
+53.3941,6.3726,1,52,Bie Diek
+53.3929,5.2858,1,0,Recreatiepark Noordkaap
+53.3925,5.2967,1,252,Nieuw Formerum
+53.3925,5.3082,1,0,Camping Vis
+53.3917,6.8799,1,1,Wiksterstee
+53.3903,5.3061,1,252,Mast
+53.3881,5.3144,1,0,Jongerencamping Appelhof
+53.3861,5.2933,1,0,Camping Terpstra
+53.3860,6.4025,1,53,De Horizon
+53.3858,6.5387,1,52,Camping de Breede
+53.3852,6.5597,1,0,Camping Zuiderhorn
+53.3842,5.9626,0,193,Camperplaats "Oer de Wjuk"
+53.3824,5.2574,1,52,De Kooi
+53.3805,5.9665,1,124,Het Groene Hart
+53.3790,5.2565,1,5,Camping Cupido
+53.3775,6.1308,0,240,It Tún Hûs
+53.3768,6.0014,1,52,De Heksenketel
+53.3765,5.2695,1,0,Duinland Kampeerterrein
+53.3753,6.0870,1,20,Old Huystra State
+53.3747,5.2446,1,0,R. en P. Schroo
+53.3741,5.2457,1,0,Caravan en Chaletverhuur Schittrum Eldorado
+53.3738,6.1581,1,0,Landal Esonstad
+53.3737,5.2421,1,0,Camping Wulp
+53.3724,5.2206,1,0,Eend
+53.3723,5.2387,1,0,Camping Landzicht
+53.3713,5.2363,1,0,Camping Cnossen
+53.3707,5.8960,0,117,Zee van Tijd
+53.3698,5.2146,1,252,Natuurkampeerterrein West-Terschelling
+53.3685,6.7703,1,0,Landgoed de Camping & Dorps/Campingwinkel
+53.3648,6.4972,1,0,De Maar
+53.3646,6.0526,0,193,Camperplaats De Grienterij
+53.3635,6.4243,1,0,Landgoed Wilgenheerd
+53.3629,6.4516,1,0,Kanocamping de Dobbe
+53.3616,6.4181,0,209,Camperplaats Wehe-den-Hoorn
+53.3592,6.1471,0,65,Camperplaats Ezumazijl
+53.3567,6.3307,1,52,Mini-camping De Watergeuzen
+53.3510,6.6481,0,2,Borg Ewsum
+53.3502,6.3691,1,53,Camping de Leenstertillen
+53.3491,6.3075,1,52,Robersum
+53.3466,5.9712,1,0,Camping De Terp
+53.3452,5.8359,1,52,Foswert
+53.3442,6.8941,1,52,De Leeuw
+53.3432,6.3058,1,4,'t Ol Gat
+53.3415,5.8897,1,0,Camping De Blijer Wadden
+53.3412,6.2961,0,241,Haven Hunzegat
+53.3377,6.5843,1,197,Onderdendam
+53.3371,6.9242,0,249,Camperplaats Eemsdijk
+53.3320,6.6391,0,241,Camperplaats Westerwijtwerd
+53.3317,6.5103,1,252,Marenland Recreatie
+53.3312,6.3034,1,124,Camping De Rousant
+53.3288,5.7736,1,125,Het Lage Noorden
+53.3283,6.4249,1,0,Camping Reitdiep
+53.3270,6.4261,1,0,Overdaips
+53.3269,6.0039,1,4,Camping Dokkum
+53.3254,6.0275,0,201,Camperpark 't Dockumer Grootdiep
+53.3245,5.9932,0,193,camperplek Dokkum
+53.3221,5.9714,1,0,Minicamping en Theetuin Aldsyl
+53.3213,6.8678,0,66,Camperplaats Farmsumerweg
+53.3185,6.8120,1,0,Camping Ekenstein
+53.3173,5.9505,0,113,Camperplaats aan de Ee
+53.3161,6.4697,1,52,Camping & Jachthaven Aduarderzijl
+53.3127,6.3524,1,4,Camping De Waterwolf
+53.3100,6.0295,1,52,De Stins
+53.3092,5.6305,0,193,Camperpark Zwarte Haan
+53.3072,6.2369,1,52,Logement Doosje
+53.3071,5.6564,1,0,De Noordster
+53.3060,5.8716,1,52,Zwanenburg
+53.3044,6.0893,1,52,Hammerslag
+53.3041,5.0776,1,124,Stortemelk
+53.3031,7.0354,0,193,
+53.3026,5.7127,0,97,Camperplaats Hoeve Noordveld
+53.3020,6.1628,1,245,it Dreamlân
+53.3009,7.0291,1,52,MarinaPark Zeestrand
+53.2966,5.8822,1,4,Mûnehiem
+53.2955,5.9443,1,52,Tjaerdastate
+53.2942,6.0908,1,0,Oan'e Swemmer
+53.2923,6.0134,1,52,Botniahiem
+53.2921,6.3348,0,128,Camperpolaats Wster Pama
+53.2887,5.7653,1,52,Mini camping de Loane
+53.2878,6.0877,1,0,de Greidpôlle
+53.2876,5.9720,1,52,De Koaipleats
+53.2875,6.0892,1,0,Camping De Greidpôlle
+53.2870,6.1523,0,192,Jachthaven de Rijd
+53.2855,6.0379,1,4,Camping De Zandhorst
+53.2842,5.0292,1,29,De Lange Paal (Bosveld & Duinveld)
+53.2830,5.7223,1,0,Minicamping de Roos
+53.2826,6.6243,1,124,Natuurkampeerterrein De Rode Kapschuur
+53.2810,6.1669,1,61,'t Achterom
+53.2809,6.8411,1,124,Mooi Schildmeer
+53.2808,5.0274,1,252,De Lange Paal (Waddenveld)
+53.2775,6.1068,1,4,Camping Hústernoard
+53.2763,6.2695,1,52,De Blauwe Reiger
+53.2722,5.5575,0,64,Hemisfeer – Nachttuin Westhoek
+53.2714,6.1509,1,157,Uit & Thuis
+53.2687,6.1355,1,1,Bos & Pingo
+53.2666,6.2430,1,0,Camping De Twee Provinciën
+53.2665,6.1378,1,5,Bloemenparadyske
+53.2660,6.8331,1,52,De Otter
+53.2636,6.2223,1,52,De Grutte Earen
+53.2629,6.1453,0,1,Yn 't Paradyske
+53.2620,6.0270,1,52,De Zilveren Maan
+53.2614,6.7415,1,52,A-Hoeve
+53.2608,5.6689,1,0,Mini-camping De Blikvaart
+53.2596,6.2933,1,68,Elisa Hoeve
+53.2584,6.9517,1,5,Klein Finland
+53.2548,6.0606,1,4,Simmerwille
+53.2540,6.8647,1,52,Noorderzon
+53.2503,6.8089,1,52,Natuurkampeerterrein Wildemansheerd
+53.2501,5.6213,1,252,Minicamping De Brinkhoeve
+53.2491,6.9753,1,52,De Boscamp
+53.2481,6.0558,1,52,De Dobbe
+53.2441,5.7845,1,125,Natuurkampeerterrein Martenastate
+53.2434,5.9749,1,52,Boerderij de Omleiding
+53.2423,6.0193,0,232,Camperpark Kuikhorne
+53.2414,6.0986,1,1,Camping De Wedze
+53.2400,6.0968,2,2,Paalkampeerterrein Frytsjam
+53.2387,6.2213,1,17,De 4 Elementen
+53.2360,6.0419,1,52,Camping 't Heidestek
+53.2320,5.8194,0,193,Camperplaats Jelsum
+53.2298,6.9611,1,52,Charleston
+53.2291,5.9111,1,52,De Terpen
+53.2278,6.7284,1,52,
+53.2268,5.9120,1,52,Johanna Hoeve
+53.2252,6.1595,1,4,Minicamping Blauforlaet
+53.2238,5.8167,0,241,Camperplaats Lekkum
+53.2234,6.3707,1,0,De Maarsdijk
+53.2224,6.9542,1,0,De Leeuwenborg
+53.2195,5.7924,1,253,Taniaburg
+53.2194,6.5163,1,0,TentindeTuin
+53.2186,6.5162,0,121,Tuinindestad
+53.2185,5.6274,1,0,Minicamping Slappeterp
+53.2160,6.0665,0,0,
+53.2157,5.8906,1,0,De Kleine Wielen
+53.2157,6.0540,1,52,De Flintertún
+53.2156,6.5962,0,65,Camperlocatie No Limit Ships
+53.2136,7.1623,1,124,Kostverloren 11
+53.2133,6.9255,1,0,De Fruitgaard
+53.2128,6.6633,1,4,Break Out Grunopark
+53.2089,6.4108,1,4,Aan het Diepje (Luxe kamperen)
+53.2055,6.8705,1,4,Minicamping Het Noordererf (Mausel)
+53.2046,6.6444,1,0,Camping Engelbert
+53.2044,6.2596,0,113,Landgoed Jonker
+53.2025,6.1245,1,52,Het Schuttersplek
+53.2020,6.5362,1,253,Camping Stadspark
+53.2008,6.7859,1,52,Minicamping 't Hofje
+53.2007,6.4311,1,0,Boerenbed
+53.2002,6.7905,0,193,Camperplek Duurswoldje
+53.2000,6.1873,1,52,De Weidewagen
+53.1990,5.8301,0,225,Camperplaats Leeuwarder Jachthaven
+53.1975,6.7975,0,0,Camperplek Duurswoldje
+53.1963,7.0302,0,1,Camperplaats Midwolda
+53.1950,5.7381,1,0,Minicamping Van Harinxma
+53.1943,6.4486,1,4,Camping Pool
+53.1926,7.0074,1,4,Hoeve Witteborg
+53.1915,6.6456,1,0,Camping Groningen Internationaal
+53.1914,6.0247,1,0,Bergumermeer
+53.1914,6.2726,0,193,De Kleine Molenpolder
+53.1909,6.0662,1,0,Mearkas glamping
+53.1892,5.5527,1,0,Bloemketerp
+53.1886,6.4165,1,5,Natuurkampeerterrein Lettelbert
+53.1871,5.9933,0,193,Camperplaats Jachthaven WSV “Bergumermeer”
+53.1865,6.0017,0,201,Camperplaats Prinses Magrietkanaal
+53.1863,6.9918,1,0,De Bouwte
+53.1862,6.9918,1,4,Camping De Bouwte
+53.1847,5.8371,0,193,Camperplaats Leeuwarden
+53.1844,7.1335,1,52,Hoeve de Paauw
+53.1842,7.2167,1,4,Camping Holland Poort
+53.1841,6.7344,1,117,Hof van Kolham
+53.1809,5.5031,0,192,Camperplaats Kiesterzijl
+53.1793,5.4180,0,69,Camperplaats Tsjerk Hiddesluizen
+53.1775,7.0455,1,52,Meerland
+53.1774,4.8613,1,252,Duinpark en Camping De Robbenjager
+53.1770,6.4195,1,4,Cnossen Leekstermeer
+53.1760,6.0760,1,0,Camping De Welp
+53.1758,6.0545,0,96,De Lits
+53.1754,6.4186,1,0,Natuurkampeerterrein de Jarden
+53.1752,6.7177,1,0,Camping de Veenborg
+53.1740,6.3198,1,52,Recreatiepark Westerkwartier
+53.1730,4.8613,1,52,De Duinen
+53.1719,7.0979,0,65,Jachthaven Beerta Camperplekken
+53.1717,5.8409,1,5,Camping Hiddema State
+53.1712,5.9334,0,193,Camperplaats & Jachthaven Suwâld
+53.1709,6.3831,1,124,Landgoedcamping Nienoord
+53.1704,6.1092,1,0,Motorcamping 't Witveen
+53.1704,6.2303,1,6,Minimacamping Polemonium
+53.1701,4.8600,1,52,De Hoek
+53.1671,5.8370,0,2,Gasterij de Waldwei
+53.1670,7.0847,1,52,De Beerte
+53.1655,6.2234,1,0,Camping De Watermolen
+53.1650,7.0387,0,113,Camperplaats Blauwestad
+53.1645,6.1871,1,52,De Poel
+53.1644,5.5337,1,0,De Salix
+53.1638,6.5784,0,2,Camperplaats De Lijte
+53.1634,5.5878,1,52,De Slypstien
+53.1616,6.8607,0,2,Parking Dorpscentrum De Broeckhof
+53.1615,6.1986,1,52,Wijemaheerd
+53.1614,5.4183,1,61,De Zeehoeve
+53.1609,4.8614,1,52,Hoeve Axel
+53.1603,4.8472,1,45,Landal Sluftervallei
+53.1600,5.8613,1,4,Buorren1
+53.1583,5.5603,1,252,Boerencamping Ny Herema
+53.1573,5.7646,1,0,Eco Boerencamping De Swetteblom
+53.1573,6.0813,1,4,Camping de Leyen
+53.1573,6.4600,1,0,Scheepstra
+53.1568,4.8523,1,52,Boerderij Sumatra
+53.1556,5.8452,1,0,It Hellingslân
+53.1537,6.4124,1,4,Camping Willemshoeve
+53.1534,6.2133,1,124,Camping Jiltdijksheide
+53.1530,5.8265,1,4,Swichumer Pleats
+53.1530,6.1873,1,0,'t Strandheem
+53.1530,6.7220,1,180,Luna "de Rolke"
+53.1522,4.8587,1,52,De Krim
+53.1510,6.1301,1,48,Rêst mei Romte
+53.1495,6.3101,0,240,Het knooppunt
+53.1494,6.6432,1,0,De Kleine Wereld
+53.1493,5.7624,0,112,WeidumerHout
+53.1491,5.8764,1,52,De Wartenster
+53.1490,6.6910,1,253,Meerwijck
+53.1479,6.0989,1,5,Camping LaDure
+53.1453,6.4851,1,0,Camping De Hoppenhof
+53.1453,7.0708,0,65,Camperpark Landgoed Winschoterzijl
+53.1452,5.5179,1,0,Slachtehiem
+53.1441,4.8566,1,0,Westdorp Limousin Texel
+53.1440,7.0497,0,193,Camperplaatsen Winschoten
+53.1423,6.9743,1,0,Camping De Hoeve
+53.1388,4.8496,1,52,Madura
+53.1385,6.7150,1,52,De Leine
+53.1379,5.9370,1,0,Natuurkampeerterrein De Reidplûm
+53.1370,5.6455,1,0,It Krúswetter
+53.1349,6.2641,1,0,Vrijheidshoeve
+53.1346,6.7256,1,53,De Kleine Heerlijkheid
+53.1336,4.8554,1,0,Boerencamping Polderzicht
+53.1331,4.8879,1,52,De Eendracht
+53.1330,4.8689,1,52,Hoeve Rotterdam
+53.1329,6.4343,1,0,Camping Ot en Sien
+53.1318,4.8412,1,52,Nieuw Duinoord
+53.1306,4.8402,1,52,Weilust
+53.1306,6.3074,1,0,Welgelegen
+53.1299,5.9320,1,0,Simmerwille
+53.1296,5.9361,0,65,Camperplaats jachthaven Earnewâld
+53.1290,5.9345,0,144,Camperplaats Westerdijk
+53.1286,4.8203,1,52,Slufterhoeve
+53.1286,4.8244,1,52,'t Legaat
+53.1282,4.8666,1,52,Camping Joanneshoeve Texel
+53.1268,5.9455,1,0,It Wiid
+53.1267,5.9850,1,52,De Stjelp
+53.1261,6.3369,1,4,De Veldstreek
+53.1240,6.4271,1,52,Dorado
+53.1232,4.8584,1,52,De Volharding
+53.1219,5.9993,0,193,Camperplaats Fiverkant
+53.1217,4.8329,1,52,Nieuw-Breda
+53.1217,4.8518,1,52,Boerderijcamping Texel De Wamberg
+53.1208,6.2098,1,52,Haarsterveld
+53.1207,4.8279,1,52,Zevenbergen
+53.1207,5.4553,1,0,Minicamping De Nije Trije
+53.1185,6.2849,0,113,Camperplaats Bloemenveld
+53.1185,6.6515,1,124,De Hondsrug
+53.1184,6.2956,1,0,Minicamping De Pol
+53.1181,6.2402,1,4,Boerencamping 't Hoogje
+53.1175,4.8215,1,20,Rhoon Boerencamping
+53.1159,4.8453,1,0,Tuinboerderij De Halm
+53.1139,6.4048,1,52,Camping op Struun
+53.1134,4.8903,1,52,Noorderwaard Texel
+53.1132,6.2842,1,4,OP29
+53.1109,5.5874,0,241,Camperplaats de Appelhof
+53.1107,7.0290,0,241,Camperpark Turfstee
+53.1103,6.6017,1,52,SVR Camping de Lindehoeve
+53.1093,4.8770,1,52,Molenzicht
+53.1092,4.8809,1,52,Grietjeshoeve
+53.1091,6.6766,1,5,Minicamping De Appelhof
+53.1078,7.1578,1,4,Rigtersheert
+53.1074,4.8955,1,52,Cornelis-Pieter Hoeve
+53.1074,5.7399,1,4,Minicamping de Dille
+53.1067,5.9627,1,0,Brêgeham
+53.1063,6.8474,0,193,Camperplaatsen Borgerswoldhoeve
+53.1060,6.8511,0,193,Campercamping Borgerswold
+53.1059,6.0945,0,81,Camperplaats Moleneind
+53.1047,4.7895,1,52,De Rugediek
+53.1046,4.8666,1,52,Willemshoeve
+53.1043,4.7704,1,52,De Shelter
+53.1043,6.0813,0,193,Camperplaats Drachten Parkhaven
+53.1038,4.7837,1,52,Camping de Ruige Hoogte
+53.1038,6.7500,1,0,Mini-camping De Hofstee
+53.1035,5.5663,0,113,Camperplaats Oan'e Slachte
+53.1031,5.9472,1,0,
+53.1027,6.0881,0,2,Parking Gauke Boelensstraat
+53.1023,4.8235,1,52,Padang
+53.1023,6.3302,1,0,Camping Aan de Bosrand
+53.1017,5.8447,0,65,Camping Yn'e Lijte Camperplaats
+53.1013,6.3710,0,0,
+53.1009,6.1990,1,0,Camping Mastershiem
+53.1004,6.3681,1,52,Evensterk
+53.1003,5.4199,1,52,Hilarides
+53.1001,4.7575,1,252,Kogerstrand
+53.0998,4.7866,1,52,Kogercamping
+53.0998,4.7990,1,52,Hoogvliet
+53.0990,6.2742,1,0,Camping De Wâldrane
+53.0989,6.6590,1,4,Camping Tienelsheem
+53.0988,5.4707,1,0,Mounewetter
+53.0988,7.0296,1,1,Camping ZomersBuiten
+53.0984,6.3736,1,117,Camping Ronostrand
+53.0974,4.7836,1,52,Anemoonè
+53.0972,6.6609,1,4,Camping De Timp
+53.0969,4.7663,1,4,Camping Coogherveld
+53.0968,4.8519,1,252,Noorderschorren
+53.0967,5.6885,1,52,Nij Wybranda
+53.0963,5.9481,1,1,Camping de Veenhoop
+53.0957,4.8558,1,52,De Tijd
+53.0950,5.9839,1,124,De Kan Hoeve
+53.0933,6.2353,1,52,De Sieghorst
+53.0921,6.2133,1,4,Minicamping De Beamwâl
+53.0919,7.1454,0,241,Camperplaats Loosterstee
+53.0906,5.9043,1,52,It Lege Midden
+53.0896,5.5858,1,4,De achte
+53.0894,5.7219,1,52,De Wynmole
+53.0878,5.9711,1,0,Camping Stoker
+53.0871,5.7900,1,0,In de Boomgaard
+53.0867,7.1393,1,4,Camping Noorderloo
+53.0862,6.3099,1,252,Camping De Drie Provinciën
+53.0854,7.0827,1,253,Camping Wedderbergen
+53.0853,4.8351,1,52,Ora et Labora
+53.0852,4.7751,1,52,De Vrolijke Zwaluw
+53.0843,6.8334,1,0,
+53.0840,6.6394,1,0,Veenmeer
+53.0839,6.2465,1,0,Recreatiecentrum De Wâldsang
+53.0831,5.8846,1,0,Minicamping De Polle
+53.0828,6.9768,1,4,Boerencamping Wel Wait
+53.0804,6.3352,1,125,Camping Op1
+53.0802,4.7673,1,52,De Razende Bol
+53.0785,6.6633,1,252,De Vledders
+53.0784,6.2816,1,0,Camping It Kroese Beamke
+53.0780,5.5251,1,1,Fûgelfrij
+53.0777,5.7432,0,113,Lege Geaen
+53.0776,6.4480,0,0,Receptie Camping De Norgerberg
+53.0775,6.4459,1,0,De Norgerberg
+53.0766,6.2538,1,0,Molecaten Park 't Hout
+53.0755,5.3932,1,52,Sotterum
+53.0753,5.6328,1,52,Camping de Finne
+53.0753,5.8675,1,0,Minicamping Wartena (te Nes)
+53.0749,5.7461,1,52,Tersoal
+53.0748,6.8056,1,0,Camping Annerveenschekanaal
+53.0746,4.8541,1,52,Hoeve Margriet
+53.0743,4.7742,1,193,Boerencamping Hoeve Nieuwkoop
+53.0739,6.4473,0,129,Camperplaats Norgerberg
+53.0739,6.4582,1,52,Bospark Langeloërduinen
+53.0738,4.8311,1,20,De Texelaar
+53.0731,5.5206,1,0,Camping Half-Hichtum
+53.0726,6.6451,1,4,De Groene Valk
+53.0725,5.4014,1,52,Boeyenkamp
+53.0725,6.9622,0,249,De Pekelder Campertuin
+53.0722,7.0549,1,52,Buitenwedde
+53.0716,5.9697,0,128,Camperplaats “Nij Beets”
+53.0713,4.8276,1,52,Camping de Waal
+53.0708,6.6203,1,252,Minicamping 't Groene Veld
+53.0706,6.2427,1,0,Camping De Ikeleane
+53.0703,4.8054,1,52,Keijser
+53.0703,6.1351,1,0,Het Koningsdiep
+53.0693,4.7619,1,12,Bloemwijk
+53.0673,4.7900,1,52,De Eagles Ranch
+53.0673,6.2711,1,4,Minicamping De Huifkar
+53.0672,6.3230,1,4,Camping Fraai
+53.0670,6.4558,1,244,Camping Het Centrum Norg
+53.0668,6.3228,0,0,
+53.0652,4.7646,1,0,De Bonte Koe
+53.0652,5.8503,1,4,Camping Marsicht
+53.0650,5.4271,1,52,De Weeren
+53.0645,6.2666,1,4,Minicamping Kivafarm
+53.0644,6.7574,1,253,Camping Hunze Bulten
+53.0643,6.0280,1,0,Natuurkampeerterrein Op Eigen Weg
+53.0638,4.7612,1,0,
+53.0636,7.1839,1,0,Entourage
+53.0631,5.5283,1,12,Stadscamping Bolsward
+53.0622,6.2194,1,20,Natuurcamping Ikenhiem
+53.0604,4.7604,1,0,Woud
+53.0599,4.8148,1,52,TexelSun
+53.0585,6.2571,1,1,Minicamping UtSicht
+53.0568,7.0549,0,0,Camperplaats Op Streek
+53.0553,5.4448,1,52,Het Zonnehuis
+53.0545,4.8400,1,20,De Vrije Vogel
+53.0542,6.1775,0,0,Camperplaats op het eind
+53.0537,4.8173,1,124,De Hal
+53.0537,4.8322,1,5,Boerderijcamping Don Voorzorg
+53.0536,5.3803,1,60,De Holle Poarte
+53.0534,5.6352,1,52,Thaborhoeve
+53.0532,6.4457,1,4,Camping Boschlust
+53.0530,4.7693,1,252,Camping De Boegert
+53.0494,5.8266,1,245,Camping Drijfveer
+53.0492,5.8252,0,241,Camperplaats Drijfveer
+53.0480,5.6804,1,52,Pasveer
+53.0480,6.2540,1,0,Mini-camping 't Appelhofke
+53.0478,6.8090,1,0,Camping Koops Koeienpad
+53.0476,5.8238,0,192,
+53.0476,5.9266,1,0,Boarnshiem
+53.0475,4.7455,1,0,Camping Zijm
+53.0466,6.1618,1,0,De Hanenburcht
+53.0464,5.7843,1,0,Camping De Koaipleats
+53.0460,7.0980,1,52,Boerenbont
+53.0434,4.7673,1,52,Hemmerkooi
+53.0424,5.7699,0,17,Terhernstersyl Camperplaatsen
+53.0416,4.7475,1,52,Hoeve Vrij & Blij
+53.0406,4.7549,1,52,Camping Boerlap
+53.0396,5.7694,1,0,Strandcamping Terherne
+53.0389,4.7856,1,53,De Tesselse Kamping
+53.0386,5.9856,1,0,MiniCamping De Lytse Boer
+53.0382,6.7422,1,0,De Hondsrug
+53.0379,4.7877,1,52,De Hoge Kamp
+53.0367,7.1038,1,0,Camping-vlagtwedde
+53.0359,6.6089,1,4,Appelo's Farm
+53.0358,5.6786,1,4,Camping de Domp
+53.0337,5.7901,1,52,Us Wetterpleats
+53.0316,6.1632,1,4,Minicamping Wijnjeterp
+53.0313,5.7902,1,124,Kampeerboerderij Hettinga
+53.0309,5.7257,1,0,RCN de Potten
+53.0298,6.7389,1,0,De Baldwin Hoeve
+53.0290,4.8131,1,0,Kamperen bij de Boerin op Texel
+53.0276,4.7609,1,0,Novalishoeve
+53.0258,6.8393,1,4,Camping de Broekse Hoeve
+53.0252,7.1383,1,53,Minicamping De T-Tuin
+53.0249,6.8322,1,1,Camping ÁMOI Gieterveen
+53.0243,5.4965,1,0,Naturistenterrein Buorkerij
+53.0242,5.5315,1,0,Mini Camping Afrodite
+53.0240,6.8394,1,4,de Veenstede
+53.0233,4.7884,1,52,Boerencamping Amalia
+53.0226,6.1872,1,52,De Oude Trambrug
+53.0202,4.8015,1,52,Vertrouwen
+53.0198,5.2078,1,0,Zeehengel en kampeervereniging Het Wad
+53.0194,4.7441,1,61,Loodsmansduin
+53.0170,6.7664,1,4,Camping Zwanemeer
+53.0127,5.7853,1,0,Maran Camping
+53.0121,5.6250,1,0,Koekoek en de waard
+53.0117,4.7859,1,52,De Waddenster
+53.0110,6.0958,1,0,minicamping Jonkman
+53.0106,7.0004,1,0,Vakantiepark De Sikkenberg
+53.0104,4.7921,1,52,De Terp
+53.0100,7.1824,1,4,Camping 't Plathuis
+53.0085,5.6273,0,113,Camperplaats IJlst
+53.0065,5.6644,1,52,Synneveer
+53.0057,6.9527,1,0,Camping de Kapschuur
+53.0052,6.0574,0,209,Camperplaats Kalkovens Gorredijk
+53.0050,5.9595,1,0,minicamping de Vashti-hoeve
+53.0044,6.2241,1,52,de Cuynder
+53.0041,5.4777,1,52,Heeres
+53.0037,6.3295,1,0,Camping Noordeinde
+53.0005,6.5771,0,65,Parking Havenkade Assen
+53.0001,6.7220,1,0,Camping de Schaopvolte
+52.9994,6.7252,0,65,Camperplaats Schaopvolte
+52.9992,6.6838,1,4,Boerderijcamping Liebe
+52.9957,6.1037,1,53,Natuurkampeerterrein Singel
+52.9948,5.7173,1,52,De Tijnjehoeve
+52.9940,5.7518,1,0,Rufus
+52.9938,6.8949,1,4,De Motorschuur
+52.9934,6.6263,1,253,Camping de Balloohoeve
+52.9924,5.4954,1,0,Minicamping De Klompen
+52.9924,5.8653,1,0,Camping Lyts mar Smûk
+52.9912,5.5444,1,124,De Bearshoeke
+52.9908,6.6782,1,253,Landgoed Tolhek
+52.9901,6.9402,1,0,Camping 't Nije Hof
+52.9896,5.6693,1,52,De Uilenburg
+52.9866,5.5096,1,0,Camping Ykema
+52.9847,5.7875,1,0,Minicamping de Zwagemer
+52.9821,5.5903,1,4,Camping Poelzicht
+52.9820,6.5096,1,20,Camping Zomerzicht
+52.9817,6.5144,1,0,Camping De Ommekeer
+52.9816,5.7141,0,80,Camperplaats Pontdyk
+52.9816,7.1723,1,52,Hamajato
+52.9813,6.5189,1,0,Familie Camping Seinen
+52.9792,6.7909,1,0,Camping Madeliefje
+52.9790,6.5208,1,0,Camping Buitenpret
+52.9786,6.5182,1,52,De Gouberville
+52.9785,7.1506,1,4,Camping van hotel de Waalehof
+52.9783,5.5602,1,0,boerderijcamping het Klokhuis
+52.9778,6.7586,1,4,De Lente van Drenthe
+52.9776,5.4859,1,0,Sathe Landzicht
+52.9761,6.5039,1,117,Vakantiepark Witterzomer
+52.9760,7.0410,1,4,Hof de Linden
+52.9755,5.4971,1,0,Camping In Gouden Plakje
+52.9738,6.5318,1,0,TT camping Jan en Bertha
+52.9737,5.5186,1,0,Camping Gaastmeer
+52.9737,6.8110,1,252,Landschapscamping Sparrenhof
+52.9734,6.8870,1,61,ONS Kantelhuis
+52.9733,6.3469,0,224,Camperplaats De Flint
+52.9726,5.4264,1,52,Camping Sudersé
+52.9717,5.7875,1,0,Camping Passantenhaven Joure
+52.9705,6.1089,1,52,De Koppenjan
+52.9699,6.8073,1,0,Horstmannsbos
+52.9698,5.6003,1,52,Oan'e Poel
+52.9692,5.4160,1,0,MarinaPark Beach Resort Soal
+52.9679,5.5948,1,0,Watersport-camping Heeg
+52.9657,6.3537,1,0,Camping 't Huubje
+52.9656,6.0431,1,52,Balstien
+52.9652,5.6048,0,113,Heegerwal
+52.9643,5.5858,1,124,Lân & Mar
+52.9641,6.7904,1,252,Camping De Berken
+52.9624,4.7703,0,241,Jachtwerf Willemsoord
+52.9616,5.5476,1,0,Camping Flapper
+52.9602,6.8665,1,0,Camping de Witte Buizerd
+52.9595,5.5357,1,0,Camping Van Netten
+52.9588,5.7267,1,0,Minicamping Friesland
+52.9569,5.5407,1,69,De Oosthoek
+52.9568,6.5511,1,0,Camping Graswijk
+52.9566,6.6936,1,4,Natuurkampeerterrein Mariahoeve
+52.9562,6.3387,0,0,
+52.9559,6.5235,1,0,TT Circuit Glamping
+52.9557,6.7830,1,5,Vakantiepark Drouwenerzand
+52.9554,6.7974,1,4,Alinghoek
+52.9552,6.3373,0,241,Camperplaats Appelscha
+52.9545,6.3101,0,0,de Zomerberg
+52.9540,7.1348,1,0,Camping De Bronzen Eik
+52.9515,6.8208,1,253,Camping hunebed
+52.9505,6.3297,2,125,Tot Vrijheidsbezinning
+52.9479,5.6271,0,245,Aquacamping De Rakken
+52.9477,6.9989,1,52,Musselkanaal
+52.9472,5.6265,1,197,De Rakken
+52.9469,5.4347,1,0,Camping Welgelegen
+52.9468,6.3650,1,0,Camping Alkenhaer
+52.9455,6.7401,2,253,Natuurkampeerterrein Borger
+52.9447,5.6428,0,0,Met Jaap
+52.9434,6.2730,0,193,Camperplaats Kale Duinen
+52.9429,6.8741,1,0,De Paardetange
+52.9417,7.1127,1,4,Camping Harminahoeve
+52.9412,6.6047,1,4,Boerderijcamping Het Amerveld
+52.9410,6.2352,1,52,Minicamping d'Ef Ieken
+52.9409,6.6623,1,4,Landgoed De Berenkuil
+52.9404,6.6548,0,245,Camperpark Hof van Grolloo
+52.9402,5.6947,1,52,Leenstra
+52.9399,5.5864,1,36,De Wetterspetter
+52.9397,5.7522,1,52,Landgoed Eysinga State
+52.9395,5.8126,0,65,Camperplaats Nationaal Openbaar Vervoermuseum
+52.9385,6.5122,1,0,Camping Het Drents kwartiertje
+52.9376,5.5608,1,0,Pressefinne
+52.9373,6.3448,1,0,de Roggeberg
+52.9368,5.7497,1,52,Landgoed Eysinga State
+52.9367,6.5098,1,52,Natuurkampeerterrein Laaghalerveld
+52.9363,6.3359,1,0,de Roggeberg
+52.9358,5.9591,1,0,'t Woutersbergje
+52.9354,5.6918,1,52,De Koevoet
+52.9354,6.4883,1,0,Mini-camping De Veenhoeve (alleen tijdens TT-evenementen)
+52.9347,5.4092,1,252,Camping Hindeloopen
+52.9345,6.2861,1,0,Camping De Wilhelminahoeve
+52.9343,5.0403,0,193,Camperplaats Oostkade - Den Oever
+52.9338,5.4073,0,65,Stop & Go camping Hindeloopen
+52.9322,6.5845,1,4,Vakantiepark Diana Heide
+52.9314,6.7490,1,12,Bospark Lunsbergen
+52.9305,6.6985,1,52,De Jobinghoeve
+52.9303,7.1383,1,0,Natuurkampeerterrein De Slangenborg
+52.9302,5.8063,1,52,Jantina Hoeve
+52.9300,5.7096,1,52,Idskenhuizen
+52.9299,7.0816,0,241,Campererf De Beetse
+52.9275,5.5954,0,65,Waterloo
+52.9274,6.2591,1,4,Camping de twee provincien
+52.9270,7.0142,0,185,Camerplaats Spoordok
+52.9267,6.0030,1,52,De Geele Bosch
+52.9266,6.7756,0,241,Nuuverstee
+52.9261,6.6849,1,52,Boerhaars Hoeve
+52.9254,4.7528,1,5,Camping Uitzicht
+52.9253,6.1776,1,52,de Boekelter
+52.9252,6.1766,1,52,Bekhofschans
+52.9249,6.2526,1,0,Park Drentheland
+52.9248,6.7525,1,4,Minicamping De Strengen
+52.9246,6.7541,1,4,Zwerfkei
+52.9238,6.2385,1,4,Camping De Bosfluiter
+52.9237,7.1268,1,52,Camping De Vreemde Eend
+52.9236,6.7438,1,4,Boerderijcamping Beekdal
+52.9227,6.2696,1,0,Molecaten Park Het Landschap
+52.9222,6.8100,1,0,Vakantiepark Hunzedal
+52.9214,6.3446,1,0,Boscamping Appelscha
+52.9208,6.1749,1,0,De Appelhof
+52.9207,6.5594,1,4,Camping Tikvah
+52.9206,6.4116,1,4,Minicamping De Wolvenhoeve
+52.9198,5.5759,1,0,Zwinzicht
+52.9196,4.7235,1,164,Duinzoomhoeve
+52.9195,6.5264,1,141,De Vogelpoel
+52.9193,4.7537,1,0,Camping en Zomerhuis Duinhoeve
+52.9188,6.1128,1,52,Linde Hoeve
+52.9173,5.8142,1,52,Eefting
+52.9167,6.2486,1,0,Camping de Hertenweide
+52.9148,6.2655,1,0,Camping de Blauwe Lantaarn
+52.9147,4.7212,1,52,Hoeve Ons Lust
+52.9145,5.9227,1,52,It Peareltsje
+52.9144,4.7313,1,0,Camping Mariahoeve
+52.9142,6.2443,1,0,Camping Zonnekamp
+52.9131,6.2797,1,0,Alberthoeve
+52.9122,6.5381,1,0,Camping De Eikenhorst
+52.9116,6.3881,1,0,Vakantiepark Drentse Weelde
+52.9112,6.7126,1,0,Recreatiepark De Tien Heugten
+52.9084,5.9175,1,68,De frije Fries
+52.9078,4.7263,1,0,Noorder Sandt
+52.9069,5.4613,1,0,Camping Venema
+52.9067,6.6957,1,0,Boerderijcamping Roeloomskamp
+52.9058,6.6961,1,0,De Deelderij
+52.9045,5.5947,1,0,Camping Yn 'e Finne
+52.9044,6.1480,1,52,De Vlegel
+52.9039,5.3968,1,4,Camping 't Séleantsje
+52.9033,5.4671,1,0,De Kuilart
+52.9033,6.3774,1,0,Camping de Reeënwissel
+52.9028,4.7844,1,5,Camping Le Maire
+52.9024,6.6793,1,117,Camping Elperhof
+52.9023,6.1376,1,4,Minicamping Schapendal
+52.9018,4.7290,1,132,Camping Julianadorp Aan Zee
+52.9018,6.7042,1,60,Camping + Manege Knollegruun
+52.9008,6.4816,1,52,'T Hijkerveld
+52.9007,6.1253,1,0,De Meenthe natuurkampeerterrein
+52.8992,5.0196,1,252,Natuurkampeerterrein Het Bos Roept
+52.8991,6.3068,1,52,De Goede Weide
+52.8989,4.7191,1,252,Camping Oase
+52.8978,5.8473,1,52,Boerderijrecreatie
+52.8976,6.3117,1,52,'t Oude Willemsveldt
+52.8973,7.0007,1,253,Camping BuitenRijk
+52.8969,6.7034,1,189,Natuurkampeerterrein De Dennen
+52.8967,5.7027,0,53,De Lytse Brekken
+52.8955,4.7185,1,252,De Zwaluw
+52.8948,4.9138,1,124,Terra Incognito
+52.8940,7.0452,1,52,Buitengoed Het Achterdiep
+52.8938,6.8201,1,4,De Zeven Heuveltjes
+52.8936,5.5945,1,0,Minicamping de Jachtlusthoeve
+52.8936,6.0449,1,52,Oldeholtpade
+52.8936,6.1538,1,4,Camping Het Krachtbos
+52.8934,5.6214,1,108,Camping Marvilla Parks - Friese Meren
+52.8933,5.6449,1,4,Jachthaven 'De Lemsterpoort'
+52.8927,5.6452,0,241,Jachthaven De Lemsterpoort
+52.8926,7.0991,1,53,Roelage
+52.8924,6.4952,1,0,Hoeve Welgelegen
+52.8913,6.7340,1,4,Camping De Bosrand
+52.8902,5.5279,1,52,De verborgen hoek
+52.8901,6.3147,1,0,Camping Hoeve aan den weg
+52.8898,5.0470,1,52,Catharina Hoeve
+52.8893,4.7202,1,4,Helmzicht
+52.8884,6.9019,1,4,Minicamping Het Zoersche Land
+52.8883,4.8541,1,0,Tulpenweide
+52.8883,4.9210,1,117,Camping Waddenzee
+52.8883,6.4621,1,52,Minicamping De Tuinfluiter
+52.8879,6.3183,1,0,Natuurkampeerterrein Oude Willem
+52.8874,4.7514,1,0,Camping Koegras
+52.8861,6.5949,1,52,'T Hoefijzer
+52.8860,6.1880,1,4,SVR Camping Hazehof
+52.8848,7.0573,1,0,Moekesgat
+52.8847,4.8752,1,0,WadnochMeer
+52.8838,5.4015,0,65,Camperplaats - Jachthaven De Vrijheid in Warns
+52.8836,6.6081,1,52,Camping Puur Natuurlijk
+52.8836,6.7427,1,4,Camping Holmhoeve
+52.8835,5.3773,1,52,Roggebroek
+52.8832,6.7369,1,253,De Hoge Bomen
+52.8829,6.1666,1,0,Camping Rotandorp
+52.8817,4.7243,1,52,De Witte Villa
+52.8809,4.7357,1,52,Hoeve Waarom
+52.8809,6.4424,1,4,Camping Vorrelveen
+52.8785,5.6215,1,52,De Tjasker
+52.8785,6.1886,1,132,Bij het Ven
+52.8782,5.5154,1,4,De Groene Parel
+52.8779,4.7258,1,0,
+52.8777,5.3696,1,52,Camping Sùdermeer
+52.8774,5.8514,1,0,Kampari
+52.8766,5.7775,0,65,Trekkersveld Oosterzee
+52.8764,7.0481,1,4,Camping Kloosterhoeve
+52.8762,6.6133,1,4,Camping Midden Drenthe
+52.8748,5.8176,0,48,Jachthaven Echtenerbrug
+52.8733,5.5434,1,0,Minicamping Kippenburg
+52.8732,5.3685,1,1,Marina Stavoren
+52.8718,5.8268,1,52,Turfland
+52.8717,6.7622,1,53,Brammershoop
+52.8714,4.9001,1,101,Johanna's Bos
+52.8713,5.4707,1,0,Camping De Wite Burch
+52.8713,6.4678,1,4,Camping De Vennen
+52.8713,7.0019,1,112,Mini Camping Drentse Monden
+52.8701,5.4141,1,0,de Weyde Blick
+52.8700,6.6382,1,52,Kastanjehoeve
+52.8695,5.6508,1,1,de Langesloot
+52.8692,5.8287,0,113,Krompad
+52.8688,6.8316,1,236,'t Vlintenholt
+52.8687,6.3646,1,52,Camping De Haarsluis
+52.8667,6.2987,1,252,Camping Midzomer
+52.8663,7.0024,0,49,Camperpark De Grijze Duif
+52.8655,6.8890,1,0,Camping Exloo
+52.8654,6.3234,1,4,Camping Diever
+52.8650,6.3514,1,4,Landgoed 't Wildryck
+52.8649,5.5371,1,0,Elfbergen
+52.8632,6.2645,1,4,Camping 't Boerenland
+52.8627,4.7400,1,0,W.N.C. Kroon
+52.8627,5.5024,1,0,Camping en Chaletpark De Vossenhoek
+52.8624,4.7147,1,52,De Rozentuin
+52.8624,5.8540,0,113,De Driesprong Yachtcenter Mini-camping
+52.8619,5.8519,1,0,Waterpark Langelille
+52.8612,5.5004,1,0,Camping Rijsterbos
+52.8610,6.7335,2,253,Natuurkampeerterrein De Kijl
+52.8609,6.1920,1,0,Camping Padjelanta
+52.8606,5.5131,1,0,Buitengoed Gaasterland
+52.8606,6.7490,1,4,Minicamping KlaverVier
+52.8604,5.5199,1,0,Camping Zonneheuvel
+52.8601,5.5460,1,0,Camping De Wigwam
+52.8595,6.1083,1,4,Minicamping Weideland
+52.8595,6.2561,1,0,Camping het Noordenveld
+52.8592,4.7890,1,52,Lighthouse
+52.8584,5.5138,1,124,Camping de Bosrand
+52.8582,5.6003,1,0,De Groninger
+52.8581,4.7287,1,197,Minicamping 't Landleven
+52.8579,5.0248,1,20,Land uit Zee
+52.8570,5.4656,0,241,Camperplaats Mirnserheide
+52.8564,4.7171,1,0,Callassande Roompot
+52.8562,5.0103,0,193,Camperplaats de Tulpentuin
+52.8561,6.2883,1,52,Op Het Erf
+52.8557,5.5312,1,252,De Waps
+52.8548,5.5102,1,0,Camping en Kampeerboerderij Groen
+52.8544,4.7028,0,192,Camperplaats de Duinhoeve
+52.8542,5.5484,1,0,Mini Camping de Boegen
+52.8541,4.7156,1,0,Hoeve Voorwaarts
+52.8541,4.7631,1,52,Camping De Iepenhoeve
+52.8538,5.5201,1,0,Minicamping Heechhiem
+52.8535,5.4833,1,125,Camping De Braamberg
+52.8528,5.6828,1,52,Tacozijl
+52.8507,6.2030,1,0,Camping Adelhof
+52.8503,4.7038,1,0,De Karnemelkplaats
+52.8502,6.5898,1,52,Landgoed Börkerheide
+52.8493,6.4007,1,4,Camping Dwingelderhof
+52.8488,4.7222,1,0,Camping De kroft
+52.8484,6.3128,1,4,Camping Oldendiever
+52.8469,5.6966,0,241,Jachthaven Lemmer-binnen
+52.8466,6.1941,1,0,Camping Hoeve Erica
+52.8461,4.7153,1,44,Tempelhof
+52.8460,6.5316,1,5,Camping de Molenhorst
+52.8448,4.7095,1,52,Camping De Zeeman
+52.8448,6.0828,1,4,Camping de Leemvijver
+52.8445,5.8242,1,52,Het Zwerversnest
+52.8443,6.7597,1,61,De Kleine Reus
+52.8441,5.7278,1,0,'t Lemsterhop
+52.8440,6.4265,1,4,De Meistershof
+52.8436,6.0866,1,0,Camping De Leemstobbe
+52.8435,6.6967,1,4,Camping Orvelte
+52.8433,6.5089,1,52,Beilerhorst
+52.8433,7.0352,1,4,Camping de Pierewaaijer
+52.8432,6.1739,1,0,Camping De Moesberg
+52.8432,6.5140,1,124,Mini-camping Terhorst
+52.8431,6.7311,1,125,Molecaten Park Kuierpad
+52.8430,4.8580,1,0,Camping De Pauwen
+52.8425,4.9528,1,52,Onder De Dam
+52.8425,6.4960,1,5,Camping 't Smalbroekerhout
+52.8419,6.4879,1,0,Camping Smalbroek
+52.8418,6.6034,1,0,minicamping Aan den Esch
+52.8410,6.4667,1,0,Camping Boszicht
+52.8406,6.7174,1,52,Camping GoedVertoef
+52.8395,4.7182,1,68,De Nollen
+52.8386,6.4778,1,52,Zwaluwlust
+52.8374,6.0343,0,193,Camperplaats Stoutenburght
+52.8362,5.9350,0,241,Driewegsluis
+52.8360,4.7487,0,241,Camperplaats de Hoop
+52.8348,4.7154,1,1,Mini camping 't Klinkertje
+52.8342,4.7283,1,52,Camping Eindeloos
+52.8341,7.0789,1,4,Kolderweide
+52.8337,6.3842,1,4,Boerderijcamping Doortenshof
+52.8320,6.6086,1,4,Minicamping De Stroetenhof
+52.8318,4.8368,0,145,De Pauw
+52.8296,5.8767,1,0,natuurkampeerterrein De Landerij
+52.8295,6.8623,1,124,Vakantiepark Capfun De Fruithof
+52.8287,4.7907,1,0,'t Bullekroffie
+52.8285,6.4790,1,4,Camping De Moraine
+52.8283,6.3894,0,225,Camperparc Stee in Lhee
+52.8281,6.1238,1,4,Natuurcamping De Hoogte
+52.8271,6.3684,1,52,Drift
+52.8262,6.3175,1,0,Pure Camping Happy Glamping
+52.8258,6.0915,1,0,'t Eeser Heideveld
+52.8256,4.8094,1,52,B&B Camping Oudesluis
+52.8255,6.0843,1,0,Camping De Bosrand
+52.8251,4.8743,1,52,Camping Zonnehove
+52.8250,5.8732,1,52,Pieter's Farm
+52.8232,6.7788,1,52,De Riegheide
+52.8228,6.0751,1,0,Camping 't Veentje
+52.8224,6.7752,1,0,Bospark Aagjeshoeve
+52.8218,5.7251,1,0,Nieuw Leven
+52.8214,7.0608,1,52,Molenhof
+52.8210,6.4095,1,0,Natuurkampeerterrein Lheederzand
+52.8209,6.3915,1,4,De Olde Bârgen
+52.8200,6.4851,1,4,Camping De Bosrand
+52.8194,6.3727,1,4,De Bosrand
+52.8187,5.9938,1,4,Camping Huis in 't Veld
+52.8186,6.4810,1,4,Vakantiecentrum Sonnevanck
+52.8183,6.1912,1,4,Camping De Boskamp
+52.8182,6.3600,1,44,Torentjeshoek
+52.8179,5.8188,1,0,
+52.8179,6.6625,1,52,Camping Buitenwereld
+52.8175,6.0778,1,52,An 't Pad
+52.8172,6.0155,1,0,Minicamping De Houtwal
+52.8171,5.8182,1,0,Camping 't Sluisje
+52.8161,5.9747,1,52,De Waterbuffelfarm
+52.8161,6.5037,1,4,Camping Westenenk
+52.8158,6.0065,1,0,Camping Krolsbergen
+52.8156,4.7220,1,0,Minicamping De Rijnhoeve
+52.8155,5.6669,1,52,Boerengroen
+52.8155,5.9540,1,52,De Slamme
+52.8154,5.9971,1,124,De Eikenhof
+52.8154,6.8356,1,245,Camping 't Haantje
+52.8153,4.7231,1,0,Camperplaats de Rijnhoeve
+52.8144,6.3779,1,4,RCN De Noordster
+52.8143,6.1292,1,4,Camping de Wielewaal
+52.8142,6.1059,1,0,'t Kappie
+52.8134,6.1198,1,4,Residence de Eese
+52.8132,6.7542,1,4,Camping 't Looveld
+52.8121,4.9914,0,177,camperplaats Jachthaven Middenmeer
+52.8112,6.5234,1,0,Camping Wyshorne
+52.8108,5.8060,1,52,Schotererf
+52.8105,4.7855,1,69,De Groote Keijns
+52.8065,5.9277,1,229,Recreatiecentrum De Kluft
+52.8052,5.0204,0,48,Bij Sijm
+52.8047,5.9082,1,4,De Stille Verkwikking
+52.8045,6.2739,1,0,De Blauwe Haan
+52.8032,6.9142,1,5,Emmerdennen
+52.8029,6.2852,1,4,Uelenspieghel
+52.8027,4.6956,1,124,Duincamping De Lepelaar
+52.8025,6.0325,1,52,De Landerije
+52.8025,6.2734,1,0,Natuurkampeerterrein De Groene Hen
+52.8021,6.4859,1,52,Minicamping Zorg-en-Vrij
+52.8017,6.6886,1,0,Minicamping Aelderveen
+52.8013,4.7213,1,52,Het Ananas
+52.8011,6.8064,1,4,Sleenerzand Mini camping
+52.8010,6.4894,0,65,Camperplaats Grondsel
+52.8007,4.7276,1,0,het Ananas
+52.8002,6.0815,1,0,Minicamping De Watertoren
+52.7996,6.2902,1,180,Boerdam
+52.7994,6.5214,1,4,Camping Otterberg
+52.7994,6.6123,1,4,Het Veentieshof
+52.7982,4.6962,1,52,Aan Noordzee
+52.7964,6.2503,1,4,Camping 't Holtingerzand
+52.7961,6.6316,1,4,Voscheheugte
+52.7954,4.6909,1,1,Camping Zeester
+52.7943,6.7233,1,0,Camping De Knieplanden
+52.7942,6.8002,0,241,Camperplaats Noord-Sleen, Drenthe
+52.7938,4.6903,1,52,Camping Sint Maartenszee
+52.7936,4.7424,1,52,Uit den Haak
+52.7932,4.9087,1,0,Camping 't Kolhornerdiep
+52.7928,6.7945,1,4,Minicamping de Kalverweide
+52.7924,6.2270,1,124,Natuurkampeerterrein Het Hunehuis
+52.7916,4.9004,0,0,Camperplaats 't groentje
+52.7912,6.5978,1,4,Het Geuzenbos
+52.7907,6.0695,1,0,De Thijenkaampe
+52.7896,6.3395,1,0,d'Olde Kamp
+52.7894,6.0170,1,52,Kemperhoeve
+52.7888,4.7662,1,0,Camping Burghorn
+52.7883,5.7985,1,189,Natuurkampeerterrein De Veenkuil
+52.7880,4.9195,0,193,Camperplaats Marnic Hoeve
+52.7875,5.7733,1,60,Eigen Wijze
+52.7875,6.8870,0,193,Camperplaats Hunebed Highway
+52.7866,4.7155,1,52,mini camping Het Baken
+52.7860,4.6979,1,0,Camping Golfzang
+52.7858,6.6920,1,4,'t Witte Zand
+52.7838,6.3685,1,52,De Wiltzangh
+52.7837,5.8763,1,0,De Gouden Ribben
+52.7812,6.2265,1,0,Vakantiepark Mooi Oavelt
+52.7806,4.7094,1,252,Strand49
+52.7793,5.9822,1,4,Camping de Turftente
+52.7792,6.1439,1,124,Steenwijkerkamp
+52.7792,6.6837,1,4,De Bronzen Emmer
+52.7787,6.6927,1,4,Erfgoed De Boemerang
+52.7786,6.1508,1,52,De Meppelerweg
+52.7785,6.2466,1,0,Recreatiecentrum Hesselte
+52.7784,6.3366,1,4,Mini-Camping 't Neuvertje
+52.7779,4.6826,1,52,Camping Hazenoord
+52.7763,6.4175,0,64,Camperpark De Kraanvogel
+52.7761,5.9575,1,4,Minicamping Het Doevehuis
+52.7756,6.5593,1,52,Camping de Stal
+52.7747,6.3685,1,52,EuroParcs Ruinen
+52.7726,6.2614,1,20,De Drentse Patrijs
+52.7716,5.1135,0,193,Camperplaatsen ‌ Pekelharinghaven - Medemblik
+52.7715,6.0854,1,0,“Onder” de Heerenbrug
+52.7715,6.7947,1,0,Camping Pieterom
+52.7712,6.4822,1,0,Camping De Oosterweide
+52.7692,5.1168,0,1,Regatta Centrum Medemblik
+52.7683,6.2513,1,4,Camping Jelly's Hoeve
+52.7678,5.9885,1,112,An't Waeter
+52.7651,4.8845,1,52,Camping de Mienthorst
+52.7650,5.7481,1,252,MTB Camping Fiederels
+52.7619,6.2273,1,0,Camping De klaverkampen
+52.7618,6.0804,1,52,Hoeve Montigny
+52.7614,6.3848,1,4,Camping De Berghoeve
+52.7611,4.6648,1,52,De Watersnip
+52.7609,4.6657,1,4,Recreatiepark De Watersnip
+52.7599,6.5512,1,0,Camping Beukenbos
+52.7581,5.1092,1,52,Lodge 61
+52.7543,5.9948,1,52,Camping De Wilgenhof
+52.7525,6.5160,1,0,mini-camping De Zandgaten
+52.7523,4.8076,1,4,Burgerfarm
+52.7523,6.6926,1,4,De Lindehof
+52.7514,5.1949,1,252,Camping Dijk & Meer
+52.7508,6.9775,1,52,Oosterbos
+52.7503,6.5453,1,4,Natuurkampeerterrein Hygge Veen
+52.7487,4.8321,1,0,De Boerenzwaluw
+52.7483,6.3673,1,4,Niezinghoeve
+52.7474,4.8970,1,52,Camping '73
+52.7467,6.1038,2,6,Kanokampeerplek Giethoorn-Oost
+52.7465,5.1850,0,113,Jachthaven en Watersport Andijk
+52.7437,6.3562,1,0,De Weidenbos
+52.7427,4.7004,1,52,De Horizon
+52.7423,6.5552,1,52,De Bulte
+52.7422,4.7279,1,4,De Buitenplaats
+52.7421,4.9484,1,0,Manuelhoeve
+52.7420,5.9924,1,4,Camping Muggenbeet
+52.7415,6.8545,1,4,Minicamping Loeksham
+52.7409,4.8371,1,0,Camping “De Rietkraag”
+52.7401,5.7722,0,201,Camperplaats Emmeloord
+52.7390,6.0910,1,4,Camping de Stouwe
+52.7387,6.2721,1,52,Camping De Toffe Peer
+52.7380,4.9091,1,20,Het Witte Hek
+52.7362,5.1300,1,0,Camping Ariënstocht
+52.7341,4.7718,1,4,De Bongerd
+52.7335,5.9518,1,52,Veldhuis
+52.7330,6.7002,1,0,De Wolfskuylen
+52.7306,6.7959,1,4,Camping Mooi Drenthe
+52.7303,4.8783,1,0,Hoeve de Koetenburg
+52.7301,4.6673,1,0,Camping Groede
+52.7296,5.1870,1,52,Bij BlokVis
+52.7294,6.0544,1,52,Dwarsgracht
+52.7293,5.9689,1,4,Tussen de Diepen
+52.7289,5.0321,1,0,Het Twiskerveld
+52.7281,6.4802,0,65,Camperplaats Hoogeveen
+52.7280,5.0964,1,0,Veerhof
+52.7280,6.0759,0,241,Camperplaats Haamstede
+52.7269,5.0650,1,0,Valkenhof
+52.7265,6.8946,1,5,Naturistenterrein Bargerhoek
+52.7264,6.6223,1,4,Drentsheerlijk
+52.7257,4.6526,1,52,Gewoon Buiten
+52.7247,6.1620,1,4,Minicamping Kolderkamp
+52.7247,6.4197,1,60,Hoeve Sonneclaer
+52.7244,5.9590,1,4,Camping Tussen de Diepen
+52.7244,6.6676,1,52,Zwinderen
+52.7243,4.9964,1,0,Het Stammeland
+52.7242,4.9595,1,52,Camping de Gouw
+52.7234,5.0225,1,4,Camping de Wateringe
+52.7227,6.5603,1,4,Camping De Groene Halte
+52.7226,6.2971,1,4,Minicamping Woldstek
+52.7224,5.9885,1,4,Mini-Camping De Veenweide
+52.7219,4.9505,1,124,Camping Boven 't Maaiveld
+52.7215,6.0741,0,209,Passantenhaven de Zuiderkluft
+52.7194,5.7555,1,4,Camping het Bosbad
+52.7191,4.6719,1,52,Camping Eldorado
+52.7179,6.0933,1,0,Camping d'Hof
+52.7178,6.0916,1,0,Camping De Sloothaak
+52.7176,5.2880,1,4,Enkhuizer Strand
+52.7174,5.2876,0,193,Droomparken Enkhuizer Strand
+52.7173,6.5348,1,52,Krakeel
+52.7169,6.8035,1,1,Boheems Paradijs
+52.7159,6.1909,1,4,Camping de Kikkerije
+52.7157,6.0749,0,193,Camperresort Bodelaeke
+52.7145,5.9730,1,4,Kleine Camping De Duin
+52.7138,6.2249,1,4,Camping De Kalverhoek
+52.7137,6.3671,1,252,De Tol
+52.7130,5.9815,1,4,Minicamping De Hendrikahoeve
+52.7123,5.0650,1,52,Camping Ruimzicht
+52.7112,4.8759,1,52,Camping de vishoek
+52.7098,6.0289,2,2,Kanokampeerplek Walengracht
+52.7089,4.6968,1,1,Bungalowpark en Camping Jamarco
+52.7086,5.2860,1,4,De Vest
+52.7082,6.5749,1,52,Camping Tussen De Wieken
+52.7082,6.5898,1,4,Camping Hollandscheveld
+52.7079,5.2541,1,0,Camping de Gouwe Stek
+52.7076,6.1502,1,0,Mini-camping Oes Stekkie
+52.7069,4.6966,1,4,Kampeerterrein Buitenduin
+52.7055,7.0434,1,61,Veenweide
+52.7054,6.3188,1,52,Welgelegen
+52.7042,7.0016,1,4,Bosveen
+52.7039,6.2186,1,4,Camping Het Hazenpad
+52.7037,6.1283,1,52,Oltenbarg
+52.7009,6.5422,1,4,Minicamping De Oosterweide
+52.6990,6.9261,0,209,Camperpark De Berkenweide
+52.6985,6.3820,1,4,Vakantiepark Westerbergen
+52.6983,4.9429,0,130,Camperplaats Parking De Wijzend - Opmeer
+52.6982,4.7479,1,252,Camping de Kolibrie
+52.6974,6.3571,1,4,Minicamping De Moréne Hoeve
+52.6961,6.1810,0,241,Camperplaats Westeinde
+52.6958,6.8576,1,0,Minicamping Kleintje Zandpol
+52.6947,4.7711,1,0,Molengroet
+52.6944,6.0760,1,0,Camping de Blauwe Hand
+52.6944,6.8527,1,4,Camping Buitenland
+52.6916,6.5909,1,52,SVR Camping Boslust
+52.6908,6.4409,1,4,Kampeerterrein De Bulte
+52.6899,5.9742,1,52,Molsbongerd
+52.6893,4.8650,1,52,Kampeerboerdereitje Boerentrots
+52.6891,6.5955,1,4,Buitenplaats Drenthe
+52.6869,5.0474,1,4,De Molenwurf
+52.6865,5.2518,1,0,Resort Markermeer
+52.6865,6.0451,1,0,Camping Boschwiede
+52.6862,6.0021,1,252,Het Waterhoentje
+52.6859,4.7831,0,193,Camperplaats Op de akkers
+52.6850,6.4449,1,52,Klein Zwitserland
+52.6843,5.0394,0,65,Wijngaard Saalhof
+52.6842,5.8795,1,52,Kallumaan
+52.6828,5.9822,1,0,Camping De Schaarkamp
+52.6819,6.9322,1,4,Minicamping Het Vogelbos
+52.6796,6.4198,1,0,Camping de Entekoele
+52.6795,5.6090,0,249,Camperpark Urk
+52.6791,6.6121,0,209,De Bonenstee
+52.6789,5.6112,1,52,Vakantiepark 't Urkerbos
+52.6786,6.8379,1,0,Mini Camping Aquamarijn
+52.6764,5.8948,1,4,Recreatiepark De Voorst
+52.6755,6.5647,1,4,Zen Ranch
+52.6752,6.0146,1,52,De Barsbeker
+52.6749,5.9412,1,36,Camping Vakantiepark 't Akkertien
+52.6744,6.5569,1,52,De Knotwilg
+52.6744,6.8081,1,52,Buitenleven
+52.6743,6.5394,1,52,Nieuw Moscou
+52.6736,5.1802,1,4,Mini-Camping Huize Blokland
+52.6732,6.3480,1,4,De Drenthse Roos
+52.6730,6.0566,1,0,Camping 'De Wanepe'
+52.6727,4.8151,0,241,Camperplaatsen Recreatiehaven Broekhorn
+52.6720,6.6753,1,52,Estella
+52.6719,6.7785,1,4,Minicamping De Waterengel
+52.6718,6.7809,1,4,Camping Kalmpjes an
+52.6713,6.0304,2,2,Kanokampeerplek Kluitenberg
+52.6713,6.5452,1,4,Familiecamping Hendriks Wijkje
+52.6709,6.8790,1,4,Camping Emmen
+52.6705,6.0590,1,4,De Kleine Belterwiede
+52.6695,4.7424,1,4,Amara Hoeve
+52.6691,6.0565,1,0,Appartementenverhuur en Camping 'De Polle'
+52.6689,5.9819,1,0,Natuurkampeerterrein Camping de Oldenhof
+52.6686,6.0558,1,0,Camping 'De Wieden'
+52.6680,6.0141,1,52,Heetveld
+52.6661,4.6356,1,60,Het Zeehuis
+52.6655,5.2301,1,52,TuinGoed Bonatèr
+52.6614,4.6783,1,0,camping boerderij Jonker
+52.6613,6.7332,0,65,Camperplaats EDS-plein - Coevorden
+52.6600,5.5995,0,81,Havendienst Urk
+52.6583,4.8702,1,52,Camping Koggenland
+52.6578,6.0058,1,0,Landlok
+52.6573,6.3025,1,52,De Vossenburcht
+52.6547,5.1582,1,61,De Kampeertuin
+52.6536,6.6262,1,52,De Boergondiër
+52.6514,6.3101,1,0,Glamping area
+52.6507,5.6867,0,241,Afslag Nagele
+52.6501,6.3131,1,0,De Veentjes
+52.6473,5.7177,1,0,Welkom op de boerderij
+52.6433,4.8818,1,0,Het Woelige Nest
+52.6421,4.7217,1,117,Camping Alkmaar
+52.6398,6.4268,0,0,Camperparkeerplaats Nolderwoud
+52.6396,6.5491,1,52,Het Wiel
+52.6377,6.0759,0,65,RC Zwartewater Camping
+52.6373,4.6819,1,252,de Zonnehoeve
+52.6355,6.0455,1,52,Camping de Noorde
+52.6352,4.6588,1,0,Duyncroft
+52.6349,4.6610,1,0,Camping De Markiess
+52.6341,6.6655,1,52,Minicamping De Eikenzoom
+52.6338,5.0581,0,241,De Grashaven
+52.6333,5.0109,1,0,'t Venhop
+52.6332,6.4225,1,52,Achter 't Koeienpad
+52.6317,5.0088,1,0,Résidence Markermeer
+52.6271,4.6653,1,0,Camping de Tuintjes
+52.6263,4.6518,1,0,'kamperen bij de boer'
+52.6249,6.0156,0,241,Vlaktezicht
+52.6241,5.1442,1,0,De Appelhoek
+52.6235,6.6469,1,0,Mini camping De Kleine Weide
+52.6214,4.6387,1,0,Kustpark Egmond aan Zee
+52.6202,6.6044,0,209,Camperplaats Langs de Esch
+52.6201,6.5719,1,0,Attractie- & Vakantiepark Slagharen
+52.6182,6.2667,1,4,Natuurkampeerterrein De Dassenburcht
+52.6175,6.5670,0,225,Bembom Hoeve
+52.6133,4.6396,1,0,Camping Zomerdijk
+52.6111,5.9555,1,4,Minicamping De Paardeboer
+52.6106,4.6395,1,1,Camping De Bleek
+52.6106,6.3682,1,0,Zomerlicht
+52.6105,6.5110,1,0,Mini camping Het Rheezerend
+52.6096,4.6448,1,0,camping de Croft
+52.6096,6.5159,1,0,Camping Dedemsvaart
+52.6091,6.2746,0,0,Camperplaats "Welverdiend "
+52.6084,6.3683,1,0,Si-Es-An
+52.6066,6.7175,1,52,De Vechtkamp
+52.6026,6.2516,1,0,Minicamping Rollecate
+52.6010,6.6955,1,52,Prenger
+52.5985,6.2849,1,4,Boerderijcamping de Zonnehorst
+52.5961,6.6552,0,113,Camperplaatsen aan de Vecht
+52.5944,5.0192,1,0,Voor Anker
+52.5938,6.0877,0,113,Camperplaats Jachthaven de Molenwaard
+52.5930,5.0207,1,193,MarinaPark Bad Markermeer
+52.5928,5.9580,0,241,Camper Eiland Farm ERF-1
+52.5921,6.2936,0,209,Camperplaats Vechtdal
+52.5895,6.6567,1,4,Natuur Camping De Zwiese
+52.5893,6.6698,1,52,De Roskamp
+52.5892,6.5922,0,0,Camperplaats fam. Pullen
+52.5881,6.0938,0,113,CamperParkingHasselt
+52.5881,6.1479,1,0,Boerderijcamping de Stadsgaten
+52.5864,4.7516,1,0,Camping De Boekel
+52.5862,4.6676,1,0,Camping De Polle
+52.5843,6.4537,1,52,De Binnentuin
+52.5842,6.5353,1,0,Het Stoetenslagh
+52.5840,4.6569,1,0,het Zonnige veld
+52.5829,6.6815,1,125,'t Loozerveld
+52.5814,6.2822,0,1,Camperplaats Parking Nieuwleusen
+52.5813,6.5694,0,1,Camperweide De Fjordenhof
+52.5795,4.7982,1,1,Camping Natuurlijk Genoegen
+52.5774,6.6294,0,193,Park Kruserbrink - Hardenberg
+52.5753,6.4186,1,52,Teun's Hoeve
+52.5751,6.5695,1,52,Vakantiepark 't Rheezerwold
+52.5733,4.6870,1,124,Camping De Voetel
+52.5705,6.2599,0,113,Camperplaats Allee
+52.5701,5.9144,1,0,Camping Seveningen
+52.5685,5.6337,1,60,Buytenplaets Abelen
+52.5680,4.6585,1,0,Boerderijcamping Sleutel Hoeve
+52.5669,4.6562,1,0,mini camping De Hooiberg
+52.5668,6.7392,0,0,Erve Raewyck
+52.5655,6.7549,1,164,Grenszicht
+52.5647,4.6307,1,253,Camping Bakkum
+52.5643,6.5562,1,0,Camping De Klimberg
+52.5639,4.6871,1,0,Minicamping De Westert
+52.5639,6.0996,0,133,Camperplaats Zwolsedijk
+52.5628,4.6737,1,0,Minicamping De Tien Morgen
+52.5628,6.5930,1,0,De Kleine Belties
+52.5625,4.8350,1,1,Camping Tuinderij "Welgelegen"
+52.5597,6.5856,1,5,Kampeerdorp de Zandstuve
+52.5554,6.5917,1,4,Familie Veurink
+52.5545,6.5828,1,52,De Esrand
+52.5543,4.7792,1,0,Glamping Woudhaven
+52.5528,5.9131,0,177,Camperplaats Kampen
+52.5524,4.6932,1,0,minicamping de Nesse
+52.5512,6.5766,1,0,Familie Camping De Belten
+52.5489,6.5695,1,52,Camping 't Veld
+52.5488,6.5750,1,1,Camping de Oldemeyer
+52.5482,6.5685,1,52,Capfun de Sprookjescamping
+52.5455,4.6911,1,0,Boerencamping De Kei
+52.5451,6.4930,1,53,De Kleine Wolf
+52.5423,5.5061,1,132,Door's Logies Camping
+52.5423,6.3015,1,4,boerderijcamping 't Slag
+52.5395,6.1286,0,193,Molecaten Park De Agnietenberg
+52.5369,6.1298,1,108,De Agnietenberg
+52.5367,6.5684,1,52,De Kleve
+52.5361,6.3834,1,52,Het Varsenerveld
+52.5358,4.6596,1,0,Argro-Camping Ormsby Field
+52.5356,6.3565,1,20,Motorstop café Calluna
+52.5346,6.5695,1,0,De Vechtvallei
+52.5342,6.5633,1,0,Natuurkampeerterrein De Klashorst
+52.5336,6.1479,1,4,Terra Nautic
+52.5334,5.8383,1,52,De Revehof
+52.5333,5.8165,1,1,Mini camping de Hanze
+52.5330,6.3882,1,4,Mini camping Boszicht
+52.5328,4.9955,1,125,Weidevogelzicht
+52.5328,6.6485,1,0,De Lanter Fanter
+52.5327,4.6452,1,52,Camping Geversduin
+52.5324,6.3822,1,52,Emsland
+52.5319,4.8110,1,0,Starnmeer
+52.5309,6.0743,0,81,Camperplaats de Hanze
+52.5305,6.5589,1,52,Kien
+52.5294,4.7364,1,53,Zwaansmeerpolder
+52.5277,4.7410,1,0,De Swaenebloem
+52.5274,4.6564,1,0,Camping Noorddorperbos
+52.5269,5.0628,1,0,Camping Kleine Weel Edam
+52.5263,5.4256,0,1,Camp & Surf Markermeer
+52.5262,6.3671,1,0,Camping De Hoogenkamp
+52.5250,5.0640,1,4,Zeevangshoeve
+52.5245,4.9448,1,0,Camping en B&B In het Fruit
+52.5243,6.1683,1,0,Buitenplaats de Luwte
+52.5241,6.3376,1,52,De Stuwe
+52.5225,5.0652,1,0,Camping De Dijk
+52.5219,6.3435,1,52,Kemminckhorst
+52.5217,5.6908,1,0,Camping 't Wisentbos
+52.5216,6.5602,1,108,Boerencamping Het Scholtemeijer
+52.5206,5.4989,1,0,Buytenplaets Suydersee
+52.5202,6.0088,1,4,Kampeerplaats De Leaghte
+52.5187,5.8381,1,52,De Hinde
+52.5186,5.0721,1,0,Camping Strandbad Edam
+52.5180,6.3636,1,4,Resort de Arendshorst
+52.5172,6.4073,1,52,Camping Anna' s Hoeve
+52.5171,6.4176,0,81,Camperpark De Steenanjer
+52.5170,6.4126,1,52,Camping de Koeksebelt
+52.5143,6.2146,1,252,Boerderijcamping Boerhoes
+52.5142,4.7466,1,253,De Rodenburghoeve
+52.5140,6.5432,1,52,Camping Zandman
+52.5138,4.6328,1,229,Natuurkampeerterrein Klein Hemelrijk
+52.5132,6.1039,0,1,Camperplaats Turfmarkt
+52.5124,6.5436,1,52,Camping Wilrod
+52.5122,6.5505,1,4,Beerze Bulten
+52.5121,6.2332,0,193,Camperplaats De Ruitenborgh
+52.5108,6.4392,0,64,Camperplaats Landgoed de Stekkenkamp
+52.5107,6.5153,1,53,Huttopia De Roos
+52.5086,6.3841,1,0,Camping Laarbrug
+52.5082,6.3361,1,4,Minicamping De Moat
+52.5080,6.5794,1,125,Camping de Pallegarste
+52.5078,6.3603,1,188,Landgoed Vilsteren
+52.5067,4.9503,0,193,Camperplaats het Bolwerk Purmerend
+52.5060,6.3186,1,0,Madrid
+52.5049,4.7943,1,48,Caravanpark De Akker
+52.5048,4.7951,1,0,
+52.5044,6.4134,1,0,De Wolfskuil
+52.5038,4.7949,0,0,
+52.5033,6.4426,1,4,Camping Ommerland
+52.5032,6.0269,1,252,Boerderij de IJsselhoeve
+52.5028,4.6378,1,52,Amsterdam aan Zee
+52.5028,5.9117,1,52,Edelveen
+52.5027,6.3207,1,0,het Tolhuis
+52.4996,6.2599,0,1,Camperplaats Station Dalfsen
+52.4968,6.3838,1,52,Jongerencamping Dennenoord
+52.4960,6.3241,1,52,De Maiskolf
+52.4956,5.8374,1,4,De Ruimte
+52.4938,4.6033,1,124,Camping De Banjaert
+52.4938,6.5128,1,4,Camping De Vogelsangh
+52.4932,6.3940,0,193,Camperplaats Giethmen
+52.4899,4.8332,1,52,Swarthoeve
+52.4894,5.0600,0,193,Marina Park Volendam
+52.4887,6.4120,1,52,Bergzicht
+52.4887,6.4250,1,52,de Nieuwe Brug
+52.4879,4.6709,1,0,Camping Adrichem
+52.4876,5.0348,0,2,Kaasboerderij Simonehoeve
+52.4859,5.4164,1,0,'t Oppertje
+52.4858,5.8302,1,52,Minicamping P90
+52.4779,6.0699,0,113,IJsseldelta Marina Hattem
+52.4757,6.6256,1,124,Allemanshoeve
+52.4753,6.5004,1,52,De Kuupershoek
+52.4749,6.2633,0,81,Camping Starnbosch
+52.4743,6.4910,0,241,Camperplaats Eerder Achterbroek
+52.4742,6.2621,1,4,Camping Starnbosch
+52.4741,4.6954,1,4,Landgoed Rorik
+52.4736,6.4951,1,52,De Blekkenhorst
+52.4723,6.5267,1,52,Landgoed Geerdijk
+52.4715,5.0202,1,0,Camping Katwoude
+52.4704,6.1230,1,1,'t Hofje van Hoog-Zuthem
+52.4701,5.9750,1,4,Boerderijcamping Heeterveen
+52.4697,6.4622,1,52,Noord Meer
+52.4663,6.4233,1,4,De Lemeler Esch
+52.4661,6.0571,1,252,Camping Landgoed Molecaten
+52.4646,6.7018,1,0,Natuurkampeerterrein Erve de Meester
+52.4623,4.8267,0,248,
+52.4598,6.4209,1,124,Camping De Eskamp
+52.4589,6.4570,1,69,De Regge-Vallei
+52.4585,6.4239,1,52,Erve Aaftink
+52.4562,6.4113,1,52,Natuurkampeerterrein De Olde Lucas Hoeve
+52.4559,6.0382,1,252,Molecaten - De Leemcule
+52.4547,5.8214,1,65,Veluwe Strandbad
+52.4542,4.5727,1,0,Camping De Duindoorn
+52.4523,4.6406,1,125,Natuurcamping Schoonenberg
+52.4521,6.5202,1,52,De Lourenshoeve
+52.4511,6.3492,1,124,Camping de Vos
+52.4506,6.6446,0,177,Camperplek Johanneshoeve
+52.4496,6.3152,1,52,Natuurkampeerterrein De Rietkraag
+52.4494,4.9962,1,4,Kampeervereniging De Leek
+52.4492,6.8670,1,20,de Witker
+52.4491,5.8278,0,2,De Oude Vos Elburg
+52.4463,6.8236,1,0,Camping Dal Van De Mosbeek
+52.4456,6.4984,1,4,De Linderbeek
+52.4446,6.0782,1,252,'t Klooster
+52.4429,6.6693,1,0,de Beekhoeve
+52.4415,5.8434,1,4,Camping Landgoed Old Putten
+52.4413,6.3480,1,52,Heidepark
+52.4408,6.8955,1,0,Hoeve Springendal
+52.4404,6.2836,1,68,Camping Heino
+52.4394,6.0998,1,124,Het Oever
+52.4371,6.7803,2,6,
+52.4365,6.7941,0,192,Camperpark Landgoed Het Meenen
+52.4357,4.9124,1,0,Het Rietveen
+52.4352,6.7719,1,52,Slutkeboer
+52.4344,6.8415,1,0,De Tutenberg
+52.4342,6.4411,0,65,Camperplaats Hancate
+52.4341,6.7895,1,0,Camping 'Aan Het Twentepad'
+52.4331,5.8971,1,4,Camping de Lijsterbes
+52.4326,6.8029,1,52,Erve De Snieder
+52.4314,6.7500,0,240,Reensboer Recreatie
+52.4302,6.8084,1,52,'N Deppert
+52.4278,6.9996,0,240,Camperplaats Ool Beernink
+52.4273,6.3101,1,4,Krieghuusbelten
+52.4267,5.0741,1,0,Uitdam
+52.4266,6.7258,1,52,De Kraai
+52.4265,6.8845,1,52,De Rêke
+52.4253,6.8927,1,4,Bij De Bronnen
+52.4252,5.8611,1,52,Bloemenboerderij Aperloo
+52.4250,6.9918,1,252,Camping De Rammelbeek
+52.4243,5.0183,1,4,Camping Stal Baco
+52.4238,6.0869,0,176,Camperplaatsen Scheer's Hoeve
+52.4236,5.9045,1,0,Campertuin CP Veluwe Noord
+52.4232,5.8654,1,0,camping de Rozehoeve
+52.4230,6.8941,1,4,De Witte Berg
+52.4198,6.4205,1,124,Natuurcamping Eelerberg
+52.4188,6.2858,1,5,Minicamping De Flierefluiter
+52.4183,6.4204,1,124,Natuurkampeerterrein Het Rhanerveld
+52.4176,6.6911,0,240,Camperplaats Het Witteven
+52.4166,6.8107,1,52,Bats Jan
+52.4154,6.4327,0,225,Camperpark Hellendoorn
+52.4153,5.7473,1,0,Surfcamp Veluwemeer
+52.4153,5.7486,0,0,Camperplaats Veluwemeer
+52.4153,6.8020,1,52,De Bussche
+52.4152,5.7380,1,125,Aqua Centrum Bremerbergse Hoek
+52.4149,5.8496,1,52,De Plaats
+52.4148,6.3945,1,52,De Huttert
+52.4132,6.5185,0,112,'t Hooge Laar
+52.4129,6.4730,1,52,De Schaapskooi
+52.4126,6.4825,1,4,Hof der Wonderen
+52.4114,4.9603,1,0,'t Uilenstekkie
+52.4110,6.0407,1,236,Camping De Zandkuil
+52.4109,7.0238,1,52,Erve Wezenberg
+52.4106,6.8308,1,52,Erve Vleerbosch
+52.4099,7.0040,1,52,Erve Wolkotte
+52.4095,5.8458,1,4,De Haerhagen
+52.4092,4.5568,1,44,Camping de Lakens
+52.4092,6.8054,1,0,Recreatiepark 'n Kaps
+52.4089,6.4865,1,52,Martenshoek
+52.4089,6.8837,1,0,Kuiperberg
+52.4086,5.8103,1,52,De Glindehoeve
+52.4086,6.0482,1,4,Molecaten Park De Koerberg
+52.4079,6.0615,1,0,Camping de Bankenburg
+52.4073,6.9964,1,52,Het Brook
+52.4060,6.4858,1,52,'t Vosje
+52.4029,4.5593,1,0,Camping Bloemendaal
+52.4018,5.2242,1,0,Waterhout
+52.4013,6.0353,1,52,De Kamperklippen
+52.4012,6.9329,1,0,Minicamping Erve-Bekhuis
+52.4011,6.8622,0,249,Camperplaats de Boskamer
+52.4007,6.7574,2,6,Paalkampeerplaats Hondenven
+52.3996,6.5088,0,193,Marleseveld
+52.3994,4.5980,1,4,Natuurcamping Zeeweg 71
+52.3991,6.9055,1,4,Erve Wiegink
+52.3986,6.8109,1,52,Camping Klein Baasdam
+52.3958,6.0710,1,0,
+52.3956,4.6885,1,108,Kampeerboerderij Blauhek
+52.3951,6.5312,1,48,De Piksenhoeve
+52.3943,5.7364,1,52,Camping Polsmaten
+52.3939,6.5296,0,128,De Bonte Specht
+52.3938,6.0717,1,52,De Plakken
+52.3936,5.7804,1,0,Camping Groot Grobbenhorst
+52.3934,6.3629,1,4,De Luttenberg
+52.3925,7.0488,1,0,Camping & Bungalowpark De Papillon
+52.3914,6.9549,1,0,Mini-camping De Dam
+52.3912,5.9685,1,1,Natuurcamping De Dellen
+52.3908,4.9301,1,60,Camping Vliegenbos
+52.3906,5.7275,1,0,Camping/Jachthaven "de Oude Pol"
+52.3902,4.5392,0,241,Camping Caravanpark De Duinrand
+52.3891,6.8998,1,0,Camping De Haer
+52.3888,6.7370,1,52,Ons Plekje
+52.3887,4.6146,1,216,UrbanCamperSpot Haarlem
+52.3883,6.3938,1,245,USVA - Ons Groene Kampeerterrein
+52.3877,6.2939,0,193,De Heemse Weide
+52.3876,6.5887,1,0,Vakantieoord De Kiekebelt
+52.3874,5.8328,1,1,Camping De Scheepsbel
+52.3872,4.5345,0,17,Camperparkeren Boulevard Barnaart - Zandvoort
+52.3865,6.1276,0,241,Camperplaats Wijhe
+52.3856,5.0121,1,13,Camping De Badhoeve
+52.3852,5.0163,1,0,Camping VRK
+52.3846,5.7679,1,52,Kostverloren
+52.3845,5.7101,1,0,Trailerveld
+52.3831,5.6297,0,65,Molecaten Parc Flevostrand Strandcampingplaats
+52.3831,6.5046,1,52,Bij de Schaapskooi
+52.3825,4.7831,1,125,De Sport Camping
+52.3824,6.7287,2,6,Paalkampeerplaats Harbrinkhoek
+52.3821,5.6249,1,1,Molecaten Parc Flevostrand
+52.3817,6.0954,1,52,De Tesseplekke
+52.3815,6.5865,0,1,Camperpark Het Lageveld
+52.3812,5.8149,1,4,Camping de Witte Wieven
+52.3803,6.7281,1,0,Farmcamps de Boderie
+52.3797,5.7532,0,193,Camperplaats De Zwaan
+52.3794,6.4045,1,4,Heldersbroek
+52.3789,5.4725,1,4,De Vrijgaard
+52.3784,4.6759,0,193,UrbanCamperSpot Amsterdam & Haarlem
+52.3780,6.0050,1,0,Camping de Klippen
+52.3777,4.6763,1,5,Camping de Liede
+52.3774,6.0087,1,0,Camping Mussenkamp
+52.3758,6.3635,1,64,'t Spikkie
+52.3747,6.3134,1,0,'t Linderhof
+52.3728,5.3515,1,5,Heerlijk Plekkie
+52.3723,5.6340,1,5,CampSpirit
+52.3721,6.4126,0,240,Camperplaats De Bosweide
+52.3703,6.2343,1,1,Natuurcamping de Joxhorst
+52.3689,6.3953,1,52,De Molenhoek
+52.3675,6.8356,1,52,De Weuste
+52.3672,6.8401,1,0,Chaletpark Heideveld
+52.3669,6.8435,1,52,De Molenhof
+52.3655,6.4148,1,188,Natuurkampeerterrein Twilhaar
+52.3652,5.9589,1,0,RCN de Jagerstee
+52.3646,5.8433,1,252,Natuurkampeerterrein Nieuw Soerel
+52.3645,4.9618,1,252,Camping Zeeburg
+52.3636,6.0172,1,52,'t Vemdebroek
+52.3633,4.7736,0,0,
+52.3633,6.0855,1,0,'t Haasje
+52.3613,6.8038,1,52,'T Lintert
+52.3611,6.4986,1,52,De Derkjeshoeve
+52.3601,6.3542,0,0,'t Haarlerveld
+52.3597,6.2475,1,4,de Zwerver
+52.3588,6.6555,0,65,Camperplaats Centrum Almelo
+52.3571,6.1230,1,0,Camping Het Klaverblad
+52.3562,5.7902,1,52,Camping De Tol
+52.3561,7.0046,1,125,Damhuis
+52.3557,5.9463,1,0,Camping Livonia
+52.3554,6.8290,1,0,Camping Erve Mölman
+52.3545,6.0542,1,52,De Grote Bremen
+52.3544,5.7020,1,0,Camping de Waterlelie
+52.3544,5.7171,1,52,Lieuwendaal
+52.3529,5.9639,1,252,Recreatiepark Het Eperwoud
+52.3523,5.6256,0,1,P2 Lelykade Harderwijk
+52.3521,5.6514,1,52,'T Hofje
+52.3520,5.7006,1,0,Caravanpark Beekzicht
+52.3518,6.3827,1,125,Camping Besten
+52.3514,6.1935,1,253,Natuurkampeerterrein De Marsbelte
+52.3511,6.4531,1,0,De Noetselerberg
+52.3507,6.5727,0,65,De Huurne
+52.3505,5.7029,1,0,Buitenplaats de Hierdense Beek
+52.3497,5.6845,1,52,Camping De Peperkamp
+52.3483,5.6811,1,52,De Duunnen
+52.3480,5.7148,1,4,Zwaluwenhof
+52.3478,5.6681,0,241,Camperplaats De Doornekamp
+52.3475,5.7068,1,252,Vuurkuil
+52.3469,5.8253,1,0,Samoza
+52.3456,6.9372,1,4,Camping Roderveld
+52.3445,6.9926,0,241,De Nijenhaer
+52.3436,4.6830,0,241,Camperpark N205
+52.3436,6.0952,1,0,de Stuurmanskolk
+52.3434,5.2683,1,252,Natuurcamping de Kemphaan
+52.3432,6.4847,1,124,De Jonkerhoeve
+52.3404,5.9384,1,52,Camping Vossenberg
+52.3402,5.5063,1,0,Camping Het Groene Bos
+52.3392,6.3643,1,125,De Heidebloem
+52.3362,5.8234,1,0,Camping De Plagge
+52.3343,5.5517,0,65,Bolhaven
+52.3343,5.5521,1,0,Bolhaven
+52.3338,5.4893,1,0,Camping de Parel
+52.3338,7.0310,1,245,Het Meuleman
+52.3336,5.2217,0,129,Parking Almere Haven
+52.3320,7.0115,0,1,Camperplaats Erve Velpen
+52.3317,5.9626,1,0,De Zandhegge
+52.3311,6.3310,1,20,de Portlander
+52.3308,6.7306,2,6,Paalkampeerterrein Weleveld
+52.3306,5.8209,1,0,De Paasheuvel
+52.3299,5.9541,1,253,Natuurkampeerterrein De Toekomst
+52.3290,6.6860,1,124,Minicamping Erve Henderiks Hoeve
+52.3280,5.8226,1,0,Heidepark Veluwsch Karakter
+52.3273,6.7584,1,0,Minicamping De Köller
+52.3270,6.5307,1,1,Grimberghoeve
+52.3269,6.1840,1,28,Boxbergen
+52.3269,6.5208,1,52,Mölke
+52.3268,6.1305,0,193,Camperplaats Ruimzicht
+52.3265,4.9309,1,0,Outside Inn
+52.3264,6.7474,0,193,Camperplaats Rabo Scheele
+52.3258,5.8202,1,0,Camping Frusselt
+52.3255,5.8223,1,0,Camping Beans-Hill
+52.3252,5.9547,1,0,Camping Reina's hoeve
+52.3232,6.9627,2,6,Paalkamp Middelkamp
+52.3229,5.6291,1,52,De Strokel
+52.3220,4.5646,1,53,MarinaPark Residentie Bloemendaal
+52.3219,6.3457,1,52,Sallandshoeve
+52.3213,6.9840,1,52,Sproakstee
+52.3211,5.9250,1,52,De Pollen
+52.3209,6.5665,0,177,Wijngaard Baan
+52.3206,5.5954,1,0,Elzenhof
+52.3205,7.0275,1,0,Recreatieoord Dennenlust
+52.3204,4.8802,1,0,
+52.3184,5.6053,1,52,De Hanenburg
+52.3177,6.3614,0,81,Sploder Stea
+52.3177,7.0274,1,1,minicamping de Dinkelweide
+52.3147,5.9281,1,252,Camping De Wildhoeve
+52.3145,5.9579,1,52,Klein Hanenveld
+52.3136,6.0126,1,0,'t Hinkel
+52.3134,5.6320,1,13,De Haeghehorst
+52.3131,5.5663,1,197,Camping Strand Horst
+52.3131,5.5728,1,0,De Berkebomen
+52.3131,6.2130,1,53,De Kleine Lippe
+52.3124,4.9919,1,252,Camperpark Amsterdam
+52.3119,5.5430,1,4,RCN Zeewolde
+52.3118,5.5464,0,1,
+52.3106,5.1435,0,241,Jachthaven Naarden
+52.3087,5.2397,0,145,Camperplaats van Huizen
+52.3079,6.8619,0,65,Camperplaats Erve "de Heistee"
+52.3074,6.1547,1,52,Aantven
+52.3065,6.0774,1,52,Park Nieuw Grapendaal
+52.3059,7.0320,1,0,De Bergboer
+52.3054,6.8109,1,52,Dalmeden
+52.3038,6.4018,1,4,Erve Protzmann
+52.3037,5.5323,1,0,N.C.C. "De Distel"
+52.3037,5.6663,1,116,Camping Marbacka
+52.3036,6.8785,1,0,Minicamping De Paardebloem
+52.3034,6.9939,1,132,Minicamping Poortbulten
+52.3023,5.5262,1,52,De Dasselaar
+52.3023,6.8770,1,0,Euro camping siemerink
+52.3020,6.7592,0,2,Parking de Aak
+52.3020,6.8792,0,225,Toppark 't Hulsbeek
+52.3009,6.8848,2,6,
+52.3004,6.0981,1,52,De Scherpenhof
+52.2998,6.1209,1,0,Zuidvelde
+52.2981,6.5826,0,66,Parking Enter
+52.2974,5.9508,1,0,
+52.2973,6.4837,0,1,Camperplaats de Overtoom
+52.2960,6.6134,1,0,Vakantiecentrum 't Schuttenbelt
+52.2960,6.6467,1,52,'t Grasbroek
+52.2953,4.8216,1,0,EuroParcs Het Amsterdamse Bos
+52.2950,6.5259,1,0,De Goolne Ket'n
+52.2945,4.5152,1,252,Natuurkampeerterrein Ruigenhoek
+52.2939,6.5430,1,0,'t Witte Zand
+52.2934,5.5921,1,0,Kampeerboerderij de Zandkamp
+52.2928,5.9390,1,0,De Rollekoot
+52.2927,6.4329,1,0,De Holterberg
+52.2921,5.6513,1,252,In de Rimboe
+52.2912,6.5482,1,0,De Biesterij
+52.2910,6.3773,1,0,Minicamping Ter Stal
+52.2907,5.9458,1,188,De Helfterkamp
+52.2894,6.5480,1,0,De Schwarzwaldhoeve
+52.2889,4.4876,1,4,EuroParcs Noordwijkse Duinen
+52.2883,4.6258,0,241,Decemberhoeve
+52.2878,5.6610,1,197,Recreatiepark De Paalberg
+52.2874,5.7801,1,124,De Meulebarg
+52.2872,6.0695,1,53,De Weerd
+52.2869,6.5327,0,240,Camperpark Midas
+52.2866,5.0725,0,209,Camperplaats Vecht & Weide
+52.2857,6.2516,1,52,Het Reterink
+52.2857,6.4621,1,53,De Elshof
+52.2857,6.6138,1,0,Camping De Notenwei
+52.2854,5.6462,1,0,Camping de Kriemelberg
+52.2852,6.4377,0,240,Camperplaats Lookerland Holten
+52.2847,4.5060,1,52,Camping Sollasi
+52.2844,6.7180,2,6,Paalcamping Twickel
+52.2829,6.1731,1,0,Boerderijcamping De Kleverkamp
+52.2819,5.5821,1,52,Klarenbeek
+52.2818,5.5713,1,52,Mariahoeve
+52.2816,4.4911,1,0,Over 't Bruggetje
+52.2815,4.4847,1,0,Camping Le Parage
+52.2788,5.6036,1,0,Brem en Den
+52.2780,5.8093,1,52,Mennorode
+52.2778,6.4500,0,120,Camperplaats Holten
+52.2777,6.4486,1,124,Camping Ideaal
+52.2762,4.7578,1,124,Westeinder Vinkhoeve
+52.2761,6.3241,1,52,Ikkinkshof
+52.2758,7.0029,1,0,De Veldzijde
+52.2757,6.9644,1,52,Erve Punte
+52.2753,5.0994,1,0,Amsterdamse Lichtbond Naturistenvereniging Dagrecreatie
+52.2745,4.8830,1,52,Aemestellehoeve
+52.2738,5.4384,1,252,Naturistenpark Flevo-Natuur
+52.2733,4.4776,1,52,Camping de Wulp
+52.2731,4.4805,0,241,Camperplaats De Guldenroede
+52.2725,5.5369,1,0,Strandparc Nulde
+52.2722,4.4770,0,0,Stacaravanpark Rik van Soeren
+52.2716,4.4759,1,52,De Carlton
+52.2694,7.0139,0,0,Camperplaats Bookholtlaan
+52.2689,4.4710,1,4,Camping de Duinpan
+52.2688,5.4924,1,4,Erkemederstrand
+52.2680,5.7767,1,52,Weijdehorst
+52.2675,6.2480,0,240,Camperplaats De Brandkoele
+52.2666,5.4288,1,52,Natuurkamping De Altena
+52.2665,4.4747,1,0,Bungalow- en Caravanpark De Wijde Blick
+52.2663,6.5217,1,0,De Bovenberg
+52.2657,4.5218,0,0,Camping Molenzicht
+52.2652,5.9807,1,52,Doornekamp
+52.2641,4.8722,1,0,Boerin Marie
+52.2641,6.1173,1,52,De Polmate
+52.2635,5.7552,0,193,Camperplaats Ouwediek
+52.2626,5.6077,0,2,Camperplaats Putten
+52.2625,6.6627,1,52,De Kroeze Danne
+52.2622,4.7310,0,0,
+52.2620,5.3725,0,0,Camping Nieuwboer
+52.2620,5.6778,1,253,Natuurkampeerterrein Drie
+52.2619,6.4331,1,0,De Zuurberg
+52.2612,5.9976,1,52,Bomhofshoeve
+52.2609,6.5244,1,52,De Keujer
+52.2599,6.6824,0,81,Het wapen van Delden
+52.2598,6.3529,1,60,Camping de Coolewee
+52.2594,5.4391,1,4,Energy-up
+52.2594,5.7103,1,0,Recreatiepark De Bosrand
+52.2592,4.7278,1,52,Recreatiepark Aalsmeer
+52.2572,6.4594,1,4,Recreatiepark De Poppe
+52.2570,6.2941,1,52,Camping De Flierweide
+52.2569,5.1471,1,52,De Fransche Kamp
+52.2564,5.3967,1,52,Camping Marina Eemhof
+52.2564,5.4633,0,193,Nijkerk aan Zee
+52.2548,6.3739,0,112,Camperplaats De Pothaar
+52.2547,5.9252,1,52,Landgoed de Ploeg
+52.2537,6.7263,1,61,Camping Mooi Delden
+52.2532,4.9538,1,0,Winkeloord
+52.2532,6.5041,1,0,De Keite
+52.2517,6.1165,1,5,Mini Camping Hello Twello
+52.2516,5.5373,0,208,De Leembrug
+52.2513,6.1480,1,4,Stadscamping Deventer
+52.2507,7.0288,1,1,Erve Beernink
+52.2502,6.2997,0,2,Camperplaats Sporthal De Uutvlog
+52.2495,6.0567,1,52,Camping de Weeltenkamp
+52.2493,4.4626,1,253,Op Hoop van Zegen
+52.2484,6.0489,1,0,Minicamping 't Oegenbos
+52.2483,6.5123,1,5,Esch Camping Kaampert
+52.2483,6.9038,0,225,Lonneker Es
+52.2467,5.6193,1,52,Camping Boslust
+52.2466,7.0367,0,1,Camperplaats Skop'nboer
+52.2464,6.1272,1,0,Camping Buitenpost
+52.2463,6.7550,0,240,Camperplaats Eulerhook
+52.2460,5.6195,1,52,'t Ravenest
+52.2459,6.8153,1,0,De Zwaaikom
+52.2458,4.6988,1,52,De Westeinder
+52.2458,6.4788,1,52,Het Kleine Velthuis
+52.2451,6.9381,0,49,Camperplaats Het Hoge Boekel
+52.2432,4.9000,1,53,Botsholland
+52.2432,5.3147,1,52,Buitenlust
+52.2428,5.7092,1,0,Bungalowpark Kastelenhof
+52.2426,5.7767,1,4,Camping Wildzoom
+52.2407,6.5167,1,4,Hessenheem
+52.2395,5.6219,1,0,Beekhoeve
+52.2385,6.6516,1,52,De Broak
+52.2380,6.4463,1,52,De Bles
+52.2379,5.6943,1,4,Camping het Speulderbos
+52.2376,5.6919,1,4,Camping de Wijde Blik
+52.2367,4.4996,1,52,Camping Jachtlust
+52.2362,5.7279,1,52,De Solse Berg
+52.2362,6.8114,1,0,Mini Camping Twekkelo
+52.2358,4.5392,1,0,Camping Het Engeltje
+52.2353,6.5360,1,0,Monte Bello
+52.2345,6.0983,0,2,
+52.2336,5.7688,1,0,Klein Emelaar
+52.2331,5.6716,1,0,Camping Rusthoeve
+52.2326,5.7079,1,4,Camping de Kalverhoeve
+52.2325,6.1331,1,0,de Wildernis
+52.2320,6.3203,1,52,De Hoge Moât
+52.2318,5.7518,1,53,Camping Meerveld
+52.2315,5.5140,1,188,Kampeerboerderij De Spochthoorn
+52.2310,6.5481,1,0,Bergzicht
+52.2291,5.7285,1,4,Camping De Boerenzwaluw
+52.2280,5.7276,1,0,Minicamping De Reebok
+52.2264,5.4766,0,0,Camperplaats P Watergoor
+52.2263,5.3562,1,53,Eemlandhoeve
+52.2259,6.4762,1,0,Landgoed Kattenbergse Hoeve
+52.2254,4.6202,0,241,Het Groene Hart
+52.2244,6.9302,0,0,Hammiehoeve
+52.2208,4.5544,1,52,De Hof van Eeden
+52.2205,4.5460,0,113,Jachthaven Jonkman Camperplaats
+52.2183,5.7880,1,12,Landal Rabbit Hill
+52.2180,4.7113,1,0,Camping de Drecht
+52.2176,6.3467,1,253,Camping De Vrolijk
+52.2169,5.4436,1,52,Camping Coterlet
+52.2168,6.7823,1,132,Scharrelhoes
+52.2162,6.3464,1,252,Natuurkampeerterrein De Vrolijk
+52.2154,6.0270,1,52,Het Kleine Schaap
+52.2145,6.5640,1,52,Camping Koelert
+52.2136,6.1437,1,4,Landgoedcamping De Lathmer
+52.2135,6.4193,1,52,De Bosrand
+52.2129,5.5703,1,52,minicamping Gervense Heide
+52.2126,4.6674,1,252,Straat-Hof Boerderijcamping
+52.2124,5.5357,1,52,De Elzenhoeve
+52.2122,5.7672,1,52,Caitwickerzand
+52.2120,6.6700,0,197,De Bentelose Esch
+52.2114,4.4083,1,52,Molecaten Park Noordduinen
+52.2100,4.5592,1,4,Boerderij camping Kaag
+52.2098,6.2860,1,0,Camping De Waterjuffer
+52.2087,6.1094,1,0,Kampeerhoeve Bussloo
+52.2085,6.3763,1,0,Gelders Laren
+52.2082,4.5164,1,0,De Wasbeek
+52.2070,6.0648,1,52,Boerderijcamping Den Hoek
+52.2066,6.0921,1,0,Minicamping De Hane
+52.2056,6.5607,1,125,Buitenplaats Vinckeboom
+52.2054,6.9011,0,1,Camperplaats Diekmanstadion
+52.2049,4.7546,1,0,Camping Het Groene Hart
+52.2048,5.6501,1,180,'t Zevenbosch
+52.2030,6.3567,1,132,Camping Nijveld
+52.2021,5.6535,1,52,De Zanderij
+52.2020,5.4667,0,1,camperplaats Stal Hiensch
+52.2010,5.0432,1,0,Fort Spion
+52.2004,4.5508,1,0,De Horizon
+52.2003,4.4587,1,52,Vakantiepark Koningshof
+52.2002,6.2545,1,0,Minicamping t Hietbrink
+52.2001,6.3750,1,252,Boerderij Camping Hietkamp
+52.1996,4.9603,1,52,Boerderijcamping Demmerik
+52.1993,6.7675,1,0,Onder de sterren
+52.1992,5.8426,1,0,Landgoedcamping Westerwolde
+52.1985,4.5549,1,52,'t Haasje
+52.1984,4.5560,1,0,De Boekhorst
+52.1984,6.2157,1,56,Jong Amelte
+52.1967,5.2451,1,52,Allurepark de Zeven Linden
+52.1951,4.7737,0,193,Camperplaats Zevenhoven
+52.1947,4.9183,1,52,Buitenleven Kamperen
+52.1940,5.1560,1,4,Camping Zonnehoek
+52.1939,4.9688,1,5,Oukoop 46
+52.1938,4.6164,1,0,De Veense Bukker
+52.1938,6.3818,1,0,Mini camping Haarman
+52.1936,5.1294,1,61,HollandMenCamp
+52.1936,5.6783,1,193,Jacobus Hoeve
+52.1930,4.3865,1,252,Zuidduinen
+52.1928,6.2972,1,0,Camping Braakhekke
+52.1916,5.5270,1,116,De Rode Berk
+52.1913,6.5740,1,0,De Mölnhöfte
+52.1897,4.8323,1,4,Groene Hart Camping
+52.1897,6.7113,1,245,Hof 'T Sprakel
+52.1887,5.6364,1,0,Beertjeshoeve
+52.1886,6.0461,0,209,Camperplaats en melkveebedrijf De Grote Leigraaf
+52.1884,5.6358,1,0,Park Florinata
+52.1883,5.5398,1,0,Camping De Maaneschijn
+52.1882,6.7604,1,0,Camping Stepelerven
+52.1881,5.0199,1,253,Camping Doornenbal
+52.1878,4.5227,1,0,Zeeverkennerscentrum Kagerplassen
+52.1877,4.8102,0,193,Camperplaats Klaase Bos
+52.1875,5.6636,1,52,De Meidoorn
+52.1870,6.4893,0,0,On the road again
+52.1867,6.5683,1,52,Boerderijcamping De Wezel
+52.1866,6.4913,1,52,On the road again
+52.1864,6.7902,1,4,Camping Buytenplaets Boekelo
+52.1862,6.4908,0,0,Camper Hoeve On the road again
+52.1839,5.6659,1,52,Camping Ruimzicht
+52.1832,6.5782,0,208,Camperpark Diepenheim
+52.1822,5.6441,1,52,Van Kerssen
+52.1822,6.3963,1,52,Lieftink
+52.1815,5.6442,1,61,'t Westdorp
+52.1812,6.5858,0,129,Camperpark Achterhoek - Den Blanken
+52.1812,6.8580,1,4,Bek'n Schop
+52.1807,6.5870,1,128,Camping Den Blanken
+52.1803,6.4663,1,60,Camping Vrijland
+52.1801,6.6291,1,53,Markveldseveld
+52.1798,6.5649,1,52,De Kiefte
+52.1791,5.0433,1,0,De Vier Elementen
+52.1785,6.7587,0,48,Erve Kievit
+52.1784,6.8658,1,0,De Loeks
+52.1780,5.2001,1,252,Natuurcamping Fazantenhof
+52.1776,5.6154,1,52,De Kleine Stroet
+52.1776,5.7644,1,253,Natuurkampeerterrein Zanderdennen
+52.1772,6.7973,1,0,Camping Twente
+52.1767,4.8634,1,52,Natuurkampeerterrein Amstelkade
+52.1757,4.6118,1,0,
+52.1755,5.5851,1,0,Camping Romalo
+52.1742,5.6269,1,52,Costa del Zeumeren
+52.1740,5.9842,1,164,De Wolfskuil
+52.1737,5.6037,1,52,Zeumeren
+52.1736,6.3839,1,52,De Kolk
+52.1727,5.6993,1,52,Hoeve Kootwijk
+52.1719,5.9140,1,0,Camping De Wapenberg
+52.1717,6.2431,1,0,De Wijte
+52.1709,6.8380,1,1,'t Kippeboertje
+52.1703,4.5870,1,52,Camping De Freek
+52.1690,4.4822,0,65,Boerhaaveplaats
+52.1678,5.3645,0,241,Camperplaatsen Insteekhaven
+52.1678,5.5325,0,253,Groot Westerveld
+52.1677,4.5486,1,4,Ons Wijland
+52.1676,5.3655,0,74,Camperplaats Insteekhaven, Amersfoort
+52.1671,6.1227,1,0,Natuurkampeerterrein De Haverkamp
+52.1662,4.9493,1,0,Onder de panne
+52.1649,4.8180,1,0,Kampeerhoeve Koole
+52.1646,6.2984,1,0,De Vetweide
+52.1640,6.6006,1,124,Lolotte
+52.1638,6.2501,1,4,Het Waldhoorn
+52.1636,6.3172,1,4,De Baankreis
+52.1630,6.5900,0,48,Noordijkerveld
+52.1621,5.3784,0,209,Camperplaatsen Eemhaven
+52.1621,6.0350,0,193,An de bèke
+52.1614,6.4923,1,0,Erve Scherpzicht
+52.1597,6.0358,1,52,Ut Grûne Veld
+52.1590,5.9896,1,68,Minicamping De Roseboom
+52.1582,4.7225,1,52,De Nachtzwaluw
+52.1582,5.3352,1,44,Duynparc Soest
+52.1571,4.4791,0,1,Stadsparkeerrerein Haagweg Leiden
+52.1563,5.4422,1,0,Zorgcamping De Ruif
+52.1545,4.7044,1,0,Wijngaard Camping Naescas
+52.1545,5.5058,1,0,Camping Nieuw Hof
+52.1543,5.3301,1,4,Naturistenterrein De Birk
+52.1543,6.8442,1,52,De Nieuwe Bosplaats
+52.1533,5.1509,1,0,Boerderijcamping Hofstede de Twaalfgaarden
+52.1526,4.4335,1,229,Camping Maaldrift
+52.1517,6.0936,0,89,Camperplaats Voorst
+52.1515,6.2895,1,253,Domein Groot Besselink
+52.1513,5.7141,1,4,Boerderijcamping De Hazendonk
+52.1511,5.3310,1,0,Camping 't Monnickenbosch
+52.1511,5.7453,1,245,Huttopia de Veluwe
+52.1509,6.4312,1,52,Erve Harkink
+52.1508,6.0231,1,52,De Vinkenkamp
+52.1498,6.0028,1,244,De Bosrand
+52.1496,6.8255,1,4,Camping De Veldscholte
+52.1495,4.5201,0,0,Camperplaats De Limes
+52.1484,6.5465,1,1,de Hooiberg
+52.1476,6.1009,1,196,Camping Erve de Weijenberg
+52.1470,5.1426,1,52,Poldercamping de Kooi
+52.1463,4.3844,1,52,Camping Duinrell
+52.1458,5.0593,1,125,Camping Langs de Akker
+52.1441,6.7227,1,52,Scholtenhagen
+52.1435,4.7564,1,4,Camping De Speld
+52.1432,6.0345,1,0,De Bosgraaf
+52.1426,6.0422,1,0,Minicamping de Loenense Brug
+52.1424,4.5466,1,52,Hoeve Dijkzicht
+52.1422,4.4944,1,4,Camping Stochemhoeve
+52.1422,5.5047,1,0,De Kleine Fliert
+52.1413,4.4989,1,4,De Achtertuin
+52.1403,5.7573,1,52,De Midden Veluwe
+52.1397,6.7252,1,0,Bergsehaak
+52.1394,6.5762,1,0,Hof van Moeder Aarde
+52.1390,6.3909,1,53,Regenerative farm & camping 't Gagel
+52.1384,6.4476,1,0,De Heksenlaak
+52.1380,6.8576,1,4,Camping de Meene
+52.1369,6.1989,0,65,Camperplaats Houtwal Zutphen
+52.1363,5.7558,1,52,'t Zandwater
+52.1353,6.8074,1,1,Boerderijcamping de Beek
+52.1344,5.9649,1,0,Vakantiecentrum De Hertenhorst
+52.1329,5.9439,0,209,Camperplaats Het Lierderholt
+52.1326,6.2978,1,124,Oude Meulenbrugge
+52.1313,5.9470,1,197,Vakantiepark Het Lierderholt
+52.1308,5.9425,1,4,'t Spoek
+52.1303,5.2241,1,0,Camping Bos Park Bilthoven
+52.1293,4.9688,1,52,Boerderij Hazenveld
+52.1293,5.6510,0,241,Camperplaats De Hoge Valk
+52.1286,6.3639,1,52,Camping 't Groote Veld
+52.1285,5.7613,1,52,De Tepelenburg
+52.1281,6.1556,1,124,Landschapscamping 't Lentinck
+52.1277,5.7448,1,52,De Harscamp
+52.1274,4.8964,1,52,Camping 't Oortjeshek
+52.1270,5.9051,1,52,'t Schinkel
+52.1268,6.4355,1,0,Camping Reusterman
+52.1254,5.8968,1,0,Camping Wildrust
+52.1253,5.1278,1,4,Tussen Hemel en Aarde
+52.1253,6.2865,1,52,Wagenvoort
+52.1234,5.6383,0,193,De Groene Hoek
+52.1231,4.4638,1,252,Camping Vlietland
+52.1230,6.6735,0,0,Erve Berg en Dal
+52.1225,6.0354,1,4,Minicamping Molenallee
+52.1223,5.5306,0,0,Het Ommetje
+52.1210,5.9199,1,52,Camping 't Veluws Hof
+52.1206,6.3689,1,4,Camping de Wildenborcherhof
+52.1203,6.4819,1,20,Stelkampsveld
+52.1202,5.6227,1,52,De Morgenster
+52.1198,5.9076,1,52,De Pampel
+52.1193,6.0081,1,252,Reeëndal
+52.1186,5.6818,1,52,De Hucht
+52.1184,6.5499,1,0,Camping Overbiel
+52.1177,6.2286,1,0,De Heicohoeve
+52.1172,6.2276,0,193,De Heicohoeve
+52.1155,5.5364,0,0,De Grote Glind
+52.1140,5.6549,1,52,Stal 't Lage Veld
+52.1138,5.3653,1,4,De ReCreatie
+52.1137,6.3644,1,52,Natuurkampeerterrein Olthuys
+52.1128,5.4419,1,1,Larik's Hoeve
+52.1123,5.5137,1,0,Folda
+52.1123,6.3596,1,0,Camping Prinsenhoeve
+52.1122,4.4767,1,0,Camping Leiden-Zoeterwoude
+52.1122,6.5478,1,0,Oetdoor
+52.1120,4.7706,1,0,De Hollandse Boerderij
+52.1118,6.4250,1,65,Camping 't Fleerhof
+52.1112,6.3544,1,52,Hoeve Kroep An
+52.1110,4.5020,1,52,Hoeve Rustdam
+52.1110,6.1078,1,52,Naturistencamping "De Kikker"
+52.1110,6.5906,1,0,Camping Veldzicht
+52.1106,5.5093,0,193,Camperplaats Bij Frans
+52.1104,4.3464,1,253,Duinhorst
+52.1102,6.5086,1,52,Klein Haneveld
+52.1093,5.6233,1,116,Mini-camping De Kijkvelder
+52.1093,6.0926,1,0,Recreatiecentrum "De Wrange"
+52.1088,6.0102,1,252,Natuurkampeerterrein Zegenoord
+52.1085,4.6486,1,0,Mini-camping Polderflora
+52.1084,5.7604,1,60,Het Kikkergat
+52.1072,5.4150,0,0,De Mof
+52.1072,6.5221,0,113,Camperpark 't Dommelholt
+52.1071,5.7434,1,52,De Damakker
+52.1070,5.7781,1,0,de Lindehof
+52.1065,5.7550,1,53,De Nieuwe Hof
+52.1062,4.4107,1,52,S.V.R. Camping Noorthey
+52.1061,4.4562,1,52,De Merenburger
+52.1060,6.3540,1,0,Camping 't Meulenbrugge
+52.1058,4.8844,1,52,De Boerinn
+52.1054,6.4490,1,52,Schoneveld
+52.1051,6.0901,1,0,Natuurkampeerterrein Het Hallse Hull
+52.1046,4.5355,1,52,Veldhoeve
+52.1043,5.7619,1,60,Camping De Veluwe
+52.1039,6.4429,1,52,Camping Tamaring
+52.1036,5.7628,1,52,Camping Otterlo
+52.1031,6.5750,1,52,De Deeskerhof
+52.1024,6.5008,1,52,Kerkemeijer
+52.1023,5.5371,1,0,De Leughte Resort Renswoude
+52.1020,6.2611,1,52,Rietman
+52.1019,6.3442,1,4,De Grasplas
+52.1006,5.1483,1,0,City Camping Utrecht
+52.1003,6.0805,1,0,Robertsoord
+52.1003,6.5694,1,124,Natuurcampeerterrein 't Scharvelt
+52.1001,4.6239,1,252,Tuin van Epicurus
+52.0999,6.2004,1,0,Boerderijcamping de Hank
+52.0998,6.2368,0,193,Op 't Norde
+52.0994,5.7465,1,0,Kampeerboerderij Pepelenburg
+52.0988,5.7641,1,188,Minicamping De Kwekerij
+52.0981,5.7428,1,52,Nieuw Beekdal
+52.0979,5.6408,1,52,Recreatiecentrum De Goudsberg
+52.0978,6.7372,1,0,Camping Den Borg
+52.0974,4.6149,1,0,Koperwiek
+52.0963,5.7742,1,0,de Bosrand
+52.0962,6.4813,1,4,Mini camping Brinkman
+52.0956,6.5853,1,52,Campanula
+52.0951,6.6858,1,253,Camping Ont moeten
+52.0949,6.2710,1,4,'t Uitzicht
+52.0945,5.7675,1,52,Het Lorkenbos
+52.0945,6.5609,1,0,Erve 't Byvanck
+52.0942,6.0830,1,0,De Brummel
+52.0939,5.7505,1,4,Het Mussennest
+52.0936,5.6607,1,52,Camping de Rimboe
+52.0934,4.9443,0,241,Polderhaan
+52.0933,5.2851,1,4,Allurepark De Krakeling
+52.0928,4.8866,1,4,Camping Bij Batenstein
+52.0928,5.7707,1,53,Beek en Hei
+52.0914,4.9148,0,2,Camperplaats Veldwijk Woerden
+52.0912,6.6240,1,0,De Fontein
+52.0902,6.6583,1,52,De Bombam
+52.0894,5.6531,1,0,Jeugd Kampeerterrein
+52.0893,6.7062,1,52,Koordes
+52.0888,6.4393,1,124,'t Haller
+52.0881,5.7780,1,52,EuroParcs De Zanding
+52.0880,4.6667,0,177,Camperplaats De Scheve Schoffel
+52.0874,6.0269,1,252,Landal Coldenhove
+52.0862,5.7696,1,52,De Wije Werelt
+52.0843,6.3548,1,52,'t Lebbink
+52.0840,5.5535,1,0,Camping de Grebbelinie
+52.0808,5.3846,1,52,Camping 't Boerenerf
+52.0804,6.3577,1,0,Minicamping de Bijvanck
+52.0797,5.6027,1,52,Beukhof
+52.0797,6.7105,1,52,'t Veld
+52.0783,6.5304,1,52,Falkenborg
+52.0777,5.3890,1,52,Vakantiepark De Heigraaf
+52.0777,6.3802,1,52,'t Haller
+52.0764,5.4698,0,209,Camperplaats De Pol
+52.0756,5.6262,1,52,De Wuitekamp
+52.0754,6.3391,0,209,Camperplaats de Boomgaard
+52.0752,6.3385,1,0,Camping de Boomgaard
+52.0741,5.6644,1,0,TopParken - Resort Bosvallei
+52.0736,5.3897,1,0,Camping Eijckelenburg
+52.0735,6.6025,1,0,De Vlierhof
+52.0733,6.3884,1,125,Minicamping Erve Zonnehoeve
+52.0729,6.2714,1,52,Warnstee
+52.0724,5.6339,1,52,De Ton
+52.0723,6.6414,1,52,Het Eibernest
+52.0707,6.2781,1,52,De Nachtegaal
+52.0692,5.6200,1,52,De Oldenhove
+52.0686,6.0856,1,0,Camping Boszicht
+52.0683,6.5024,1,0,Camping De Meibeek
+52.0682,6.0785,1,0,Vakantiedorp De Jutberg
+52.0678,6.0563,1,0,Recreatie Centrum H.A.L.
+52.0666,6.4552,1,52,'n Ibink
+52.0655,4.6358,1,0,Kampeerboerderij aan’t Bentwoud
+52.0650,6.3192,1,52,Wiemelinkhof
+52.0641,6.2738,1,0,Minicamping De Achterhoek
+52.0630,5.9349,1,0,Camping Terlet
+52.0628,5.3335,1,0,Vakantiepark De Maarnse Berg
+52.0626,5.5191,1,0,De Kleine Weide
+52.0626,6.2168,1,52,De vrije Geest
+52.0616,6.3770,1,132,De Scharf
+52.0612,6.5735,0,49,Erve Roos
+52.0603,4.4325,1,60,De Drie Morgen
+52.0602,6.1875,0,241,Camperplaats Landlust
+52.0597,4.2119,1,4,Vakantiepark Kijkduin
+52.0582,6.3558,1,0,Kom-Es-An
+52.0571,5.1999,1,44,Buitengoed De Boomgaard
+52.0569,5.5072,1,0,Minicamping Groeperkade
+52.0564,6.1454,1,0,Mini Camping Breukink
+52.0558,5.4254,1,52,Oud Meijenhorst
+52.0552,5.3173,1,52,Het Grote Bos
+52.0544,5.3777,1,52,Vakantiecentrum De Halm
+52.0535,6.6748,1,0,Camping de Goede Hoop
+52.0534,6.4472,1,52,Dennemaat
+52.0526,5.5096,1,52,De Reiger
+52.0521,6.6532,1,52,De Snippert
+52.0518,6.5079,1,61,Camping Broekhorst
+52.0515,5.4196,1,52,Camping Meck
+52.0494,6.4061,1,0,Natuurcamping Reebok
+52.0490,4.8969,1,52,Natuurcamping De Boerderij
+52.0487,6.4090,0,65,CP de Garve
+52.0483,6.4141,1,0,De Veldhoek
+52.0482,6.3674,1,52,'t Meestershuus
+52.0478,5.1882,1,252,Camping de Vliert
+52.0478,6.6318,1,4,Minicamping Groot Antink
+52.0473,4.8959,1,20,Natuurkampeerterrein de Oude Boomgaard
+52.0462,6.4045,1,0,Natuurcamping Fazant
+52.0460,5.0187,0,17,Jachthaven Marnemoende Camperplaatsen
+52.0449,6.4067,1,0,Natuurcamping Eend
+52.0444,6.3035,0,2,Camperplaats Hengelo (gld)
+52.0419,6.3978,1,0,Natuurcamping Veldhoen
+52.0417,6.3939,1,52,Landgoed 't Zand
+52.0415,5.4485,1,253,Het Leersumse Veld
+52.0414,6.2811,0,112,De Vlinder
+52.0403,6.3425,1,52,De Kloostertuin
+52.0390,5.7334,1,52,Camping Zuid Ginkel
+52.0387,5.2297,1,0,Camping Prinsenhof
+52.0385,5.3014,1,0,Boschlust
+52.0385,6.3931,1,0,Natuurcamping Buizerd
+52.0384,6.5769,1,52,De Hippe Kip
+52.0379,5.0171,0,121,Campererf Achter de Sloot
+52.0379,5.4729,1,52,Op de Heuvelrug
+52.0378,6.6341,1,0,Marveld Recreatie
+52.0376,6.1601,1,0,De Zwarte Schaar
+52.0372,6.3803,1,0,Natuurcamping Konijnenwei
+52.0366,6.2462,1,0,Minicamping de Bult
+52.0362,6.1312,1,0,Camping EuroParcs Marina Strandbad
+52.0360,5.0295,1,1,De Voormolen
+52.0346,5.2406,0,241,Camperplaats de Kersenpit
+52.0346,6.3876,1,0,Natuurkampeerterrein Het Zand
+52.0345,5.0319,0,1,Caravanpark de Voormolen
+52.0345,6.3972,1,0,Wolfersweide
+52.0343,6.3864,1,0,Natuurcamping Specht
+52.0340,6.3858,1,0,Natuurcamping Hazeveld
+52.0339,5.2656,1,0,Strosteeg
+52.0326,6.6821,0,241,Erve Bogman
+52.0309,4.9501,0,0,Nieuw Vogelenzang
+52.0305,6.3394,1,52,Camping 't Bosch
+52.0304,5.4603,1,12,Molecaten Park Landgoed Ginkelduin
+52.0295,5.8230,1,0,Minicamping Kooningsveld
+52.0289,6.5850,1,0,De Leeghte minicamping
+52.0280,6.1619,1,0,Camping IJsselstrand
+52.0279,5.3849,1,0,Vakantiepark Bonte Vlucht
+52.0258,5.8564,1,124,Arnhem Vakantiepark Oostappen
+52.0223,5.8397,1,0,Nieuwe Maesberg
+52.0207,6.1891,1,1,Boerencamping Remmelink
+52.0206,6.2948,1,0,Coens Camping
+52.0202,6.3027,1,0,Mini camping Het Hoegen
+52.0188,4.3789,1,44,Vakantiepark Delftse Hout
+52.0188,6.0232,1,0,Buitenverblijf Het Groene Woud
+52.0183,4.8294,1,0,Bij Groen Geluk
+52.0175,5.2429,0,217,Aan het Dorp
+52.0175,6.0632,1,188,De Eikeboom
+52.0168,4.8322,1,0,De Boogaard
+52.0156,6.6679,1,4,Wellness Camping Stoltenborg
+52.0153,6.0513,0,0,WSV De Engel
+52.0146,6.3575,0,193,De Bronckhorst
+52.0144,6.5127,1,0,Motorcamping bij het Vuur
+52.0141,4.5342,0,2,Camperplaats Bleiswijk
+52.0123,6.2854,1,0,Camping Toeven
+52.0113,5.3855,1,237,Camping Darthuizen
+52.0111,6.1327,0,113,Passantenhaven Doesburg
+52.0102,5.3303,1,0,De biologische boer Tom Verkerk
+52.0102,6.3869,1,0,Camping De Betteld
+52.0088,6.7385,1,0,Boerderijcamping Poelhuis
+52.0083,5.8008,1,124,Camping Lindenhof
+52.0082,4.5634,1,52,Camping De Koornmolen
+52.0071,5.8706,1,228,Warnsborn
+52.0067,5.4248,1,61,Natuurkampeerterrein Klein Groenbergen
+52.0054,5.7261,1,52,Recreatiepark De Dikkenberg
+52.0049,4.2843,1,253,Zwetzone
+52.0043,4.7645,0,65,Hofstede Kloosterstein
+52.0034,6.3634,1,0,Camping Pluimerskamp
+52.0031,5.7374,1,0,De Bruidssuite (Natuurcamping Quadenoord groepsterrein)
+52.0021,4.8298,0,48,Mini Camping/Camperplaats Nooitgedacht
+52.0018,4.1375,1,44,Vlugtenburg
+52.0018,4.7891,0,241,Aantjes-Blokhuis
+52.0018,4.9182,1,4,SVR Camping 'Midden op 't Landt'
+52.0014,4.9533,1,116,Recreatie Landschap Rosenboom
+52.0014,5.4278,1,0,De Boterbloem
+51.9998,6.7578,1,52,Erve Hesselink
+51.9990,4.7566,1,252,Camping Streefland
+51.9986,6.3451,0,2,Camperplaats Zelhem
+51.9981,5.0901,0,1,Parking Ponthoeve
+51.9973,4.1335,1,5,
+51.9973,6.6813,1,52,Leurdijk
+51.9971,5.7388,1,252,Natuurkampeerterrein Quadenoord
+51.9971,6.7185,1,132,Hilgerszand
+51.9963,4.1318,1,112,Jagtveld Camperplaats Hoek van Holland
+51.9959,6.0380,1,52,De Mars
+51.9955,5.2970,1,4,Boerencamping de Bossewaard
+51.9952,5.8242,1,0,AanVeluwe
+51.9945,5.0542,1,52,De Bruin
+51.9943,6.2554,1,5,Camping Jena
+51.9930,6.5312,1,52,Woltas
+51.9928,6.7341,1,0,Minicamping Nieuw Bovenhuis
+51.9925,6.2801,1,117,De Graafschap
+51.9923,6.5650,0,241,Camperplaats Zwembad Meekenesch
+51.9913,4.1303,1,253,Hoek van Holland
+51.9913,6.7190,1,0,Camping & Klompenmakerij Ten Hagen
+51.9903,6.7223,1,4,Camping 't Hilgelomeer
+51.9898,6.0523,0,113,Camperpark - Jachthaven 't Eiland
+51.9892,6.7794,1,0,Natuurkampeerterrein Lutje Kössink
+51.9891,6.2471,1,0,Groot-Zande
+51.9891,6.3151,1,0,Minicamping Nessst
+51.9888,6.7015,1,252,Camping&Glamping Morskershoeve
+51.9887,6.7229,1,1,'t Paardeweitje
+51.9880,6.1954,1,52,Camping Siebieverden
+51.9879,5.1306,1,60,Camping Everstein
+51.9876,6.7668,0,0,golfclub Winterswijk
+51.9870,6.5886,1,4,Achterhoeks Goed
+51.9869,4.7469,1,252,Boerencamping Vreede is Rijckdom
+51.9868,5.7752,1,0,Camping Gerritsen-van Dijk
+51.9868,6.7399,1,60,Camping Wieskamp
+51.9865,5.0477,1,0,Klein Scheveningen
+51.9861,5.0573,1,0,Clementie
+51.9860,5.1598,1,4,Natuurcamping Fort WKU
+51.9860,6.3505,1,245,Brugginck
+51.9856,6.4659,1,52,Hofshoeve
+51.9837,6.4482,1,12,Hessenoord
+51.9830,6.5923,1,52,'T Zotte Schaap
+51.9814,6.0609,1,0,Minicamping Smids
+51.9803,5.2994,1,52,'t Boomgaardje
+51.9799,5.4709,1,4,de Ooievaar
+51.9784,5.4283,1,0,Vakantiepark het Eiland van Maurik
+51.9783,4.1208,0,2,Camperplaats Koningin Emmaboulevard
+51.9782,4.5216,1,108,Camping Het Lansingerland
+51.9777,4.3881,1,4,Naturisten Camping Abtswoudse Hoeve (NAVAH)
+51.9776,4.1744,1,125,Camping Antoniushoeve
+51.9774,6.5602,1,0,Minicamping De Flier
+51.9754,6.5649,1,0,Minicamping de Kei
+51.9743,4.3832,1,125,Delflandhoeve
+51.9741,4.7819,1,252,Farmcamps de Stolkse Weide
+51.9738,5.4423,1,52,Het Wielseveld
+51.9733,5.8463,1,125,Oosterbeeks Rijnoever
+51.9732,5.7734,1,52,Camping De Boersberg
+51.9723,4.7610,1,52,Rekreatiepark De Kooi
+51.9710,4.3051,1,252,Het Zonneveld
+51.9709,6.4341,1,4,Camping Reugebrink
+51.9707,5.4917,1,124,Camping Augustinus
+51.9707,6.3597,1,4,Wandelcamping Pluk de Dag
+51.9703,6.6470,1,0,Minicamping 't Voorde
+51.9683,5.8355,0,73,Camperplaats Vogelenzang
+51.9678,6.1979,0,113,Kleindorp
+51.9670,4.3728,1,60,De Grutto
+51.9632,5.4051,1,0,MarinaPark Bad Nederrijn
+51.9630,5.4794,1,52,Blijwerven
+51.9628,5.1773,0,241,Fort Everdingen
+51.9620,5.2815,1,52,Jachthaven Beusichem
+51.9619,5.2211,0,1,Camping Jachthaven De Helling
+51.9617,4.8454,0,217,De Vlisterhoeve
+51.9616,5.1739,1,124,Camping fort Everdingen
+51.9610,5.6592,0,2,Wageningen, parkeerplaats Rijnhaven
+51.9606,6.4854,1,4,De Kool
+51.9596,4.9395,1,52,De Koekoek
+51.9589,4.3531,1,124,Natuurkampeerterrein Ta Fête
+51.9586,6.5746,1,0,De Neeth
+51.9575,6.3790,1,149,Natuurkampeerterrein Distelheide
+51.9556,6.1778,1,0,Natuurkampeerterrein Landgoed Het Jagershuis
+51.9553,4.2870,1,252,Hoeve Bouwlust
+51.9545,5.7306,0,2,Camperplaats Heteren
+51.9542,6.5762,1,0,Boerderij 't Lankhof
+51.9532,6.7424,1,0,Landgoed Zonnebloem
+51.9517,6.7353,1,4,Het Winkel Recreatiepark
+51.9512,6.7699,1,52,De Appelweide
+51.9509,6.1962,1,121,Natuurcamping De Dassenboom
+51.9501,6.5330,1,52,De Wolboom
+51.9493,4.9178,1,52,Wilgenwei
+51.9493,5.5424,1,0,Camping De Fruitboom
+51.9489,6.6936,1,4,Camping Vreehorst
+51.9485,6.6428,1,0,Vakantiepark De Twee Bruggen
+51.9483,5.7752,1,0,Landgoed Overbetuwe
+51.9482,6.7755,1,52,Camping Renskers
+51.9466,6.3318,1,0,Recreatiepark De Wrange
+51.9466,6.3685,1,0,Kampeerboerderij Villa's Weide
+51.9459,6.7773,1,52,De Rotmanshoeve
+51.9455,5.0471,1,52,Bij Nader Inzien
+51.9452,5.3379,1,0,De Maat
+51.9443,6.5431,1,4,Camping Goorzicht
+51.9438,6.5956,1,52,'T Olde Baôten
+51.9425,6.5421,1,0,De Nieuwe Welpshof
+51.9421,4.8640,1,4,Stadscamping Schoonhoven
+51.9421,5.4972,1,0,De Betuwe Hoeve
+51.9417,5.4904,1,1,Camping Het Achterhuis
+51.9413,5.4960,1,0,De Akker
+51.9406,5.6000,1,52,De Markplas
+51.9394,5.5427,1,5,De Betuwse Hofjes
+51.9394,5.6005,1,52,De Linie
+51.9365,5.5464,1,0,Natuurkampeerterrein Den Oude Dam
+51.9363,4.8197,1,252,de Bovenstad
+51.9359,6.7887,1,4,Belevenishof
+51.9358,5.9454,0,2,Parking Huissen Molenweide
+51.9355,4.9640,1,52,De Victorie
+51.9334,6.5819,0,194,Camperplaats 't Noorden Aalten
+51.9331,4.0800,1,1,Beachhotel & Lodges Oostvoorne
+51.9320,5.4612,1,4,Camping Stad en land
+51.9319,4.9659,1,52,Boogert
+51.9319,6.7828,1,0,Vakantiepark de Italiaanse Meren
+51.9318,5.4805,1,52,De Vijverhof
+51.9313,6.6187,1,0,Camping Chaletpark Boomans
+51.9311,6.4281,1,0,De Speelhoeve
+51.9307,4.4451,1,0,Stadscamping Rotterdam
+51.9297,6.4025,1,52,Camping Halfweg
+51.9294,5.4743,1,52,Het Strandje
+51.9287,6.4414,1,4,Camping 't Eikenbos
+51.9286,4.1375,1,0,Veld 11
+51.9286,4.1388,1,0,Veld 12
+51.9286,4.1399,1,0,Veld 13
+51.9285,4.1353,1,0,Veld 10
+51.9285,6.2610,1,5,Kindercamping Jan Klaassen Dromenland
+51.9269,5.6447,1,52,Camping Graafsland
+51.9266,6.6956,1,4,Minicamping Damkotshuisje
+51.9264,5.9932,1,5,minicamping Dieker´s Hof
+51.9263,6.6408,1,52,Slotboom
+51.9259,6.2621,1,0,Camping Te Boomsgoed
+51.9251,5.2872,1,52,De HartenWeide
+51.9250,5.4140,1,52,Graaff en Woerd
+51.9230,6.5169,1,0,De Möllenhook
+51.9229,4.1620,1,0,Schreiershaven
+51.9229,5.4334,1,0,Glamping de Oever
+51.9227,6.4805,1,68,De Zonnehoek
+51.9222,5.3278,1,1,Minicamping Buren
+51.9216,6.7192,1,0,De Brömmels Camping en Geitenkaasboerderij
+51.9207,6.5354,1,4,Camping De Andere Kant (FKK)
+51.9196,4.4010,0,1,Doelenplein
+51.9194,6.7511,1,0,Veenemaat Mini Camping
+51.9193,4.3937,0,1,Noordvest Schiedam
+51.9186,4.1459,1,4,Modjo-Kerto
+51.9180,6.0024,0,193,Wellinghoeve
+51.9163,4.2453,0,65,Camperplaatsen Haven Maassluis
+51.9162,6.3071,1,252,De Kemperplas
+51.9160,5.5519,1,52,Quint
+51.9159,6.3721,0,2,Camperplaats de Paasberg Silvolde
+51.9147,4.2505,0,192,Camperplaatsen Veerpont
+51.9133,6.3075,1,52,Het Kleine Laar
+51.9129,5.5104,1,52,De Bonenkamp
+51.9124,4.1775,1,1,
+51.9114,4.1830,1,4,De Krabbeplaat
+51.9105,6.4282,1,124,Natuurkampeerterrein Nieuwe Buyl
+51.9104,5.8886,1,53,De Grote Bredelaar
+51.9103,6.4074,1,52,Op de Keizer
+51.9102,5.9441,1,53,Mongoolse Camping QKLQ
+51.9099,6.7178,1,0,Minicamping Roerdinkhof
+51.9098,6.5761,1,0,Kempink
+51.9096,6.4153,1,132,'t Meyböske
+51.9092,6.7228,1,0,De Harmienehoeve
+51.9072,4.0786,1,53,Camping Ketjil
+51.9070,4.0724,1,60,Kampeerterrein Duinen van Oostvoorne
+51.9058,4.1768,1,52,Camping de Meeuw
+51.9058,5.0626,1,52,Ter Leede
+51.9055,6.1375,1,0,Camping Campschroer
+51.9048,4.0971,1,180,Mini Camping Roos
+51.9040,6.4525,1,180,De Biezenhof
+51.9038,6.1309,1,4,Rivo Torto
+51.9032,5.1359,1,4,De Kooise
+51.9025,5.9835,1,52,De Waay
+51.9025,6.1963,1,4,'t Peeske
+51.9021,5.0733,1,0,Natuurkampeerterrein Kampeerbosje Leerdam
+51.9011,6.1779,1,0,Vakantiepark De Byvanck
+51.9008,5.0266,1,52,De Grienduil
+51.9000,6.5088,1,52,Caspershuus
+51.8996,6.3546,1,0,Recreatiecentrum Slootermeer
+51.8995,4.1271,1,52,Mini Camping de Bark
+51.8995,5.0296,1,52,De Groene Geer
+51.8988,5.7689,1,0,Minicamping Achter t Hofke
+51.8984,5.1841,1,0,Betuwestrand
+51.8978,4.9355,0,113,Minicamping Giessenwaard
+51.8971,5.6056,0,241,Camperplaats Veerdam
+51.8971,6.0703,1,53,De Rijnstrangen
+51.8966,5.3219,1,124,De Karekiet
+51.8965,5.3606,1,4,Camping De Vergarde
+51.8964,5.7871,1,0,De Hooge Brug
+51.8937,4.7230,1,52,de Landhoeve
+51.8927,4.8703,1,52,Het Salamandertje
+51.8898,6.5689,1,0,Minicamping Koenders
+51.8896,5.9099,0,0,Camperplaats Bemmel
+51.8894,6.0766,1,52,Gelders Eiland
+51.8888,5.8746,0,113,De Woerdt
+51.8873,6.2992,1,53,Mini camping 'de Hartjens'
+51.8865,5.0870,0,1,Parking Lingedijk
+51.8854,5.4423,0,1,Camperplaatsen Waalkade Tiel
+51.8854,5.9500,0,241,Camperpark Lingewaard
+51.8845,5.2851,0,240,Camperplaats Achter 't Veer
+51.8844,4.9608,1,52,De Groene Waard
+51.8843,5.1234,1,0,Felis Hoeve
+51.8829,5.0868,0,1,Parking Glasmuseum Leerdam
+51.8827,6.5094,1,77,De Blökke
+51.8823,4.0542,1,0,Camping Waterbos
+51.8814,5.5487,1,0,Camping Den Hoogen Berg
+51.8807,5.3987,1,4,Camping aan de Linge
+51.8805,6.2110,1,4,Camping De Slangenbult
+51.8796,5.3501,1,0,Camping In Den Boomgaard
+51.8788,6.2100,1,52,Brockhausen
+51.8784,6.4989,1,0,Boerderijcamping de Mebel
+51.8778,5.1898,1,4,Camping De Pit
+51.8773,6.4870,1,0,Minicamping De Stege
+51.8770,5.4227,1,0,Camping Tussen de Dijken
+51.8769,5.2153,1,5,Vakantiepark De Rotonde
+51.8763,5.8045,1,0,de Grote Altena
+51.8762,5.7206,1,4,Re-creatieoord De Hoogewaard
+51.8760,5.9893,1,252,Camping Waalstrand
+51.8743,4.9172,1,253,Camping Slingeland
+51.8728,5.8834,1,52,Mini Camping Landgoed Doornik
+51.8727,6.1167,1,4,De Boschhof
+51.8718,5.2616,1,0,De Kijfakker
+51.8704,5.6465,1,0,Camping Maas en Waal
+51.8693,6.1147,1,52,De Himmeling
+51.8682,6.0748,1,0,Camping De Bijland
+51.8679,5.6947,1,0,Camping de Muk
+51.8675,5.6970,1,0,Camping de Muk
+51.8642,5.4406,1,0,Rijskampen
+51.8626,4.0844,1,52,Wilgenhoek
+51.8622,5.6482,1,0,Camping De Morgenster
+51.8622,6.0791,0,113,Camping Steengoed
+51.8622,6.3848,1,52,'t Zwaantje
+51.8612,6.0050,1,37,De Hazelaarshof
+51.8600,4.7123,1,116,Camping IJsclub Oud-Ablas
+51.8596,4.7309,0,0,Vertoeven bij Verhoeven
+51.8594,6.0355,1,4,De Rijnhof
+51.8584,4.6767,0,241,Camperpark Kinderdijk
+51.8581,4.0746,1,52,Camping Houten Paardjes
+51.8572,4.7530,0,113,Campererf Farm Nescio
+51.8567,6.3111,1,0,Ponyboerderij camping 's Gravenhof
+51.8562,6.0310,0,241,'t Crumpse hoekje
+51.8560,4.0945,1,52,Midicamping van der Burgh
+51.8557,5.4075,1,0,Resort de Betuwe
+51.8547,4.3407,0,1,Camperstandplaats Hongerlandsedijk
+51.8539,4.0805,1,252,Camping Rondeweibos
+51.8535,4.9216,0,192,Camperplaats de Groot
+51.8532,5.0505,1,4,De Leuve Hoeve
+51.8513,6.0991,0,65,Europakade Tolkamer
+51.8490,5.6871,1,52,Het Buitenhuis
+51.8479,4.3237,0,1,Camperplaats Vredehofstraat Spijkenisse
+51.8473,6.1462,0,66,Camperplaatsen Beijenwaard Spijk
+51.8462,6.0048,1,60,Camping De Puthorst
+51.8456,4.9194,1,52,Kweetal
+51.8456,5.0402,1,4,De Lievelinge
+51.8440,4.7459,0,0,IJsboederij 't Koeienstalletje
+51.8439,5.6711,1,0,De Tolbrug
+51.8430,5.5625,0,241,Beverplaats 't Mun
+51.8415,5.9225,1,0,Camping De Weijde Blick
+51.8398,5.2441,1,52,De Eendenkooi
+51.8389,6.3801,0,0,waar het wondert
+51.8375,6.4034,1,0,De Bosrand
+51.8360,5.2214,1,117,De Hoge Haren
+51.8358,5.4960,1,0,De Schans
+51.8353,6.3998,1,52,'t Oostenriek
+51.8350,5.5508,1,52,Het Groene Eiland
+51.8344,4.8631,0,129,Camperplek Stal Vonk
+51.8327,4.5515,1,4,Recreatiepark De Oude Maas
+51.8316,5.5618,0,113,Riverside Camperplaats
+51.8312,5.5366,1,52,Moleneind
+51.8302,4.1155,1,252,Weergors
+51.8295,5.5669,1,52,Het Megensche Veerhuis
+51.8284,5.6886,1,205,Minicamping Zus & Zus
+51.8269,4.9649,0,193,De Punt
+51.8257,5.3797,0,0,Camperplaats Bol-Varik
+51.8233,4.2342,1,52,natuurkampeerterrein de Kersegaard
+51.8228,5.5754,1,1,Natuurkampeerterrein De Maasakker
+51.8224,3.9136,1,252,Toppershoedje
+51.8222,5.0305,1,52,Fort Vuren
+51.8219,4.2739,0,2,Camperplaats Stompaardsedijk Bernisse
+51.8200,4.1301,0,1,Camperplaats Zuidfront Hellevoetsluis
+51.8195,5.5457,0,200,Camperplaats De Pont
+51.8185,5.1249,1,4,Camping De Zwaan
+51.8181,3.8980,1,0,Klepperstee
+51.8181,3.9143,1,0,Prinsenhof
+51.8180,3.8849,1,4,Camping Zonnewende
+51.8175,3.8976,0,193,Drive-in Camperpark Ouddorp aan Zee
+51.8174,4.9977,1,4,De Mosterdpot
+51.8166,5.6192,1,52,Maaspark recreatie
+51.8161,5.9360,1,5,Minicamping Wylerberg
+51.8158,3.9013,1,0,Klepperstee
+51.8157,5.3950,1,0,Camping Heerewaarden
+51.8144,5.0275,0,2,Camperplaats Loevestein
+51.8142,4.1965,1,52,Camping Zonnehoeve
+51.8139,4.7245,0,112,Jachthaven Westergoot
+51.8126,4.3908,1,193,De Kreek
+51.8115,4.9418,1,0,Camping de la rue
+51.8107,5.2399,0,2,Camperplaats De Beersteeg
+51.8105,4.7504,1,4,Stayokay Dordrecht
+51.8102,5.4131,1,0,Maaspark De Lithse Ham
+51.8096,5.9206,1,125,Camping De Groote Flierenberg
+51.8093,4.6529,0,2,Camperplaats Weeskinderendijk
+51.8087,4.7210,1,124,De Kleine Rug
+51.8083,3.9021,0,0,Camping Klarebeek
+51.8073,4.7211,1,0,Het Loze Vissertje
+51.8066,5.9111,1,4,Camping De But
+51.8034,3.8627,1,0,Camping 't Westen
+51.8027,5.9232,1,4,Camping Nederrijkswald
+51.8003,4.0327,0,241,De Vlugtheuvel Camperplein
+51.7997,5.7487,1,5,Camping Het Scharrelnest
+51.7990,4.0320,1,0,Landschapscamping De Vlugtheuvel
+51.7986,5.9699,1,5,Minicamping Lagewald
+51.7980,5.9497,1,5,Minicamping De Klos
+51.7968,3.8908,1,52,Cornelia Hoeve
+51.7960,3.8919,1,0,Camping Zuidhoek
+51.7959,5.9571,1,0,Camping Landgoed Den Heuvel
+51.7954,5.9360,1,5,Mini-Camping 'De Hoge Hof'
+51.7941,5.8414,0,192,Camperplaats Malden
+51.7934,4.3873,1,20,Kriekenboogerd
+51.7925,3.8739,1,52,Brouwersdam
+51.7921,5.7788,1,4,Bij de 3 Linden
+51.7910,5.0927,1,0,Boeren camping
+51.7905,4.0324,1,252,Boerderijcamping Woutrinahoeve
+51.7901,4.7928,1,52,Natuurkampeerterrein De Knotwilg
+51.7900,5.7171,0,241,Camper erf "De Holtsehoek" Balgoy
+51.7873,4.7942,1,124,Mini-Camping "De Witboom"
+51.7852,4.8695,1,4,Selevia Hoeve
+51.7843,4.9389,1,52,'t Hulpgat
+51.7842,5.9368,1,253,Vakantiepark de Oude Molen
+51.7828,5.8925,1,0,Bungalowpark en Camping Cantecleer
+51.7828,5.9392,1,0,Camping de Lubert Groesbeek
+51.7821,5.1072,1,0,Camping de Herberg
+51.7816,4.9651,0,1,Landgoed Clootwijck
+51.7810,5.9173,1,252,Natuurkampeerterrein Groesbeek
+51.7802,5.0940,1,52,de Kaaie Paole
+51.7781,5.0800,1,4,De Hoge Waard
+51.7781,5.9833,1,124,Het Smokkelpad
+51.7779,5.7082,1,5,Camping Het Moasland
+51.7775,5.5226,0,2,
+51.7771,5.1297,1,124,Camping De Rietschoof
+51.7770,5.9758,1,4,Camping Bij Ons
+51.7747,5.9746,1,5,Camping de Leigraaf
+51.7745,4.1547,1,0,FarmCamps Op Flakkee
+51.7744,5.0657,1,4,Minicamping 't Wài-ke
+51.7716,5.8214,1,5,Camping Heumens Bos
+51.7682,5.8078,1,5,Camping de Eikelaar
+51.7645,5.2191,1,0,Minicamping de Spijken
+51.7629,5.2242,1,245,de Hoppies
+51.7626,4.1709,0,208,Jachthaven Middelharnis
+51.7625,5.6240,1,4,Vakantiepark Herperduin
+51.7623,4.0702,1,52,Elizabethhoeve
+51.7613,5.7127,0,65,Camperplaats "De Bronkhorst"
+51.7607,4.1003,1,48,Oranjehof
+51.7595,5.9242,1,53,Klein Amerika
+51.7585,3.8532,0,113,Camperpark Marina Port Zélande
+51.7571,5.0194,1,60,Camping Oldershof
+51.7568,4.6176,1,20,Polderland
+51.7565,3.8659,1,252,Port Zélande
+51.7552,5.9254,1,4,Camping Op den Stuwwal
+51.7551,4.4275,1,245,Camping 't Volgerland
+51.7547,5.1531,1,125,Natuurkampeerterrein Kasteel Nederhemert Zuid
+51.7518,5.9465,1,5,Camping de Zoete Aagt
+51.7513,4.8407,1,36,Boerderijcamping Van Bergeijk
+51.7511,5.8287,1,5,Watersportcamping 't Loo
+51.7510,5.8267,0,0,
+51.7500,4.9075,1,124,Geitenbrij
+51.7479,5.3465,1,4,Camping Ter Drucht
+51.7473,4.5606,1,197,Bonaventura
+51.7433,5.8975,0,193,Camperplaats Mook Starthoeve
+51.7430,4.2012,0,0,De Torenstee
+51.7426,5.8385,1,5,Camping Nr.17
+51.7424,4.2430,0,17,Jachthaven Atlantica
+51.7407,5.8039,0,241,Camperplaats De Kleine Geest
+51.7400,3.7874,1,52,Zonnedorp
+51.7397,3.7795,1,0,Duinhoeve
+51.7396,3.7903,1,253,International
+51.7393,5.4414,1,52,Minicamping Huismans
+51.7389,4.7425,2,4,Kanokampeerplaats Jonge Deen
+51.7388,3.7924,1,132,De Kempe
+51.7388,3.8875,1,52,Den Osse
+51.7383,5.1406,0,241,Camperplaats Heusden
+51.7383,5.9570,0,64,Camperplaats De Diepen
+51.7381,5.2355,1,125,Minicamping Bokhoven
+51.7372,3.8326,1,0,Camping de Strandloper
+51.7369,3.8185,1,252,Land & Zee
+51.7366,3.8283,1,252,Camperplaats Brouwersdam
+51.7358,3.8064,1,252,De Zeeuwse Kust
+51.7358,3.8265,1,0,Camping Duin en Strand
+51.7357,4.7575,1,1,Biesboschhoeve
+51.7356,3.8838,1,52,d'Ouwe Weie
+51.7355,3.8563,1,52,Zilt bij Zee
+51.7348,3.8268,0,97,Camping Duin En Strand
+51.7339,5.9130,1,1,Camping Eldorado
+51.7336,3.8668,1,52,Zeeland Camping
+51.7336,5.4020,1,4,Boerderijwinkel & Minicamping 'Het groene erf'
+51.7335,5.7734,1,5,Natuurkampeerterrein Gloeiend Groen
+51.7334,5.7053,1,1,Minicamping Driehuis
+51.7329,4.3565,1,60,Glamping Cast Away eiland Tiengemeten
+51.7320,3.7948,1,1,Camping Helleweg
+51.7317,3.8214,1,52,Recreatiepark Klaverweide
+51.7315,3.8390,1,52,Camping Muralt
+51.7314,3.9477,1,4,Camping Kijkuit
+51.7310,3.8900,1,52,Buitenplaats De Oorsprong
+51.7309,3.9091,1,52,Noordernieuwland
+51.7309,5.6032,1,0,Camping De Maashorst
+51.7306,5.8352,1,0,Achter ut Huus
+51.7303,3.7765,1,52,Minicamping Manege Grol
+51.7301,3.8072,0,53,Hoeve Batenburg
+51.7300,3.8589,1,52,Groenhil
+51.7296,5.7184,1,0,Camping Bruinsbergen
+51.7286,3.7616,1,52,Vakantiepark Schouwen
+51.7281,3.8287,0,5,De Vrolijke Molen
+51.7280,3.8642,1,52,Corneliahoeve
+51.7278,4.8873,1,0,Kurenpolder
+51.7272,3.8665,1,124,7Huizen aan Zee
+51.7269,3.9484,1,52,De Zonnehoeve
+51.7262,5.1287,1,116,Minicamping De Reekens
+51.7261,3.7969,1,0,natuurkampeerterrein Hoeve Batenburg
+51.7261,3.9366,1,52,Oud Bommenede
+51.7261,5.6338,1,0,Charme camping Hartje Groen
+51.7260,3.7746,1,52,De Oase
+51.7254,3.8424,1,52,Olden Hoeve
+51.7248,3.7502,1,52,de Brem
+51.7234,3.8443,1,52,Terra Promessa
+51.7232,5.0886,1,52,Camping de Linde
+51.7226,5.8410,1,109,D'n Driehoek
+51.7224,3.7617,1,52,De Toekomst
+51.7215,4.2314,1,20,Camping 't Vogelnest
+51.7207,3.7693,1,52,De Eschdoorn
+51.7195,3.8570,1,52,Lopswekken
+51.7193,3.8758,1,4,Het Brieden
+51.7185,3.7275,1,52,De Duinhoeve
+51.7185,3.7670,1,52,Camping De Wijde Blick
+51.7180,3.8069,1,52,Camping Hakehoeve
+51.7178,3.8582,1,124,Den Engelsman
+51.7174,3.8224,1,52,De Schelphoeve
+51.7173,5.7939,1,53,Camping De Tienmorgen
+51.7169,3.7718,1,52,Agri-Nova
+51.7168,3.9759,1,60,Veerhoek
+51.7168,4.4387,1,0,Camping Fort Buitensluis
+51.7162,5.9534,1,52,'t Zwammetje
+51.7158,5.8460,0,177,Camperplaats Ons Plekske
+51.7155,4.5894,0,193,Camperplaats Jachthaven Strijensas
+51.7151,3.7982,1,0,Recreatiebedrijf Boot
+51.7151,3.8888,1,52,La Ferme
+51.7150,3.7884,1,72,Hof van Renesse
+51.7149,5.0890,1,0,Waleuk
+51.7146,3.7258,1,52,Ginsterveld
+51.7145,3.8827,1,52,Hoge Heul
+51.7144,4.6977,0,1,Jachthaven Crezee
+51.7128,3.8989,1,52,Duivendijke
+51.7119,3.9534,1,52,Zonnemaire
+51.7115,5.6792,1,124,De Kreitsberg
+51.7109,3.9575,1,0,Camping Akkerleven
+51.7107,3.8894,1,52,De Zonnehoek
+51.7103,4.1305,1,48,'t Anker
+51.7100,3.7492,1,52,Minicamping Waverijn
+51.7099,6.0229,1,0,Minicamping de Niers
+51.7098,4.8044,1,0,Beverburcht
+51.7097,3.8367,1,116,De Zwenk
+51.7095,3.8481,1,49,De Groene Weide
+51.7092,4.6902,1,52,'t Weeltje
+51.7081,4.6273,1,0,Residence Waterweelde
+51.7076,5.8117,1,252,Landgoed De Barendonk
+51.7075,4.8129,0,1,Camper Park Jachthaven Biesbosch
+51.7069,3.7210,1,52,Groenewoud
+51.7067,3.9361,1,52,Kristalmaire
+51.7063,3.9517,1,4,Hofstede Zonnevliet
+51.7062,3.7428,1,20,d'Ouwe Veiling
+51.7061,4.8216,1,0,Minicamping Beachclub Puur
+51.7056,3.7281,1,52,In de Boogerd
+51.7053,3.8887,1,52,De Strohalm
+51.7047,3.8656,1,52,Nova Cura
+51.7047,5.4308,1,0,Vinkeloord
+51.7044,3.7339,1,52,El Dorado
+51.7039,5.9664,0,193,Maas Camp
+51.7036,4.1376,1,0,De Grevelingen
+51.7033,4.8641,0,241,WSV Geertruidenberg
+51.7028,4.2933,1,52,De Schaapswei
+51.7023,3.7550,1,52,Het Eiland
+51.7022,3.8172,1,4,Boerderijcamping Dorpzicht
+51.7019,3.9139,1,52,Ruimzicht
+51.7010,5.4142,1,1,Naturisten Vereniging Hertogstad
+51.7007,3.8848,1,52,de Zeester
+51.7006,3.7519,1,52,De Fruitgaard
+51.7000,5.9740,0,1,Camperplaats Martinushof Gennep
+51.6998,5.9536,1,5,Camping de Maasvallei
+51.6996,3.9416,1,52,De Zeeuwse Vlag
+51.6992,3.7476,1,52,Dapperhof
+51.6987,4.2657,0,0,
+51.6985,4.2663,1,52,De Lage Werf
+51.6977,5.8465,1,52,De Cinquant
+51.6973,4.7747,1,0,Minicamping Oud Drimmelen
+51.6969,3.7463,1,52,Weideveld
+51.6967,3.8790,1,52,De Hooge Meet
+51.6964,4.1931,1,52,Fase
+51.6963,4.7017,1,0,Groene Camping in de Polder
+51.6959,5.6563,1,0,De Heische Tip
+51.6957,5.3910,0,193,Camperplaats Berlicum
+51.6948,3.8595,1,52,Mol
+51.6940,5.4172,1,0,Camping De Hooghe Heide
+51.6940,5.5816,1,52,De Lindenhoeve.
+51.6940,5.5823,1,52,Uitgerust
+51.6940,6.0004,1,0,Minicamping Looierheide
+51.6939,5.2801,0,73,Camperplaats Den Bosch
+51.6914,3.8882,1,248,Slagershof
+51.6907,3.8509,1,49,De Bloemhoek
+51.6902,3.8800,1,52,TellersHoeve
+51.6901,3.7819,1,52,Smallegange's Dijk
+51.6897,3.8995,1,124,Minicamping 't Rond'oekje
+51.6893,5.8267,1,0,Het Wisbroek ( groepsaccomodatie en boerderijcamping )
+51.6893,6.0074,0,2,Camperplats Old Inn-Bar & Kitchen
+51.6884,3.7265,1,52,De Rozenhof
+51.6870,5.3244,1,0,Stadscamping Overboord
+51.6868,3.7377,1,52,Burgh
+51.6867,3.7672,1,0,Brabers
+51.6867,4.9218,1,52,Hoeve De Bonte Kraai
+51.6865,3.7665,1,52,Veldvreugd
+51.6860,3.8879,1,53,Camping de Hoogte
+51.6859,3.7409,1,52,Camping Klapwijk
+51.6857,5.5411,0,0,Camperplaats De Landing
+51.6856,3.7355,1,52,Kraaijestein
+51.6854,3.9065,1,52,De Heuvel
+51.6842,3.9009,1,52,'t Wekken
+51.6832,3.9822,1,0,Boerderijcamping de Kleine Schorre
+51.6830,5.9963,1,252,Camping de Bloksberg
+51.6827,3.7251,1,0,Molenberg
+51.6823,3.8919,1,52,inicamping De Zeester
+51.6821,3.7574,1,52,Oud-Brabers
+51.6819,3.7165,1,65,Duinrand Recreatie (Oost)
+51.6819,5.8365,1,0,De Keuterij ( Mini-Camping )
+51.6815,4.1990,1,0,Camping De Krammer
+51.6813,3.7150,1,1,Wielewaal Recreatie
+51.6806,5.6746,1,60,Molenzicht
+51.6799,3.8970,1,52,Appelgaerd
+51.6791,5.7730,1,0,De Nieuwenhof
+51.6788,3.7248,1,0,Sine-Cura
+51.6788,5.4301,1,125,Camping Namasté
+51.6786,3.8779,1,0,Minicamping de Vospit
+51.6779,3.7224,1,48,Haaymanshoeve
+51.6776,3.7263,1,52,Minicamping Westland
+51.6775,3.7206,1,52,Welgelegen
+51.6775,5.6821,1,52,'t Oventje
+51.6762,3.8727,1,0,D'Oute Poppe
+51.6761,4.3024,1,52,Kastanjehoeve
+51.6755,6.0098,1,52,De Bosrand
+51.6753,3.7136,1,116,de Meypacht
+51.6751,5.4299,1,0,het Steenuiltje
+51.6744,3.7309,1,52,de Westbout
+51.6737,4.5242,1,4,Camping Boerderij de Schans
+51.6730,4.0321,1,53,Camping 't Hoge Zand
+51.6724,3.7064,1,0,Ardoer camping Duinoord
+51.6719,5.3615,1,60,De Groene Donk
+51.6709,5.7353,1,4,Het Peelvenneke
+51.6698,4.0157,1,48,Camping de Kermisrose
+51.6696,3.8841,1,0,De Brashoeve
+51.6692,5.7953,1,52,van Rossum's Troost
+51.6679,5.4818,1,0,De Meerdonk
+51.6652,6.0079,1,0,Camping Hoeve de Schaaf
+51.6641,5.1905,1,1,Distelloo
+51.6633,4.7664,1,0,Minicamping Johan & Caroline
+51.6627,5.1436,1,52,De Schaapskooi
+51.6626,5.7757,1,0,Camping Boszicht
+51.6618,5.4763,1,52,Bij ons achter
+51.6618,5.5812,1,4,Bedafs Hofke
+51.6599,5.0546,1,0,Mini Camping De Hoefstal
+51.6595,4.1634,0,2,Camperplaats Krammersluizen, Bruinisse
+51.6590,3.9131,1,52,'t Uulof
+51.6590,5.0865,1,4,Kaatsheuvel
+51.6569,3.9117,0,193,De Zandweg
+51.6560,5.1501,1,52,'t Smitske
+51.6559,6.0145,1,0,Mini Camping The Turnery
+51.6541,4.4634,1,0,Camping Ruigenhil
+51.6541,4.8270,1,0,Camping Vrachelen
+51.6531,4.0645,1,52,De Welblok
+51.6518,5.7864,1,52,'t Amans
+51.6513,5.2150,1,124,Minicamping 't Hoog
+51.6510,5.5685,1,0,Leijland
+51.6496,3.9407,1,124,Camping Zierikzee
+51.6482,4.7218,1,52,'t Mostoch
+51.6475,3.9098,1,252,De Toren
+51.6469,4.8095,1,5,Camping 't Kopske
+51.6468,3.9451,1,52,Gouweveer
+51.6464,4.8845,0,129,Camperlocatie Oosteind
+51.6460,3.9135,1,4,Camping Kloet
+51.6436,4.7926,1,1,Minicamping - Munnikenhof
+51.6434,4.4197,1,52,Mariëndreef
+51.6434,6.0870,1,4,Motorcamping De Hei
+51.6418,6.0041,1,4,Camping Hengeland
+51.6415,4.7906,1,0,Munnickenheide
+51.6411,6.0398,1,53,Natuurkampeerterrein De Cokse Heide
+51.6410,5.1787,1,0,Camping Weideblik
+51.6400,6.0036,1,0,Klein Canada
+51.6396,3.9842,1,52,de Vrijbuiter
+51.6391,5.5977,0,0,camperplaats Uden Maashorst
+51.6388,5.1599,1,124,De Zandkant
+51.6388,5.8975,1,52,De Esrand
+51.6385,5.1788,1,0,Minicamping de Stamhoeve
+51.6378,5.6736,1,0,Pop up Camping Hemels
+51.6377,5.8070,1,0,Vakantiepark de Bergen
+51.6372,5.1917,1,0,Runsvoort
+51.6368,5.6806,1,52,Hemels
+51.6367,6.0344,1,124,Camping Roland
+51.6358,5.8871,1,52,'t Buuteland
+51.6357,5.1167,1,4,Recreatiepark Duinhoeve
+51.6354,5.4073,1,52,De Miesboule
+51.6345,4.8014,1,252,Camping Kleine Abtshoeve
+51.6341,3.9223,1,4,Camping de Val
+51.6340,4.8054,1,4,Minicamping De Kwikstaart
+51.6311,5.0385,1,4,De Kraanvensche Berg
+51.6304,5.1173,1,125,Camping De Zandley
+51.6294,5.0143,1,4,Minicamping Le Silence
+51.6289,4.8325,1,252,Camping De Katjeskelder
+51.6283,5.0116,1,4,Camping De Zwammenberg
+51.6280,5.8598,1,60,Ullingse Bergen
+51.6274,5.3772,1,60,Natuurkampeerterrein Vogelenzang
+51.6271,3.9841,1,0,Diving Duuveland
+51.6270,5.0983,1,0,Moonen
+51.6264,5.9534,1,4,Minicamping 't Brenneke
+51.6254,5.1704,1,0,Hoeve De Mertel
+51.6249,3.9629,1,48,de Stelle
+51.6249,5.2125,1,0,De Gijzel
+51.6238,5.8526,1,181,Natuurkampeerterrein De Vlagberg
+51.6237,3.9872,1,53,De Kreekoever
+51.6227,3.9828,1,1,'t Sluitgat
+51.6202,5.7222,1,0,De Noordkant
+51.6171,5.0710,1,52,De Klokkenweide
+51.6169,3.9879,1,4,Camping Vierbannen
+51.6162,4.5281,1,252,Camping Markdal
+51.6152,5.9942,1,52,De Brunk
+51.6139,5.9844,1,52,De Brembroeken
+51.6127,4.8666,1,0,De Eekhoorn
+51.6122,5.9957,1,52,De Maasheggen
+51.6118,6.0526,1,0,De Smal
+51.6115,4.2748,1,4,Camping De Uitwijk
+51.6114,4.8990,1,0,De Duiventoren
+51.6106,4.8917,1,0,Recreatiepark en Camping 't Haasje
+51.6104,5.3588,0,241,Bij Boer Jos
+51.6101,5.0759,1,0,De Kommer
+51.6080,4.6947,1,0,Hof van Overveld Minicamping-Maisdoolhof
+51.6072,4.8587,1,0,De Hannebroeck
+51.6063,4.8660,1,0,Alliance
+51.6047,5.4108,1,124,Winery and Herbs
+51.6043,5.2379,1,53,Pergama Landjuweel
+51.6042,5.6516,1,52,De Weidevogel
+51.6041,5.4887,1,52,Het Goeie Leven
+51.6038,5.4315,1,0,Camperplaats en Minicamping 't Skônste Plekske
+51.6033,3.8319,1,52,Orisant
+51.6027,4.0397,1,48,Camping 't Oude Dorp
+51.6024,5.1673,1,0,
+51.6010,3.8203,1,52,Mattemburgh
+51.6001,5.8943,0,129,De Schaopswei
+51.5968,5.4997,1,125,Favora
+51.5962,3.7623,1,52,Zeelucht
+51.5961,3.6926,1,4,Anna Friso
+51.5958,3.6880,1,0,Camping de kering
+51.5947,4.6547,0,113,De Turfvaart
+51.5927,4.3741,1,0,Buiten aan de Baak
+51.5926,5.1552,1,52,De-Heikant
+51.5925,5.6958,1,5,Boekels Ven
+51.5912,4.5936,1,52,Minicamping Polderzicht
+51.5909,3.7704,1,0,
+51.5901,3.7206,1,0,Roompot
+51.5896,3.6695,1,52,Vredenhoef
+51.5896,3.7163,0,193,Roompot Beach Resort Camperparkeerplaats
+51.5896,6.0731,0,193,Camperplaats Bos & Heide
+51.5879,4.7636,0,1,Camperplaats Nijverheidssingel
+51.5869,3.6036,1,252,De Zandput
+51.5858,4.2150,1,4,The Hive
+51.5855,3.6073,1,4,Minicamping Schorre
+51.5854,5.3652,1,53,BlueWoods
+51.5850,3.8131,1,124,Minicamping Klaverwijk
+51.5850,5.4009,1,0,Minicamping De Geelders
+51.5843,3.6991,1,52,Hoeve Hofwijk
+51.5839,5.4831,0,241,Camperplaats De Geneugten
+51.5837,3.5862,1,60,Oranjezon
+51.5830,3.5823,1,52,Uitspanning Oranjezon
+51.5823,5.8395,1,0,An 't Kanaal
+51.5820,4.9042,1,0,D'n Mastendol
+51.5819,3.5992,1,0,Mini-Camping Rustenpolder
+51.5814,3.6059,1,52,Heerlykheit van de Polder
+51.5813,5.7922,1,0,Living Outdoor
+51.5808,3.9857,1,1,Camping Stavenisse
+51.5804,3.8610,1,0,Weizicht
+51.5804,6.1144,1,4,Camping Wolfsven
+51.5802,6.0040,1,108,Mini-camping Buitengoed Holthees
+51.5797,3.6691,1,52,Klompe
+51.5797,6.0731,1,0,Camping Halve Maan
+51.5795,3.5840,1,0,Minicamping Klein Zeeduin
+51.5795,5.8818,1,0,d'n Twist
+51.5791,6.0683,1,52,De Beukenhof
+51.5790,3.6133,1,4,Hofstede Elzenoord
+51.5780,3.6970,1,0,Molenhoek
+51.5778,3.6898,1,52,Five Star Farm
+51.5777,5.7752,1,0,Recreatiepark Elsendorp
+51.5774,5.4452,1,0,De Kienehoef
+51.5774,5.9969,1,4,Mini-camping Hoeve de Knol
+51.5770,3.5526,1,0,Minicamping Duno
+51.5767,5.7781,1,53,Elsendorp
+51.5755,5.9612,1,52,Aartsenhof
+51.5754,4.2391,1,0,Natuurkampeerterrein De Kreek
+51.5752,3.6069,1,52,De Boonepolder
+51.5750,3.5828,1,0,Loverendale Ter Linde
+51.5745,5.9743,0,241,Camperpark 't Schaartven
+51.5743,4.5501,0,49,Mieke's hof
+51.5742,3.6535,0,225,Camperpark Zeeland
+51.5738,4.8963,1,4,Heidelust
+51.5734,3.5392,1,0,Camping Duinrand
+51.5733,3.5906,1,124,Lepelhoeve
+51.5727,6.0711,0,65,Camperplaats Jachthaven 't Leuken
+51.5726,3.6115,1,52,Hofstede Molenzicht
+51.5724,3.6082,1,52,Hoeve het Tij
+51.5724,5.3468,1,4,Mini Camping Den Oorsprong
+51.5723,3.5640,1,52,Nooitgedacht
+51.5722,5.1550,1,0,Camping Het Karrewiel
+51.5721,4.8935,0,241,de Trekvogel
+51.5716,4.5018,1,1,40+ Camping De Nieuwe Riet
+51.5715,4.5667,1,1,Molecaten Park Bosbad Hoeven
+51.5711,5.2327,1,0,vakantiepark KampinaStaete
+51.5709,3.6780,1,52,Catharina Maria Hof
+51.5705,5.7454,1,0,De Kastanjes
+51.5703,5.1570,1,4,Heukeloms Hoefke
+51.5699,3.6156,1,52,De Peppel
+51.5694,3.6929,1,4,de Vlasschelf
+51.5693,3.6605,1,252,Receptie RCN de Schotsman
+51.5692,3.6153,1,52,De Groene Strook
+51.5690,3.6147,1,52,'t Vierendeel
+51.5685,3.5263,1,52,Shalom
+51.5684,5.2359,1,101,NIVON-(natuur)kampeerterrein Morgenrood
+51.5682,5.4425,1,0,Seniorencamping Donkershoeve
+51.5681,5.9973,1,0,Minicamping De Stille Hoek
+51.5680,3.7586,1,4,Minicamping Landzicht
+51.5679,6.0601,1,124,Leukermeer
+51.5674,5.4582,0,192,De Neul
+51.5671,6.0784,0,241,Camperplaats Seurenheide
+51.5669,3.6288,1,52,De Bokkesprong
+51.5662,3.6298,1,52,van Sparrentak
+51.5661,3.5904,1,4,de Boshoek
+51.5660,4.6946,1,4,Camping Liesbos
+51.5653,5.0200,1,0,Naturistencamping Hart van Brabant
+51.5651,3.5814,1,52,De Vijver
+51.5651,3.6278,1,52,Klein Arendsrust
+51.5649,3.7757,1,52,De Willemhoeve
+51.5648,3.5367,1,252,Victoria
+51.5647,3.7125,1,0,Bouw- en Plantlust
+51.5645,4.5525,1,0,Landgoed de Wildert
+51.5643,3.6089,1,52,Korenbloem
+51.5638,3.5347,1,52,Pomona
+51.5637,4.3204,1,0,Oudlandse Hoeve
+51.5636,4.8821,1,0,Brabantse Weelde
+51.5635,3.6188,1,52,De Eendracht
+51.5634,3.5463,1,249,Ons Buiten
+51.5630,3.5649,1,0,Camping Heulzicht
+51.5630,4.0360,1,52,Klinkenoord
+51.5628,3.5864,1,52,Landbouwlust
+51.5626,3.5986,1,0,Hooiperk
+51.5623,3.8503,1,52,De Bonte Koe
+51.5616,3.5747,1,52,Klein Rijnsburg
+51.5616,3.5972,1,52,Veldlust
+51.5611,5.6765,1,52,Dorpscamping Gemert
+51.5609,5.0718,1,0,Stadscamping Tilburg
+51.5608,3.5883,1,52,De Boshoorn
+51.5607,3.5431,1,49,Minicamping Lugtenburg
+51.5606,3.5867,1,52,Leeuwendamme
+51.5603,3.5143,1,0,Camping Louws
+51.5599,3.5323,1,52,Oba's Hofje
+51.5598,6.0432,1,252,Natuurkampeerterrein Landgoed Geijsteren
+51.5594,5.4582,0,1,Parking de Neul
+51.5592,5.2389,1,60,Rozephoeve
+51.5589,3.5222,1,52,De Dankbare
+51.5586,3.6053,1,49,De Goudsbloem
+51.5585,3.5203,1,52,Camping Westerhoeve
+51.5582,3.6293,1,52,de Geranium
+51.5581,3.6422,1,204,De Heksenketel
+51.5577,3.5581,1,0,Minicamping de Buck
+51.5575,3.6052,1,33,Molenperk
+51.5574,3.4866,1,0,Hof Domburg
+51.5573,3.5237,1,52,Mini Camping De Visserhof
+51.5565,3.6151,1,0,De Druiverank
+51.5564,3.5167,1,56,Westhove
+51.5563,3.8085,1,52,Annahoeve
+51.5563,3.8312,1,0,Camping De Zandkreek
+51.5561,3.5518,1,252,De Pekelinge
+51.5559,3.6490,1,48,Ben Trovato
+51.5559,6.0017,1,0,Camping De Oude Barrier
+51.5558,3.5832,1,0,'t Aardbeitje
+51.5555,4.9764,1,52,Minicamping Petit013
+51.5554,3.6180,1,125,Camping Gideonse
+51.5547,5.7438,1,0,Recreatiecentrum Het Zwarte Water
+51.5537,3.5624,1,52,de Kievit
+51.5535,3.6543,1,252,Veerse Pot
+51.5531,5.1893,1,52,De Lindehoef
+51.5530,3.5115,1,52,Roos en Doorn
+51.5529,3.6449,1,132,Natuurkampeerterrein Het Veerse Gat
+51.5528,3.5272,1,4,De Oosthoek
+51.5524,4.6790,0,0,De Zandspuy
+51.5523,6.1162,1,0,Anderegg's
+51.5520,3.4984,1,52,Duinzicht
+51.5516,3.5860,1,52,Minicamping Carpe Diem
+51.5515,3.4680,1,0,Noordduin
+51.5512,3.4733,1,52,'t Veldehof
+51.5507,3.5087,1,252,Zeeuws Knoopje
+51.5506,3.4664,0,113,De Schelp
+51.5505,3.6393,1,52,Hoekvliet
+51.5503,3.4737,1,52,De Driesprong
+51.5499,3.8055,1,252,Paardekreek
+51.5494,4.8845,1,52,Wilgenweide
+51.5492,5.2326,1,0,Arbeid Adelt
+51.5488,3.4994,1,52,Minicamping Aagtekerke
+51.5478,3.6293,1,52,Bij de Molen
+51.5470,5.4892,1,52,De Graspol
+51.5470,6.1563,1,252,Hoeve de Maasduinen
+51.5468,5.4357,1,0,Camping Den Goeiendonk
+51.5464,4.3155,1,197,De Dassenplas
+51.5462,3.6391,1,0,Wel = Gelegen
+51.5461,6.0899,1,4,Residentie De Kooy
+51.5459,3.5584,1,0,Minicamping Ko
+51.5454,3.4987,1,52,Schoolzicht
+51.5453,5.2515,1,0,Anne Marie Hoeve
+51.5452,3.5168,1,52,Oosterzicht
+51.5446,3.5062,1,52,Molenzicht
+51.5444,3.6285,1,48,Dorpszicht
+51.5441,3.6086,0,129,Camping Olmenveld
+51.5439,3.4843,1,52,Knorrenburg
+51.5439,3.5052,1,0,Nieuw-Erve
+51.5435,3.8104,1,52,Camping 't Veerse Meer
+51.5433,5.2201,1,0,Minicamping Oisterwijk
+51.5427,5.2459,1,64,De Gerrithoeve
+51.5420,5.2360,1,253,Minicamping Het Kruispunt
+51.5417,5.2110,1,60,De Stellophoeve
+51.5414,6.0452,1,253,Natuurcamping Den Buizerd
+51.5413,3.7821,1,52,De Heerlijkheid van Wolphaartsdijk
+51.5411,3.8082,0,209,Camperpark 't Veerse Meer
+51.5407,4.7994,1,52,De Beekhoek
+51.5396,4.5532,0,0,Camperplaats de Rucphense weide
+51.5395,3.4858,1,52,De Walnoot
+51.5395,3.4882,1,52,Minicamping Klaproosje
+51.5395,6.1612,1,4,Minicamping D'n Dikkenberg
+51.5391,4.1349,1,0,Landschapscamping Kruytenburg
+51.5389,3.5685,1,52,De Kreekrug
+51.5388,3.6526,1,52,Trouw voor Goud
+51.5386,3.4847,1,52,Sint Jan
+51.5384,4.0651,1,52,De Muie
+51.5381,3.5379,1,49,Minicamping De Wegeling
+51.5378,3.4918,1,52,de Westhoek
+51.5375,4.8619,1,52,Schouteveld
+51.5371,3.4880,1,52,'t Kalverweitje
+51.5371,3.4897,1,52,Aan de Waterspiegel
+51.5369,3.6551,1,52,Zanddijk Buiten
+51.5369,4.9199,1,52,Het Gilzer Lindehof
+51.5367,3.4891,1,52,Ponyhof
+51.5359,3.4417,1,36,De zandbooi
+51.5359,3.5435,1,53,Minicamping Middenin
+51.5353,3.4760,1,0,Bos en Zee
+51.5353,4.6539,1,60,De Menmoerhoeve
+51.5350,3.4743,1,52,Francke
+51.5350,3.6623,1,4,Plantlust
+51.5346,5.9324,1,0,Camping Den Tiel
+51.5335,4.0795,1,4,Gorishoek
+51.5333,3.5992,1,52,Klaverblad
+51.5326,5.0181,1,252,Van 't Zandeind
+51.5321,3.6036,1,52,Sterrenbos
+51.5317,4.2238,0,240,WSV De Kogge
+51.5313,3.5671,1,4,'t Munnikenhof
+51.5312,3.4487,1,0,Minicamping de Vuurtoren
+51.5309,3.6316,1,0,De Harpe Weide
+51.5309,6.1191,1,0,Camping 't Veerhuys
+51.5308,6.1294,1,0,
+51.5306,5.2644,0,0,Camperpark Viermannekesbrug
+51.5296,3.4816,1,52,de Witte Baai
+51.5292,4.0735,1,69,De Zeester
+51.5288,3.5293,1,0,Minicamping Wisse
+51.5286,5.3369,1,0,Minicamping 't Laageind
+51.5278,3.5309,1,0,Minicamping Meidoorn
+51.5276,3.5269,1,0,Minicamping De Koehoorn
+51.5271,3.5617,1,49,Mini-camping in de bocht
+51.5265,5.6802,1,229,Eco-touristfarm De Biezen
+51.5258,4.5568,0,192,Camperplaats 't Zonnetje
+51.5257,3.6586,1,124,Camping Poppenkinderenburg
+51.5257,4.5444,1,52,Camping de Posthoorn
+51.5254,4.3433,1,52,de Heemshoeve
+51.5251,3.4826,1,0,Minicamping D'ouwe ploeg
+51.5251,4.5562,1,0,De Heerlijkheid Vorenseinde
+51.5250,3.5286,1,0,Minicamping Mariekerke
+51.5245,5.1582,0,0,Wouwkes' Camperplaats
+51.5238,5.5725,1,0,Minicamping Rust en Ruimte
+51.5235,3.9856,1,4,Camping Kleine Stelle
+51.5226,5.5736,1,0,Vogelhof
+51.5223,3.4762,1,124,Minicamping Boudewijnskerke
+51.5222,5.2800,1,60,Camping de Kroon
+51.5219,6.0352,1,252,Parc de Witte Vennen
+51.5213,4.9826,1,52,de Rielse Ree
+51.5213,5.3941,0,2,Carpoolplaats de Wilg
+51.5212,3.5269,1,4,Camping Krijger
+51.5203,3.4744,1,52,De Visser
+51.5203,5.1381,1,4,Lake Resort Beekse Bergen
+51.5202,3.5991,1,52,Klein-Leliendale
+51.5200,4.8643,1,52,Minicamping Inrana
+51.5194,3.9678,1,53,De Rusen
+51.5191,3.4504,1,48,Zuiderduin
+51.5191,3.4518,1,48,Caravancamping Westkapelle
+51.5190,3.4530,1,0,Kreekebos
+51.5182,3.5362,1,4,Minicamping Charlottenburg
+51.5179,6.0991,1,5,Camping 't Karrewiel
+51.5175,4.3765,0,193,Het Beekdal
+51.5174,3.4512,1,52,'t Hoekje
+51.5170,3.5349,1,4,Boerderijcamping De Kluijthoek
+51.5169,3.4578,1,0,Het Hoge Licht
+51.5169,4.0100,1,4,Linda
+51.5169,6.1964,1,253,Minicamping Heide-hof
+51.5165,5.3085,1,1,De Bocht
+51.5154,3.5076,1,0,De Olmen
+51.5153,5.3223,1,56,De Steenuil
+51.5149,5.9103,1,0,Minicamping De Linde
+51.5147,3.4735,1,4,Minicamping Boogaard
+51.5141,5.1217,1,0,
+51.5137,3.5160,1,0,Minicamping Bijsterveld
+51.5137,5.7237,1,52,De Tolbrug
+51.5128,5.6822,1,124,Aldörrum
+51.5126,3.6989,1,124,De Kruitmolen
+51.5123,4.0020,1,52,Molenzicht
+51.5123,5.9458,1,0,Minicamping Heide
+51.5119,3.4824,1,0,Waayenburg
+51.5116,3.4808,1,0,Houtenburg
+51.5114,3.6874,1,60,Oranjepolder
+51.5113,5.3598,1,60,De Reuten
+51.5107,5.0143,0,65,Koeienbedrijf de Regte Heijden
+51.5105,3.4958,1,4,De Wilde Flora
+51.5102,3.4648,1,52,Janse
+51.5094,4.3351,1,0,De Bergse Hoeve
+51.5094,5.0117,1,0,Manege Groepsaccomodatie Het Hoefke
+51.5090,3.5255,1,0,Minicamping Zonnehoek
+51.5090,5.2170,1,60,Minicamping Brabants Buitenleven
+51.5089,3.5530,1,52,Minicamping Hoogelande
+51.5086,3.4668,1,49,Weltevreden
+51.5086,4.3304,2,0,Däneborg
+51.5083,3.5418,1,52,De Buck
+51.5080,4.3166,1,0,Camping "Ons Buiten"
+51.5080,4.7137,1,0,De Buiten Bij
+51.5074,4.3170,1,0,Camping "Op de Tuin"
+51.5068,3.5395,1,52,Krommenhoeke
+51.5067,5.1185,1,0,PietershoeK
+51.5064,6.1581,1,0,Recreatiepark Kasteel Ooijen
+51.5055,4.8739,1,52,Camping 't Hofland
+51.5050,3.8449,1,0,
+51.5049,3.4991,1,0,Minicamping Koppejan
+51.5048,3.4829,1,0,Minicamping Pieternellahoeve
+51.5042,3.9481,1,52,Zwartenburg
+51.5042,4.7619,1,125,De Klompenboom
+51.5034,3.5374,1,0,Minicamping De Hofwei
+51.5033,5.1629,1,53,Minicamping de Landerijen
+51.5031,3.5057,1,252,Minicamping Werendijke
+51.5031,3.5469,1,0,Boerderijcamping Krabbeneiland
+51.5027,4.8360,1,52,Natuurkampeerterrein 't Beekdal
+51.5024,4.8091,1,0,De Goudberg
+51.5020,5.0528,1,125,ut Paradeske
+51.5012,5.0634,1,0,Camping Breehees
+51.5008,3.5283,1,52,Zeeuwshof
+51.5007,4.5687,1,60,De Schijvenaer
+51.5005,4.9134,1,1,Camping Buitenlust
+51.5003,3.5384,1,0,Minicamping 't Schaepeweitje
+51.5003,5.3249,0,241,Camperplaats Oirschot
+51.4986,3.5050,1,4,Minicamping Duinvliet
+51.4971,5.9014,1,0,Kampeerboerderij de Zwaluw
+51.4968,3.5962,1,61,Stadscamping Zeeland
+51.4965,3.5035,1,124,Camping de Meerpaal
+51.4964,5.3199,1,0,Latour
+51.4948,3.5883,1,52,'t Hof Noord Ambacht
+51.4948,6.1896,1,252,Klein Vink
+51.4946,3.5347,1,52,De Marienushoeve
+51.4946,4.6021,1,0,Internationaal Priem
+51.4945,3.5813,1,52,Pitteperk
+51.4945,4.4851,1,4,Camping Zonneland
+51.4944,5.7547,1,0,Minicamping De Kuunderthoeve
+51.4941,5.7538,1,52,De Kuunderthoeve
+51.4932,4.6659,0,209,Camperplaats Begijntje
+51.4931,3.5119,1,4,Minicamping Innerduyn
+51.4931,4.9504,1,132,Recreatiepark 't Zand
+51.4930,4.8834,1,52,Camping Klein Paradijs
+51.4929,5.2753,1,60,Niks Hoeve
+51.4925,6.0593,1,1,Camping Valkenberg
+51.4921,3.5316,1,0,Minicamping Biggekerke
+51.4916,5.2319,1,52,Kleinbaest
+51.4914,3.5530,1,4,Camping Koets
+51.4912,4.9812,1,52,Minicamping De Klaverweide
+51.4912,6.0570,1,5,Op den Boender
+51.4911,3.5587,1,52,'T Hommeltje
+51.4911,4.8954,1,0,RCN Vakantiepark de Flaasbloem
+51.4909,3.5291,1,0,Minicamping De Phlox
+51.4909,3.5664,1,52,Hoeve Zorglust
+51.4905,3.7335,1,0,Mini Camping Buitenhof
+51.4904,3.5088,1,252,Strandcamping Valkenisse
+51.4899,4.0530,0,1,Zaetepolder
+51.4898,3.5238,1,52,Minicamping Het Berghof
+51.4894,5.2236,1,4,De Ontginner
+51.4891,3.5252,1,52,Minicamping Kole
+51.4888,6.1221,1,0,Okkernoot
+51.4886,3.7639,1,0,
+51.4874,4.3694,1,0,Camping Zoomland
+51.4874,5.1110,1,48,Het Achterste Loo
+51.4872,4.2771,0,129,Bergen op Zoom De Boulevard Noord
+51.4868,3.5575,1,52,de Braamhof
+51.4860,3.5863,0,65,De Vlaschaard
+51.4853,4.9908,1,53,Natuurkampeerterrein Landgoed De Hoevens
+51.4846,4.3994,1,52,'t Schouwke
+51.4845,3.5751,1,52,De Lachende Loods
+51.4840,3.5735,1,48,De Broodkist
+51.4840,4.2795,0,2,Bergen op Zoom De Boulevard
+51.4840,4.3980,0,1,Camping Wouwse Plantage
+51.4839,6.1932,1,124,Nabij de Fossa Eugenia
+51.4838,5.1712,1,0,UT Huukske
+51.4838,6.1465,0,0,Hiepterhof
+51.4827,3.5429,1,0,Minicamping De Kiekendief
+51.4824,4.3934,1,52,Getaway
+51.4822,3.7552,1,20,De Brakke Zeeuw
+51.4811,5.6482,0,1,Camperplaats Helmond - Beatrixlaan
+51.4802,5.8840,1,0,Camping de Berkhorst
+51.4792,3.5747,1,0,Minicamping Brasser
+51.4792,3.5777,1,0,Minicamping Besuijen
+51.4792,4.7019,1,52,Camping & stoeterij De Laarse Heide
+51.4786,3.5344,1,0,Minicamping Ons Weitje
+51.4775,3.5596,1,0,Sint-Anthonijshoek
+51.4773,3.5319,1,0,Vakantiepark Duinzicht
+51.4770,3.5940,1,52,Minicamping d'Abeele
+51.4769,3.5578,1,124,Mini-Camping Broedershoek
+51.4761,4.9392,1,0,Camping de Kwaalburg
+51.4756,3.5430,1,0,Minicamping De Vlegel
+51.4751,3.5408,1,0,Boerderijcamping Zuiderhoeve
+51.4733,3.5302,1,0,Minicamping Wielemaker
+51.4725,3.5275,1,0,
+51.4721,5.1417,1,0,Natuurkampeerterrein Buitenhof
+51.4716,3.5364,1,0,Minicamping Westerwijk
+51.4705,6.0378,1,0,Landgoed De Gortmeule
+51.4695,4.0442,0,241,De Plantage
+51.4693,4.8796,1,0,Ponderosa
+51.4692,3.5339,1,0,'t Zwaantje
+51.4688,4.4401,1,0,Natuurkampeerterrein De Ottermeerhoeve
+51.4687,3.5531,1,0,Camping De Lange Pacht
+51.4686,3.5258,1,124,Camping Dishoek
+51.4671,5.1289,1,52,De Spaendershorst
+51.4668,6.1557,1,0,Camping Boszicht
+51.4664,4.3245,1,4,Camping Uit en Thuis
+51.4654,6.1059,1,0,Camping De Merel
+51.4653,3.8855,1,0,De Veldherberg
+51.4651,3.5336,1,0,Vakantieboerderij Jobse
+51.4651,5.8203,1,52,De Koehorn
+51.4643,6.0894,1,0,Leef!
+51.4639,5.1288,1,52,d'n Hendrik
+51.4637,3.5339,1,0,Minicamping Duinerve
+51.4633,5.5630,0,2,Camperplaats Oude Landen - Nuenen
+51.4628,3.6279,1,36,Oest
+51.4624,4.9460,1,52,Boshoven
+51.4624,6.0758,1,4,Camping de Eendenkooi
+51.4622,6.1479,1,252,Camping 't Heike
+51.4610,6.0731,1,0,Camping De Kasteelse Bossen
+51.4607,4.3364,1,4,De Nieuwe Drenck
+51.4603,6.1721,1,252,Maashof
+51.4599,4.9420,1,52,De Venneweide
+51.4599,5.1300,1,4,Minicamping de Tramhalte
+51.4589,5.1886,1,0,minicamping ArcheryFarm
+51.4570,6.0002,0,177,Camperplaats De Zandberg
+51.4564,6.1592,1,0,De Rozenhorst
+51.4542,4.9614,1,52,De Hardel Hoeve
+51.4523,5.3480,1,52,'t Dekske
+51.4516,3.5575,1,44,Camping de Nolle
+51.4510,6.1319,0,225,IndeVerte
+51.4486,5.2816,1,52,Leemskuilen
+51.4468,3.6365,1,0,Karnemelkshoek
+51.4463,4.5600,1,52,Camping De Ossewei
+51.4463,5.1861,1,0,de Heibloem
+51.4457,4.3809,1,0,Boerderijcamping De Meet
+51.4450,3.8837,1,241,Camping Zwaakse Weel
+51.4444,4.0068,0,2,Camperparkeerplaats Hansweert
+51.4431,3.6290,1,53,De Schoone Waardin
+51.4424,4.0245,1,116,LF13
+51.4408,4.9622,1,141,Minicamping Veldrust
+51.4401,5.2802,0,113,De Spekdonken
+51.4387,5.5875,1,0,Bospark 't Wolfsven
+51.4378,4.3744,1,52,Costa Kabrita
+51.4367,5.3369,1,0,Het Caves
+51.4356,5.9590,1,52,De Sleng
+51.4350,5.4242,0,129,P+R Meerhoven
+51.4344,4.9463,1,52,Minicamping de Wielewaal
+51.4344,5.2340,1,4,De Roerdomp
+51.4343,4.0485,1,0,Den Inkel
+51.4316,5.6165,1,4,Camping de Sprink
+51.4310,5.7151,1,52,Op den Diesdonk
+51.4304,6.0929,0,0,Camperplaats de Lindehoeve
+51.4268,4.3043,1,0,boerderijcamping Beijaartshoeve
+51.4264,3.8717,1,124,'t Kwedammertje
+51.4223,4.3665,1,0,Staartse duinen
+51.4220,4.3435,1,4,Aan de Groene Papegaai
+51.4208,3.8109,1,52,Nummer 49
+51.4208,3.9075,1,0,De Ganzepoel
+51.4200,3.9142,0,32,
+51.4189,4.2522,1,52,De Boere Zwaluw
+51.4182,5.3522,1,52,Het Denneke
+51.4160,4.1672,1,1,Hof Maire
+51.4159,3.7551,1,5,Minicamping 'de Krukel'
+51.4158,4.0819,1,52,Zeeuws Genieten
+51.4152,6.0145,1,4,Boerencamping 't Rouweelse veld
+51.4148,5.1595,1,52,D'n Aanloop
+51.4146,3.8231,1,68,Camping De Toffe Peer
+51.4145,5.6549,1,4,Wylder Woods
+51.4141,5.2000,1,0,De Couwenberg
+51.4139,5.6631,1,0,Natuurkampeerterrein De Lier
+51.4135,5.2736,1,0,Eurocamping Vessem bv
+51.4133,3.8261,0,241,De Bloesem
+51.4132,5.2752,0,144,Eurocamping Vessem
+51.4128,4.1895,1,52,Hofstede Reigersberg
+51.4113,5.9013,1,0,Landgoed Julianahoeve
+51.4092,5.9061,0,193,Camperplaats De Oude Hoeven
+51.4089,5.5314,1,0,Kampeerboerderij 't Uilenest
+51.4083,5.1681,1,0,Hoeve Heikant
+51.4077,6.1552,1,1,Hovershof
+51.4069,5.3604,1,4,Molenvelden
+51.4048,3.5146,1,60,Molecaten Park Waterdunen
+51.4048,5.3668,1,52,De Veldhoeve
+51.4020,3.9989,1,0,Camping Perkpolder
+51.4011,5.1744,1,4,Camping Op de Veranda
+51.4003,6.1750,1,0,De Krosselt
+51.3999,6.1663,1,192,De Weerd
+51.3996,3.9706,1,13,de Zeemeeuw
+51.3996,5.1983,1,52,De Tureluur
+51.3993,5.6736,1,4,Camping Somerense Vennen
+51.3988,5.8964,1,0,Camping De Peelkant
+51.3980,3.8439,1,52,Lambrechtshoeve
+51.3976,3.8989,1,4,Scheldeoord
+51.3975,6.0100,1,4,Bergerhof Slapen
+51.3968,3.4774,1,0,Panoramahuisjen (Strandcamping Groede)
+51.3960,3.9681,1,0,'t Mussenist
+51.3955,5.4114,0,192,Resort Eindhoven Camperplaatsen
+51.3944,5.4090,1,0,Resort Eindhoven
+51.3942,3.4869,1,125,Strandcamping Groede
+51.3931,6.1490,0,193,Jachthaven Venlo
+51.3929,6.2000,0,193,De Boswesels
+51.3920,4.0100,0,0,De Alexanderhoeve
+51.3914,3.4949,1,0,N.F.N. Het Zwarte Gat
+51.3908,5.5805,0,248,Camperplaats Heeze
+51.3898,5.2724,1,65,Maya's Hoefke
+51.3889,3.4586,1,53,Camping Schippers
+51.3872,5.6677,1,128,Zonnelust
+51.3863,5.1176,1,0,Mini Camping Dun Ezel
+51.3860,5.2306,1,0,De Ganzenhof
+51.3854,5.3249,1,252,Kempenstee
+51.3849,5.9729,1,253,De Schatberg
+51.3843,3.5371,1,0,Camping Boerenhof
+51.3841,3.4440,1,52,'t Schorre
+51.3834,3.4163,1,253,Hoogduin
+51.3834,3.5166,1,0,De Woordhoeve
+51.3833,3.5135,1,0,Het Platte Putje
+51.3832,3.5154,1,1,Harderzee
+51.3832,4.3368,1,252,Kampeerboerderij De Boskeelen
+51.3830,3.4329,1,252,de Hoogte
+51.3828,3.5113,1,0,De Ploeg
+51.3822,3.4093,1,0,Park Welgelegen
+51.3820,3.4543,1,52,Zonneweelde
+51.3805,5.4222,1,0,De Volmolen
+51.3801,3.4646,1,117,Camping Vogelenzang
+51.3789,3.5500,1,0,Minicamping De Boskreek
+51.3785,3.5033,1,0,Dorpscamping Tussen de Tuinen
+51.3777,6.0611,1,4,Vakantiepark BreeBronne
+51.3770,3.4682,1,0,Minicamping De Catshoek
+51.3762,5.6719,1,0,Camping "De Kuilen"
+51.3756,5.9332,1,4,Camping de Peelweide
+51.3749,5.1888,0,49,Op den Dam
+51.3744,3.4696,1,0,Ardoer Camping De Meulinge
+51.3721,5.7537,1,0,Camping de Peel
+51.3711,3.4101,1,0,Minicamping De Putter
+51.3710,3.4149,1,52,Wulpen
+51.3708,3.4187,1,52,De Beerostie
+51.3704,3.4344,1,52,De Knockaerthof
+51.3687,3.4574,1,4,De Zeeuwse Polder
+51.3685,3.4494,1,52,Minicamping St. Jan
+51.3685,3.4898,1,0,VierVaart
+51.3684,3.4944,1,0,Natuurkampeerterrein De Blikken
+51.3684,5.5882,1,52,De Kluis
+51.3680,3.3860,1,52,De Lange Strink
+51.3680,6.0832,0,192,Camperplaats 't Rooth
+51.3673,5.8410,1,52,Camping Wetland
+51.3667,3.3843,1,4,Cassandria Bad
+51.3660,3.3754,1,0,De Zwinhoeve
+51.3658,5.6996,1,128,Pipowagen Camping Puur Genieten
+51.3652,6.1044,0,113,De Spekberg
+51.3639,3.6339,1,52,Scheldehoeve
+51.3639,5.6754,1,52,De Somerweij
+51.3628,3.3986,1,0,Minicamping Koolswegje
+51.3627,3.4291,1,52,De Knokkert
+51.3620,3.3857,1,4,De Molinshoeve
+51.3620,3.4724,1,124,Minicamping Luteijn
+51.3617,3.5071,1,4,Kreekzicht
+51.3617,5.7700,1,116,Camping de Peelpoort
+51.3616,3.4253,1,52,De Wielewaal
+51.3615,5.2294,1,0,De Karpermolen
+51.3612,3.3808,1,0,Wachtsluis
+51.3611,5.2853,0,241,Blij Venneke Campercamping
+51.3604,4.0178,1,0,De Waterhoeve
+51.3581,5.9278,1,0,Camping de Torenvalk
+51.3572,3.6843,1,0,Jagershof
+51.3565,6.0814,1,4,Camping In 't Niet
+51.3564,3.3902,1,52,De Couter
+51.3556,3.4131,1,52,'t Hof Welkom
+51.3552,5.9489,1,4,Minicamping 't Haasje
+51.3533,4.1093,0,2,Camperplaats Paal
+51.3533,5.2241,1,0,De Hooiberg
+51.3507,5.6881,1,0,Kamp-Bivakboerderij Greijmans
+51.3503,3.4024,1,52,De Essenhoeve
+51.3501,5.9617,1,4,Beringerzand
+51.3498,5.1445,1,52,De Korenshoof
+51.3496,6.1095,1,252,Fietsers en Camper Camping Heiderust
+51.3493,5.4002,1,52,Heierhof
+51.3483,5.5210,1,189,Natuurkampeerterrein Het Leenderbos
+51.3476,3.6755,1,0,de Helenahoeve
+51.3473,3.9618,1,4,De Kamperhoek
+51.3464,5.6676,1,241,Minicamping Heksenheuvel
+51.3455,6.0594,1,4,Camping de Breukerheide
+51.3452,5.1688,1,4,Kampeerboerderij van Gompel
+51.3434,5.2278,1,0,De Achterste Hoef
+51.3424,5.4264,0,193,De Weitens
+51.3416,3.9851,1,0,
+51.3394,3.9927,1,0,De Vogel
+51.3393,5.8671,1,5,Kampeerbos De Simonshoek
+51.3392,5.3385,1,0,Minicamping W'tjewel
+51.3366,5.2992,1,252,Ter Spegelt
+51.3362,5.3555,1,4,De Paal
+51.3303,3.5860,0,0,Camperplaats Op 't Hof van de Milliano
+51.3303,3.7602,1,1,Minicamping 't Sluisje
+51.3303,5.5338,1,252,Camping de Zandberg
+51.3299,5.5312,1,0,Camping Het Einde
+51.3296,6.0774,1,52,Barbizon
+51.3286,3.8537,0,1,Camperplaats Terneuzen De Kreek
+51.3285,3.7771,1,52,An't Boeyesgat
+51.3279,5.5564,0,241,Camperplaats Leenderstrijp
+51.3277,4.1502,0,2,Camperplaats Emmadorp
+51.3275,5.9038,1,4,Camping Frerichsoord
+51.3274,5.3133,1,1,Mini-camping Hoeve Boord Ven
+51.3257,3.4520,1,4,Camping De Paardenwei
+51.3255,6.0118,0,177,Camperplaats Onder En Eindt
+51.3253,4.1042,0,2,Graauw
+51.3237,5.8154,0,241,Camperplaats Anselberg
+51.3236,3.4048,1,52,Crea-Trends
+51.3224,3.9507,1,52,Tuinenburg
+51.3224,5.4773,1,0,De Punder
+51.3212,5.6370,0,193,Camperplaats Maarheeze
+51.3207,5.3041,1,0,Mini-Camping De Boksheide
+51.3199,3.9363,0,65,Campererf de Feijter
+51.3199,5.8540,1,0,De Peelfluiter
+51.3170,6.0232,1,12,De Heldense Bossen
+51.3140,6.0029,1,4,Hanssenhof Recreatieboerderij
+51.3135,3.3914,1,52,De Meidoorn
+51.3135,5.2762,1,4,Thuysgrond
+51.3134,5.3302,1,52,Bergeijk
+51.3118,5.2653,0,129,Camperplaats Negende Zaeligheyt SBP Outdoor
+51.3095,6.0747,1,0,De Ulend
+51.3092,6.0570,1,0,Ut Tumpke
+51.3090,6.0631,1,52,Den Aenstoot
+51.3089,6.1498,1,77,EuroParcs Maasduinen
+51.3063,5.3641,1,52,De Hulsdonken
+51.3052,3.7057,1,4,De Savooyaard
+51.3030,6.0020,1,4,Bovensbos
+51.3028,3.9941,1,4,Klein Cambron
+51.3028,6.0431,1,52,Boezeven
+51.3021,3.9014,1,52,De Stropielekker
+51.3020,5.3748,1,0,'t Tabakspad
+51.3010,5.3758,1,0,De Beekloop
+51.3009,6.0478,1,4,De Hazenakker
+51.3007,4.0192,0,225,Camperplaats Hoeve Konstance
+51.3006,3.5108,1,0,De Bonte Hoeve
+51.2992,5.3311,1,4,Camping Ons Stekske
+51.2991,5.3774,1,52,Mountain Oak
+51.2991,5.5581,1,1,Tipisch-ans
+51.2988,5.9687,1,4,Camping t'Vossenveld
+51.2987,6.0375,1,52,Odahoeve
+51.2983,6.0495,0,193,Camperplaats Kessel
+51.2976,5.3786,1,52,Petronellahoeve
+51.2968,5.4292,1,117,De Kapel
+51.2954,5.7917,1,52,Kampeerderij De Kaaiewaaier
+51.2946,5.3814,1,252,Verblijf bij Hygge
+51.2933,5.3620,1,4,Minicamping 't Haike
+51.2914,5.4274,1,180,'t Zwaluwnest
+51.2893,5.2927,1,0,De Zwarte Bergen
+51.2880,5.2353,1,0,Camping Het Ven
+51.2880,6.0079,1,5,Lanterdhoeve
+51.2868,3.4383,1,0,de Oliepot
+51.2865,3.5162,1,0,Camping De Soetelaer
+51.2865,5.5591,1,5,Mini-camping Gravenkasteel
+51.2860,3.7698,1,4,Bij Boonman
+51.2826,5.7982,1,0,Minicamping De Riet
+51.2776,4.0491,0,129,Camperplaats Havenfort Hulst
+51.2774,5.9328,1,252,Recreatiepark de Leistert
+51.2768,3.3882,1,0,Polderzicht
+51.2761,6.0074,1,48,Camp F Camperranch Otje
+51.2744,6.1222,1,68,Camping Natuurplezier
+51.2743,5.3749,1,0,De Woeste Polder
+51.2731,6.0251,0,208,Camperplaats Kesse;-Eik aan de Maas
+51.2721,3.7788,0,120,Bij de Bieleput
+51.2715,5.5889,1,52,De Boschtuin
+51.2715,5.8750,0,0,Hoeve Twente
+51.2707,5.9621,1,4,Minicamping De Roeëjbes
+51.2704,3.9471,1,0,Het Poolse Kruis
+51.2677,3.4127,1,4,Oud Heille
+51.2668,4.1093,1,0,Camping Fort Bedmar
+51.2622,5.5904,0,177,Camperplaats Budel
+51.2603,5.7706,1,52,Klein Schoor
+51.2575,6.0045,0,161,Jachthaven WSV Hanssum Overnachtingsplaatsen
+51.2548,5.6927,0,193,Camperplaats Weert
+51.2541,3.9318,1,52,Hof van Axel
+51.2535,6.0728,1,0,Petrushoeve
+51.2532,5.9231,0,212,Camperplaats Leudal / Aspergeboerderij Oppe Haes
+51.2509,5.8585,1,4,SVR Camping Scheyvenhof
+51.2479,3.4359,1,0,Camping Spitsbroek
+51.2474,5.8435,0,0,Camperplaats Houbenhof
+51.2435,6.0608,1,0,Camping Boschheide
+51.2405,5.8814,1,4,Groot Einder
+51.2382,5.7470,0,112,Camperplaats Hoeve Lieshout
+51.2380,5.6707,1,0,Natuurkampeerterrein Wega
+51.2349,5.6889,1,0,Lempkes Hoôf
+51.2321,3.8198,1,0,Hof van Autriche
+51.2314,6.0799,1,1,Camping Aan de Grens
+51.2308,6.0132,1,4,Camping Maasterras
+51.2259,5.7996,1,0,Lemmenhof
+51.2256,3.8029,0,193,Camperplaats 't Eiland
+51.2207,5.8652,0,208,Camperplaats Twins
+51.2197,5.8510,1,0,Knienseerd
+51.2176,5.8853,1,4,Kasteel Bie de Buren
+51.2162,5.7156,1,0,Paluda naturistenterrein
+51.2091,5.9755,1,0,Camping Velmans
+51.2089,5.8277,1,252,Geelenhoof
+51.2082,5.6920,1,0,Camping de Deyel
+51.2075,5.9747,1,0,Camping van Ass Roermond
+51.2058,5.9761,1,0,Camping Hermans
+51.1978,5.8781,1,0,Heelderpeel
+51.1958,5.9725,1,64,Camping Hatenboer
+51.1949,6.0374,1,0,Spikkerdal
+51.1946,5.7331,1,52,Oergezellig
+51.1927,5.9789,0,209,Helenawerf Watersport
+51.1923,5.7876,1,0,Stroaterhof
+51.1923,5.9494,1,0,Resort Marina Oolderhuuske
+51.1902,5.8455,1,0,Boerderijcamping Peelhof
+51.1835,5.9647,0,81,Roermond City Marina
+51.1765,5.8218,0,113,Camperplaats Ittervoort
+51.1641,6.0659,1,0,Mini-camping 't Haldert
+51.1611,6.0882,1,4,Huttopia De Meinweg
+51.1606,6.0317,1,0,Camping van Kempenhof
+51.1605,5.9734,1,0,Ossa Basecamp
+51.1585,5.8439,0,1,Camperplaats Waterstratt - Thorn
+51.1582,5.7805,1,4,Naturistencamping Diepven
+51.1556,5.9634,1,0,Hoeve Linnerveld
+51.1364,5.9980,0,241,Camperplaats Roerdalen
+51.1216,5.9696,1,52,Camping Biej de Vogel
+51.1161,5.8195,1,0,Maashoeve
+51.1124,5.8203,1,0,de Maasterp
+51.1095,5.8476,1,5,De Sangershoeve
+51.1052,5.8571,0,2,Natuurtransferium Echt
+51.0933,5.9112,1,0,Marisheem
+51.0923,5.9252,1,0,Camping Pepinushof
+51.0727,5.9788,1,252,Natuurcamping De Diergaard
+51.0721,5.8894,1,0,HommelHof
+51.0714,5.9724,1,0,Boerderijcamping Terweierhof
+51.0626,5.9398,1,0,Böhmerwald
+51.0084,5.8812,0,130,Camperstandplaats De Nieuwe Hateboer, Sittard
+50.9684,5.7402,1,4,Aan de Diek
+50.9537,5.9147,1,0,Camping High Chaparral
+50.9496,5.8801,1,0,De Botkoel
+50.9422,5.8979,1,4,Natuurcamping Hoeve Krekelberg
+50.9369,5.7688,1,252,Camping Catsop
+50.9354,5.9185,1,0,Hommerter Allee
+50.9217,5.9573,1,52,Hitjesvijver
+50.9114,5.7388,1,4,Camping De Boskant
+50.9109,6.0740,1,125,Camping de Watertoren
+50.9080,5.8323,1,44,Camping Mareveld
+50.9078,5.8118,1,1,Oensels Fruitweike
+50.9072,6.0489,1,0,Boerderijcamping de Limburgerhof
+50.9046,5.9725,1,0,In den Hof
+50.8934,5.8717,1,4,Minicamping Aan de Beemden
+50.8865,5.8618,1,36,'t Hemelke
+50.8807,5.8313,1,253,Camping Valkenburg - Maastricht
+50.8787,5.7717,1,0,Mooidal Boutique Park
+50.8782,5.7698,1,0,Geul en Bos
+50.8745,5.6813,0,193,Camperplaats Maastricht
+50.8736,5.7714,1,188,'t Geuldal
+50.8724,6.0226,0,193,Camperplaats Landgraaf
+50.8716,5.6834,1,69,Hoeve De Ploeg
+50.8709,6.0535,0,1,Camperplaats Kasteel Erenstein
+50.8692,5.8667,1,0,Hubertus Hoeve
+50.8672,5.8679,1,4,Waalheimerfarm
+50.8645,5.9003,1,1,Op Gen Beukelskoel
+50.8635,5.8955,1,1,Camping La Dolce Vita
+50.8607,5.8913,1,52,Ransdalerveld
+50.8598,5.8882,1,1,Camping Op d'r Lubosch
+50.8582,5.7714,1,124,EuroParcs Poort van Maastricht
+50.8572,5.8191,1,248,Camping De Cauberg
+50.8530,5.9356,1,0,Camping Colmont
+50.8528,5.8653,1,44,Hoeve Kroonen
+50.8494,5.8725,1,252,Camping Vinkenhof
+50.8451,5.7788,1,0,Boerderijcamping 't Gasthoes
+50.8432,5.8296,1,0,De Linde
+50.8428,5.8774,1,252,De Gronselenput
+50.8416,5.7440,1,4,Stadscamping Maastricht
+50.8413,5.8785,1,0,De Gele Anemoon
+50.8400,5.9200,1,52,De Krekelberg
+50.8321,5.8698,1,0,'t Bakhuis
+50.8233,5.7001,0,193,Maastricht marina
+50.8144,5.8024,1,52,Beckers
+50.8088,5.8973,1,60,EuroParcs Gulperberg
+50.8082,5.8691,1,4,Camping Osebos
+50.8063,5.8054,1,52,Bruisterbosch
+50.8057,5.7674,1,0,Minicamping Rosenhof
+50.8049,5.8935,1,0,Minicamping Boerderij Berghemmerhof
+50.8037,5.8982,1,0,De Verloren Kost
+50.8004,5.7059,1,124,Camping De Oosterdriessen
+50.8001,5.8657,1,0,Camping Groenendaal
+50.7927,5.9196,1,4,Geulhof
+50.7894,5.9538,1,0,Vandenbooren Camping
+50.7853,5.7646,1,52,Hof van Libeek
+50.7850,5.7477,1,252,Camping De Bosrand
+50.7845,5.7574,1,0,Landgoed Moerslag
+50.7836,5.7616,1,0,De Kersengaard
+50.7806,6.0086,1,64,Hoeve De Gastmolen
+50.7778,5.7553,1,0,Riva Recreatie
+50.7769,5.9783,1,0,Boerderijcamping Schrouff
+50.7758,5.8465,1,229,Welkom
+50.7756,5.8431,1,68,De Kloostermuur
+50.7749,5.7500,1,0,Mescherhei
+50.7745,5.8708,1,0,Heyenrade
+50.7729,5.9268,1,0,Camping Voncken
+50.7719,5.8017,1,252,De Grensheuvel
+50.7715,5.8904,1,0,Schaapskooi Mergelland
+50.7708,5.8955,1,0,Camping Oosterberg
+50.7706,5.9293,1,20,Camping Rozenhof
+50.7686,5.8816,1,68,Heuvelland Oaze
+50.7674,5.9313,1,4,Hoeve Camping Lingberg
+50.7663,5.9336,1,132,Gene Zijde
+50.7645,5.9171,1,0,Gullikers
+50.7626,5.9374,1,116,Hoeve Bellet
+50.7618,5.9244,1,0,Camping Tergracht
+50.7616,5.9261,1,61,Camping 't Zinkviooltje
+50.7605,5.9421,1,4,Camping Cottesserhoeve
+50.7590,5.9063,1,0,Boerderijcamping Hoeve Helberg
+50.7578,5.9094,1,0,Camping Bovenste Bos
+50.7571,5.9112,1,0,Camping Klein Kullen
+50.7563,5.9389,1,49,Camping du Vieux Moulin
+50.7556,5.9068,1,0,Camping Alleleijn

@@ -42,7 +42,9 @@ final class WebViewController: UIViewController, WKNavigationDelegate, WKUIDeleg
         cfg.allowsInlineMediaPlayback = true
         cfg.mediaTypesRequiringUserActionForPlayback = []
         cfg.userContentController.add(WeakHandler(self), name: "native")
-        cfg.applicationNameForUserAgent = "OverlandsHabitApp/iOS"
+        // Οι δωρεάν υπηρεσίες χάρτη/καιρού ζητούν όνομα εφαρμογής και δημόσια σελίδα επικοινωνίας
+        let ver = Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "1"
+        cfg.applicationNameForUserAgent = "OverlandsHabitApp/\(ver) (+https://georgiosbarbaris-creator.github.io/hull-steel-toolkit/privacy/overland.html)"
 
         web = WKWebView(frame: .zero, configuration: cfg)
         web.navigationDelegate = self

@@ -1,0 +1,5 @@
+- Brújula: la aguja roja ahora gira con la esfera y señala el norte
+- La aguja gira con suavidad: el giroscopio sigue el giro del teléfono y la brújula mantiene el norte
+- La brújula muestra el norte geográfico, como el mapa. La corrección sale de tu posición GPS, sin internet, o la escribes tú
+- Nuevos vehículos: Jeep Cherokee / Liberty KJ 2.4, de 5 y 6 marchas
+- Calculadoras Pro: algunos vehículos tomaban el par y las relaciones de otro motor. Corregido

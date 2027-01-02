@@ -1,0 +1,5 @@
+- Bussola: l'ago rosso ora gira con il quadrante e indica il nord
+- L'ago gira in modo fluido: il giroscopio segue la rotazione del telefono e la bussola mantiene il nord
+- La bussola mostra il nord geografico, come la mappa. La correzione viene dalla posizione GPS, senza internet, oppure la inserisci tu
+- Nuovi veicoli: Jeep Cherokee / Liberty KJ 2.4, 5 e 6 marce
+- Calcolatori Pro: alcuni veicoli prendevano coppia e rapporti da un altro motore. Corretto

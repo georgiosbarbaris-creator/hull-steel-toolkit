@@ -1,0 +1,5 @@
+- Compass: the red needle now turns with the dial and points North
+- The needle turns smoothly: the gyroscope follows the turn of the phone and the compass holds North
+- The compass shows true North, like the map. The correction comes from your GPS position, without internet, or you can type your own
+- New vehicles: Jeep Cherokee / Liberty KJ 2.4, 5-speed and 6-speed
+- Pro calculators: some vehicles borrowed torque and gear ratios from another engine. Fixed

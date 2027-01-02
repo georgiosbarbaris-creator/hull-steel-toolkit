@@ -1,0 +1,18 @@
+# Overland’s Habit: ορεινά καταφύγια όλου του κόσμου από το OpenStreetMap. Βγάζει μόνο ακατέργαστα αρχεία σαν artifact· η εφαρμογή παίρνει το docs/overland/huts-world.txt (tools/huts_build.js).
+name: Overland huts data
+on:
+  workflow_dispatch:
+  push:
+    paths: ['tools/huts_fetch.py']
+permissions:
+  contents: read
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/huts_fetch.py out
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: huts-tsv, path: out, retention-days: 5 }

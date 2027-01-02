@@ -9,6 +9,9 @@
 <script src="strength.js"></script>
 <script src="extra.js"></script>
 <script src="vehicles2.js"></script>
+<script src="../../vehicles3.js"></script>
+<script src="../../vehicles4.js"></script>
+<script src="../main-veh.js"></script>
 <style>
 :root{--bg:#1a1918;--card:#262422;--line:#3d3935;--tx:#f5f0e8;--mut:#a8a29e;--red:#d9534f;--org:#d97757;--grn:#5f9e7a;--yel:#e8b86d;--blu:#6a9fb5}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -106,6 +109,13 @@ S=Object.assign({},DEF,S);
 const save=()=>{try{localStorage.setItem('crawl_state',JSON.stringify(S))}catch(e){}};
 const EX=(typeof EXTRA!=='undefined'?EXTRA:[]);
 const allV=()=>[...JIMNY,...MY,...EX,...DB];
+/* κύριο όχημα και όλη η βάση (main-veh.js): σχέσεις από την ίδια λίστα όπου υπάρχουν, αλλιώς τυπικές με ≈ */
+const ohV=id=>{const v=OH.find(id);return v?{id,name:v.name,oh:v,pk:v.f.pk||(platFor(v.f.srcId)||{}).key||'',tq:v.f.tq,rpm:v.f.rpm,g1:v.f.g1,lo:v.f.lo,fd:v.f.fd,tyre:v.f.tyreD?nearestMetric(v.f.D)||String(Math.round(v.f.D)):v.f.tyre,kg:v.f.gvw}:null};
+const getV=id=>allV().find(x=>x.id===id)||ohV(id);
+function applyV(v){const dOld=tyreMM(S.ntyre),rmN=String(v.tyre||'').match(/R\s*(\d{2})/i);if(isFinite(dOld)&&rmN){const eq=nearestMetric(dOld,15,rmN[1]);if(eq)S.ntyre=eq;}
+ if(v.oh){S.ntyre=v.tyre;S.tchip=''} /* ξεκινάμε από το εργοστασιακό, ο χρήστης διαλέγει μεγαλύτερο */
+ Object.assign(S,{ntq:'',nkg:'',tq:v.tq,rpm:v.rpm||'',g1:v.g1,lo:v.lo,fd:v.fd,tyre:v.tyre,kg:v.kg,nfd:'',nlo:'',pk:v.pk!==undefined?v.pk:((platFor(v.id)||{}).key||'')});}
+window.ohUse=()=>{S.vid='main';applyV(getV('main'));save();render()};
 const num=x=>{const v=parseFloat(String(x).replace(',','.'));return isFinite(v)?v:NaN};
 const f=(x,d=1)=>isFinite(x)?x.toLocaleString(LANG==='el'?'el-GR':'en-GB',{minimumFractionDigits:d,maximumFractionDigits:d}):'–';
 /* λάστιχο → διάμετρος σε mm. Δέχεται 205/70R15, 31x10.5R15, 31, 787 */
@@ -132,13 +142,14 @@ function render(){
 </div></details>
 
 <div class="card"><h2><b>1</b>${L('Το αυτοκίνητό σου','Your vehicle')}</h2>
- <label>${L('Διάλεξε ή γράψε τα δικά σου νούμερα','Pick one or type your own numbers')}</label>
- <select id="vid"><optgroup label="${L('Παράδειγμα: Suzuki Jimny','Example: Suzuki Jimny')}">${JIMNY.map(opt).join('')}</optgroup>
+ ${OH.bar(S.vid,LANG==='en')}<label>${L('Διάλεξε ή γράψε τα δικά σου νούμερα','Pick one or type your own numbers')}</label>
+ ${OH.box(LANG==='en')}
+ <select id="vid">${OH.mainOpt(S.vid,LANG==='en')}<optgroup label="${L('Παράδειγμα: Suzuki Jimny','Example: Suzuki Jimny')}">${JIMNY.map(opt).join('')}</optgroup>
  ${MY.length?`<optgroup label="${L('Τα δικά μου','My vehicles')}">${MY.map(opt).join('')}</optgroup>`:''}
  ${EX.length?`<optgroup label="🌍 ${L('Νέα από την κοινότητα','New from the community')}">${EX.map(opt).join('')}</optgroup>`:''}
  <optgroup label="⛰ ${L('Με βοηθητικό (κοντά / low range)','With low range')}">${DB.filter(v=>v.lo>1.05).map(opt).join('')}</optgroup>
  ${DB.some(v=>v.lo<=1.05)?`<optgroup label="🚙 ${L('Χωρίς βοηθητικό: κοντή 1η (SUV / AWD)','No low range: short 1st gear (SUV / AWD)')}">${DB.filter(v=>v.lo<=1.05).map(opt).join('')}</optgroup>`:''}
- <option value="custom"${S.vid==='custom'?' selected':''}>✏️ ${L('Δικό μου (γράφω τα νούμερα)','My own (type the numbers)')}</option></select>
+ ${OH.allOpt(S.vid,LANG==='en')}<option value="custom"${S.vid==='custom'?' selected':''}>✏️ ${L('Δικό μου (γράφω τα νούμερα)','My own (type the numbers)')}</option></select>
  <div class="note" id="vnote"></div>
  <details class="tx"><summary style="font-size:.85em;color:var(--org)">🔎 ${L('Δεν είναι στη λίστα; Πού βρίσκω τα στοιχεία','Not in the list? Where do I find the data')}</summary><div style="font-size:.86em;line-height:1.5;padding:4px 0 8px">
  <div class="opt"><div class="t">🛞 ${L('Λάστιχο','Tyre')}<small>${L('Γράφει στο πλάι του λάστιχου, π.χ. 265/70 R17. Και στην άδεια κυκλοφορίας.','Written on the tyre sidewall, e.g. 265/70 R17. Also on the registration papers.')}</small></div></div>
@@ -234,9 +245,9 @@ function bind(){
   if(['tq','rpm','g1','lo','fd','tyre','kg'].includes(k)&&!MY.some(v=>v.id===S.vid)){S.vid='custom';$('vid').value='custom';}
   if(k==='ntyre'){S.tchip='';document.querySelectorAll('#tch .chip').forEach(c=>c.classList.remove('on'));}
   save();calc();}));
- $('vid').addEventListener('change',e=>{S.vid=e.target.value;const v=allV().find(x=>x.id===S.vid);
-  if(v){const dOld=tyreMM(S.ntyre),rmN=String(v.tyre||'').match(/R\s*(\d{2})/i);if(isFinite(dOld)&&rmN){const eq=nearestMetric(dOld,15,rmN[1]);if(eq)S.ntyre=eq;}
-  Object.assign(S,{ntq:'',nkg:'',tq:v.tq,rpm:v.rpm||'',g1:v.g1,lo:v.lo,fd:v.fd,tyre:v.tyre,kg:v.kg,nfd:'',nlo:'',pk:v.pk!==undefined?v.pk:((platFor(v.id)||{}).key||'')});}
+ OH.search($('q'),$('vid'));
+ $('vid').addEventListener('change',e=>{S.vid=e.target.value;const v=getV(S.vid);
+  if(v)applyV(v);
   save();render();});
  document.querySelectorAll('#tch .chip').forEach(c=>c.onclick=()=>{if(S.tchip===c.dataset.in){S.tchip='';S.ntyre=S.tyre;}else{S.tchip=c.dataset.in;S.ntyre=c.dataset.t;}save();render();});
  $('nlop').addEventListener('input',e=>{const p=num(e.target.value);S.nlo=isFinite(p)?String(+(num(S.lo)*(1+p/100)).toFixed(3)):'';$('nlo').value=S.nlo;save();calc();});
@@ -253,7 +264,7 @@ function bind(){
   localStorage.setItem('crawl_my',JSON.stringify(MY));S.vid=id;save();render();};
  if($('del'))$('del').onclick=()=>{if(!confirm(L('Να σβηστεί;','Delete it?')))return;MY=MY.filter(v=>v.id!==S.vid);
   localStorage.setItem('crawl_my',JSON.stringify(MY));S.vid='custom';save();render();};
- $('sug').onclick=()=>{const v=allV().find(x=>x.id===S.vid);const nm=prompt(L('Μάρκα, μοντέλο, κινητήρας, κιβώτιο, έτη (π.χ. «Nissan Patrol Y60 2.8 TD μηχανικό 1988-1997»)','Make, model, engine, gearbox, years (e.g. “Nissan Patrol Y60 2.8 TD manual 1988-1997”)'),v&&!/^custom$/.test(S.vid)?(v.en&&LANG==='en'?v.en:v.name):'');if(!nm)return;
+ $('sug').onclick=()=>{const v=getV(S.vid);const nm=prompt(L('Μάρκα, μοντέλο, κινητήρας, κιβώτιο, έτη (π.χ. «Nissan Patrol Y60 2.8 TD μηχανικό 1988-1997»)','Make, model, engine, gearbox, years (e.g. “Nissan Patrol Y60 2.8 TD manual 1988-1997”)'),v&&!/^custom$/.test(S.vid)?(v.en&&LANG==='en'?v.en:v.name):'');if(!nm)return;
   const src=prompt(L('Από πού τα βρήκες; (σελίδα, βιβλιαράκι, φόρουμ)','Where did you find them? (site, manual, forum)'),'')||'';
   const o={name:nm,tq:num(S.tq),rpm:S.rpm||'',g1:num(S.g1),lo:num(S.lo),fd:num(S.fd),tyre:S.tyre,kg:num(S.kg),src};
   const txt=`Overland’s Habit · Crawl Calculator\n${L('Νέο αυτοκίνητο για τη λίστα','New vehicle for the list')}:\n${nm}\n${L('Ροπή','Torque')}: ${o.tq} Nm @ ${o.rpm||'?'} rpm\n1η: ${o.g1} · Low: ${o.lo} · ${L('Διαφορικό','Axle')}: ${o.fd}\n${L('Λάστιχο','Tyre')}: ${o.tyre} · ${L('Βάρος','Weight')}: ${o.kg} kg\n${L('Πηγή','Source')}: ${src||'-'}\n#CRAWLADD ${JSON.stringify(o)}`;
@@ -270,8 +281,8 @@ function calc(){
  const T=num(S.tq),g1=num(S.g1),lo=num(S.lo),fd=num(S.fd),m=num(S.kg),eff=num(S.eff)||0.8,SF=SURF[S.surf]||SURF.dry,mu=SF.mu*(SF.cross?CROSSF[S.lock||'0']:1),crr=SF.crr;
  const D0=tyreMM(S.tyre),D1=tyreMM(S.ntyre)||D0;
  const nfd=num(S.nfd)>0?num(S.nfd):fd, nlo=num(S.nlo)>0?num(S.nlo):lo, Tn=num(S.ntq)>0?num(S.ntq):T, mn=num(S.nkg)>0?num(S.nkg):m;
- const v=allV().find(x=>x.id===S.vid);
- $('vnote').textContent=v&&v.n?v.n[LANG==='el'?0:1]:v&&(v.src||v.note)?(v.src?L('Πηγές: ','Sources: ')+v.src:'')+(v.note?' · '+v.note:''):(v?'':L('Γράψε τις σχέσεις από το εγχειρίδιο ή το βιβλιαράκι του αυτοκινήτου.','Type the ratios from your owner’s manual or spec sheet.'));
+ const v=getV(S.vid);
+ if(v&&v.oh)$('vnote').innerHTML=OH.note(v.oh,['gears','tyre','gvw'],LANG==='en');else $('vnote').textContent=v&&v.n?v.n[LANG==='el'?0:1]:v&&(v.src||v.note)?(v.src?L('Πηγές: ','Sources: ')+v.src:'')+(v.note?' · '+v.note:''):(v?'':L('Γράψε τις σχέσεις από το εγχειρίδιο ή το βιβλιαράκι του αυτοκινήτου.','Type the ratios from your owner’s manual or spec sheet.'));
  const inch=d=>f(d/25.4,1)+'″';
  const tl=x=>/\d{3}\s*\//.test(String(x||''))?String(x).toUpperCase().replace(/\s/g,''):'';
  $('tnote').innerHTML=isFinite(D0)?'<b>'+(tl(S.tyre)||nearestMetric(D0,10)||'')+'</b>'+(tl(S.tyre)||nearestMetric(D0,10)?' = ':'')+L('διάμετρος ','diameter ')+inch(D0):L('⚠️ Δεν καταλαβαίνω το μέγεθος','⚠️ Can’t read the size');
@@ -318,7 +329,8 @@ ${lo>1.05?` <div class="opt"><div class="t">② ${L('Μόνο βοηθητικό
  rows.map(([n,c])=>`<tr><td>${n}<span class="lim">${c.grip?L('ταβάνι: πρόσφυση','limit: grip'):L('ταβάνι: κινητήρας','limit: engine')}</span><div class="bar"><i style="width:${Math.min(100,c.t/45*100)}%;background:${c.grip?'#5f9e7a':'#e8b86d'}"></i></div></td><td>${f(c.pct,0)}%</td><td>${f(c.t,1)}°</td><td>${f(c.axle/1000,1)} kNm<span class="lim ${c.axle>ax0*1.05?'bad':''}">${c===rows[0][1]?L('βάση','base'):(c.axle>=ax0?'+':'')+f((c.axle/ax0-1)*100,0)+'%'}</span></td></tr>`).join('')+`</table><div class="verdict" style="font-size:.86em">⚙️ ${L('Όριο κινητήρα/μετάδοσης (χωρίς να γλιστράει το λάστιχο)','Engine/driveline limit (if the tyres never slipped)')}: <b>${rows.map(([n,c])=>c.te>=89.9?'90°+':f(c.te,0)+'°').join(' · ')}</b><br>${L('Οι κατασκευαστές δίνουν συνήθως αυτό το νούμερο, περιορισμένο από τη λίπανση του κινητήρα και την ευστάθεια (π.χ. 100% = 45°). Στην πράξη ταβάνι είναι η πρόσφυση: για 45° χρειάζεσαι πρόσφυση μ ≥ 1,0, που η στεγνή άσφαλτος (≈0,8) δεν δίνει.','Manufacturers usually quote this figure, limited by engine lubrication and stability (e.g. 100% = 45°). In practice grip is the ceiling: 45° needs μ ≥ 1.0, which dry tarmac (≈0.8) does not give.')}</div>`;
  strengthCalc(T,m,eff,D0,D1,CR0,g1*nlo*nfd,Tn,mn);
 }
-render();
+if(S.vid==='main'&&!OH.MAIN)S.vid='custom';
+if(OH.changed('crawl'))ohUse();else render();
 /* SW: μέσα στην Overland's Habit τον κάνει η κύρια εφαρμογή */
 </script>
 <script src="legal.js"></script>

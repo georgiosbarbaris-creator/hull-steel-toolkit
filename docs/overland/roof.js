@@ -73,7 +73,7 @@ function rfSvg(st,R){const W=320,H=190,gx=200,gy=138,sc=Math.min(42,82/st.h),tw=
  <figcaption>${L2('Η κόκκινη διακεκομμένη πέφτει από το κέντρο βάρους. Όσο πέφτει μέσα από τον κάτω τροχό (πράσινη τελεία), το αυτοκίνητο στέκεται. Βάρος ψηλά ανεβάζει το κέντρο βάρους και φέρνει τη γραμμή πιο κοντά στον κάτω τροχό.','The red dashed line drops from the centre of gravity. While it falls inside the lower wheel (green dot), the vehicle stands. Weight up high raises the centre of gravity and brings the line closer to the lower wheel.')}</figcaption></figure>`}
 function rfAll(){const st=LS.g('rf',{}),e=$('#rfall');if(!e)return;if(!st.all){e.innerHTML='';return}
  const L=VDB.filter(x=>x.geo&&x.geo.track&&x.geo.h).map(x=>{const g=x.geo,curb=+x.curb||Math.round((+x.gvw||2800)*0.72);
-  const R=rfCalc({track:+g.track,h:+g.h,curb,cab:st.cab,roof:st.roof,rack:st.rack,ch:st.ch,side:g.side});return{x,R,curb,est:!x.curb}}).sort((a,b)=>b.R.lim-a.R.lim);
+  const R=rfCalc({track:+g.track,h:+g.h,curb,cab:st.cab,roof:st.roof,rack:st.rack,ch:st.ch,side:g.side||(x.awd?x.cls.side:0)});return{x,R,curb,est:!x.curb}}).sort((a,b)=>b.R.lim-a.R.lim);
  e.innerHTML=`<div class="box"><b>${L2('Όλα τα οχήματα','All vehicles')}: ${f0(st.roof)} kg ${L2('στην οροφή','on the roof')}, ${f0(st.cab)} kg ${L2('μέσα','inside')}</b>
  <table class="t"><tr><th>${L2('Όχημα','Vehicle')}</th><th>${L2('Χωρίς','Without')}</th><th>${L2('Με','With')}</th><th>${L2('Απώλεια','Loss')}</th></tr>
  ${L.map(({x,R,est})=>`<tr><td style="font-size:.85em">${esc(x.name)}${est?' <span class="muted">*</span>':''}</td><td>${f0(R.base)}°</td><td><b class="${R.lim>=25?'ok':R.lim>=20?'mid':'bad'}">${f0(R.lim)}°</b></td><td>−${f1(R.loss)}°</td></tr>`).join('')}</table>

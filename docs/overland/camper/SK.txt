@@ -1,0 +1,221 @@
+49.4110,19.5038,0,0,
+49.4108,19.5022,1,108,Autocamp JAMI
+49.4015,19.5122,1,0,Camp Marina
+49.4012,20.4165,1,5,Autokemping Správy PIENAPu - Červený Kláštor
+49.3899,20.3969,1,5,Camping Dunajec
+49.3857,19.5291,1,1,Autocamp Stará Hora
+49.3809,20.4394,1,0,Goralský dvor
+49.3440,20.8044,1,125,Chata U Financa
+49.2989,19.7464,1,253,Kemp ORAVICE
+49.2886,19.5242,1,0,
+49.2573,19.4273,1,10,
+49.2562,19.0670,0,0,
+49.2478,18.9867,1,125,Camping Belá Nižné Kamence
+49.2083,18.8785,1,252,Autocamping Varín
+49.1980,19.2034,1,0,Minikemp Šíp
+49.1892,20.1157,1,1,Táborisko na poľane pod Vysokou
+49.1721,18.8728,1,0,Kempík Starhrad
+49.1618,18.5863,1,0,Penzión Štefánik Autokemp
+49.1569,20.3103,1,5,Kemp Tatranec
+49.1555,19.6336,1,1,Táborisko pri studničke
+49.1487,20.2818,1,125,RIJOCamping VYSOKÉ TATRY Stará Lesná
+49.1439,18.4964,1,252,Camping Manínska tiesňava
+49.1431,20.2940,1,125,Leharo Camping
+49.1420,18.7192,1,12,Slnečné skaly
+49.1408,19.5738,1,0,Teepeecko
+49.1405,19.0519,1,124,Autocamping Trusalova
+49.1368,19.5100,1,4,Villa Betula
+49.1304,19.7924,1,0,ATC Račkova dolina
+49.1295,19.5159,0,0,
+49.1252,19.1023,1,0,
+49.1180,19.4776,1,4,Camping Marina Liptov
+49.1103,19.5454,1,4,Mara CAMPING / ATC Liptovský Trnovec
+49.0920,19.8177,1,253,Minicamp Jana
+49.0870,20.0729,1,252,Autocamping Tatranská Štrba
+49.0693,19.7661,1,124,Autocamping Vavrišovo
+49.0682,19.7693,1,108,Vavrišovo
+49.0573,20.9160,1,4,
+49.0555,21.6682,0,0,Autokemp Domaša Tíšava
+49.0538,19.5817,0,1,
+49.0511,20.5858,1,52,Levočská dolina
+49.0508,22.5140,1,32,Pod Riabou skalou
+49.0473,19.3539,1,0,Kemping Chalúpkovo
+49.0471,21.7023,1,1,Autocamping Krym
+49.0378,19.7033,0,0,
+49.0377,19.7043,1,0,
+49.0367,19.1129,2,2,lokalita Rakytový Grúň medzi Vyšnou Lipovou a Kľakom
+49.0346,18.0628,2,6,Trail Angels Kosovi
+49.0339,19.5774,2,4,Bystrina
+49.0312,19.2261,2,2,Šiprúň - v okruhu 50 metrov od salaša na Prednom
+49.0127,19.8474,1,0,Ranč Kráľova Lehota
+49.0123,21.7136,1,0,
+49.0111,21.7119,0,0,
+49.0057,21.7063,1,0,Monica Camp&Glamp
+48.9978,18.3860,1,0,
+48.9972,20.6166,1,0,Farma Odorica
+48.9934,19.2008,2,2,Smrekovica - v okruhu 50 metrov od salaša na Močidle
+48.9914,20.8338,2,0,Skautské táborisko Žehrica
+48.9823,22.3970,2,2,Táborisko pod Ostrou
+48.9819,20.3874,1,1,Camping municipal
+48.9816,19.7678,1,0,Speleocamping Malužiná
+48.9812,18.0811,1,0,
+48.9757,22.1863,1,4,Autocamping Snina
+48.9738,18.0913,1,4,KIWI park
+48.9662,21.2301,1,4,Skautský tábor
+48.9630,20.3816,1,253,Autocamping Podlesok
+48.9599,21.2681,1,5,Stanové mestečko Dobrý festival
+48.9501,21.3549,1,0,
+48.9476,20.4907,0,0,Autocamp ČINGOV
+48.9446,19.4313,1,2,na Panskej lúke
+48.9417,20.4809,0,0,
+48.9413,20.4845,1,0,Ihla
+48.9310,19.4670,2,1,Ďurková v prípade naplnenia kapacity útulne
+48.9230,19.1035,2,2,v sedle Kýšky
+48.9153,19.0872,2,2,pod Suchým vrchom
+48.9133,19.7971,2,2,sedlo Ramža pri útulni
+48.9074,19.9560,2,2,sedlo Priehyba
+48.9051,19.7366,1,2,sedlo Čertovica (pod chatou Horskej záchrannej služby alebo 
+48.9015,20.0233,2,2,sedlo Andrejcová pri útulni
+48.9013,18.8929,1,0,Camping Drienok
+48.9000,18.0412,1,124,Autocamping na ostrove
+48.8815,19.0365,2,2,pri pamätníku Slovenského národného povstania pri Kráľovej s
+48.8763,19.0407,2,0,
+48.8644,20.1346,2,0,Predné sedlo
+48.8639,20.3865,1,44,Dedinky
+48.8638,19.1913,1,0,
+48.8620,19.3048,2,2,Hiadeľské sedlo
+48.8612,21.0534,1,0,Ružínska skala
+48.8597,21.0594,1,0,Zátoka 2
+48.8594,17.9641,1,125,Kemping Rybníky Opatovce
+48.8412,17.7333,1,0,Školiace a rekreačné stredisko Tábor Podvišňové
+48.8282,21.0777,1,0,
+48.8198,21.9856,1,116,Táborisko rekreačná oblasť Vinianske jazero
+48.8154,19.4214,1,125,Dronte
+48.8098,22.0215,1,60,Klokocovy
+48.8068,19.5614,1,0,
+48.8044,18.4782,1,5,Camping Nitrianske Rudno
+48.7986,18.7655,1,0,
+48.7957,19.7286,1,68,Sedliacky Dvor
+48.7944,21.9686,1,4,Hôrka
+48.7903,19.3505,1,20,Majerka
+48.7812,18.6822,0,64,Camp Pacho
+48.7768,18.5834,0,197,Karavan camp Bojnice
+48.7749,19.3051,1,0,Mlynčok
+48.7726,20.0619,2,0,
+48.7673,19.9631,2,0,Nižná Kľaková
+48.7657,17.8570,1,0,Zelená voda
+48.7539,19.0550,1,0,Autocamping Tajov
+48.7313,18.8696,1,12,
+48.7151,20.9022,0,212,Kemping SoKoL Vysny Medzev Slowakije
+48.7071,18.9398,1,0,
+48.7064,20.5128,1,4,Chatová osada Betliar
+48.7033,20.4956,2,5,Areál Jelšinka
+48.6938,19.1372,1,0,Iliaš
+48.6874,21.2560,1,125,Camp Košice - Route E58
+48.6873,21.2562,0,217,Caravan
+48.6865,20.5545,1,5,
+48.6804,20.9670,1,108,Autokemping Jasov
+48.6776,19.1438,1,0,Fort Geronimo
+48.6722,18.4972,1,101,Camp Chalmová
+48.6689,18.0943,0,208,ATC Nová Duchonka
+48.6412,20.8112,2,4,
+48.6384,18.5807,1,0,
+48.6354,17.7140,0,0,
+48.6333,17.1406,1,5,Rekreačná oblasť Gazárka
+48.6286,19.1413,1,0,
+48.6280,17.1410,1,61,Rekreačná oblasť Gazárka
+48.6236,18.3365,0,68,
+48.6190,21.3341,1,0,
+48.6189,20.6301,2,4,
+48.6175,17.5626,1,2,
+48.6004,21.3089,0,0,Tajvan
+48.5926,20.5682,2,4,
+48.5852,20.4070,2,4,
+48.5764,17.8340,1,4,Camping Pullmann
+48.5653,19.0645,1,0,Alex
+48.5639,19.1341,1,0,
+48.5633,20.4677,1,0,Kemping Gombasek
+48.5568,20.5209,1,4,Naturacamp Silica-Szilice
+48.5541,20.6030,2,4,
+48.5511,19.5350,1,0,Skautské táborisko
+48.5430,18.7780,1,6,Lodenica Hliník nad Hronom
+48.5207,18.7290,1,0,Revište
+48.4904,16.9553,1,69,Autokemp Rudava
+48.4756,20.0985,1,1,Ormet
+48.4742,18.4791,1,0,Areál zdravia
+48.4655,18.8464,1,0,Hodruša Kemp - Konibar
+48.4592,18.8904,1,0,Skautský dom
+48.4571,19.2419,1,0,Modrá Farma
+48.4564,18.6330,0,0,MotoCamp Slovakia
+48.4470,18.9832,1,0,Camping Studenec
+48.4451,19.5594,1,0,Divín
+48.4335,19.8435,1,0,Camping Never Finished
+48.4218,21.7320,1,108,Camping Malá Bara
+48.4142,16.9768,0,0,Banarka
+48.4139,16.9772,1,4,Banarka
+48.4115,18.8574,1,0,Autocamp Počúvadlo
+48.4074,20.3118,1,0,Tornaľa
+48.4039,18.8575,1,0,
+48.4039,19.8060,1,0,Ranc MEGI
+48.3999,17.1662,0,69,Camping Park Karpaty
+48.3863,21.7067,1,5,Táborisko pri Rákócziho kaštieli
+48.3849,17.2465,2,30,Čermák
+48.3758,18.4945,1,0,Rekreačné stredisko Calex
+48.3471,20.0182,1,0,Kurinec
+48.3340,19.0446,1,124,Krupinkovo
+48.2750,17.7554,2,2,
+48.2683,18.7398,1,81,Caravan kemp
+48.2519,19.2165,1,0,Camping Lazy
+48.2417,19.2499,2,0,Camping & Glamping Slovakia
+48.2216,17.4222,1,0,Stanový tábor SCR
+48.2140,17.4098,0,1,Karavanový kemp
+48.2051,17.6745,1,0,Autokemping Vincov Les
+48.1991,18.1168,1,0,
+48.1903,18.6609,1,5,Kemp Margita-Ilona
+48.1887,17.1879,1,125,Zlaté Piesky
+48.1868,17.1254,1,0,
+48.1866,17.1264,1,252,Huntry camp Bratislava
+48.1790,17.3014,2,6,Totemová lúka
+48.1751,17.3374,2,0,Táborisko Nová Dedinka
+48.1687,18.0672,0,4,Karavan kemp Kesov
+48.1608,17.3565,2,6,Vlčanská lúka
+48.1572,17.2824,1,1,Táborisko Dronte
+48.1563,17.3970,2,2,
+48.1541,17.2624,2,2,
+48.1529,17.3414,2,6,Lúka Tomášov
+48.1527,17.4158,2,2,
+48.1525,17.4158,0,2,
+48.1506,17.4260,1,2,
+48.1448,17.4443,1,2,(backcounty)
+48.1429,17.4842,1,0,Táborisko pod Krížom
+48.1415,17.4844,1,0,Táborisko PomoRanč
+48.1336,17.7860,1,4,Diakovce
+48.1327,17.7861,0,64,
+48.1255,17.5046,1,1,Táborisko Vodný mlyn
+48.1245,18.6215,0,0,Vodník
+48.1243,18.6212,1,0,Vodník
+48.1178,17.6106,1,0,AQUArea Čierna Voda
+48.1007,19.4858,0,192,Moongarden
+48.0985,18.3406,0,4,Kemping u sv. Urbana
+48.0967,17.5902,1,124,Táborisko Potônske Lúky
+48.0957,19.4558,0,0,
+48.0884,17.6677,2,6,
+48.0660,17.6808,1,0,Jazero Tomašíkovo
+48.0637,18.9621,1,0,Ipeľ
+48.0383,17.7115,1,5,Kemping Alba Regia
+48.0307,17.2314,1,109,Kemping Čunovo
+48.0135,17.3086,0,193,Stellplatz Čilistov
+48.0008,18.6657,1,0,Lodenica
+47.9864,17.6110,0,20,Caravan Camp
+47.9808,17.6095,0,244,Autokemping Thermalpark
+47.9779,17.7890,0,5,Topoľníky
+47.9748,17.3783,1,53,Kemping VAJKA
+47.9703,17.8123,2,2,
+47.9528,18.0137,1,1,Oáza Camp Komoča
+47.9520,18.0144,0,65,Oáza Camp Komoča
+47.9214,18.0021,1,0,
+47.9211,18.7555,1,4,Vizi kemp
+47.8773,18.6686,1,0,Camping K2 Kamenín
+47.8241,18.8030,1,5,
+47.8029,18.7183,1,5,Vadas Thermal Resort
+47.7563,17.9463,1,13,Ekofarma Ostrov Kemping
