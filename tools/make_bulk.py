@@ -3,8 +3,8 @@
 import pathlib,json
 from PIL import Image,ImageDraw
 R=pathlib.Path(__file__).resolve().parent.parent;S=R/"bulk";O=R/"docs"/"bulk";O.mkdir(parents=True,exist_ok=True)
-VER="bulk-v4"
-code="\n".join((S/f"{n}.js").read_text("utf8") for n in["ch1","ch2","cargo","lists","extra","calc","figs","app"])
+VER="bulk-v5"
+code="\n".join((S/f"{n}.js").read_text("utf8") for n in["ch1","ch2","cargo","lists","extra","calc","figs","uk","pdf","app"])
 assert "</script" not in code
 t=(S/"template.html").read_text("utf8").replace("/*CODE*/",code)
 (S/"standalone.html").write_text(t.replace("<!--PWA-->\n",""),"utf8")
