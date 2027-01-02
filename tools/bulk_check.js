@@ -19,6 +19,6 @@ const e=M.wedge({s:.190*28/190+1e-9,lt:28,b:14,t:.190,lbp:190}),e2=M.wedge({s:.1
 {const o={w:20,D:1000,B:1600,t:1,k:1,L:762,n:4,b:203.2,d:50.8,F:44.816,s:1,E:8618};const p=M.coil(o);eq("coil 50 soft, point equiv",p.P/p.q,2.10,.01);eq("coil 75 soft",M.coil({...o,d:76.2}).P/p.q,4.72,.01);const u=M.coil({...o,D:2700,d:76.2,w:9.434*4});eq("coil uniform",u.P,9.44,.01);eq("coil uniform deflection",u.def,8.25,.05);eq("min thickness gives 100%",M.coil({...o,d:p.dmin}).u,1,1e-9)}
 // every calculator runs with its defaults on the demo ship
 const D=M.demo();for(const k in CA){const C=CA[k],v={};for(const f of C.f){if(f==="-")continue;const x=f[3]===""&&f[4]?f[4](D):f[3];v[f[0]]=x===""?NaN:+x}
- const o=C.run(v,D,C.tbl?C.tbl.d(D).map(r=>r.map((x,i)=>i?(x===""?NaN:+x):x)):null);const t=JSON.stringify(o.r);if(/–/.test(t)||!o.r.length){bad++;console.log("FAIL defaults",k,t)}else console.log("run ",k,o.r.map(x=>x[1]).slice(0,3).join(" | "),o.n.filter(n=>n.k=="bad").length?"[bad notes]":"")}
+ const o=C.run(v,D,C.tbl?C.tbl.d(D).map(r=>r.map((x,i)=>i?(x===""?NaN:+x):x)):null);const t=JSON.stringify(o.r.map(x=>x[1]));if(/–/.test(t)||!o.r.length){bad++;console.log("FAIL defaults",k,t)}else console.log("run ",k,o.r.map(x=>x[1]).slice(0,3).join(" | "),o.n.filter(n=>n.k=="bad").length?"[bad notes]":"")}
 for(const c of CH)for(const k of c.calc||[])if(!CA[k]){bad++;console.log("FAIL missing calc",k)}
 console.log(bad?bad+" FAILED":"ALL OK");process.exit(bad?1:0);
