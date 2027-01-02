@@ -179,7 +179,7 @@ UPDATES.length=0;UPDATES.push(
  ["2027-01-01","CII reduction factor 13.625 % (2027) → 21.5 % (2030); update SEEMP III","CII 13,625% (2027) → 21,5% (2030)· ενημέρωση SEEMP III"],
  ["2027-03-01","Canadian Arctic & Norwegian Sea ECA – 0.10 %S applies","ECA Καναδικής Αρκτικής & Νορβηγικής Θάλασσας – 0,10% S"],
  ["2027-09-01","North-East Atlantic ECA in force (sulphur limit 12 months later)","ECA ΒΑ Ατλαντικού σε ισχύ (όριο θείου 12 μήνες μετά)"],
- ["2027-12-01","MLC 2025 amendments expected (shore leave, seafarers as key workers, harassment)","Αναμενόμενες τροποποιήσεις MLC 2025"],
+ ["2027-12-23","MLC 2025 amendments expected in force (~23 Dec 2027 – confirm with flag): seafarers as key workers, shore leave without visa, repatriation costs, harassment/bullying & complaint procedure (update DMLC Part II procedures)","Αναμενόμενη ισχύς τροποποιήσεων MLC 2025 (~23/12/2027 – επιβεβαίωση με σημαία): key workers, shore leave χωρίς visa, έξοδα επαναπατρισμού, harassment/bullying & διαδικασία παραπόνων (ενημέρωση διαδικασιών DMLC Part II)"],
  ["2028-01-01","New SOLAS V/23 pilot transfer arrangements (existing ships by first survey after 1 Jan 2029)","Νέος SOLAS V/23 pilot transfer (υπάρχοντα έως πρώτο survey μετά 1/1/2029)"],
  ["2028-01-01","Cybutryne-free AFS – latest ~60 months after last application (new IAFS)","AFS χωρίς cybutryne – το αργότερο ~60 μήνες από την εφαρμογή (νέο IAFS)"]
 );
@@ -267,3 +267,21 @@ UPDATES.push(
  ["2027-09-01","Paris & Tokyo MoU CIC 2027: Enclosed Space Entry (exact dates to be announced)","CIC 2027 Paris & Tokyo MoU: Enclosed Space Entry (ημερομηνίες θα ανακοινωθούν)"]
 );
 UPDATES.push(["2026-12-10","15 items added from the Samios IMS certificate status list (Form D 006a/b): SERS, CAP, crew accommodation, delivery protocol, ISM/DPA declarations, management agreement, marking & carving note, foam analysis, resuscitator, winch brake test, whistle/bell/gong, navigation lights, anchor chain & stern tube wear-down, master calibrator, alcohol meter","15 νέα από τη λίστα πιστοποιητικών IMS Samios (D 006a/b)"]);
+
+/* ===== Jan 2027 watch: MEPC 85 / MSC 112 ===== */
+(function(){const f=id=>ITEMS.find(i=>i.id===id);let x;
+ for(const id of ["bwmp","ibwmc"]) if(x=f(id)){
+  x.e+=" MEPC 85 (Dec 2026) adopted amendments to the BWM Convention – in force 1 May 2029: BWMP and IBWMC to be updated at the first survey after 1 May 2029, and the ship must show the BWMS actually works and meets D-2 (not only type-approved). Revised BWMS Code expected for adoption at MEPC 87 (Oct 2027).";
+  x.g+=" Η MEPC 85 (Δεκ. 2026) υιοθέτησε τροποποιήσεις της BWM – ισχύς 1/5/2029: BWMP και IBWMC ενημερώνονται στο πρώτο survey μετά την 1/5/2029 και το πλοίο πρέπει να δείχνει ότι το BWMS δουλεύει πραγματικά και πιάνει D-2 (όχι μόνο type approval). Αναθεωρημένος BWMS Code αναμένεται στη MEPC 87 (Οκτ. 2027).";
+  x.k+=" · future: revised BWMP/IBWMC after 1 May 2029";x.kg+=" · μελλοντικά: νέο BWMP/IBWMC μετά 1/5/2029";}
+ for(const id of ["iopp","orb1"]) if(x=f(id)){
+  x.e+=" Future: new MARPOL Annex I reg.12B (adopted MEPC 85, in force 1 Jul 2028) – oily bilge water holding / service tanks for ships with an Integrated Bilge water Treatment System (IBTS). Check with class whether the ship is fitted with IBTS and what IOPP Form A / ORB changes apply.";
+  x.g+=" Μελλοντικά: νέος κανονισμός MARPOL Annex I 12B (MEPC 85, ισχύς 1/7/2028) – δεξαμενές oily bilge holding / service για πλοία με Integrated Bilge water Treatment System (IBTS). Έλεγχος με class αν το πλοίο έχει IBTS και τι αλλάζει σε IOPP Form A / ORB.";}
+ if(x=f("lrit")){
+  x.e+=" MSC 112 (Dec 2026) adopted SOLAS V/19-1 amendments (LRIT data free of charge to coastal States, revised LRIT performance standards) – expected in force 1 Jul 2028 under tacit acceptance; follow flag/ASP instructions.";
+  x.g+=" Η MSC 112 (Δεκ. 2026) υιοθέτησε τροποποιήσεις SOLAS V/19-1 (δωρεάν LRIT σε παράκτια κράτη, νέα performance standards) – αναμενόμενη ισχύς 1/7/2028 (tacit acceptance)· ακολουθούμε οδηγίες σημαίας/ASP.";}
+})();
+UPDATES.push(
+ ["2028-07-01","MARPOL I new reg.12B (oily bilge holding/service tanks, ships with IBTS) and SOLAS V/19-1 LRIT amendments expected in force (MEPC 85 / MSC 112)","Νέος MARPOL I reg.12B (δεξαμενές bilge, πλοία με IBTS) και τροποποιήσεις LRIT SOLAS V/19-1 – αναμενόμενη ισχύς (MEPC 85 / MSC 112)"],
+ ["2029-05-01","BWM Convention amendments in force (MEPC 85): BWMP & IBWMC updated at first survey after this date","Τροποποιήσεις BWM σε ισχύ (MEPC 85): BWMP & IBWMC ενημερώνονται στο πρώτο survey μετά"]
+);
