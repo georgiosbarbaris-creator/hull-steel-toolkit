@@ -1,0 +1,12 @@
+42.5913,1.6690,1,0,Càmping públic Font de Ferrosins
+42.5688,1.6054,1,0,Càmping Janramon
+42.5684,1.6036,1,252,Càmping Casal
+42.5655,1.5995,1,0,Càmping Santa Creu
+42.5558,1.5327,0,193,
+42.5519,1.4876,1,1,Camping Xixerella
+42.5510,1.5108,0,0,
+42.5304,1.5996,0,0,
+42.5088,1.5637,0,0,Font de la Closa
+42.5020,1.5158,1,0,Càmping Valira
+42.5005,1.5104,0,64,Can Rodes
+42.4533,1.4860,0,2,Àrea Autocaravanes River Centre Comercial

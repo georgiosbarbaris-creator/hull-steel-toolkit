@@ -1,0 +1,790 @@
+47.6926,8.4649,0,193,Stellplatz Hallau
+47.6912,8.7162,1,4,Laag
+47.6862,8.6583,1,253,Camping Schaffhausen
+47.6771,8.7806,1,4,Camping Läui
+47.6740,8.6087,0,1,Am Rheinfall
+47.6681,8.9847,0,65,Stellplatz Schützengraben
+47.6670,8.9803,0,1,P3 Seeschulhaus
+47.6627,8.8405,1,252,Camping Wagenhausen
+47.6587,8.9694,1,120,Badi Steckborn
+47.6585,9.1229,0,1,Oase
+47.6568,8.9568,1,0,Glarisegg
+47.6507,8.9420,1,4,Hof Rollirain
+47.6464,8.9138,1,4,Seewiese
+47.6463,8.9241,1,4,Campingplatz Guldifuss
+47.6462,8.8450,1,0,Camping Chämihütte
+47.6462,8.9115,1,0,Hächler
+47.6436,8.8603,1,0,Hüttenberg
+47.6277,9.2524,1,0,Camping Möwe
+47.6233,9.2629,1,0,Ruderbaum Camping
+47.5968,8.6859,1,252,Rässenwies
+47.5894,9.3340,1,0,Campingplatz und Strandbad Amriswil
+47.5886,8.5679,0,241,Wohnmobilstellplätz Rüdlingen
+47.5886,8.7406,1,189,Campingplatz Gütighausen
+47.5883,9.3322,1,0,Buchen
+47.5874,8.2898,0,1,Therme Zurzach
+47.5853,9.2524,0,64,Stellplatz Heiss Wohnmobile-Bodensee
+47.5824,8.3073,1,0,Camping und Caravanningclub Bad Zurzach
+47.5805,8.5810,1,0,TCS Flaach am rhein
+47.5792,8.5820,0,0,
+47.5762,7.8382,1,116,Camping Bachtalen
+47.5694,8.4150,0,64,Blöleboden
+47.5675,7.6225,0,0,Wohnmobilparkplatz Bäumlihofstrasse
+47.5636,8.1377,1,53,Camping Waldesruh
+47.5634,8.0665,0,249,Wohnmobilstellplatz Laufenburg CH
+47.5460,7.9287,1,0,Camping Park Mumpf
+47.5407,8.8988,1,52,Camping Aumühle
+47.5392,7.7162,1,4,Camping und Schwimmbad am Rhein
+47.5367,9.3985,1,69,Camping Seehorn
+47.5197,8.7161,1,60,Campingplatz am Schützenweiher
+47.5189,8.9054,0,48,FriedtalZauber
+47.5139,9.4358,0,0,Stellplatz Engelplatz
+47.5099,9.3619,1,253,Manser
+47.5018,9.2753,1,5,Leutswil
+47.5007,8.0190,1,4,Camping Frick
+47.4999,7.6024,1,252,Camping Waldhort Reinach
+47.4977,9.5590,1,0,Marina Rheinhof
+47.4917,9.5653,1,0,Idyll
+47.4715,7.7434,0,0,
+47.4695,7.8751,0,1,Stellplatz Ormalingen
+47.4614,9.3649,1,180,Camping St. Gallen-Wittenbach Leebrücke
+47.4592,9.5306,0,1,Restaurant Station
+47.4587,7.6369,1,0,Camp Uf der Hollen
+47.4510,9.6572,1,53,Strandbad und Camping Bruggerhorn
+47.4509,7.7491,1,1,Campingplatz Talhaus
+47.4483,7.6989,0,1,Stellplatz Lupsingen
+47.4458,9.5308,0,1,Im Bad
+47.4458,9.5311,2,0,
+47.4433,8.5532,0,0,
+47.4385,7.8487,1,0,
+47.4339,8.8280,1,0,Campingplatz Wildberg
+47.4336,9.4048,0,193,
+47.4312,9.3824,0,0,Stellplatz Olma-Camping
+47.4304,7.5112,1,0,Campingatz Rank
+47.4228,8.8962,1,33,Naturistengelände "die neue Zeit"
+47.4207,8.1055,1,0,Naturistengelände Chläb "Födlesonni"
+47.4198,7.0751,0,0,Quai de l'Allaine
+47.4186,7.0711,0,65,Porrentruy
+47.4107,8.9356,1,0,Campingplatz Waldruh
+47.4069,8.1629,2,0,
+47.4036,7.8486,1,0,camping
+47.4026,7.0566,0,2,
+47.3963,8.8265,0,0,
+47.3954,9.0018,0,65,Wohnmobil-Stellplatz Iddaburg
+47.3932,8.4920,0,65,Durchgangsplatz Geerenweg
+47.3911,8.0344,0,0,Stellplatz Im Schachen, Aarau
+47.3911,8.3097,1,85,Wildenau Camping
+47.3911,8.8591,1,4,Camping Saland
+47.3828,8.4723,1,0,
+47.3768,8.3115,1,0,Camping Sulz
+47.3660,9.0922,0,65,Stellplatz Berghof
+47.3658,7.1679,1,4,Le Chandelier
+47.3600,7.1509,0,1,Moulin des Lavoirs
+47.3595,6.9173,1,125,Les Grottes
+47.3578,8.8111,1,0,Camping Waldhof
+47.3569,7.3370,1,5,La Grande Écluse
+47.3563,7.0965,1,0,Camping Pontoye
+47.3556,8.3392,1,5,Campingplatz Bleiche
+47.3556,8.6589,1,4,Maurholz
+47.3529,8.6636,1,4,Naturfreunde Zeltplatz
+47.3500,7.0903,1,0,Camping du Moulin du Doubs
+47.3476,7.1611,1,0,
+47.3463,9.2361,0,2,Stellplatz Parkplatz Risi
+47.3459,8.6698,1,132,Rausenbach
+47.3432,7.8939,0,2,Wohnmobilstellplatz Sportstrasse
+47.3422,7.1570,1,0,CCP Kohler
+47.3414,7.2221,0,192,
+47.3362,8.5410,1,4,Fischer's Fritz Camping
+47.3340,7.1412,1,53,Tariche
+47.3296,9.2245,1,0,Schönengrund
+47.3239,7.4179,1,49,Camping du Raimeux
+47.3232,7.4717,1,0,Vermes
+47.3228,9.3873,1,101,Eischen
+47.3202,8.5346,0,16,Swiss Camper Toilet - Rastplatz Aspholz
+47.3180,9.3349,1,252,Campingplatz Jakobsbad
+47.3156,7.8950,1,0,Wiggerspitz
+47.3080,7.0461,1,5,Camping Bout du Pont
+47.3066,9.1943,1,53,Bächli
+47.3032,8.2181,1,4,Campingplatz Tennwil
+47.2968,9.4541,0,65,Stellplatz Am Brüelbach
+47.2964,6.9881,1,0,
+47.2913,8.8479,1,5,Breitacher
+47.2866,8.9968,1,5,Atzmännig
+47.2808,8.3953,1,0,Reussbrücke
+47.2802,7.5255,0,1,Hirschenparkplatz Welschenrohr
+47.2799,8.5485,1,0,Geissau
+47.2740,7.3778,0,0,
+47.2712,8.2076,0,1,
+47.2675,8.5100,1,108,Campingplatz Türlersee
+47.2668,6.9507,1,0,Camping communal Goumois
+47.2646,8.3001,0,0,
+47.2638,9.0425,1,0,Camping Grünenfelder Ricken
+47.2635,8.5604,1,0,Sihlwald
+47.2628,8.7757,1,5,Haslen
+47.2580,8.7739,1,5,Camping am Lützelsee
+47.2571,9.3202,0,1,
+47.2532,6.9977,0,1,
+47.2532,7.0193,2,189,Camping communal Saignelégier
+47.2531,8.2379,0,65,Stellplatz Käppeli
+47.2519,7.0044,0,9,
+47.2504,7.0600,0,1,Stellplatz Les Mottes, Le Bémont
+47.2483,6.9509,1,0,Camping FSCK
+47.2464,9.1704,1,0,Sonnenwiese
+47.2460,9.1705,0,1,Wohnmobil-Stellplatz Parkplatz Wolzenalp
+47.2457,9.1731,1,0,Adler
+47.2452,8.2240,1,4,Camping Seeblick
+47.2368,7.6580,0,81,
+47.2292,9.1979,0,193,Zwinglis Stellplatz
+47.2280,7.1836,1,0,Camping de Belfond
+47.2262,7.1220,1,0,Camping Tramelan
+47.2248,7.7805,0,129,Lexa Wohnmobile
+47.2211,8.7922,1,4,Camping Insel Lützelau
+47.2211,8.8917,1,124,Tschuppis
+47.2174,8.8439,1,116,Campingplatz Stampf
+47.2164,8.8815,1,0,Bollingen SG
+47.2152,7.0853,0,2,Stellplatz La Combe, Tramelan
+47.2121,7.0349,1,0,Camping Les Cerneux
+47.2120,7.4157,0,1,Schießstand Grenchen
+47.2119,8.6717,0,0,
+47.2045,6.9432,1,4,Camping Creux-des-Biches
+47.2036,7.4392,0,193,Stellplatz für Camper auf dem Dietschi-Hof
+47.2000,9.3607,1,0,Schafbergblick
+47.1989,9.2262,0,0,
+47.1978,7.5217,1,252,TCS Camping zum Muttenhof
+47.1967,9.3095,0,193,Wohnmobil-Stellplatz Unterwasser
+47.1939,9.2876,1,64,Campingplatz Thur
+47.1909,7.3328,0,0,
+47.1900,7.3307,1,0,Camping Les Oeuchettes
+47.1899,7.8591,1,0,Blängendörfli
+47.1898,7.4475,1,4,Campingplatz Altreu
+47.1787,7.5803,0,0,Schwimmbad Eichholz, Gerlafingen
+47.1747,8.0864,1,1,Camping Sursee
+47.1724,7.8841,1,0,Camping Zegro
+47.1714,7.8849,1,0,Campingplatz Zegro
+47.1655,9.4654,1,124,Camping Werdenberg
+47.1648,7.4075,1,0,Zeltplatz Staad
+47.1624,7.3465,1,0,Seeland Camp
+47.1477,8.7290,1,0,Campingplatz Bennau
+47.1450,8.1266,1,4,Campingplatz St. Margrethen
+47.1391,8.7932,1,4,Grüene Aff
+47.1359,7.1986,0,0,Stellplatz Hohmatt, Magglingen
+47.1357,7.3078,0,193,Wohnmobilstellplatz Orpund
+47.1327,8.7591,0,64,Hotel Allegro
+47.1298,8.7587,0,1,Stellplatz Friedhof
+47.1276,9.1107,1,4,Gäsi
+47.1275,8.5936,1,0,TCS Camping Unterägeri
+47.1255,8.1902,1,252,Campingplatz Seeland TCS
+47.1243,8.1891,1,253,TCS Camping Sempach
+47.1213,6.8930,1,0,La Cibourg
+47.1213,8.4468,1,0,Campingplatz Gerbe
+47.1212,8.4459,1,0,Camping/ Erleb. Bauernhof Gerbe
+47.1204,7.0014,0,0,Stellplatz Les Bugnenets, Le Pâquier
+47.1192,7.9981,0,0,
+47.1182,9.3005,1,1,See-Camping
+47.1178,7.3442,0,0,
+47.1151,9.2147,1,245,Camping Murg
+47.1130,8.6240,1,108,Camping Naas-Sod
+47.1093,8.6234,1,4,Chällermatt
+47.1086,9.0640,0,1,
+47.1080,7.2203,1,0,
+47.1080,7.2203,1,0,Camping Sutz
+47.1074,9.0047,1,29,Matt
+47.1050,8.6275,1,0,Neselen
+47.1042,9.2616,0,0,Camping Terza
+47.1023,8.6408,1,0,
+47.0997,9.3020,1,48,Höfli
+47.0975,7.7053,0,0,Pferdehof-Leimern
+47.0970,6.8068,0,130,
+47.0966,8.8112,1,0,Camping Euthal
+47.0941,6.8369,1,0,Bois-du-Couvent
+47.0931,7.2103,1,0,Lindenhof
+47.0928,9.2780,1,0,Tannenbodenalp
+47.0876,9.0253,0,0,
+47.0862,7.0735,1,0,Fraso-Ranch
+47.0854,8.9988,2,5,Zelt- und Campingplatz Obersee
+47.0851,7.1190,1,0,Camping de Prêles
+47.0847,7.5248,0,65,
+47.0825,9.0934,0,0,Stellplatz Fronalp 1
+47.0818,7.2001,0,0,
+47.0808,7.1993,1,0,UNIA Gerolfingen
+47.0804,8.6358,1,0,Kronenmatt
+47.0803,9.0949,0,0,Stellplatz Fronalp 2
+47.0795,8.6269,1,120,Sattel-Aegeri
+47.0731,9.1976,0,0,Bachlaui
+47.0706,6.8394,0,0,Stellplatz La Corbatière
+47.0656,6.6976,1,0,Lac des Brenets
+47.0606,7.0879,1,0,La Plage
+47.0600,7.0832,1,0,Bellerive
+47.0598,6.9098,0,0,Stellplatz Cernier
+47.0540,7.6327,1,52,Waldegg
+47.0521,7.0697,1,0,Camping des pêches
+47.0521,7.0721,1,0,Résidence les Pêches
+47.0519,6.7610,1,0,Camping La Belle Verte
+47.0516,7.0591,0,0,Stellplatz Marais, Le Landeron
+47.0511,9.0641,0,0,Buchholz
+47.0505,7.0737,0,0,Stellplatz Ancien Débarcadère, Le Landeron
+47.0501,8.3388,1,5,Camping International Lido Luzern
+47.0475,8.7029,1,0,
+47.0470,9.4340,0,1,
+47.0467,8.5913,1,4,Camping Buchenhof
+47.0459,7.0950,1,0,Camping Hübscher
+47.0459,7.0968,1,252,Camping Erlach
+47.0458,7.0945,1,0,Camping Mon Plaisir
+47.0450,8.7999,1,0,Forellenhof
+47.0442,7.0995,0,0,Stellplatz Seestrandweg
+47.0415,8.5597,1,0,Camping Bernerhöhe
+47.0394,7.1043,1,0,Camping Westside
+47.0389,8.4145,1,0,Campingplatz Gerbeweid
+47.0380,7.6205,1,0,Kürbishof Opplinger
+47.0372,9.0653,0,1,
+47.0363,8.7736,1,0,Oberiberg
+47.0333,8.5837,0,144,
+47.0321,6.8678,0,10,Euro-relais La Croisee
+47.0301,9.0022,1,4,Camping Güntlenau
+47.0265,6.9560,0,0,Stellplatz Chaumont
+47.0244,8.9457,1,181,Camping Vorauen
+47.0239,7.4735,0,0,Camping Moossee
+47.0194,6.9934,0,0,Stellplatz Les Fourches
+47.0180,8.7323,0,0,Ibergeregg
+47.0114,6.9880,0,193,
+47.0111,8.3109,1,69,TCS Camping Luzern-Horw
+47.0068,6.9429,0,2,Stellplatz Cadolles, Neuchâtel
+47.0066,7.0283,1,1,Naturistengelände Thielle - die neue zeit
+47.0065,8.4863,1,133,Campingplatz Vitznau
+47.0050,6.9223,0,0,Stellplatz Pierre-à-Bot, Neuchâtel
+47.0049,9.5121,1,177,Camping Bad Ragaz
+47.0045,7.7419,0,197,
+47.0042,7.0212,1,1,TCS Camping La Tène
+47.0014,6.9573,0,192,
+47.0001,8.5915,1,0,Urmiberg
+46.9973,8.3032,0,0,
+46.9969,6.9536,0,1,Stellplatz Nid-du-Crô
+46.9968,8.5929,1,5,Hopfräben
+46.9961,6.7301,0,132,
+46.9955,6.7295,2,4,Espace pour campeurs
+46.9915,9.0575,1,116,Camp Stein
+46.9909,7.4764,0,1,
+46.9902,9.6544,0,0,Stellplatz Lengtanne
+46.9900,8.6338,0,124,Rüti
+46.9881,9.3355,1,22,
+46.9857,8.0675,1,29,Bio-Hof Rüeben
+46.9853,8.0585,0,193,Stellplatz Hasle-Entlebuch
+46.9850,9.1447,0,1,Stellplatz Engi
+46.9791,6.8952,0,1,Stellplatz Serrières
+46.9787,8.4191,1,252,Camping Buochs-Vierwaldstättersee
+46.9758,7.0963,1,4,Camping des 3 Lacs
+46.9726,9.6442,0,0,Stellplatz Grüsch
+46.9716,6.5883,0,2,Lac des Taillères
+46.9713,9.5964,1,5,Waldcamping Landquart
+46.9712,8.7863,0,193,Stellfläche Campingplatz Husky-Lodge
+46.9709,8.7878,1,1,Husky-Lodge Campingfläche
+46.9659,6.8716,1,196,Paradis-Plage
+46.9652,8.4736,0,0,
+46.9649,8.2929,1,0,Campingplatz Alpnachersee
+46.9646,9.0382,0,0,
+46.9645,7.3840,1,4,TCS Camping Bern-Eymatt
+46.9623,7.0283,1,253,Camping communal de Cudrefin
+46.9610,7.8096,1,0,Mettlen
+46.9606,8.5732,1,53,Camping Seelisberg
+46.9591,7.1163,1,0,Praz Novy
+46.9540,6.7229,0,1,Parking des Courtons
+46.9536,8.0480,1,0,
+46.9521,6.7259,0,1,Aire d'accueil - Noiraigue Le Devins
+46.9516,7.4720,0,1,Insula dulcamara
+46.9501,8.6195,1,245,Camping Bucheli
+46.9490,10.3670,0,193,Stellplatz Samnaun
+46.9482,6.8700,1,0,Camping de la plage de Boudry
+46.9472,8.9904,1,0,Abenteuercamp Braunwald
+46.9464,8.3113,1,0,Camping Hostetten
+46.9424,7.1329,1,0,Camping Muntelier
+46.9396,6.8508,1,4,Le Petit Cortaillod
+46.9396,8.0073,1,0,Campingplatz Gasthaus Bad
+46.9372,8.0008,1,0,Campingplatz Chnubel
+46.9367,8.2984,1,0,Camping Ebnet "Bio Bauernhof"
+46.9330,7.4539,1,253,Camping Eichholz
+46.9291,6.6691,1,0,Camping à la ferme La Coué
+46.9275,9.4692,2,5,Dunkla Stei
+46.9272,6.6383,0,201,Stellplatz Couvet
+46.9250,8.2671,0,0,
+46.9238,9.0005,0,1,Unsere kleine Farm
+46.9218,6.9556,0,0,
+46.9208,6.9531,1,4,La Nacelle
+46.9185,9.1699,1,89,Wohnmobil-Stellplatz Hotel Segnes
+46.9184,9.1700,1,29,Zeltplatz Hotel Segnes
+46.9179,8.8445,0,0,
+46.9176,8.5947,1,1,Camping Bauen / Holzplatz Isen AG
+46.9171,8.3045,1,0,Camping auf dem Bauernhof
+46.9155,8.6227,1,4,Camping Flüelen
+46.9155,9.7396,0,197,Camping Fideris
+46.9128,7.0342,1,4,TCS Camping Salavaux Plage
+46.9062,6.5755,1,0,Camping du Val-de- Travers
+46.9048,7.0493,1,52,Camping Port Plage Avenches
+46.9023,6.9309,1,0,Village des chasseurs cueilleurs
+46.9008,8.9334,0,0,
+46.9004,6.6090,0,0,Stellplatz Le Château, Môtiers
+46.8989,7.0482,0,0,Camping Les Joncs
+46.8967,9.4311,2,21,Zeltplatz Hüttenwiese
+46.8964,8.9233,0,0,
+46.8944,9.4308,0,1,Parkplatz Pardätsch
+46.8932,7.3327,1,116,Camping Thörishaus
+46.8928,8.6281,0,0,Remo Camping Moosbad
+46.8920,6.7743,0,209,Port du Saint-Aubin-Sauges
+46.8912,6.9017,1,0,Camping de Chevroux
+46.8847,9.8763,0,65,Stellplatz Klosters Madrisa Bergbahn
+46.8844,8.2447,0,48,Seefeld Park Sarnen | WoMo-Stellplatz
+46.8829,8.2428,1,125,Camping Seefeld
+46.8791,7.5413,0,0,
+46.8785,7.1903,1,0,Seepark Schiffenen
+46.8768,8.0132,1,0,Campingplatz Thorbach
+46.8731,8.6442,0,65,byHerger
+46.8730,7.9081,1,0,Camping Sternen
+46.8729,8.6448,1,4,byHerger
+46.8692,7.4058,0,1,Womo Stellplatz Balmberg
+46.8638,8.7665,0,1,TempCamp
+46.8627,10.4334,1,125,Camping Arina
+46.8615,9.5061,1,5,Camp Au Chur
+46.8605,6.8635,1,253,Ferme de la Corbière
+46.8598,6.4759,2,0,
+46.8589,9.1170,1,0,
+46.8577,7.3159,0,244,Chasseralblick
+46.8561,9.2354,1,116,TCS Pop-Up Glamping Alp Nagens
+46.8557,6.8469,1,17,La Nouvelle Plage
+46.8546,7.8842,1,0,ABM Beef
+46.8539,8.1878,1,252,Camping International Giswil
+46.8517,6.8412,0,1,Parking du Port
+46.8513,6.7256,1,0,Bord du Lac
+46.8462,8.6324,0,1,Stellplatz Autobahnraststätte Gotthard, Schattdorf
+46.8434,8.5988,1,0,
+46.8419,6.5595,0,200,Stellplatz Les Cluds-Bullet
+46.8418,6.5588,1,0,Camping des Cluds
+46.8355,9.0582,1,0,
+46.8325,8.1789,0,0,
+46.8277,9.0424,1,0,
+46.8276,7.1201,0,89,C&C Parking Space - for van / camping-car / motorhome / RV
+46.8275,9.3466,1,253,Camping Trin
+46.8271,9.0294,1,0,
+46.8268,8.0237,1,0,Campingplatz Rischli
+46.8243,6.9438,0,138,Stade Municipal Payerne
+46.8242,9.2817,1,5,TCS Camping Flims
+46.8209,6.6728,1,5,Camping Les Pins
+46.8207,6.6734,1,0,Parcelles Caravanes Camping Les Pins
+46.8205,6.4728,0,202,Stellplatz L'Auberson
+46.8188,10.3664,1,52,Sur En
+46.8175,6.6653,1,0,Camping de Belle-Rive
+46.8173,8.0415,0,209,Sörenberg Platz
+46.8138,7.8905,1,5,Camping Bumbach
+46.8137,7.6083,1,1,Wydeli
+46.8134,7.9365,1,0,
+46.8130,9.3791,0,0,
+46.8130,9.4092,0,0,
+46.8113,6.5703,1,124,Camping du Bois de Fey
+46.8110,9.5889,0,0,Gemeinde WomoStellplatz
+46.8106,9.5883,0,1,Stellplatz Furgglis, Tschiertschen
+46.8104,6.9445,1,0,Piscine Camping Payerne
+46.8103,9.5877,0,0,
+46.8101,7.1138,0,0,
+46.8100,8.4229,1,60,Campingplatz Eienwäldli
+46.8077,7.7469,1,21,Dream Valley
+46.8050,6.7392,1,4,Camping de la Menthue
+46.8045,6.7176,1,133,Camping VD 8 Pointe d'Yvonand
+46.8028,6.6355,1,52,Camping Le Pécos
+46.8022,8.6702,1,0,TempCamp - Stellplatz Rebberg Buchholz
+46.7941,7.4813,1,1,Camping Burgistein
+46.7939,9.1589,1,1,Wohnmobil-/Zeltstellplatz Tuf
+46.7927,9.8182,0,64,Sunstar Camping Stellplatz
+46.7916,10.2987,0,193,Stellplatz Scuol
+46.7907,10.2977,1,5,TCS Camping Scuol
+46.7865,9.2973,1,0,Camping Carrera
+46.7857,7.4043,1,1,Campingplatz Heubach
+46.7852,8.1519,1,0,Campingplatz Obsee
+46.7850,6.6499,1,252,Camping Yverdon Plage
+46.7822,7.8270,0,1,
+46.7778,9.2141,0,65,Stellplatz Schluein
+46.7777,9.2140,0,130,
+46.7774,9.5400,1,252,Camping Pradafenz
+46.7751,9.6740,1,12,Arosa
+46.7710,9.0677,0,41,Crest Falla, Brigels
+46.7678,9.2068,0,0,
+46.7635,9.7978,0,193,Stellplatz Davos
+46.7627,9.1454,0,0,Stellplatz Mundauns, Surcuol
+46.7605,9.1442,1,125,Camping Surcuolm
+46.7582,7.5416,0,105,Bim Wald
+46.7542,7.5361,0,121,Erlebnisland Grizzlybär
+46.7522,7.3004,1,4,Camping Füllmattli
+46.7506,8.0485,1,0,Seegärtli
+46.7505,8.1842,0,0,
+46.7502,8.0493,1,53,Seebucht
+46.7491,8.0970,0,1,Stellplatz Parking 1, Le ChenitBallenberg, Brienzwiler
+46.7482,7.6956,0,0,
+46.7482,8.0485,1,60,Aaregg
+46.7467,8.1539,1,0,Tipidorf Hasli-Aktiv
+46.7452,9.7794,0,209,Rinerlodge
+46.7443,9.1837,1,1,Camping Lumnezia
+46.7439,9.7792,0,201,RinerLodge,
+46.7439,9.7792,1,252,RinerLodge
+46.7406,8.9942,1,0,Campingplatz Trun
+46.7387,7.5888,0,0,
+46.7381,7.1975,1,0,Camping Le Mont
+46.7381,8.3623,1,108,Camping Gadmen
+46.7372,8.1961,1,124,Hofstatt-Derfli
+46.7369,6.5322,1,128,Le Signal
+46.7369,8.3497,0,0,Stellplatz Truft, Gadmen
+46.7365,6.9854,1,61,Bivouac dans les arbres
+46.7334,8.1708,1,48,Alpencamping
+46.7331,9.5473,0,128,Saisonaler Wohnmobilstellplatz Fadail
+46.7321,7.8615,1,17,Stellplätze Skilift Habkern
+46.7309,8.6257,0,193,Wohnmobilstellplatz an der Reuss
+46.7292,7.8640,1,17,Sporthotel Habkern
+46.7279,7.6280,1,253,TCS Camping Thunersee - Gwatt
+46.7250,8.1717,1,165,Balmweid
+46.7246,8.9305,1,1,Campadi Garvera
+46.7229,9.4040,0,192,Wohnmobil-Stellplatz +plus+ Heinzenberg-Lescha
+46.7229,9.5555,1,5,Gravas
+46.7202,9.4544,1,0,Hof Biomonti
+46.7178,8.5881,1,0,
+46.7111,7.9692,1,0,Camping du Lac
+46.7103,6.3744,1,4,Camping au Pré Sous Ville
+46.7099,8.2152,1,5,Camping Aareschlucht
+46.7076,7.9133,1,252,Camping au lac, Ringgenberg
+46.7074,7.9075,1,4,Talacker
+46.7071,8.2418,1,4,Wyler
+46.7069,8.2255,1,252,Grimselblick
+46.7036,7.6309,0,65,Stellplatz Gwatt
+46.7019,8.2259,1,252,Camping Grund
+46.6998,9.4450,1,253,TCS Camping Thusis Viamala
+46.6998,9.4455,0,253,Stellplatz TCS Camping Thusis
+46.6991,10.0858,1,0,
+46.6979,9.5593,1,1,St. Cassian
+46.6979,10.0867,1,252,Camping Cul
+46.6976,6.9180,0,64,
+46.6975,8.8547,1,5,TCS Camping Disentis
+46.6970,9.3854,0,1,Stellplatz Oberurmein
+46.6927,7.8695,1,5,TCS Camping Interlaken
+46.6913,7.8940,1,252,TCS Camping Bönigen-Interlaken
+46.6913,7.9244,1,4,Seeruhe
+46.6904,6.4667,1,0,Le Nozon
+46.6903,7.7849,1,52,Camping Wang
+46.6876,7.9003,1,0,Terrasse
+46.6875,7.8343,1,252,JungfrauCamp
+46.6861,7.8302,1,53,Camping Lazy Rancho - Family & Adventure
+46.6844,7.8295,1,53,Camping Lazy Rancho - Adults Only
+46.6812,7.8153,1,252,Manor Farm
+46.6803,7.8186,1,0,Camping Alpenblick
+46.6747,9.5697,1,0,Sozas
+46.6744,7.0866,1,53,Camping du Lac
+46.6738,8.7557,1,253,Camping Viva
+46.6730,8.5617,1,0,
+46.6729,7.0249,1,52,La Forêt
+46.6718,9.6745,1,0,Camping Islas
+46.6692,8.5900,0,1,Camp & Rail Göschenen
+46.6661,6.3161,0,1,Stellplatz Les Crettets
+46.6654,7.7089,1,0,Genossenschaft Camping Faulenseebad
+46.6641,7.2743,0,0,Stellplatz Schwarzsee, Plaffeien
+46.6625,6.3304,0,1,Le Patinage
+46.6625,6.5100,1,252,Camping des Buis
+46.6620,8.6675,0,2,Stellplatz Oberalp
+46.6617,7.2742,1,0,Camping Seeweid Schwarzsee
+46.6615,7.8648,1,0,Oberei
+46.6611,6.7919,2,0,Camping de Moudon
+46.6599,7.5764,1,0,Camping Rössli
+46.6592,9.5771,1,4,Camping Cumpogna Tiefencastel
+46.6580,7.7173,1,0,Camping Stuhlegg
+46.6577,7.4786,1,0,Dür's Bächli
+46.6571,6.3350,0,1,Stellplatz Crêt Blanc
+46.6544,7.4314,1,0,Camping Arnist
+46.6534,7.7002,1,1,Panorama
+46.6519,7.0020,1,0,
+46.6518,6.3239,0,0,Chez Colas
+46.6518,6.3357,1,0,Village de Tipis
+46.6516,8.5213,1,4,Zeltplatz-Mattli
+46.6503,9.4482,1,1,Rania
+46.6499,7.5513,0,0,
+46.6495,7.8721,0,1,Stellplatz Bir Sagi
+46.6486,8.5000,1,1,
+46.6479,6.3169,0,9,Le Téléski
+46.6424,6.3073,0,0,La Sauvagère
+46.6390,7.6904,0,0,Stellplatz Niesenbahn
+46.6388,9.4162,0,0,Stellplatz Muntsulej Mathon
+46.6373,7.9315,1,0,Dany's Camping
+46.6321,8.5910,0,249,Gotthard Camping Andermatt
+46.6315,8.5913,1,125,Gotthard Camping Andermatt
+46.6310,10.0141,1,4,Camping Chapella
+46.6262,6.2527,1,241,Camping du Lac de Joux
+46.6261,6.2797,1,121,Camping à la Ferme
+46.6253,10.4499,1,53,Camping Muglin
+46.6248,6.2525,0,0,Stellplatz Parking 1, Le Chenit
+46.6243,8.8407,0,1,
+46.6225,8.0160,1,4,Eigernordwand
+46.6218,9.7507,0,129,Stellplatz Bergün
+46.6208,8.0446,1,253,Camping Gletscherdorf
+46.6197,8.0072,1,0,Camping Holdrio
+46.6192,8.0282,1,0,Camping Sand Grindelwald
+46.6187,9.7524,1,0,Albula
+46.6183,7.1693,0,193,
+46.6126,7.5342,0,57,Stellplatz Wiriehornbahnen
+46.6112,8.5372,0,1,Stellplatz Zumdorf
+46.6095,7.2869,1,0,Gastlosen Camp Area Jaun Zeltplatz
+46.6093,9.1736,0,90,Vals (Talstation)
+46.6082,6.5235,1,0,Penthalaz
+46.6081,7.2918,0,189,Gastlosen Camp Area Jaun
+46.6070,9.4261,1,252,Camping Andeer - Sut Baselgia
+46.6031,6.2272,0,0,Centre Sportif Vallée de Joux
+46.5987,9.5901,0,249,Camping Julia
+46.5966,10.4256,1,133,Pe da Munt
+46.5954,7.0810,1,0,Les Sapins
+46.5941,7.6547,1,125,Frutigresort
+46.5927,7.3387,1,0,Camping Jaunpass
+46.5908,7.9117,1,0,Schützenbach
+46.5878,7.9100,1,5,Jungfrau
+46.5873,9.9393,1,252,Camping Madulain
+46.5820,7.0784,0,1,Gruyères – Parking P3
+46.5819,7.6417,1,252,Grassi
+46.5812,7.7290,1,124,Blüemlisalp
+46.5703,7.4835,1,112,Eggmatte
+46.5701,9.3691,0,64,Stellplatz Hotel Seeblick
+46.5683,7.9086,1,52,Breithorn
+46.5683,9.4387,1,176,Bodhi Camping
+46.5656,7.4789,0,1,Stellplatz Senggiweid
+46.5637,7.3773,1,69,Simme-Camping
+46.5632,6.6988,0,0,
+46.5627,7.3778,1,68,Vermeille
+46.5624,7.0380,0,1,Moléson
+46.5616,8.3349,0,1,Stellplatz Alpenrösli
+46.5612,9.6240,0,208,Stellplatz Restaurant Della Punt
+46.5612,9.6240,1,124,Campingplatz Rona
+46.5608,6.6946,1,0,Pra Collet
+46.5594,6.2503,0,0,Fontaine Froide
+46.5585,9.6282,1,1,Naturzeltplatz Rona
+46.5584,9.6280,0,0,
+46.5578,7.0851,1,48,Camping Haute Gruyère
+46.5499,6.3744,1,0,Bois Gentil
+46.5488,9.3136,1,13,Camping Splügen
+46.5466,8.8188,0,1,Stellplatz Alpe Casaccia
+46.5463,7.9009,1,53,Rütti
+46.5427,6.9804,0,0,Stellplatz Rathvel, Châtel-Saint-Denis
+46.5404,9.8920,1,252,Camping Gravatscha
+46.5376,8.8337,1,125,Centro Pro Natura Lucomagno
+46.5369,8.3609,1,0,Forest-Lodge
+46.5289,6.7646,1,0,Camping des Cases
+46.5284,8.9371,0,64,
+46.5277,8.9372,1,1,TCS Camping Olivone
+46.5264,6.9174,1,52,Camping le Bivouac
+46.5260,9.1879,0,16,
+46.5243,8.6037,0,1,P4N Airolo / Seilbahn-Parkplatz
+46.5174,6.5983,0,193,Camping de Vidy
+46.5161,6.5978,1,52,Camping de Vidy
+46.5135,6.9526,0,0,Stellplatz Joncs, Châtel-Saint-Denis
+46.5110,6.7137,1,0,Camping du Portillon
+46.5100,9.8800,1,0,TCS Camping Samedan
+46.5039,6.4894,1,253,TCS Camping Morges
+46.5036,8.3099,1,0,Campingplatz Nufenen
+46.4973,7.6842,1,5,Camping Rendez-vous
+46.4965,6.1847,0,2,
+46.4964,6.1857,2,2,
+46.4955,7.5704,1,0,Bergblick
+46.4900,8.7394,0,193,Stellplatz Leventina
+46.4897,7.6627,0,1,Stellplatz Lämmlis
+46.4895,6.7376,1,0,Camping de Moratel
+46.4868,7.2654,1,0,Camping Saanen beim Kappeli
+46.4836,8.7996,1,0,Camping Piantett
+46.4834,6.2075,2,2,
+46.4828,6.1924,2,6,
+46.4821,7.5588,0,1,
+46.4821,8.7574,0,193,Area Camper Prato Leventina
+46.4815,7.2727,1,0,Bellerive
+46.4812,6.2273,1,0,Camping Le Vaud
+46.4810,9.4575,0,0,Stellplatz Valle di Lei
+46.4780,9.8244,1,252,Camping St.Moritz
+46.4777,9.8266,1,253,Camping St. Moritz
+46.4766,9.4870,0,0,Stellplatz Avers-Cröt
+46.4762,9.4872,1,0,Cröt Sägeplatz
+46.4707,8.8170,1,252,Gottardo
+46.4698,6.8093,1,245,Camping de La Pichette
+46.4673,9.1867,1,0,San Bernardino
+46.4667,7.1234,1,4,Le Berceau
+46.4662,8.2448,0,193,Wald-stellplatz Rhodania
+46.4640,8.2441,1,52,Camping Riverside
+46.4636,9.6561,1,0,Camping Bivio
+46.4633,9.6564,0,65,Stellplatz Bivio
+46.4630,9.1874,0,0,
+46.4624,8.9408,1,0,
+46.4615,6.3476,1,252,Camping Aux Vernes
+46.4609,9.9345,1,253,Campingplatz Morteratsch
+46.4603,8.9416,1,0,Acquarossa
+46.4567,8.2297,1,0,Camping Brigga (Sektor C)
+46.4561,9.8139,0,65,Stellplatz Silvaplana
+46.4557,9.7930,1,12,Silvaplana
+46.4545,8.2264,1,52,Camping Brigga
+46.4525,9.4797,0,0,Stellplatz Madris
+46.4520,7.4433,1,249,Seegarten
+46.4489,9.5510,0,0,Stellplatz Avers-Juppa
+46.4467,6.1438,0,0,Camping des Cheseaux
+46.4464,9.5770,0,0,Stellplatz Avers-Juf
+46.4415,9.9821,0,0,Stellplatz Diavolezza
+46.4367,9.9940,0,129,Stellplatz Lagalp
+46.4352,7.8616,1,1,Camping Fafleralp
+46.4309,8.8457,0,17,
+46.4277,7.4770,1,252,Hasenweide
+46.4141,7.1028,1,0,Le Cuizon
+46.4101,8.1399,1,252,Camping Eggishorn
+46.4055,9.7107,1,4,Plan Curtinac
+46.3985,8.6531,0,1,Stellplatz Lavizzara
+46.3976,7.7739,1,0,
+46.3973,7.0984,1,0,La Toundra
+46.3951,6.9209,1,0,Les Horizons Bleus
+46.3945,7.2228,1,0,Alpcamping Stuedli
+46.3932,9.6238,1,0,Maroz Camp
+46.3930,6.8951,1,245,Camping Les Grangettes
+46.3905,6.9242,0,1,Stellplatz Villeneuve
+46.3896,6.1373,1,1,Caravaning En Vendôme
+46.3861,6.8599,1,245,Rive Bleue
+46.3822,6.8568,1,0,Camping Les Carettes
+46.3821,7.2630,1,0,Heiti Camping
+46.3816,7.6230,1,252,Camping Sportarena Leukerbad
+46.3698,8.2043,1,252,Camping Giessen
+46.3651,7.9935,0,2,Rastplatz "Stalden"
+46.3592,8.0527,1,112,Tunetsch
+46.3583,9.1272,1,5,Aug da Ross
+46.3573,6.8986,1,4,Camping Au Grand-Bois
+46.3570,9.6305,1,124,Camping Mulina
+46.3550,7.1264,1,252,Camping de la Murée
+46.3513,8.7890,0,153,Sonogno
+46.3497,7.1344,1,0,Atipic - Récré Active (Tipis)
+46.3468,6.9426,1,0,Camping du Clos de la George
+46.3466,6.9379,1,0,Lac Verney
+46.3417,7.0229,0,129,Leysin
+46.3415,6.9414,1,0,Domaine de la Roseraie
+46.3349,8.6075,0,153,Stellplatz Bignasco
+46.3334,9.1208,1,5,Al Mulin
+46.3329,7.4374,0,0,
+46.3309,9.1208,1,12,Prato della Monda
+46.3298,9.2113,0,1,Stellplatz Lostallo
+46.3234,6.9616,1,0,Camping De La Piscine
+46.3164,6.9841,1,0,
+46.3118,8.0247,1,4,
+46.3111,9.2002,1,4,Camping Lostallo
+46.3108,7.6344,0,137,Stellplatz Hexenplatz
+46.3088,7.9937,1,124,Camping Geschina
+46.3073,7.7421,1,253,Stellplatz Lampertji 6
+46.3070,10.0639,1,0,Camping Boomerang
+46.3041,7.4806,1,0,Camping Moubra
+46.3039,6.2418,1,0,Camping d'Hermance
+46.3030,7.7953,1,0,Simplonblick
+46.3022,7.9339,1,0,Camping Brigerbad
+46.3021,7.8038,1,0,Santa Monica
+46.3013,6.2434,2,5,
+46.3004,7.5651,1,125,Swiss-Plage
+46.2991,7.6375,1,0,Camping Bella-Tola
+46.2991,7.8723,1,253,Camping & Schwimmbad Mühleye
+46.2986,7.6576,1,0,Camping Torrent
+46.2979,7.6585,1,64,Camping Gemmi Agarn
+46.2977,7.8736,0,193,Winter-Stellplatz Mühleye
+46.2944,10.0808,1,180,Camping Cavresc
+46.2943,10.0868,0,65,Stellplatz Lago di Poschiavo
+46.2941,7.4152,1,0,Woodland Village
+46.2939,8.7887,0,153,Brione - Gere 2
+46.2927,7.7813,0,1,Binnelackerstrasse
+46.2925,7.7797,0,1,Länggasse
+46.2886,7.8014,0,193,Stellplatz Seepark Augstbord
+46.2829,7.0772,1,0,Frassettes
+46.2825,7.0700,0,193,Stellplatz Gryon
+46.2812,8.4812,1,68,Camping Munt la Reita
+46.2776,9.0007,1,1,Agritourismo La Finca
+46.2773,7.8150,0,129,Stellplatz Zumoberhaus
+46.2771,7.8242,1,68,Stellplatz Camp Bietschhorn
+46.2656,9.0189,1,5,Al Censo
+46.2571,7.3440,0,2,Stellplatz Binii
+46.2555,7.4260,0,217,Stellplatz Lac Souterrain
+46.2492,8.0303,0,1,Stellplatz Simplonpass
+46.2475,7.6036,0,65,Chandoline Echertes
+46.2454,6.1932,1,253,TCS Camping Genève - Vésenaz
+46.2399,6.8498,0,1,La Mare au Diable
+46.2377,7.4149,1,36,Camping Valcentre
+46.2365,8.7180,0,1,Stellplatz Ronchini
+46.2311,9.0997,0,65,Stellplatz San Vittore
+46.2239,7.4239,1,52,Camping Alp Safari
+46.2216,8.7410,1,4,TCS Camping Gordevio-Valle Maggia
+46.2192,6.0012,1,4,Camping du Val de l'Allondon
+46.2176,7.5828,1,52,Camping d'Anniviers
+46.2116,7.3160,1,189,TCS Camping Sion
+46.2115,9.0379,1,0,Camping Bellinzona
+46.2103,7.3112,1,4,Camping Sedunum
+46.2029,6.2274,0,0,
+46.2012,6.0674,1,0,Camping du Bois-de-Bay
+46.2012,9.0173,0,193,Area di sosta per camper Bellinzona
+46.2007,8.7438,1,4,Piccolo Paradiso
+46.1998,8.7440,0,0,
+46.1990,8.7501,0,129,Stellplatz Avegno
+46.1965,8.0566,0,0,
+46.1931,7.8272,1,1,Grächbiel
+46.1925,7.0265,1,0,Camping du Bois Noir
+46.1883,7.5892,1,4,Camping du Pont
+46.1775,8.7286,1,172,Camping Melezza
+46.1759,8.8438,1,117,Lido Mappo
+46.1754,7.0363,1,0,La Chataigneraie
+46.1749,8.8453,1,112,Camping Tamaro Resort
+46.1739,7.0352,1,0,Camping La Châtaigneraie
+46.1738,7.1940,0,0,Bains de Saillon
+46.1738,7.5717,0,192,Stellplatz Clos des Frès
+46.1738,8.9961,0,0,
+46.1736,8.7493,1,5,Riposo
+46.1733,8.9380,1,52,La Serta
+46.1729,8.8465,1,64,Camping Miralago
+46.1719,8.8467,1,116,Rivabella
+46.1707,8.8533,1,0,Campeggio CST
+46.1703,7.5690,1,0,Ilôt Bosquet
+46.1702,8.9325,1,0,Isola
+46.1692,8.8527,1,124,CLM - Camping Lago Maggiore
+46.1688,8.9145,1,52,Park Camping Riarena
+46.1674,8.8543,1,68,Camping Campofelice
+46.1640,8.7986,0,129,Stellplatz Locarno
+46.1627,6.1653,1,0,Gymnique Lumière
+46.1626,6.8605,1,0,Camping du Grand Paradis
+46.1593,7.1678,1,124,Camping de la Sarvaz
+46.1550,8.8012,1,100,Delta Camping
+46.1544,7.1436,0,10,
+46.1532,8.9574,1,252,Joghi e Bubu
+46.1424,8.8383,1,52,Bellavista
+46.1404,7.6240,0,193,Stellplatz Zinal
+46.1401,6.9925,1,0,Van d'en Haut
+46.1384,8.9074,0,193,Monte Ceneri
+46.1276,7.9360,1,4,Bergheimat
+46.1260,7.6315,1,4,Relais de la Tzoucdana
+46.1160,7.9380,1,125,Camping Am Kapellenweg
+46.1121,7.3970,1,4,
+46.1111,7.4968,1,1,Camping d'Evolène
+46.1111,7.9427,1,4,Schönblick
+46.1108,7.9336,0,65,Stellplatz Saas-Fee
+46.1080,6.9997,0,0,Peutex
+46.1079,7.0072,1,0,Camping Les Marécottes
+46.0976,7.0803,1,4,Neivilles TCS Camping
+46.0960,7.0761,0,0,Stellplatz Martigny
+46.0932,7.7800,0,1,Stellplatz Wildi
+46.0902,7.5066,1,124,Camping Molignon
+46.0857,7.7823,1,68,Attermenzen
+46.0857,8.9208,1,52,Camping Palazzina
+46.0769,7.2182,0,129,Stellplatz Curala
+46.0733,8.9300,1,52,Campeggio Taverne
+46.0646,7.7745,1,5,Alphubel
+46.0585,7.0014,1,0,Camping de l'Arpille
+46.0461,6.9944,1,5,Le Peuty
+46.0324,7.1089,1,0,Roccailles
+46.0324,8.9408,1,124,Camping Moretto
+46.0303,7.0934,1,52,Relais d'Arpette
+46.0262,7.7501,1,5,Camping Zermatt
+46.0177,7.3314,1,1,Camping Forêt des Mélèzes et village Sioux
+46.0129,8.8084,1,4,Camping Al Laghetto
+46.0081,8.8234,1,52,Campeggio al Parco d'Oro
+46.0002,8.9448,0,193,Area Camper Lugano
+45.9957,8.9065,1,0,Camping Lugano Lake
+45.9948,8.9093,1,252,TCS Camping Lugano
+45.9947,8.9043,1,52,La Palma
+45.9935,8.9014,1,52,Molinazzo
+45.9903,8.8155,1,1,Camping Tresiana
+45.9838,7.1872,1,4,
+45.9724,8.8869,1,124,Campeggio ai Bosconi
+45.9525,7.2071,1,1,Camping du Grand Saint Bernard
+45.9344,7.0937,1,108,Camping des Glaciers
+45.9282,8.9768,1,1,Monte Generoso
+45.9233,8.9793,1,133,Camping Paradiso Lago
+45.8889,8.9485,1,5,Monte San Giorgio

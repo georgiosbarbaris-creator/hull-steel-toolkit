@@ -1,5 +1,5 @@
 "CFBundleDisplayName" = "Overland’s Habit";
-"NSLocationWhenInUseUsageDescription" = "For Precision GPS, the map, compass, track recording, convoy and SOS. Your location stays on your phone.";
+"NSLocationWhenInUseUsageDescription" = "For Precision GPS, the map, compass, track recording, A to B routes, weather, convoy and SOS. Your location stays on your phone unless you ask for a route, weather, nearby places or convoy.";
 "NSCameraUsageDescription" = "For photos in your trip diary, garage and waypoints.";
 "NSMicrophoneUsageDescription" = "For voice notes in your trip diary.";
 "NSPhotoLibraryUsageDescription" = "To pick photos for your diary and garage.";

@@ -1,0 +1,269 @@
+46.6829,16.1389,1,5,Lovenjak
+46.6824,15.9532,1,1,Glamping Stariha
+46.6795,16.2218,1,0,Camping Terme 3000
+46.6755,15.6433,1,0,Dolina pod Brlogo
+46.6686,16.3392,0,193,PZA Bukovniško jezero
+46.6087,15.2030,0,192,PZA Vodni park
+46.6011,15.1061,0,66,
+46.5924,14.8740,0,0,Camper Van Spot Jamnica
+46.5846,15.6511,1,0,Chateau Ramšak Glamping
+46.5716,16.1718,1,0,FKK Therme Banovci
+46.5679,15.6977,0,121,PZA Valentan
+46.5654,15.6186,0,73,Koblarjev zaliv
+46.5519,16.4590,1,2,Campingplatz Therme Lendava (Hotel Lipa)
+46.5383,15.5130,0,74,PZA Ruše
+46.5357,15.6049,1,253,Camping Center Kekec
+46.5326,15.5977,0,0,
+46.5152,16.1558,1,61,Kamp Silva
+46.5141,15.0769,0,130,PZA Slovenj Gradec
+46.5134,16.0516,0,192,PZA Bioterme
+46.5055,15.7311,0,0,Wake Park Dooplek
+46.4920,13.7799,1,61,Natura Eco Camp
+46.4873,13.7755,0,193,PZA Kranjska Gora
+46.4841,13.7891,0,0,Dayparking Kranjska Gora
+46.4779,13.7250,0,217,Parkirišče
+46.4648,13.9579,1,253,Camping Kamne
+46.4622,13.9335,0,0,Camperstop Mostranja
+46.4544,16.2299,1,0,Turistična kmetija Puklavec
+46.4530,15.3302,0,64,RV only parking
+46.4530,15.3306,0,64,
+46.4529,15.3309,0,192,PZA Rogla
+46.4335,16.2621,1,5,Kamp Hupkač
+46.4306,15.7554,1,193,Green Lake Kidričevo
+46.4253,15.3528,0,192,PZA Resnik
+46.4234,15.8542,1,0,Kamp Terme Ptuj - Glamping Vinska vas
+46.4228,15.8541,1,124,Kamp Terme Ptuj
+46.4191,14.6741,1,0,Camper Stop Logarska Valley Na Logu
+46.4150,14.1052,1,125,Camping Perun Lipce
+46.4083,14.5218,1,0,Camping Šenkova domačija
+46.4024,14.5062,1,253,Cvet Gora, Camping, Glamping
+46.3993,14.2810,1,5,Camp Podljubelj
+46.3964,14.7086,1,0,Turistična kmetija Pečovnik-Ošep
+46.3959,15.9186,0,192,PZA Zabovci
+46.3889,13.7474,1,4,Camping Trenta pri Štruklju
+46.3828,15.2946,0,194,PZA Vitanje
+46.3739,13.7405,1,252,Kamp Triglav
+46.3731,13.7397,1,76,Camp Triglav Ranc
+46.3709,14.8423,1,0,Herbal Glamping Resort Ljubno
+46.3703,14.1185,0,249,PZA Bled
+46.3694,15.0852,1,60,Camp Velenje
+46.3636,14.1115,0,1,Parkirišče
+46.3613,14.7363,1,125,Autokamp Šmica
+46.3610,14.0777,1,252,Camping Bled
+46.3599,15.8687,0,225,Majolka
+46.3587,15.6760,0,2,PZA Sestrško jezero
+46.3569,14.9297,0,192,PZA Mozirje
+46.3542,14.1481,1,252,Camping Šobec
+46.3485,14.1724,1,125,Camping Radovljica
+46.3455,14.8265,1,0,Kamp na otoku
+46.3424,13.6856,1,125,Kamp Jelinčič
+46.3415,14.2807,1,1,Ekološka kmetija Šlibar
+46.3410,14.8334,1,5,Camp Loka
+46.3401,14.1675,1,5,Camp glamping Velčvrt
+46.3390,14.1724,1,4,3 rivers - Camp & Glamping
+46.3390,14.8489,1,40,Glamping Savinja
+46.3362,13.5575,1,252,Kamp Polovnik
+46.3354,13.5536,1,5,Camp Bovec
+46.3351,14.4948,0,121,Camping&Glamping Grintovec
+46.3347,13.5909,1,0,
+46.3345,13.6429,1,253,Kamp Soča
+46.3329,15.8816,1,0,Bee Happy
+46.3328,13.5392,0,193,PZA Dvor Bovec
+46.3323,13.5738,1,5,Camp Liza
+46.3322,13.5375,1,61,Glamping VIRJE
+46.3315,13.5741,1,253,Kajak Camp Toni
+46.3311,14.9912,1,253,Forest Camping Mozirje
+46.3307,13.6430,1,132,Kamp Klin
+46.3307,14.8602,1,1,Kamp Prodnik
+46.3303,13.5747,1,109,Camp Kovač
+46.3301,13.5726,1,5,Camp Vodenca
+46.3296,14.1877,1,4,Kamp Tinaraft
+46.3268,14.5873,0,1,International Piknik Center Pri Jurju
+46.3251,14.2344,1,132,Kamp Hribar
+46.3243,14.2098,1,124,Barbana Lipizzans Camper Park
+46.3242,13.5541,1,0,Prijon Sport Center
+46.3223,13.5029,1,0,Adrenaline-check Eco Place
+46.3219,14.2056,1,253,ECO River Camp
+46.3215,14.2038,0,64,
+46.3209,13.4977,1,5,Glamping gozdna jasa
+46.3188,14.1940,1,1,Pr' Matic
+46.3181,15.1612,1,17,Camp Steska
+46.3168,14.2131,1,124,Camping Green Garden Park Mišače
+46.3143,13.4873,1,4,TOP rafting Center
+46.3114,14.9111,1,4,Menina
+46.3092,14.3109,1,0,Rokovnjaški tabor
+46.3055,14.2776,0,1,Turistična kmetija Matijovc
+46.3051,14.6112,1,125,Kraljev hrib
+46.3030,14.2858,1,52,Camp Trnovc
+46.2914,13.9297,0,209,PZA Srednja vas
+46.2844,13.5485,1,5,Kamp Trnovo
+46.2790,13.8368,1,253,Kamp Bohinj Zlatorog
+46.2761,13.9593,0,192,PZA Bohinjska Bistrica
+46.2749,13.9477,1,253,Kamp Danica
+46.2671,13.9589,0,17,P23 - P+R Bohinjska Bistrica (Kobla)
+46.2628,15.2985,1,117,Autocamping Celje
+46.2610,14.2054,1,5,Filipov mini kamp
+46.2558,15.0991,1,68,Camping Park Latkova Vas
+46.2556,13.5855,1,252,Kamp Lazar
+46.2514,13.5872,1,253,Kamp Koren
+46.2488,14.3632,0,193,PZA Vodovodni stolp
+46.2444,13.5659,1,125,Camp Rut
+46.2442,14.9434,1,245,Kamp Podgrad - Vransko
+46.2427,13.4567,1,4,Camping Nadiža
+46.2425,14.3581,0,1,PZA Stara Sava
+46.2421,14.0091,1,4,Soriška planina
+46.2408,15.1540,0,193,PZA Vrbje
+46.2403,15.0876,1,0,Camp Dolina Prebold
+46.2392,13.4474,1,5,Kamp Lebanc
+46.2388,14.4075,0,193,Cubis - camper stop
+46.2375,13.6638,1,49,Glamping Krn
+46.2335,15.0930,0,202,PZA Prebold
+46.2311,15.5129,0,192,PZA Šmarje pri Jelšah
+46.2294,14.7083,1,0,Kamp Terme Snovik
+46.2284,14.6195,1,4,Kamp Resnik
+46.2254,15.2612,0,0,PZA Celje - Mestni Park
+46.2250,15.2670,0,0,PZA Celje (P+R)
+46.2245,15.3421,1,125,Domačija Artišek
+46.2219,15.4000,0,64,PZA Šentjur mesto
+46.2208,15.6401,0,194,PZA Rogaska Slatina
+46.2068,13.6810,1,60,Kamp Vili
+46.2054,15.0255,1,52,Agrocamping Kmetija Weiss
+46.1996,13.5887,1,0,Jelenov Breg pod Matajurjem
+46.1976,15.1707,1,125,Kmetija Tratnik Kamp
+46.1960,13.6975,1,132,Camp Gabrje
+46.1951,15.2756,0,0,PZA Celjska koča
+46.1816,13.7182,1,12,Labrca Outdoor Center
+46.1807,13.7174,1,5,Kamp Labrca
+46.1802,13.7385,1,5,Kamp Siber
+46.1737,14.4154,1,253,Camp Smlednik
+46.1714,13.7454,0,193,PZA Skrin Tolmin
+46.1666,13.8714,1,4,Kamp Šorli Koritnica
+46.1647,15.6044,1,0,Camping Terme Olimia/Natura
+46.1606,13.7419,1,53,Šotorišče Senca
+46.1576,13.7427,2,6,Kemp na zeptání
+46.1575,15.6087,0,1,PZA Terme Olimia
+46.1453,14.4754,0,2,PZA Počivališče Povodje zahod
+46.1448,14.4766,0,2,PZA Počivališče Povodje vzhod
+46.1437,15.5649,0,1,PZA Amon
+46.1416,13.7245,1,0,Glamping Petrin
+46.1321,13.9691,1,0,Kmetija Camp Zalaze
+46.1321,13.9692,0,0,
+46.1072,14.4470,0,193,P+R Stanežiče
+46.1042,14.6761,0,0,
+46.1041,14.6756,1,237,Camping & Camper Stop near Ljubljana
+46.1036,14.6761,1,0,
+46.0986,14.5187,1,252,Ljubljana Resort Hotel & Camp
+46.0879,13.6331,1,4,Autocamp Korada
+46.0632,14.8554,1,0,Domačija Paternoster
+46.0557,13.6897,1,0,DS Camping
+46.0467,14.3348,1,0,Kamp Prosca
+46.0430,15.5921,0,192,PZA Kozje
+46.0373,14.4651,0,193,PZA Camper Stop P+R Dolgi Most
+46.0348,14.1076,0,249,PZA Žiri
+46.0348,14.5088,0,1,Livada
+46.0315,14.6040,0,137,PZA Gostilne Pri Kovaču
+46.0239,14.5004,0,1,
+46.0236,14.5004,0,0,Camper Park Ljubljana
+46.0211,14.5232,0,193,Camper Stop Ljubljana
+46.0087,15.3151,0,194,PZA Sevnica
+46.0037,13.5396,0,0,PZA Vina Sosolič
+46.0007,14.0264,0,201,PZA Idrija
+45.9988,14.0260,0,0,PZA Pr' Smuku
+45.9865,13.6101,1,124,Kamp Brda
+45.9722,13.7481,1,5,Mini kamp
+45.9556,13.6646,1,124,Siesta
+45.9536,15.0587,0,208,PZA Mirna
+45.9526,14.7516,0,241,Zlati polž
+45.9488,14.3342,0,5,PZA Bistra
+45.9468,15.4895,0,194,PZA Stadion Krško
+45.9424,13.7183,1,108,Kamp Park Lijak
+45.9230,13.7587,0,1,Lepa Vida Camper Stop
+45.9177,13.6491,0,200,PZA Vrtojba
+45.9172,13.7205,0,194,Petrol Šempas Jug
+45.9105,14.2076,1,124,Kamp za šotore
+45.9104,14.2075,0,193,Grajski Park Vitez
+45.9052,15.0031,0,0,PZA Trebnje
+45.9000,13.7896,1,253,David
+45.8997,15.5921,0,194,PZA Brežice
+45.8996,13.7892,0,217,Kamp David
+45.8995,14.3810,1,1,Pred Peklom
+45.8966,13.6443,0,64,PZA – Bilje
+45.8913,13.9014,1,1,Avtokamp Ajdovščina
+45.8911,15.6257,1,0,Kamp Terme Čatež
+45.8894,13.7479,1,0,Camping Saksida
+45.8813,13.9081,0,0,PZA Ajdovščina
+45.8766,14.6132,0,0,PZA Turjak
+45.8661,14.0919,1,0,Glamping Zarja
+45.8645,13.9615,1,1,Kamp Vrhpolje
+45.8612,14.2591,1,0,Speleo Camp
+45.8566,14.8452,1,5,Loka
+45.8495,13.9342,0,64,Rouna Camping
+45.8494,15.4185,0,192,PZA Kostanjevica na Krki
+45.8318,13.9705,1,48,Kamp Tura
+45.8289,14.9310,0,1,Žužemberk
+45.8197,13.6153,1,253,PZA Sela na Krasu
+45.8050,14.2043,1,252,Pivka Jama
+45.8047,15.1585,0,193,PZA Portoval
+45.7979,14.1790,0,65,Lipa Plac
+45.7934,14.5379,1,61,Camping Godičevo, turistična in ekološka kmetija
+45.7864,14.5139,1,1,Glamping Lake Bloke
+45.7857,14.3405,2,14,Free Campground "Emberbarn"
+45.7804,14.2037,0,137,PZA Postojnska Jama
+45.7721,14.1998,0,193,PZA Postojna
+45.7714,15.0514,0,65,Mali raj
+45.7670,15.0509,1,5,Kamp Polje
+45.7603,14.4248,0,209,pri Stani
+45.7594,15.0553,1,132,Kamp Dolenjske Toplice
+45.7589,14.4251,0,0,Turistična Kmetija Logar
+45.7562,14.0610,1,61,Camp Mirjam
+45.7373,13.9264,1,252,Brajda
+45.7113,14.4738,0,0,PZA Stari trg pri Ložu
+45.7099,13.8767,0,193,PZA Sežana
+45.7093,14.1931,1,124,Camp Plana
+45.6840,14.2175,1,125,Kamp Na Meji
+45.6783,13.9704,0,192,Motorhome parking Divaca
+45.6758,14.4902,1,5,Kamp Beli gaber
+45.6678,14.1877,0,193,PZA Pivka
+45.6634,13.9924,1,4,Škrla
+45.6554,14.0266,1,108,Dujceva
+45.6547,14.2201,1,124,The Sunrise Hill
+45.6546,14.0275,1,21,Camping Dujčeva Domačija
+45.6445,14.8708,1,0,Camp Jezero Kočevsko
+45.6444,14.8708,0,0,Camp Jezero Kočevsko
+45.6339,15.3104,1,4,Kamp Lovšin
+45.6304,14.8601,1,5,Grajski kamp
+45.6282,15.3010,0,193,Big Berry Resort
+45.6172,14.8801,0,1,PZA MTB trail center Kocevje
+45.6059,13.9474,0,201,PZA Hrpelje
+45.6053,15.2773,1,5,Bela krajina
+45.5939,15.2841,1,0,Kamp Krasinec
+45.5707,13.8568,1,61,Kmetija Vovk
+45.5696,15.2981,1,4,Camping Pri Slapu
+45.5586,14.2427,0,233,PZA Danilo
+45.5407,13.6755,0,1,P9 Ruda
+45.5400,13.6716,1,252,Avtokamp Jadranka
+45.5378,13.7380,0,249,PZA Koper
+45.5335,13.6551,0,0,PZA Izola - Argo
+45.5329,13.6492,0,193,PZA Izola - Simonov zaliv
+45.5329,14.1204,0,0,CamperPark Pension Patrik
+45.5325,14.3240,1,49,Na vrti
+45.5320,13.6297,1,253,Camping Belvedere
+45.5248,13.6072,1,0,Avtokamp Strunjan
+45.5245,13.5801,1,0,
+45.5242,13.8661,1,0,Kmetija Jakomin
+45.5236,13.5794,1,128,Camp Fiesa
+45.5180,15.3259,1,0,Avtokamp Jankovič
+45.5109,14.9643,1,0,Apartmaji Bilpa
+45.5083,13.6262,1,0,Kaki plac
+45.5048,13.5983,0,0,
+45.5041,13.5946,0,0,PZA Marina Portorož
+45.5023,13.5958,1,252,Camp Lucija
+45.4951,15.0518,1,0,Kamp Konda
+45.4947,15.0552,1,0,Kamp Muhvič
+45.4889,15.0599,1,0,Kamp Madronič
+45.4877,13.7402,1,0,Eko kamp Supot
+45.4662,13.7246,0,0,Stone House
+45.4654,15.0922,1,36,Avtokamp Kanu
+45.4596,15.2582,0,192,PZA Benetič
+45.4586,15.2549,1,52,Kamp Kolpa
+45.4584,15.2521,1,0,Kamp Katra

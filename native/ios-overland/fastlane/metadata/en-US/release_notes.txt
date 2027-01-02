@@ -1,0 +1,2 @@
+- New store pages in German, French, Italian and Spanish (the app itself stays in English and Greek)
+- Small text fix on the English home screen

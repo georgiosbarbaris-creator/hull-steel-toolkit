@@ -68,11 +68,31 @@ const AID=[
  ['🩸','Μεγάλη αιμορραγία',['Πίεση με γάζα/ύφασμα πάνω στην πληγή, σταθερά, χωρίς να ξεσκεπάζεις.','Αν τρέχει δυνατά από χέρι/πόδι και δεν σταματά: tourniquet 5–7 cm πάνω από την πληγή, σφίξε μέχρι να σταματήσει. Γράψε την ώρα.','Κάλεσε 112 / 166.']],
  ['🫀','Δεν αναπνέει, ΚΑΡΠΑ',['Κάλεσε 112 με ανοιχτή ακρόαση.','Θωρακικές συμπιέσεις: κέντρο στήθους, 5–6 cm βάθος, 100–120/λεπτό.','Μη σταματάς μέχρι να έρθει βοήθεια ή απινιδωτής.']],
  ['🦴','Κάταγμα',['Μην το ισιώνεις. Ακινητοποίησε όπως είναι, με νάρθηκα πάνω και κάτω από την άρθρωση.','Έλεγξε κυκλοφορία στα δάχτυλα μετά το δέσιμο.']],
- ['🐍','Δάγκωμα φιδιού (οχιά)',['Ησυχία, ακινησία του μέλους, κάτω από το ύψος της καρδιάς.','ΟΧΙ tourniquet, ΟΧΙ κόψιμο, ΟΧΙ ρούφηγμα.','Βγάλε δαχτυλίδια/ρολόι. Μεταφορά σε νοσοκομείο, 166.']],
+ ['🐍','Δάγκωμα φιδιού (οχιά)',['Ησυχία, ακινησία όλου του μέλους. Κάλεσε 112 / 166 αμέσως.','ΟΧΙ tourniquet, ΟΧΙ κόψιμο, ΟΧΙ ρούφηγμα.','Βγάλε δαχτυλίδια/ρολόι. Μεταφορά σε νοσοκομείο, 166.']],
  ['🥶','Υποθερμία',['Βγάλε τα βρεγμένα ρούχα, τύλιξέ τον σε ξηρά ρούχα, υπνόσακο και κουβέρτα επιβίωσης.','Μέσα στο αυτοκίνητο με θέρμανση. Ζεστά γλυκά ροφήματα αν έχει πλήρη επίγνωση.','Όχι αλκοόλ, όχι τρίψιμο.']],
  ['🥵','Θερμοπληξία',['Σκιά, ξάπλωμα, βγάλε ρούχα.','Βρέξε δέρμα και αέρισε. Κρύο στις μασχάλες, βουβώνες, λαιμό.','Σύγχυση ή λιποθυμία = 112 αμέσως.']],
  ['🔥','Έγκαυμα',['Δροσερό τρεχούμενο νερό 20 λεπτά.','Κάλυψε χαλαρά με καθαρή μεμβράνη ή γάζα. Όχι λάδια, όχι οδοντόκρεμα.']],
  ['🚗','Τροχαίο / ανατροπή',['Σβήσε μηχανή, χειρόφρενο, φώτα κινδύνου, τρίγωνο.','Μη μετακινείς τραυματία με πόνο στον αυχένα, εκτός αν κινδυνεύει από φωτιά.','112 με τις συντεταγμένες σου (κουμπί παρακάτω).']]];
+
+/* Πηγές για κάθε ιατρική οδηγία της εφαρμογής (τίτλος, σύνδεσμος) */
+const AIDS={
+ fa:['Resuscitation Council UK · First Aid Guidelines 2025','https://www.resus.org.uk/library/2025-resuscitation-guidelines/first-aid-guidelines'],
+ bls:['Resuscitation Council UK · Adult Basic Life Support 2025','https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines'],
+ bone:['British Red Cross · Broken bone','https://www.redcross.org.uk/first-aid/learn-first-aid/broken-bone'],
+ snake:['WHO · Snakebite envenoming: treatment','https://www.who.int/teams/control-of-neglected-tropical-diseases/snakebite-envenoming/treatment'],
+ cold:['NHS · Hypothermia','https://www.nhs.uk/conditions/hypothermia/'],
+ frost:['NHS · Frostbite','https://www.nhs.uk/conditions/frostbite/'],
+ heat:['NHS · Heat exhaustion and heatstroke','https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/'],
+ burn:['NHS · Burns and scalds','https://www.nhs.uk/conditions/burns-and-scalds/treatment/'],
+ spine:['St John Ambulance · Spinal injury','https://www.sja.org.uk/first-aid-advice/spinal-injury/'],
+ ana:['NHS · Anaphylaxis','https://www.nhs.uk/conditions/anaphylaxis/'],
+ sting:['NHS · Insect bites and stings','https://www.nhs.uk/conditions/insect-bites-and-stings/'],
+ motion:['NHS · Motion sickness','https://www.nhs.uk/conditions/motion-sickness/'],
+ alt:['NHS · Altitude sickness','https://www.nhs.uk/conditions/altitude-sickness/'],
+ co:['NHS · Carbon monoxide poisoning','https://www.nhs.uk/conditions/carbon-monoxide-poisoning/']};
+const AIDK=['fa','bls','bone','snake','cold','heat','burn','spine'];   // μία πηγή για κάθε κουμπί του AID, με την ίδια σειρά
+const AIDL={c35_firstaid:['fa','ana','sting','snake','spine'],exo_firstaid:['fa','burn','bone','snake','ana','spine'],c1214_scene:['fa','bls','spine','bone'],c1214_panic:['fa'],c57_motion:['motion'],c12_first:['fa','bls'],c89_light:['bls'],exo_heater:['cold','frost','co'],exo_warmnight:['cold'],exo_planb:['heat','cold','snake','sting','ana','co'],c1011_animals:['snake','sting','ana'],c1214_crash:['spine','fa'],c89_alt:['alt'],comms_firstaid:['fa','bls','snake','burn']};
+function AIDSRC(keys){const k=Array.isArray(keys)?keys:AIDL[keys];if(!k)return '';return `<div class="box"><b>📚 ${L2('Ιατρικές πηγές','Medical sources')}</b>${k.map(x=>`<div class="li"><a href="${AIDS[x][1]}" target="_blank" rel="noopener" data-nt style="color:var(--sand);text-decoration:underline">${AIDS[x][0]}</a></div>`).join('')}<div class="muted" style="margin-top:6px">${L2('Γενικές πληροφορίες, δεν αντικαθιστούν γιατρό ή εκπαίδευση. Σε ανάγκη κάλεσε 112.','General information, not a replacement for a doctor or training. In an emergency call 112.')}</div></div>`}
 
 /* ---------- Ακαδημία: πρώτα μαθήματα (θα μεγαλώσει στη Φάση 5) ---------- */
 const LEVELS=[['b','🟢','Αρχάριος'],['m','🟡','Μέσος'],['e','🟠','Έμπειρος'],['x','🔴','Expert']];

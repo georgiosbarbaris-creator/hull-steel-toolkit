@@ -8,6 +8,9 @@
 <script src="../crawl/data.js"></script>
 <script src="../crawl/vehicles2.js"></script>
 <script src="../crawl/extra.js"></script>
+<script src="../../vehicles3.js"></script>
+<script src="../../vehicles4.js"></script>
+<script src="../main-veh.js"></script>
 <script src="guide.js"></script>
 <style>
 :root{--bg:#1a1918;--card:#262422;--line:#3d3935;--tx:#f5f0e8;--mut:#a8a29e;--red:#d9534f;--org:#d97757;--grn:#5f9e7a;--yel:#e8b86d;--blu:#6a9fb5}
@@ -99,7 +102,12 @@ const DB=(()=>{const o=[],seen={};const add=(id,name,kg,curb)=>{if(!kg||seen[id]
  (typeof VEH!=='undefined'?VEH:[]).forEach(v=>add(v.id,v.name.replace(/\b([A-Z]{2,})\b/g,w=>w[0]+w.slice(1).toLowerCase()),v.gvw,v.curb));
  return o.sort((a,b)=>a.name.localeCompare(b.name));})();
 if(!S.vid){const lc=DB.find(v=>/Land Cruiser 120 3\.0/i.test(v.name));if(lc){S.vid=lc.id;S.kg=S.gvw=lc.kg;}}
-const allV=()=>[...MY,...DB];
+/* κύριο όχημα και όλη η βάση (main-veh.js): βάρη, και η έλξη του εργάτη αν την έχει γράψει */
+const ohV=id=>{const v=OH.find(id);return v?{id,name:v.name,kg:v.f.gvw,curb:v.f.curb,lb:v.f.winch?Math.round(v.f.winch*LB/50)*50:0}:null};
+const getV=id=>[...MY,...DB].find(x=>x.id===id)||ohV(id);
+function pickV(id){S.vid=id;const v=getV(id);if(v){S.gvw=v.kg;S.kg=v.now||v.kg;if(v.lb)S.lb=v.lb}save()}
+window.ohUse=()=>{pickV('main');render()};
+if(OH.changed('winch'))pickV('main');
 const num=x=>{const v=parseFloat(String(x).replace(',','.'));return isFinite(v)?v:NaN};
 const f=(x,d=0)=>isFinite(x)?x.toLocaleString(LANG==='el'?'el-GR':'en-GB',{minimumFractionDigits:d,maximumFractionDigits:d}):'–';
 const kgS=x=>`${f(x)} kg`, lbS=x=>`${f(Math.round(x*LB/10)*10)} lb`, tS=x=>`${f(x/1000,x<1000?2:1)} t`, kN=x=>`${f(x*9.81/1000,1)} kN`;
@@ -131,10 +139,11 @@ function render(){
 </div></details>
 
 <div class="card"><h2><b>1</b>${L('Το αυτοκίνητό σου','Your vehicle')}</h2>
- <label>${L('Διάλεξε από τη λίστα ή γράψε το βάρος','Pick from the list or type the weight')}</label>
- <select id="vid">${MY.length?`<optgroup label="${L('Τα δικά μου','My vehicles')}">${MY.map(opt).join('')}</optgroup>`:''}
- <optgroup label="🚙 ${L('Λίστα Overland’s Habit','Overland’s Habit list')}">${DB.map(opt).join('')}</optgroup>
- <option value="custom"${S.vid==='custom'?' selected':''}>✏️ ${L('Δικό μου (γράφω το βάρος)','My own (type the weight)')}</option></select>
+ ${OH.bar(S.vid,LANG==='en')}<label>${L('Διάλεξε από τη λίστα ή γράψε το βάρος','Pick from the list or type the weight')}</label>
+ ${OH.box(LANG==='en')}
+ <select id="vid">${OH.mainOpt(S.vid,LANG==='en')}${MY.length?`<optgroup label="${L('Τα δικά μου','My vehicles')}">${MY.map(opt).join('')}</optgroup>`:''}
+ <optgroup label="🚙 ${L('Λίστα Overland’s Habit','Overland’s Habit list')}">${DB.map(opt).join('')}</optgroup>${OH.allOpt(S.vid,LANG==='en')}
+ <option value="custom"${S.vid==='custom'?' selected':''}>✏️ ${L('Δικό μου (γράφω το βάρος)','My own (type the weight)')}</option></select><div class="note">${OH.note(OH.find(S.vid),['gvw'],LANG==='en')}</div>
  <div class="grid" style="margin-top:12px">
   <div><label>${L('Μικτό βάρος (GVW) kg','Gross weight (GVW) kg')}</label><input id="gvw" inputmode="decimal" value="${S.gvw}"></div>
   <div><label>${L('Βάρος τώρα, φορτωμένο (kg)','Weight now, loaded (kg)')}</label><input id="kg" inputmode="decimal" value="${S.kg}"></div>
@@ -220,7 +229,7 @@ function bind(){
   save();calc();}));
  ['deg','ang','side'].forEach(k=>$(k).addEventListener('input',e=>{S[k]=+e.target.value;save();calc();}));
  $('rope').onchange=e=>{S.rope=e.target.value;save();calc();};
- $('vid').onchange=e=>{S.vid=e.target.value;const v=allV().find(x=>x.id===S.vid);if(v){S.gvw=v.kg;S.kg=v.now||v.kg;}save();render();};
+ $('vid').onchange=e=>{pickV(e.target.value);render();};OH.search($('q'),$('vid'));
  document.querySelectorAll('[data-add]').forEach(c=>c.onclick=()=>{const a=+c.dataset.add;S.kg=a?Math.round((num(S.kg)||num(S.gvw))+a):num(S.gvw);save();render();});
  document.querySelectorAll('#lbch .chip').forEach(c=>c.onclick=()=>{S.lb=+c.dataset.lb;save();render();});
  document.querySelectorAll('#laych .chip').forEach(c=>c.onclick=()=>{S.layer=+c.dataset.ly;save();render();});
@@ -309,6 +318,7 @@ function calc(){
  <div class="opt"><div class="t">${L('Πόση ώρα συνεχόμενα','How long continuously')}<small>${L('κοντά στο μέγιστο ~1 λεπτό, μετά ξεκούραση. Με μισό φορτίο περίπου διπλάσιο.','near maximum ~1 minute, then rest. At half load roughly double.')}</small></div><div class="n">${Tl/cap>0.7?'~1′':Tl/cap>0.4?'~2′':'~4–5′'}</div></div>
  <div class="note">${L('Μηχανή αναμμένη, ψηλό ρελαντί αν γίνεται. Ο εναλλάκτης δίνει 90–200 A: τα υπόλοιπα τα δίνει η μπαταρία.','Engine running, high idle if possible. The alternator gives 90–200 A: the battery gives the rest.')}</div>`;
 }
+if(S.vid==='main'&&!OH.MAIN)S.vid='custom';
 render();
 /* SW: μέσα στην Overland's Habit τον κάνει η κύρια εφαρμογή */
 </script>

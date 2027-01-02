@@ -1,0 +1,207 @@
+43.3503,18.9238,1,0,Ethno Village and Camp Grab
+43.3474,18.8410,1,60,Rafting Camp TARA TOUR
+43.3432,18.8419,1,0,Kamp Modra rijeka
+43.3250,18.9597,1,0,Kamp Brštanovica
+43.2640,19.4461,1,0,
+43.2564,18.7529,1,0,Flat spot for a 2person tent
+43.2315,19.3804,1,0,Mijakovici Campground
+43.2171,19.3487,1,0,Eco Camp Drno Brdo
+43.1874,18.9352,1,0,Eco Village Milogora
+43.1668,19.1281,1,0,Atletski kamp i Prenoćište Ašković
+43.1662,19.2802,1,0,Rafting Camping Tara
+43.1619,18.7791,1,124,Kamp Vrbnica
+43.1618,18.9100,1,0,
+43.1569,18.8414,1,0,Kamp Evergreen
+43.1560,19.2955,1,0,Camping
+43.1552,18.8392,1,0,Camping HOLIDAY
+43.1552,19.1006,1,165,Mlinski potok
+43.1530,19.0975,1,32,Ivan Do
+43.1516,19.1025,0,0,
+43.1487,19.2999,1,124,Kamp Kljajevića luka
+43.1451,19.2964,1,0,Camp Most
+43.1445,19.1126,1,4,Autocamp Razvršje
+43.1437,19.1160,1,53,Kod Boće
+43.1344,19.0627,1,0,Durmitor Camp
+43.1262,18.8130,1,77,The Crossroads Preseka
+43.1033,19.0176,1,0,Torba
+43.0953,19.1305,1,253,
+43.0952,19.1046,1,0,Etno Selo Katun
+43.0520,19.3858,1,30,
+43.0353,19.0442,1,0,Campsite (wild)
+43.0224,19.0435,1,0,Komarnica Camp
+43.0176,19.4104,1,4,Eko Oaza-Tear of Europe
+42.9895,19.4115,1,0,Ravnjak
+42.9784,19.0753,1,77,Camp Jatak
+42.9734,19.5346,0,188,Auto-Camp Scepanovic
+42.9734,19.5346,1,0,Camp &Apartments Scepanovic
+42.9723,19.5346,1,0,Camp Rabrenović
+42.9722,19.5331,0,24,
+42.9623,19.5684,1,0,
+42.9488,19.5776,1,0,Camping Podbiśće
+42.9419,19.5773,1,125,Camp Tara
+42.9226,19.5780,1,0,Camp Kalezić
+42.9151,19.5755,1,6,
+42.9148,19.5756,1,0,Kraljevo Kolo
+42.9009,19.5956,1,4,Biogradsko Jezero
+42.8987,19.6298,1,0,
+42.8882,19.6816,1,61,Katun Reljina camp
+42.8855,19.3955,1,0,Ursa Camp
+42.8713,19.5935,1,0,
+42.8610,19.4850,1,5,camp’n soul
+42.8590,19.4875,1,4,Gradina Campsite
+42.8568,19.4865,1,61,Camp Lipovo
+42.8540,19.6878,1,0,
+42.8515,18.9161,0,0,
+42.8457,19.5111,1,76,Camping Kujovic
+42.8448,19.5143,1,76,Auto Camp Kujovic
+42.8434,19.6165,1,1,Katun Potoci - Gazdinstvo Dulovic
+42.8396,18.9256,1,0,
+42.8342,20.2412,1,0,
+42.8313,19.1939,2,0,
+42.8312,18.9204,1,0,Kvicko
+42.8269,18.9177,1,252,Riverside
+42.8131,19.2312,2,0,
+42.8005,19.1635,1,0,
+42.7871,18.9231,1,5,camp lekovac
+42.7820,20.0293,1,6,Kamp Murgaš
+42.7667,19.5487,1,0,
+42.7627,20.2062,1,0,
+42.7603,19.3901,1,0,Kamp Svetigora Morača
+42.7581,19.9918,1,6,Kamp Kaludarske Kape
+42.7270,19.3495,1,0,Ethno village Vodenica
+42.7250,19.9869,1,6,Kamp Vraćevo
+42.7215,19.3656,1,1,Kamp Wesko
+42.7215,19.3656,1,1,
+42.7184,19.3703,1,0,Kamp Kod Pera
+42.7155,19.3687,1,5,Kuca Rajo Radovic Kamp
+42.7078,19.9793,1,6,Kamp Rušin krš
+42.7045,19.6763,2,0,
+42.7002,19.6555,1,0,Kamp Martinovića
+42.6881,18.9887,1,4,Koliba Bogetići
+42.6847,19.4061,2,0,
+42.6742,19.2652,2,0,
+42.6725,20.0053,1,0,Kamp Čakor
+42.6601,19.0301,1,0,
+42.6567,19.0056,1,53,Aquarius Camp
+42.6553,19.0059,1,0,Eden‘s Garden
+42.6546,19.0067,1,76,Ilijin vir
+42.6483,19.5187,1,0,Veruša
+42.6127,20.0356,1,45,Triangle Woodhouse Camping
+42.6089,20.0612,1,0,Near Babino polje - Wildcamp Katun Canovića
+42.6078,20.0516,1,5,MASLO Camping
+42.6060,19.9291,0,128,Plav Lake Camping
+42.6057,19.9295,1,48,Camping Lakeview
+42.6028,19.9317,1,16,Lakeside Camping
+42.5969,19.9359,1,0,Camp Sara
+42.5949,19.2717,1,0,Karanov Do
+42.5875,19.9287,1,5,AutoCamp Tahu
+42.5873,20.0103,1,0,Wild camp
+42.5749,19.0708,1,1,Camp Resort Frutak
+42.5721,20.0353,1,0,
+42.5692,20.0377,2,4,
+42.5658,18.6141,1,4,Mountain View Campsite
+42.5631,20.0359,1,0,Wild camp
+42.5421,19.1662,1,0,Kamp Čuk
+42.5391,19.9015,2,0,
+42.5307,19.8965,1,0,Wild camp
+42.5243,19.8926,2,0,
+42.5200,19.7856,2,6,
+42.5157,20.0071,1,0,great place for tent
+42.5119,19.9832,1,0,
+42.5072,19.8979,2,4,Wild Camping Spot
+42.5009,19.8217,1,0,Wild Camping Spot
+42.4950,18.4507,1,1,Camp Full Monte
+42.4927,19.8116,2,0,
+42.4876,19.3095,1,121,Titograd
+42.4874,18.6614,0,4,Kamp Tomanović
+42.4872,18.6587,1,4,Autocamp Đule
+42.4872,18.6605,1,20,Auto Kamp Lara
+42.4872,19.8011,2,0,
+42.4868,18.6520,1,252,Autocamp Naluka
+42.4839,19.3064,1,0,Izvor
+42.4725,18.7044,1,0,Autokamp
+42.4716,18.7072,1,252,Autokamp Mimoza
+42.4683,19.2578,1,0,Camping and barbecue place (free)
+42.4632,18.5750,1,181,Camp Porto Verde
+42.4619,18.6723,1,0,Auto-Camp Pod Maslinom
+42.4606,18.6836,1,0,Autocamp Lovćen
+42.4605,19.1542,1,113,Auto camp Matica
+42.4600,18.6829,1,116,Autocamp Verige
+42.4569,18.6638,1,0,Camping Zlokovic
+42.4567,18.6626,1,0,Camp Aco Vasiljevic
+42.4544,18.5691,1,32,KAMP Zelenika
+42.4440,18.6907,1,0,Kiparis
+42.4401,19.2260,0,0,ĐURIŠIĆI
+42.4385,18.6154,1,0,Đardin
+42.4381,18.5917,1,77,Nirvana
+42.4218,18.7642,1,1,Bex Campground
+42.4210,18.7053,0,0,Bova
+42.4195,18.7949,1,0,Žanjev Do
+42.4152,18.7138,1,9,Boka Camping
+42.3936,18.5776,1,0,
+42.3828,19.1326,0,0,Oblun Eco Resort
+42.3801,18.8773,1,0,
+42.3792,18.9150,1,0,
+42.3762,18.9151,1,0,
+42.3735,19.0959,2,4,Auto Camp Lucha - Rvaši
+42.3710,18.7255,1,49,Agape Farm Camp
+42.3703,18.9539,1,52,Camp Oaza
+42.3666,18.6113,1,1,Camp Veslo
+42.3586,19.0431,1,0,Skadar Lake Family Resort
+42.3557,19.0289,1,0,The Camp
+42.3555,19.0290,1,0,Camping Rijeka Crnojevica
+42.3554,19.0292,0,0,
+42.3540,18.7417,1,0,Pavlovici BOKALAND
+42.3405,18.7492,1,0,Pachamama Farmstay & Camp
+42.3349,19.2173,1,0,Base Camp
+42.3242,19.1345,1,37,Dodoši
+42.3188,19.1801,1,0,Wooden Village Resort
+42.3152,19.0423,1,5,Obrazovno odmaralište
+42.3151,19.0622,1,0,Macanov Brijeg
+42.2924,18.9123,1,1,Mrtvica
+42.2900,18.8455,1,0,Kamp Budva
+42.2873,18.7683,0,0,Kuća Oleander
+42.2873,18.8105,0,0,
+42.2866,19.1531,1,0,Auto Camp Usce
+42.2863,18.8166,1,124,Camping Seoce-Budva
+42.2855,19.1552,1,0,Autocamp Morača
+42.2848,19.1565,1,5,Auto Camp Vranjina
+42.2847,19.2087,1,0,Kamp Plavnica
+42.2839,18.8025,1,4,Kamp Jaz
+42.2566,19.0865,1,0,Big wild camp spot
+42.2532,19.0794,1,0,Hoopoe Glamping and Adventures
+42.2521,19.0737,1,124,Kamp Podkraj
+42.2517,19.0704,1,0,Sunny Hills great camping
+42.2389,19.0959,1,0,Kamp Lad
+42.2352,19.0938,1,0,Camp Virpazar
+42.2203,18.9724,1,0,Camping Lovachki Dom
+42.2134,19.1329,1,0,Free camping
+42.2065,18.9350,1,0,Place for tent
+42.1990,18.9621,1,0,
+42.1974,18.9657,1,0,Maslina
+42.1968,18.9710,1,4,Сamp Sulajko & Monika
+42.1957,18.9634,1,0,
+42.1934,18.9655,1,5,Autokamp Buljarica
+42.1884,18.9869,1,125,Restella Camp
+42.1838,19.0182,1,0,
+42.1636,19.2199,1,0,Kamp Donji Murići
+42.1624,19.1719,1,0,
+42.1582,19.1100,1,4,
+42.1301,19.2276,1,0,Mini camp tents only
+42.1290,19.2140,1,0,Old house (only tents)
+42.1088,19.0946,1,0,Autokamp Šušanj
+42.0966,19.1782,1,0,Camping for 5-7 tents
+42.0954,19.1808,1,4,
+42.0847,19.0961,1,125,Camping & Hostel Namaste
+42.0824,19.1467,1,76,Kamp Bartula
+42.0264,19.1893,1,245,Camp Side of peace
+42.0103,19.1517,1,0,Oliva Camping
+42.0099,19.1516,0,4,Auto Kamp Utjeha
+41.9208,19.2245,1,0,Madre Natura
+41.9179,19.2270,2,0,Edin e Ibrahim
+41.9126,19.2556,1,0,AutoCamp Tomi
+41.9086,19.2505,0,0,Autocamping Miami
+41.9038,19.2671,0,1,Safari Beach
+41.9026,19.2706,1,253,Camping Tropicana
+41.9010,19.2762,1,0,MCM Camping
+41.8655,19.3442,1,117,Kamp Ada Bojana

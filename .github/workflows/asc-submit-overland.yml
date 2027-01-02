@@ -1,0 +1,16 @@
+name: App Store → υποβολή για έλεγχο (Overland’s Habit)
+# ΥΠΟΒΑΛΛΕΙ στην Apple. Τρέχει μόνο όταν αλλάξει το native/ios-overland/submit.txt, και αυτό μόνο μετά το ναι του Καπετάνιου.
+on:
+  push:
+    paths: ['native/ios-overland/submit.txt']
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    env:
+      KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ISSUER: ${{ secrets.ASC_ISSUER_ID }}
+      P8: ${{ secrets.ASC_KEY_P8 }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m pip install --quiet pyjwt cryptography
+      - run: python3 tools/asc_submit_overland.py

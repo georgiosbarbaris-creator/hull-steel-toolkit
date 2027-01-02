@@ -1,0 +1,2 @@
+- Nouvelle page App Store en français (l'application reste en anglais et en grec)
+- Petite correction de texte sur l'écran d'accueil
