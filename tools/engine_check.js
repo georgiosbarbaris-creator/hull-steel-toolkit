@@ -1,0 +1,10 @@
+// node tools/engine_check.js
+const fs=require("fs"),p=__dirname+"/../engine/";const o=new Function(["f1","f2","calc","links"].map(f=>fs.readFileSync(p+f+".js","utf8")).join("\n")+";return{M,CA,FL,MC,LK,QZ,FG,WK,TH,GL}")();let bad=0;const eq=(n,a,b,t)=>{const k=Math.abs(a-b)<=t;if(!k)bad++;console.log(k?"ok  ":"FAIL",n,a,b)};const{M}=o;
+eq("gamma(1.5)",M.gam(1.5),.886227,1e-5);eq("gamma(5)",M.gam(5),24,1e-6);
+// beta=2, cp/cf ratio -> check optimum satisfies first-order condition h(T)*int R + R = cf/(cf-cp)
+{const b=2.8,e=14000,cp=12000,cf=75000,r=M.best(b,e,cp,cf),R=t=>Math.exp(-((t/e)**b));let s=0;const n=20000;for(let i=0;i<n;i++)s+=R((i+.5)*r.T/n)*r.T/n;eq("renewal optimum",b/e*(r.T/e)**(b-1)*s+R(r.T),cf/(cf-cp),.01);eq("cost long T -> run to failure",M.age(b,e,e*6,cp,cf)/r.run,1,.001)}
+eq("slip",M.slip({p:5.2,n:92,h:24,d:335}).s,(1-335/(5.2*92*1440/1852))*100,1e-9);eq("visc identity",M.visc(180,50,50),180,1e-6);eq("380cSt@50 at 100C ~35",M.visc(380,50,100),35,6);
+const num=x=>x===""?NaN:+x;for(const k in o.CA){const v={};o.CA[k].f.forEach(f=>v[f[0]]=num(f[3]));const r=o.CA[k].run(v);const t=JSON.stringify(r.r);if(/–/.test(t)){bad++;console.log("FAIL",k,t)}else console.log("run",k,r.r.filter(x=>x[2]).map(x=>x[1]).join(" | "),r.n.map(n=>n.k).join())}
+const ids=new Set;for(const f of o.FL){if(ids.has(f.id)){bad++;console.log("dup",f.id)}ids.add(f.id);if(!o.MC[f.m]){bad++;console.log("machine?",f.id,f.m)}for(const k of["sg","go","q","fx"])for(const p of f[k])if(p.length!==2){bad++;console.log("pair",f.id,k,p)}for(const c of f.ca)if(c.length!==2||c[0].length!==2||c[1].length!==2){bad++;console.log("cause",f.id,c)}if(f.no.length!==2){bad++;console.log("no",f.id)}}
+for(const k in o.LK){if(!ids.has(k)){bad++;console.log("link",k)}for(const c of o.LK[k])if(!o.CA[c]){bad++;console.log("calc",c)}}for(const q of o.QZ)if(!ids.has(q[4])){bad++;console.log("quiz",q[4])}
+console.log("faults",o.FL.length,"machines",Object.keys(o.MC).length,"calcs",Object.keys(o.CA).length,bad?bad+" FAILED":"ALL OK");process.exit(bad?1:0);

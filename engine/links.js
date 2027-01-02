@@ -1,0 +1,2 @@
+// fault -> calculators
+const LK={exh1:["bal"],exhall:["bal","slip","sfoc"],smoke:["sfoc","slip"],liner:["cyl","trend","wei"],scav:["cyl"],vib:["slip"],stern:["trend","off"],blackout:["gen","srv"],dgtrip:["gen"],purif:["srv","visc"],badfuel:["srv"],ffilter:["srv"],changeover:["visc"],aircomp:["comp"],jwhot:["cool"],swcool:["cool"],pump:["pmp"],mist:["off"],tcvib:["off"],motor:["gen"],jwloss:["trend"],hyd:["rep"]};
