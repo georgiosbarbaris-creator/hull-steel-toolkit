@@ -162,7 +162,15 @@ function wxAlt(){const e=$('#alt');if(!e)return;if(!pos||pos.alt==null){if(pos)$
 /* ---- wake lock ---- */
 let WL=null;async function wake(on){try{if(on&&'wakeLock'in navigator&&!WL)WL=await navigator.wakeLock.request('screen');if(!on&&WL){WL.release();WL=null}}catch(e){}}
 let hdg=null,pos=null,geoW=null,trk=LS.g('trk',[]),rec=LS.g('rec',false),tgt=LS.g('tgt',null),orientOn=false;
-const DEC=()=>+LS.g('dec',0);
+/* Η πυξίδα του κινητού δείχνει ΜΑΓΝΗΤΙΚΟ Βορρά, οι πορείες και ο χάρτης αληθή. Κενό πεδίο = αυτόματη διόρθωση από τη θέση (wmm.js). */
+const decMan=()=>{const v=LS.g('dec',null);return v===null||v===''||isNaN(+v)?null:+v};
+let decA=LS.g('decA',null),decP=null;
+function decCalc(){if(!pos||decP&&dist(decP,pos)<5000)return;const d=new Date(),w=WMM(pos.lat,pos.lon,pos.alt||0,d.getFullYear()+d.getMonth()/12);decP={lat:pos.lat,lon:pos.lon};
+ decA=w.h<2000?null:+w.d.toFixed(1);LS.s('decA',decA);decShow()}
+const DEC=()=>{const m=decMan();return m!==null?m:decA||0};
+const decTxt=()=>{const m=decMan(),f=v=>Math.abs(v).toFixed(1)+'° '+(v<0?'W':'E');return m!==null?`${L2('Χειροκίνητη διόρθωση','Manual correction')}: <b>${f(m)}</b>`:decA===null?L2('Αυτόματη διόρθωση: <b>περιμένω το GPS</b>','Automatic correction: <b>waiting for GPS</b>'):`${L2('Αυτόματη διόρθωση από το GPS','Automatic correction from GPS')}: <b>${f(decA)}</b>`};
+function decShow(){const e=$('#decs');if(e)e.innerHTML=decTxt()}
+function decSet(v){LS.s('dec',v.trim()===''?null:+v);decShow()}
 const R=6371000,rad=x=>x*Math.PI/180,deg=x=>x*180/Math.PI;
 function dist(a,b){const dl=rad(b.lat-a.lat),dn=rad(b.lon-a.lon),h=Math.sin(dl/2)**2+Math.cos(rad(a.lat))*Math.cos(rad(b.lat))*Math.sin(dn/2)**2;return 2*R*Math.asin(Math.sqrt(h))}
 function brg(a,b){const y=Math.sin(rad(b.lon-a.lon))*Math.cos(rad(b.lat)),x=Math.cos(rad(a.lat))*Math.sin(rad(b.lat))-Math.sin(rad(a.lat))*Math.cos(rad(b.lat))*Math.cos(rad(b.lon-a.lon));return (deg(Math.atan2(y,x))+360)%360}
@@ -186,7 +194,7 @@ function compass(){T('Πυξίδα & GPS');const wps=LS.g('wps',[]);
  <div class="box"><b>⭐ Τα σημεία μου</b> <span class="muted">(σπίτι, αυτοκίνητο, σημείο συνάντησης)</span><div id="wps">${wpsHtml(wps)}</div><button class="btn" style="margin-top:8px" onclick="addWpMan()">⌨️ Πρόσθεσε με συντεταγμένες</button></div>
  <div class="box"><b>🗺️ Χάρτης σημείων και διαδρομής</b><div class="tools" style="margin-top:6px"><button class="btn ${rec?'r':''}" id="recb" onclick="togRec()">${rec?'⏹ Σταμάτα καταγραφή':'⏺ Κατέγραφε τη διαδρομή μου'}</button><button class="btn" onclick="clrTrk()">🧹 Σβήσε διαδρομή</button></div>
  <canvas id="cv" width="700" height="700"></canvas><div class="muted">Ο Βορράς είναι πάνω. 🔵 εσύ · ⭐ σημεία · κίτρινη γραμμή η διαδρομή σου (για να γυρίσεις από τον ίδιο δρόμο).</div></div>
- <div class="box"><label>Απόκλιση πυξίδας (declination, ° Ανατολικά +)</label><input type="number" step="0.5" value="${DEC()}" onchange="LS.s('dec',+this.value)"><div class="muted">Για κανονική χρήση άφησέ το 0. Στην Ελλάδα η μαγνητική απόκλιση είναι περίπου +5° E. Αν η πυξίδα κάνει λάθος, κάνε «οκτάρια» με το κινητό στον αέρα και κράτα το μακριά από μέταλλα, ηχεία, μαγνήτες.</div></div>
+ <div class="box"><label>Απόκλιση πυξίδας (declination, ° Ανατολικά +)</label><input type="number" step="0.5" placeholder="${L2('Αυτόματα','Automatic')}" value="${decMan()===null?'':decMan()}" onchange="decSet(this.value)"><div id="decs" style="margin:6px 0">${decTxt()}</div><div class="muted">Η πυξίδα δείχνει αληθή Βορρά, όπως ο χάρτης. Άφησε το πεδίο κενό για αυτόματη διόρθωση. Αν η πυξίδα κάνει λάθος, κάνε «οκτάρια» με το κινητό στον αέρα και κράτα το μακριά από μέταλλα, ηχεία, μαγνήτες.</div></div>
 `;
  startGeo();if(orientOn)$('#cbtns').style.display='none';draw();upd()}
 function wpsHtml(w){if(!w.length)return '<div class="muted">Κανένα σημείο ακόμα. Πάτα «Αποθήκευσε αυτό το σημείο» όταν είσαι σπίτι, στο αυτοκίνητο κ.λπ.</div>';
@@ -200,7 +208,7 @@ function posTxt(){return `Η θέση μου: ${pos.lat.toFixed(5)}, ${pos.lon.t
 function sendPos(){if(!pos){alert('Περίμενε να βρεθεί η θέση σου (GPS).');return}const me=LS.g('me',{});location.href='sms:?&body='+encodeURIComponent(tr('ΧΡΕΙΑΖΟΜΑΙ ΒΟΗΘΕΙΑ. ')+(me.name?me.name+'. ':'')+tr(posTxt()))}
 function copyPos(){if(!pos)return alert('Περίμενε το GPS.');const t=posTxt();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>alert('Αντιγράφηκε.'),()=>prompt('Αντέγραψε:',t))}
 function startGeo(){if(geoW!==null)return;if(!navigator.geolocation){$('#gps').textContent='Το κινητό δεν έχει GPS διαθέσιμο.';return}
- geoW=navigator.geolocation.watchPosition(p=>{const c=p.coords;pos={lat:c.latitude,lon:c.longitude,acc:c.accuracy,alt:c.altitude,altAcc:c.altitudeAccuracy,spd:c.speed,hd:c.heading,t:p.timestamp};
+ geoW=navigator.geolocation.watchPosition(p=>{const c=p.coords;pos={lat:c.latitude,lon:c.longitude,acc:c.accuracy,alt:c.altitude,altAcc:c.altitudeAccuracy,spd:c.speed,hd:c.heading,t:p.timestamp};decCalc();
   if(rec&&c.accuracy<60){const l=trk[trk.length-1];if(!l||dist(l,pos)>15){trk.push({lat:+pos.lat.toFixed(6),lon:+pos.lon.toFixed(6)});if(trk.length>3000)trk.shift();LS.s('trk',trk)}}
   upd();draw();wxAlt();if(typeof geoHook==='function')geoHook()},e=>{const g=$('#gps');if(g)g.innerHTML=e.code===1?'❌ Δεν δόθηκε άδεια τοποθεσίας.<br><small class="muted">'+(window.NATIVE_APP?gfPermTxt():'iPhone: Ρυθμίσεις → Απόρρητο → Υπηρεσίες τοποθεσίας → Safari → «Κατά τη χρήση».')+'</small>':'Δεν βρέθηκε ακόμα θέση. Βγες σε ανοιχτό χώρο με θέα στον ουρανό.'},{enableHighAccuracy:true,maximumAge:2000,timeout:60000})}
 function stopGeo(){if(geoW!==null){navigator.geolocation.clearWatch(geoW);geoW=null}}

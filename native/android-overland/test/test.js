@@ -92,6 +92,7 @@ const check = (n, ok, x) => { console.log((ok ? 'OK   ' : 'FAIL ') + n + (x !== 
   await ev(() => { DeviceOrientationEvent.requestPermission = () => Promise.resolve('granted'); go('home'); }); await wait(700); await ev(() => go('t/compass')); await wait(1500);
   const mag = (x, y) => { execSync('adb emu sensor set acceleration 0:0:9.81'); execSync(`adb emu sensor set magnetic-field ${x}:${y}:-40`); };
   mag(0, 25); await ev(() => document.querySelector('#cbtns button').click()); await wait(6000);
+  const dc = await ev(() => [decA, DEC(), document.querySelector('#decs').textContent]); check('πυξίδα: αυτόματη απόκλιση από το GPS', dc[0] > 4 && dc[0] < 6.5 && dc[1] === dc[0], dc.join(' · '));
   const h1 = await ev(() => hdg); await shot('72_compass_on'); mag(-25, 0); await wait(6000); const h2 = await ev(() => hdg), tx = await ev(() => document.querySelector('#hd').textContent);
   check('πυξίδα: δίνει ένδειξη', h1 != null && /^\d{3}°/.test(tx), h1 + ' → ' + h2 + ' · ' + tx); check('πυξίδα: γυρίζει 90°', h1 != null && Math.abs(Math.abs(((h2 - h1 + 540) % 360) - 180) - 90) < 15, h2 - h1);
   // όχημα: μεταξόνιο σε m στη φόρμα, mm στην αποθήκευση

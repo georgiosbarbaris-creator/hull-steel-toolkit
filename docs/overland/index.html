@@ -516,6 +516,7 @@ function render(r){document.body.classList.toggle('rl',r==='rally'||r==='drive')
 window.addEventListener('hashchange',()=>{stopAll();render(location.hash.slice(1)||'home');window.scrollTo(0,0)});
 </script>
 <script src="lib/leaflet.js"></script>
+<script src="wmm.js"></script>
 <script src="port.js"></script>
 <script src="map.js"></script>
 <script src="route.js"></script>

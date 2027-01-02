@@ -94,6 +94,10 @@ edit('walk-guide.js', 'const WKGUIDE=', W => { W['4_3'] = {
   el: { what: 'Κάθε αυτοκίνητο έχει φαρμακείο.', how: '• Κοίτα ότι είναι στη θέση του και σφραγισμένο.<br>• Κοίτα την ημερομηνία λήξης στο κουτί.', ok: 'Στη θέση του, στεγνό, σε ισχύ, εύκολα προσβάσιμο.', bad: 'Λείπει, είναι ληγμένο ή κανείς δεν ξέρει πού είναι.', act: 'Αντικατάστησέ το πριν φύγεις.' },
   en: { what: 'Every car carries a first aid kit.', how: '• Check that it is in its place and sealed.<br>• Check the expiry date on the box.', ok: 'In its place, dry, in date, easy to reach.', bad: 'Missing, out of date, or nobody knows where it is.', act: 'Replace it before you leave.' } }; });
 
+/* ---------- Η Αρχική γράφει την πραγματική έκδοση του Android (versionName) ---------- */
+const VER = (fs.readFileSync(path.join(__dirname, 'build.gradle.kts'), 'utf8').match(/versionName = "([\d.]+)"/) || die('δεν βρέθηκε versionName'))[1];
+{ const s = rd('phase.js'), re = /(<footer>Overland’s Habit v)[\d.]+( ·)/g; if ((s.match(re) || []).length !== 1) die('έκδοση στην Αρχική'); wr('phase.js', s.replace(re, `$1${VER}$2`)); }
+
 /* ---------- Κείμενα που γράφουν «iPhone» ενώ ισχύουν και εδώ ---------- */
 let pn = sub(rd('pnr.js'), 'Το iPhone δεν δίνει', 'Το κινητό δεν δίνει', 'pnr el'); wr('pnr.js', sub(pn, 'iPhone gives no GPS', 'The phone gives no GPS', 'pnr en'));
 
