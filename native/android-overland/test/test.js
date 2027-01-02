@@ -33,7 +33,7 @@ const check = (n, ok, x) => { console.log((ok ? 'OK   ' : 'FAIL ') + n + (x !== 
   check('χωρίς ιατρική κάρτα', !/medical id|emergency card|allergies|blood type/i.test(sos)); check('User-Agent', /OverlandsHabitApp\/[\d.]+ \(\+https/.test(await ev(() => navigator.userAgent)));
   check('Ακαδημία: μαθήματα', await ev(() => ALL.length === 181 && !ALL.some(l => /firstaid|c1214_scene/.test(l.id))), await ev(() => ALL.length));
   // νέα της 1.2, χωρίς internet: όλα τα οχήματα, καταφύγια του κόσμου, κύριο όχημα στους υπολογιστές, κανάλια
-  check('οχήματα', await ev(() => VDB.length) === 1034, await ev(() => VDB.length + ' · ' + VDB.filter(d => d.awd).length + ' χωρίς αργά'));
+  check('οχήματα', await ev(() => VDB.length) === 1036, await ev(() => VDB.length + ' · ' + VDB.filter(d => d.awd).length + ' χωρίς αργά'));
   await ev(() => go('huts/world')); await wait(3500); await shot('71_huts_world'); const hw = await ev(() => hwLoad().then(() => document.querySelector('main').innerText.replace(/\s+/g, ' ').slice(0, 160))); check('καταφύγια του κόσμου offline', hw.length > 100, hw);
   await ev(() => go('t/c_tilt')); await wait(3500); check('κύριο όχημα στον υπολογιστή', await ev(() => { const d = document.querySelector('main iframe').contentDocument; return /My 4x4|4×4 wagon/.test(d.body.innerText + [...d.querySelectorAll('select')].map(s => s.selectedOptions[0] && s.selectedOptions[0].text).join(' ')); })); await shot('72_calc_vehicle');
   await ev(() => go('t/incl')); await wait(1000); await shot('73_incl_lc120');
