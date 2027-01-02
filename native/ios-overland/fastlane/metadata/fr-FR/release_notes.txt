@@ -1,4 +1,5 @@
 - Boussole : l'aiguille rouge tourne maintenant avec le cadran et indique le nord
+- L'aiguille tourne en douceur : le gyroscope suit la rotation du téléphone et la boussole garde le nord
 - La boussole indique le nord géographique, comme la carte. La correction vient de votre position GPS, sans internet, ou vous la saisissez vous-même
 - Nouveaux véhicules : Jeep Cherokee / Liberty KJ 2.4, 5 et 6 vitesses
 - Calculateurs Pro : certains véhicules reprenaient le couple et les rapports d'un autre moteur. Corrigé

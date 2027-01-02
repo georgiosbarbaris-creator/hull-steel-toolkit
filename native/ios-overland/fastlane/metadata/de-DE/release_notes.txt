@@ -1,4 +1,5 @@
 - Kompass: Die rote Nadel dreht sich jetzt mit der Skala und zeigt nach Norden
+- Die Nadel dreht sich ruhig: Das Gyroskop folgt der Drehung des Telefons, der Kompass hält Norden
 - Der Kompass zeigt den geografischen Norden, wie die Karte. Die Korrektur kommt aus deiner GPS-Position, ohne Internet, oder du gibst sie selbst ein
 - Neue Fahrzeuge: Jeep Cherokee / Liberty KJ 2.4 mit 5 und 6 Gängen
 - Pro-Rechner: Einige Fahrzeuge übernahmen Drehmoment und Übersetzungen eines anderen Motors. Behoben

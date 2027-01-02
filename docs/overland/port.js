@@ -219,16 +219,28 @@ function startOrient(){if(orientOn)return;
   setTimeout(()=>{if(hdg===null&&orientOn){const n=$('#hdn');if(n)n.textContent='Η συσκευή δεν δίνει πυξίδα (π.χ. υπολογιστής). Το GPS δουλεύει κανονικά.'}},2500)};
  if(typeof DeviceOrientationEvent!=='undefined'&&typeof DeviceOrientationEvent.requestPermission==='function')DeviceOrientationEvent.requestPermission().then(r=>{if(r==='granted')listen();else alert('Δεν δόθηκε άδεια για την πυξίδα.')}).catch(()=>alert('Η πυξίδα δεν ενεργοποιήθηκε.'));
  else listen()}
-function onOr(e){let h=null;if(typeof e.webkitCompassHeading==='number')h=e.webkitCompassHeading;else if(e.absolute!==false&&e.alpha!=null)h=(360-e.alpha)%360;if(h==null)return;
- const so=(screen.orientation&&screen.orientation.angle)||window.orientation||0;h=(h+so+DEC()+360)%360;hdg=hdg==null?h:hdg+((((h-hdg)%360)+540)%360-180)*.25;hdg=(hdg+360)%360;upd(1)}
+/* Ομαλή πυξίδα. Το iPhone δίνει τον Βορρά με σκαλοπάτια και καθυστέρηση, και κοντά σε σίδερα πηδάει. Τη στροφή του κινητού την ξέρουμε
+   ομαλά από το γυροσκόπιο (alpha, beta, gamma). Άρα: η στροφή από το γυροσκόπιο, ο Βορράς από την πυξίδα που τη διορθώνει σιγά σιγά. */
+const a180=d=>((d%360)+540)%360-180,CM={e:null,g:null,t:0,raf:0,rt:0};
+function onOr(e){const mag=typeof e.webkitCompassHeading==='number';let h=null;if(mag){if(e.webkitCompassHeading>=0)h=e.webkitCompassHeading}else if(e.absolute!==false&&e.alpha!=null)h=(360-e.alpha)%360;if(h==null)return;
+ const so=(screen.orientation&&screen.orientation.angle)||window.orientation||0,t=performance.now(),dt=Math.min(.25,(t-CM.t)/1000);CM.t=t;h=(h+so+DEC()+720)%360;
+ let g=null;if(mag&&e.alpha!=null&&e.beta!=null){const cb=Math.cos(rad(e.beta));if(Math.abs(cb)>.35)g=deg(Math.atan2(-Math.sin(rad(e.alpha))*cb,Math.cos(rad(e.alpha))*cb))+so}
+ if(hdg==null||CM.e==null){CM.e=hdg=h;CM.g=g;upd(1)}
+ else{const dg=g!=null&&CM.g!=null?a180(g-CM.g):null,gy=dg!=null&&Math.abs(dg)<45;if(gy)CM.e+=dg;CM.g=g;
+  const er=a180(h-CM.e);CM.e=(CM.e+er*(1-Math.exp(-dt/(!gy?.07:Math.abs(er)>20?.35:.8)))+720)%360}
+ if(!CM.raf)CM.raf=requestAnimationFrame(cmDraw)}
+function cmDraw(t){CM.raf=0;if(!orientOn||hdg==null||CM.e==null){CM.e=CM.g=null;CM.rt=0;return}
+ const dt=CM.rt?Math.min(.1,(t-CM.rt)/1000):.016,d=a180(CM.e-hdg);CM.rt=t;if(Math.abs(d)>.03){hdg=(hdg+d*(1-Math.exp(-dt/.05))+360)%360;upd(1)}else CM.rt=0}
+const setT=(e,v)=>{if(e&&e.textContent!==v)e.textContent=v};
 let lastU=0;
 function upd(fast){const r=$('#rose');if(!r)return;const now=Date.now();
- if(hdg!=null){r.setAttribute('transform',`rotate(${-hdg})`);const nd=$('#ndl');if(nd)nd.setAttribute('transform',`rotate(${-hdg})`);$('#hd').textContent=`${Math.round(hdg).toString().padStart(3,'0')}° ${card(hdg)}`;const n=$('#hdn');if(n)n.textContent='Η κόκκινη μύτη δείχνει πάντα Βορρά. Η λευκή γραμμή πάνω = προς τα πού κοιτάς.'}
- const w=LS.g('wps',[]),t=tgt!=null?w[tgt]:null,ta=$('#tarr'),nv=$('#nav');
- if(t&&pos){const b=brg(pos,t),d=dist(pos,t);ta.style.display='';ta.setAttribute('transform',`rotate(${hdg!=null?b-hdg:b})`);
-  if(!fast||now-lastU>500){nv.style.display='';nv.innerHTML=`<div style="text-align:center"><b>➡️ ${esc(t.n)}</b><div class="hd" style="font-size:2em">${fmD(d)}</div>Πορεία <b>${Math.round(b).toString().padStart(3,'0')}° ${card(b)}</b>${hdg!=null?`<br>${turnTxt(b-hdg)}`:''}<div class="muted">Ακολούθα το κίτρινο βέλος. Απόσταση σε ευθεία γραμμή.</div></div>`}}
- else{ta.style.display='none';nv.style.display='none'}
- if(fast&&now-lastU<500)return;lastU=now;
+ if(hdg!=null){const q=`rotate(${(-hdg).toFixed(2)})`;r.setAttribute('transform',q);const nd=$('#ndl');if(nd)nd.setAttribute('transform',q);const ho=Math.round(hdg)%360;setT($('#hd'),`${ho.toString().padStart(3,'0')}° ${card(hdg)}`);
+  const n=$('#hdn');if(n&&n.dataset.on!=='1'){n.dataset.on='1';n.textContent='Η κόκκινη μύτη δείχνει πάντα Βορρά. Η λευκή γραμμή πάνω = προς τα πού κοιτάς.'}}
+ const slow=!fast||now-lastU>500,ta=$('#tarr'),nv=$('#nav');if(slow)CM.w=LS.g('wps',[]);const t=tgt!=null?(CM.w||[])[tgt]:null;
+ if(t&&pos){const b=brg(pos,t);ta.style.display='';ta.setAttribute('transform',`rotate(${hdg!=null?b-hdg:b})`);
+  if(slow){const d=dist(pos,t);nv.style.display='';nv.innerHTML=`<div style="text-align:center"><b>➡️ ${esc(t.n)}</b><div class="hd" style="font-size:2em">${fmD(d)}</div>Πορεία <b>${Math.round(b).toString().padStart(3,'0')}° ${card(b)}</b>${hdg!=null?`<br>${turnTxt(b-hdg)}`:''}<div class="muted">Ακολούθα το κίτρινο βέλος. Απόσταση σε ευθεία γραμμή.</div></div>`}}
+ else if(slow){ta.style.display='none';nv.style.display='none'}
+ if(!slow)return;lastU=now;
  const g=$('#gps');if(g&&pos)g.innerHTML=`<div class="mono">${ddm(pos.lat,'N','S')}<br>${ddm(pos.lon,'E','W')}</div><div class="mono muted" style="font-size:.85em">${pos.lat.toFixed(5)}, ${pos.lon.toFixed(5)} · ${dms(pos.lat,'N','S')} ${dms(pos.lon,'E','W')}</div><div class="muted">Ακρίβεια ±${Math.round(pos.acc)} m${pos.alt!=null?` · Υψόμετρο ${Math.round(pos.alt)} m`:''}${pos.spd!=null&&pos.spd>0.3?` · Ταχύτητα ${(pos.spd*3.6).toFixed(1)} km/h`:''}</div>`}
 function turnTxt(d){d=((d%360)+540)%360-180;const a=Math.abs(Math.round(d));return a<10?'✅ Ευθεία μπροστά':(d>0?`↪️ Στρίψε ΔΕΞΙΑ ${a}°`:`↩️ Στρίψε ΑΡΙΣΤΕΡΑ ${a}°`)}
 function togRec(){rec=!rec;LS.s('rec',rec);const b=$('#recb');b.className='btn '+(rec?'r':'');b.textContent=rec?'⏹ Σταμάτα καταγραφή':'⏺ Κατέγραφε τη διαδρομή μου';if(rec)wake(1)}

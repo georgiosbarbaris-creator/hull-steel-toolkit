@@ -73,6 +73,9 @@ function plBar(){const e=$('#plbar');if(!e)return;const B=(on,t,f)=>`<button cla
  <div class="tools" style="margin:4px 0;gap:5px">${B(0,'🚩 MARK','plMark()')}${B(0,'🏁 '+L2('Πίσω στην αφετηρία','Back to start'),'plHome()')}${B(0,'↩️ '+L2('Ίδιο δρόμο πίσω','Same way back'),"go('t/back')")}${B(0,'📖 '+L2('Οδηγίες','Guide'),'plGuide()')}</div>`}
 function plMark(){if(!pos){alert(L2('Περίμενε το GPS.','Wait for GPS.'));return}const w=LS.g('wps',[]),n='🚩'+(plMarks().length+1)+' · '+tnow(Date.now());w.push({n,lat:pos.lat,lon:pos.lon,t:Date.now()});LS.s('wps',w);vib([80,40,80]);refWps();draw()}
 function plHome(){if(!trk.length){alert(L2('Δεν υπάρχει καταγραφή. Πάτα «Κατέγραφε» στην αρχή της διαδρομής.','No track yet. Press “Record” at the start of your route.'));return}const s=trk[0],w=LS.g('wps',[]);let i=w.findIndex(p=>p.n.startsWith('🏁')&&Math.abs(p.lat-s.lat)<1e-6&&Math.abs(p.lon-s.lon)<1e-6);if(i<0){w.push({n:'🏁 '+L2('Αφετηρία','Start'),lat:s.lat,lon:s.lon,t:s.t||Date.now()});i=w.length-1;LS.s('wps',w)}setTgt(i);if(!orientOn)startOrient()}
+/* Όταν ο χάρτης είναι εκτός οθόνης δεν ζωγραφίζεται, για να μην κόβει την πυξίδα από πάνω. Ζωγραφίζεται μόλις φανεί. */
+let plOff=0;{const _d=draw,out=()=>{const a=$('#cv'),b=$('#plinfo')||a;return !!a&&(a.getBoundingClientRect().top>innerHeight||b.getBoundingClientRect().bottom<0)};
+ draw=function(){if(plLast&&out()){plOff=1;return}plOff=0;_d()};window.addEventListener('scroll',()=>{if(plOff&&!out())draw()},{passive:true})}
 {const _o=onOr;onOr=function(e){_o(e);if(PL.o==='H'&&Date.now()-plLast>120)draw()}}
 const ETH=4,altNow=t=>ALT.v==null||Math.abs((t||Date.now())-ALT.t)>180000?undefined:Math.round(ALT.v*10)/10;
 /* ανάβαση/κατάβαση με υστέρηση: μετράει μόνο όταν η αλλαγή ξεπεράσει τα 4 m */
