@@ -15,6 +15,8 @@ eq("dew 27/24.5",M.dew(27,24.5).dp,23.6,.3);eq("dew=dry when saturated",M.dew(20
 const c=M.cii({y:2027,dwt:57000,nm:58000,hfo:0,lfo:5200,mgo:450});eq("cii ref",c.ref,4745*Math.exp(-.622*Math.log(57000)),.001);console.log("cii",c.at,c.req,c.g);
 const w=M.wedge({s:.08,lt:28,b:14,t:1.5,lbp:190});eq("wedge",w.v,.0064*190*14/3,.001);
 const e=M.wedge({s:.190*28/190+1e-9,lt:28,b:14,t:.190,lbp:190}),e2=M.wedge({s:.190*28/190-1e-9,lt:28,b:14,t:.190,lbp:190});eq("wedge continuous",e.v,e2.v,.001);
+// steel coil dunnage, inch examples in mm: 30x8x2 in, 6500 psi, point 2.10 t; 75 mm 4.72 t; distributed 9.44 t
+{const o={w:20,D:1000,B:1600,t:1,k:1,L:762,n:4,b:203.2,d:50.8,F:44.816,s:1,E:8618};const p=M.coil(o);eq("coil 50 soft, point equiv",p.P/p.q,2.10,.01);eq("coil 75 soft",M.coil({...o,d:76.2}).P/p.q,4.72,.01);const u=M.coil({...o,D:2700,d:76.2,w:9.434*4});eq("coil uniform",u.P,9.44,.01);eq("coil uniform deflection",u.def,8.25,.05);eq("min thickness gives 100%",M.coil({...o,d:p.dmin}).u,1,1e-9)}
 // every calculator runs with its defaults on the demo ship
 const D=M.demo();for(const k in CA){const C=CA[k],v={};for(const f of C.f){if(f==="-")continue;const x=f[3]===""&&f[4]?f[4](D):f[3];v[f[0]]=x===""?NaN:+x}
  const o=C.run(v,D,C.tbl?C.tbl.d(D).map(r=>r.map((x,i)=>i?(x===""?NaN:+x):x)):null);const t=JSON.stringify(o.r);if(/–/.test(t)||!o.r.length){bad++;console.log("FAIL defaults",k,t)}else console.log("run ",k,o.r.map(x=>x[1]).slice(0,3).join(" | "),o.n.filter(n=>n.k=="bad").length?"[bad notes]":"")}
